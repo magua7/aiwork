@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0050",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.25,
+ "prompt_chars": 7074,
+ "candidates": [
+  "linux",
+  "windows_ad",
+  "database",
+  "storage",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution",
+  "customer_service"
+ ],
+ "content": "保留: 1,2,4,5,6,7,8,9\n排除: 3(原文仅描述工作需掌握知识，未明确要求求职者具备该技能); 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3535,
+  "completion_tokens": 46,
+  "total_tokens": 3581,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3535
+ },
+ "ok": true
+}

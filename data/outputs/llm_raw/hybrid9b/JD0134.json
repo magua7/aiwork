@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0134",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.18,
+ "prompt_chars": 8866,
+ "candidates": [
+  "network_services",
+  "linux",
+  "shell_scripting",
+  "virtualization",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "storage",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "communication",
+  "customer_service"
+ ],
+ "content": "保留: 2,4,5,6,7,8,9,10,11,12,13,14,15,16\n排除: 1(片段描述的是操作系统镜像制作，未明确提及 DNS/DHCP/VPN 等网络服务)\n补充: network_services\n无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4574,
+  "completion_tokens": 71,
+  "total_tokens": 4645,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4574
+ },
+ "ok": true
+}

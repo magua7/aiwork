@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0123",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 11.86,
+ "prompt_chars": 8410,
+ "candidates": [
+  "firewall",
+  "ids_ips",
+  "waf",
+  "security_products",
+  "sec_ops",
+  "incident_response",
+  "vulnerability_mgmt",
+  "pentest",
+  "secure_dev",
+  "red_blue",
+  "threat_intel",
+  "endpoint_security",
+  "iam",
+  "classified_protection",
+  "security_compliance",
+  "security_mgmt",
+  "monitoring",
+  "scripting",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,10,11,12,13,14,15,16,17,18\n排除: 9(原文未提及安全开发或SDL);19(党员优先非通用职业素养)\n补充: ai_security",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4426,
+  "completion_tokens": 73,
+  "total_tokens": 4499,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4426
+ },
+ "ok": true
+}

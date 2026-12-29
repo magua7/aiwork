@@ -1,0 +1,10 @@
+\begingroup\zihao{6}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccccc}
+\toprule & \multicolumn{2}{c}{岗位类别（7 类）} & \multicolumn{2}{c}{学历要求（6 类）} & \multicolumn{2}{c}{经验要求（6 类）} & \\
+系统 & 准确率 & 宏 F1 & 准确率 & 宏 F1 & 准确率 & 宏 F1 & 解析失败 \\ \midrule
+正则基线 & 65.0\% & 44.3\% & 99.1\% & 99.5\% & 88.0\% & 80.8\% & 0 \\
+27B 单次抽取（主实验） & 88.9\% & 70.1\% & 94.0\% & 96.0\% & 91.5\% & 89.5\% & 0 \\
+正则 $\cup$ 27B & 88.9\% & 70.1\% & 94.0\% & 96.0\% & 91.5\% & 89.5\% & 0 \\
+\bottomrule
+\end{tabular}
+\endgroup

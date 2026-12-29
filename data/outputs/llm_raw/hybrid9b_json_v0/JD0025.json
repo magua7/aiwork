@@ -1,0 +1,31 @@
+{
+ "jd_id": "JD0025",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 15.38,
+ "prompt_chars": 6414,
+ "candidates": [
+  "database",
+  "ha_performance",
+  "presales_solution",
+  "professionalism",
+  "security_compliance"
+ ],
+ "content": "{\n\"保留\": [\"database\", \"ha_performance\", \"professionalism\"],\n\"排除\": {\n\"security_compliance\": \"JD 原文仅提及“风险治理”，属于数据库运维的具体工作内容，未明确提及“安全合规、审计”等安全领域的特定要求，且该技能词表定义侧重于安全合规与风险管理，与数据库运维语境不符。\",\n\"presales_solution\": \"JD 原文中的“业务咨询和答疑”是运维岗位的日常技术支持职责，并非售前岗位特有的“解决方案编写、投标、客户交流”等销售或售前活动。\"\n},\n\"补充\": [\"sql\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3200,
+  "completion_tokens": 132,
+  "total_tokens": 3332,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3200
+ },
+ "ok": true
+}

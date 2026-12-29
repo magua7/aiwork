@@ -1,0 +1,205 @@
+\section{评估与误差分析}\label{sec:eval}
+
+\subsection{评价指标}
+技能抽取按“（JD，技能）对”计算：预测且在金标准里的为 TP，预测但不在的为 FP，在金标准里但没预测的为 FN；
+精确率 $P=\mathrm{TP}/(\mathrm{TP}+\mathrm{FP})$，召回率 $R=\mathrm{TP}/(\mathrm{TP}+\mathrm{FN})$，$F1=2PR/(P+R)$。
+微平均（micro）把所有 JD 的对加总后再算；宏平均（macro）先对每个技能算 F1 再取平均，用来衡量稀有技能是否也被抽到。
+另报告“技能集合完全正确”的 JD 占比。置信区间用自助法\cite{efron1994}：按 JD 有放回重采样 1000 次，取 2.5\% 和 97.5\% 分位数。
+两个系统的差异用配对检验：对每个（JD，技能）对统计“甲对乙错”和“乙对甲错”的个数，做 McNemar 检验\cite{dietterich1998}，
+同时给出配对自助法下 F1 差值的区间。岗位类别、学历、经验三个单标签字段报告准确率和宏平均 F1。
+
+\subsection{第一轮评估暴露出的问题：标注噪声}\label{sec:adjudication}
+用第一轮标注（1457 个技能对）评估时，正则基线的 F1 为 83.3\%，大模型只有 76.2\%——大模型的精确率很高（91.4\%），
+召回率却只有 65.3\%。逐条查看模型的“漏抽”后发现，相当一部分并不是模型的问题，而是标注本身有问题：
+有的金标准技能其实只出现在公司介绍里（如“有机会继续探究物联网、人工智能、深度学习”），
+有的把描述对象属性的词当成了技能（如“设计大规模高可用的安全应用”被标成“高可用”），
+还有的只凭岗位名称或常识标上（如因为标题是“安全工程师”就标了“安全开发”）。
+如果直接用这样的金标准下结论，会同时高估正则（标注者和正则看的是同一份触发词表）和低估模型。
+
+为此做了一轮\textbf{盲审复核}，做法如下（代码见 \texttt{src/adjudicate.py}）：
+\begin{enumerate}
+  \item 把测试集上“金标准有、正则或主实验没抽到”以及“正则或主实验抽到、金标准没有”的技能对\textbf{全部}列为待复核，共 898 对；
+        另外从三方一致的技能对里随机抽 10\%（84 对）做质检，用来估计没有复核的部分还有多少错误。
+  \item 复核时只显示 JD 原文和待判定的技能（附触发词所在的上下文），\textbf{不显示是哪个系统给出的}，对每一对重新回答“这份 JD 是否明确提到了这项技能”，
+        答案为“是 / 否 / 边界”三选一，并写一句理由。
+  \item 判定规则细化为 v1.0 $\rightarrow$ v1.1：词必须以“技能”的含义出现在职责或要求里，描述对象属性或工作目标的词不算；
+        “网络基础知识”这类概括表述算作对应的网络基础技能；认证只写了“有证书优先”而没有指明门类的，不归到任何一项具体认证；
+        确实两可的记为“边界”，评估时从金标准和各系统的预测中同时剔除，不让任何一方因此得分或扣分。
+\end{enumerate}
+复核的结果是：新增 17 对、删除 81 对、307 对记为边界，金标准技能对由 1457 个变为 \GoldPairs{} 个；质检抽样的 84 对里有 78 对维持“是”、6 对改记“边界、没有一对被彻底否定，
+说明三方一致的标注基本可靠。复核前后的指标见表~\ref{tab:round1}：两个系统的召回率都明显上升，因为原来很多“漏抽”其实是标注存疑。
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{标注复核前后的技能抽取指标（测试集 \GoldJDs{} 条）}\label{tab:round1}
+\input{tables/round1}
+\end{table}
+
+需要说明这种做法的局限：复核是在看到系统输出之后做的，复核者可能被输出影响。隐藏系统来源、要求逐对写理由、保留第一轮标注（\path{gold_round1.jsonl}）
+和全部判定记录，都是为了把这种影响降到可以检查的程度。
+
+\subsection{主结果}\label{sec:main}
+表~\ref{tab:main_results} 和表~\ref{tab:fields} 给出复核后的主结果。
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{技能抽取结果（微平均，方括号内为自助法 95\% 置信区间）}\label{tab:main_results}
+\input{tables/main_results}
+\end{table}
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{岗位类别、学历要求、经验要求的分类结果}\label{tab:fields}
+\input{tables/fields}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{../figures/fig_regex_vs_llm.pdf}
+\caption{左：各技能在全语料上被正则和模型抽到的 JD 数；右：测试集上的精确率、召回率和 F1}\label{fig:rvl}
+\end{figure}
+
+可以得到三个结论。
+\textbf{第一，大模型抽得更准但不全。}它的精确率是 \LlmP\%，比正则高约 10 个百分点；召回率 \LlmR\% 比正则低约 10 个百分点。
+两者的微平均 F1 分别是 \LlmF\% 和 \RegexF\%，置信区间（[\LlmFLo\%, \LlmFHi\%] 与 [\RegexFLo\%, \RegexFHi\%]）大幅重叠，
+配对自助法下 F1 差值为 $-0.9$ 个百分点，区间 $[-2.7, 0.8]$；McNemar 检验中“模型对、正则错”262 对，“正则对、模型错”249 对，$p=\MainPValue$。所以在技能抽取的 F1 上两者没有显著差异，但优势方向完全相反。
+\textbf{第二，两者互补性很强。}把正则抽到的技能并入模型结果（并集），召回率升到 \UnionR\%，F1 为 \UnionF\%，区间 [\UnionFLo\%, \UnionFHi\%]，
+高于正则基线（配对差值 $+1.6$ 个百分点，区间 $[0.7, 2.5]$ 不含 0）；取交集则精确率达到 \InterP\%，可用于“宁可少抽也不能抽错”的场景。
+\textbf{第三，岗位类别必须用模型。}基于标题规则的基线只有 \RegexRoleAcc\%，主要是把“安全研发”误判为“安全运营服务”（21 条），
+因为很多安全研发岗的标题只写“安全工程师”；大模型达到 \LlmRoleAcc\%。学历要求上正则基线反而更高（\RegexEduAcc\% 对 \LlmEduAcc\%），
+因为学历在 JD 里几乎总是以固定格式出现（“本科及以上”），正则足够；经验要求两者接近（\RegexExpAcc\% 对 \LlmExpAcc\%）。
+
+\subsection{对照实验}\label{sec:variants}
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{不同设置下的技能抽取与岗位类别分类结果（测试集）}\label{tab:variants}
+\input{tables/variants}
+\end{table}
+
+表~\ref{tab:variants} 比较了五种设置，全部 210 条 JD 上都没有解析失败。
+\textbf{触发词示例有用。}清单里去掉示例后，精确率从 \LlmP\% 降到 88.6\%，F1 降 1.1 个百分点（配对检验 $p=0.038$），
+词表外技能的提及也从 1 次增加到 3 次——模型不清楚某些技能的边界时更容易自己“发明”技能名。
+\textbf{结构化输出保证格式但不提升效果。}JSON Schema 约束下 F1 为 \StructuredF\%，略低于主实验（$p<0.001$），学历准确率略升而经验准确率下降。
+\textbf{加“宁全勿漏”的要求没有解决问题。}平均每条抽到的技能数从 \LlmPerJd{} 增加到 10.1，但新增的大多不在金标准里，精确率跌到 82.8\%，F1 为 \RecallF\%。
+这说明模型的漏抽不是“不知道要抽全”，而是它对“什么算技能”的判断比标注规范更严。
+\textbf{模型规模影响很大。}9B 小模型的精确率 82.1\%、召回率 57.4\%，F1 只有 \NineBF\%，经验要求准确率降到 59.0\%。
+它的问题在漏抽而不在乱抽：精确率只比 27B 低 12 个百分点，但每条 JD 平均只抽出 \NineBPerJd{} 项技能（金标准 \GoldPerJd{} 项）。
+它的时延只有 3 秒，如果要在本地用小模型完成这项任务，需要换一种用法，见第~\ref{sec:hybrid} 节。
+\textbf{思考模式让模型抽得更全，但代价很高。}在 \ThinkN{} 条子集上开启思考模式后，只有 \ThinkParseOk{} 条得到可用结果：
+2 次请求重试后仍然超时，6 条因为推理占满输出上限而被截断（其中 1 条恰好仍可解析）。成功返回的请求单次时延中位数约 \ThinkLatencyMedianMin{} 分钟，
+每条 JD 的费用约为不思考时的 \ThinkCostRatio{} 倍。
+把没有可用结果的 7 条按空结果计入，技能 F1 为 \ThinkF\%，与主实验在同一子集上的 \ThinkBaseF\% 相当（McNemar 检验 $p=\ThinkMainPValue$）；
+只看成功解析的 \ThinkParsedN{} 条，思考模式的精确率 \ThinkParsedP\%、召回率 \ThinkParsedR\%、F1 \ThinkParsedF\%，明显高于主实验的 \ThinkParsedBaseF\%（召回率 \ThinkParsedBaseR\%）。
+也就是说，思考确实能缓解“漏抽”，但时间、费用和 18\% 的失败率使它不适合批量处理。详见附录表~\ref{tab:paired}。
+
+\subsection{分层结果}
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{不同 JD 子集上的技能抽取指标}\label{tab:strata}
+\input{tables/strata}
+\end{table}
+表~\ref{tab:strata} 按招聘类型、相关性家族和来源分层的趋势一致：模型的精确率在每个子集上都更高（90\%$\sim$98\%），
+召回率在每个子集上都更低。差距最大的是网络工程类 JD（模型召回 74.6\%）和腾讯的 JD（76.0\%），后者正文更长、技能清单更长，模型更容易漏掉其中的从属项。
+正则在腾讯 JD 上的精确率只有 79.1\%，因为长 JD 里一词多义的词更多。
+
+\subsection{误差分析}\label{sec:errors}
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{技能抽取误差的原因分类}\label{tab:errors}
+\input{tables/errors}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{../figures/fig_errors.pdf}
+\caption{正则基线与 Qwen3.5-27B 的漏抽、误抽原因分布}\label{fig:errors}
+\end{figure}
+
+误差类别的确定方法：复核阶段对每个有争议的技能对都写了一句理由，误抽的原因直接由这些理由归并而来；
+漏抽的原因根据技能类别、触发词所在的段落（岗位职责 / 任职要求 / 加分项）自动判定。表~\ref{tab:errors} 和图~\ref{fig:errors} 显示两类系统的问题完全不同。
+
+\textbf{大模型的漏抽（236 条）}里，41.5\% 是只出现在“岗位职责”里的技能，模型似乎主要从“任职要求”段落取技能；
+20.3\% 是任职要求里明确写了的技能，多出现在长清单或括号里；13.1\% 是“吃苦耐劳、认真负责”这类通用素质词；
+11.9\% 在“优先 / 加分项”里；另有 13.1\% 是没有触发词的概括表述。
+\textbf{大模型的误抽（57 条）}里，一半以上是 JD 完全没有提到的技能，属于按岗位名称或行业常识的推断，例如给“高级 IT 网络工程师”抽了“安全运营”“安全设备”，给“安全服务实习生”抽了“应急响应”“渗透测试”。
+\textbf{正则的误抽（\RegexFp{} 条）}里，78\% 是词面相同但含义不同：把 k8s“集群”当成高可用技能，把运维的“故障应急响应”当成安全事件应急，把“计算机基础”当成“数据结构与算法”，把“安全策略”当成“防火墙”，把“项目经验”当成“项目管理”。
+\textbf{正则的漏抽（116 条）}里，七成是词表没有覆盖的写法，三成是通用素质词。
+
+表~\ref{tab:cases} 给出几个具体例子（均已通过复核确认）。
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{典型误差案例（均经逐对复核确认）}\label{tab:cases}
+\begin{tabular}{@{}p{4.6cm}p{2.5cm}cc p{3.3cm}@{}}
+\toprule JD 原文片段 & 技能 & 正则 & 模型 & 说明 \\
+\midrule
+\multicolumn{5}{l}{\textit{金标准有、模型漏抽（正则抽到）}} \\
+“熟悉主流网络产品：路由器、交换机、防火墙、负载均衡等设备” & 防火墙 & 抽到 & 未抽 & 要求里点名了 \\
+“了解 Linux 及 Windows 系统管理和应用（Postfix, Bind, Proxy, Firewall, Apache/IIS…）” & 防火墙、中间件 & 抽到 & 未抽 & 括号里的英文技术名被忽略 \\
+“熟悉 Nginx、Kafka、Redis、HDFS、Hive、Pig、Spark、Storm 等相关工具” & 数据分析与大数据 & 抽到 & 未抽 & 长清单里的从属项被忽略 \\
+“负责网络与专线架构性能优化和成本分析” & 高可用 / 性能优化 & 抽到 & 未抽 & 只在岗位职责里出现 \\
+\midrule
+\multicolumn{5}{l}{\textit{金标准有、正则漏抽（模型抽到）}} \\
+“熟练掌握 C++/Python/Go/Perl/Shell 至少一门语言” & Go & 未抽 & 抽到 & 边界规则排除了“/Go/” \\
+“了解……Send Mail、Postfix、Bind、Proxy……” & DNS/VPN 等网络服务 & 未抽 & 未抽 & 词表没收录这些服务名 \\
+\midrule
+\multicolumn{5}{l}{\textit{金标准没有、正则误抽（模型未抽）}} \\
+“监控报警现场技术、综合布线系统、机房建设、弱电项目施工” & 监控 & 抽到 & 未抽 & 安防监控不是 IT 监控 \\
+“有生产 k8s 集群的构建、运维、优化、排错经验” & 高可用 & 抽到 & 未抽 & “集群”不等于高可用技能 \\
+“集群的部署、升级、维护、调优及故障应急响应和排除” & 应急响应 & 抽到 & 未抽 & 运维故障应急不是安全事件 \\
+“使用过常用的自动化安全测试工具” & 软件测试 & 抽到 & 未抽 & 安全测试不是软件测试 \\
+\midrule
+\multicolumn{5}{l}{\textit{金标准没有、模型误抽（正则未抽）}} \\
+高级 IT 网络工程师（全文未提安全） & 安全运营、安全设备 & 未抽 & 抽到 & 按岗位名称推断 \\
+安全服务实习生（只做告警分析） & 应急响应、渗透测试 & 未抽 & 抽到 & 按行业常识推断 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{规则召回 + 模型逐项判定：让小模型也能胜任}\label{sec:hybrid}
+前面的结果对“优先使用开源小模型”的要求并不友好：9B 模型独立抽取的 F1 只有 \NineBF\%，比 27B 低约 19 个百分点。
+但第~\ref{sec:errors} 节的误差分析提示两种系统的短板正好互补——正则“召回全、判断粗”，漏抽少而误抽多；
+模型“判断准、覆盖窄”，误抽少而漏抽多。于是把一次抽取拆成两步（代码见 \texttt{src/hybrid\_verify.py}）：
+\begin{enumerate}
+  \item \textbf{规则召回}：用正则基线在全文上匹配出候选技能（全语料平均每条 \HybNineCandidates{} 个），
+        并为每个候选取出命中词所在的上下文片段（最多 3 处）；
+  \item \textbf{逐项判定}：把 JD 原文、候选技能及其命中片段交给模型，让它对每个候选回答“算不算这份 JD 对求职者的技能要求”，并写一句理由。
+        没有被明确排除的候选保留下来。
+\end{enumerate}
+判定标准与第~\ref{sec:adjudication} 节的复核规则一致：职责或要求里的技能性提及算，公司介绍里的词、描述对象属性的词、按岗位名称推断的不算。
+这样模型不需要自己从 \TaxSkills{} 项技能里“想起”该选哪些，只需要对给定的候选做是非判断。
+实验里还同时要求模型从词表中补充规则漏掉的技能，这一步单独计分。9B 和 27B 两个模型用同一份提示词各跑了一遍全量语料。
+
+输出格式上有一个小模型特有的工程问题值得记录：最初要求输出 JSON（排除项带一句理由），9B 模型在 210 条里有 8 条解析失败——
+它会在理由里漏掉转义的引号，或者把犹豫的过程写进输出导致被截断；另有 18 条用候选的序号而不是技能 id 作答。
+改成“保留 / 排除 / 补充”各占一行的纯文本格式后，210 条全部解析成功（序号和 id 都被接受），平均输出也从 262 个 token 降到 134 个。
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{规则召回 + 模型逐项判定的技能抽取结果（测试集；表中简称“判定式”，“不补充”指只保留未被排除的候选）}\label{tab:hybrid}
+\input{tables/hybrid}
+\end{table}
+
+表~\ref{tab:hybrid} 给出三点结论。
+\textbf{第一，小模型换了用法就能追平大模型。}9B 模型只做逐项判定时，精确率 \HybNineKeepP\%、召回率 \HybNineKeepR\%、F1 \HybNineKeepF\%
+（95\% 置信区间 [\HybNineKeepFLo\%, \HybNineKeepFHi\%]），与 27B 单次抽取的 \LlmF\% 没有显著差异（McNemar 检验中“判定式对、单次抽取错”\MainVsHybNineKeepOnlyHyb{} 对，
+反向 \MainVsHybNineKeepOnlyMain{} 对，$p=\MainVsHybNineKeepPValue$），与正则基线也持平（配对差值 \HybNineKeepDiff{} 个百分点，区间 [\HybNineKeepDiffLo, \HybNineKeepDiffHi]，
+$p=\HybNineKeepPValue$）。具体来看，正则抽对的 \RegexTp{} 对里它保留了 \HybNineTpKept{} 对、误删 \HybNineTpDropped{} 对；
+正则抽错的 \RegexFp{} 对里它剔除了 \HybNineFpRemoved{} 对、放过了 \HybNineFpKept{} 对。精确率因此从 \RegexP\% 升到 \HybNineKeepP\%，代价是召回率下降约 7 个百分点。
+误删的主要是业务安全、云平台、工控 / 物联网安全、终端安全这类在 JD 里只出现一次的技能；放过的误报仍以“集群”对应的高可用、运维的“应急响应”、“项目经验”对应的项目管理为主。
+\textbf{第二，同样的拆分对大模型也有效，而且效果更好。}27B 模型做逐项判定得到精确率 \HybTwentySevenKeepP\%、召回率 \HybTwentySevenKeepR\%、
+F1 \HybTwentySevenKeepF\%（区间 [\HybTwentySevenKeepFLo\%, \HybTwentySevenKeepFHi\%]），是全部方案里最好的：相对正则基线的 F1 差值为 $+\HybTwentySevenKeepDiff$ 个百分点
+（区间 [\HybTwentySevenKeepDiffLo, \HybTwentySevenKeepDiffHi]），相对 27B 单次抽取也是显著提升（“判定式对、单次抽取错”\MainVsHybTwentySevenKeepOnlyHyb{} 对，反向 \MainVsHybTwentySevenKeepOnlyMain{} 对，
+$p\MainVsHybTwentySevenKeepPValue$）。它只误删了 \HybTwentySevenTpDropped{} 个正确的候选，却剔除了 \RegexFp{} 个误报中的 \HybTwentySevenFpRemoved{} 个。
+\textbf{第三，让模型“自由补充”是危险的。}两个模型在“补充”这一步都表现得很差：9B 补充的技能对里只有 \HybNineExtraTp{} 对正确、\HybNineExtraFp{} 对是错的，
+27B 是 \HybTwentySevenExtraTp{} 对正确、\HybTwentySevenExtraFp{} 对错误。它们倾向于按岗位类型补上“网络安全基础”“安全合规”“项目管理”这类看上去合理的技能，
+而不是 JD 明确写出的技能。加上补充之后，F1 反而降到 \HybNineF\%（9B）和 \HybTwentySevenF\%（27B）。
+所以可行的做法是只让模型做判定；词表没有覆盖的写法，仍然要靠扩充触发词来解决。
+
+\textbf{代价与局限。}判定式抽取的输入比单次抽取长（要带上技能清单和候选的命中片段），平均每条约 \HybNineKeepTokens{} 个输入 token；
+9B 模型的时延约 \HybNineKeepLatency{} 秒/条，跑完 210 条约 \HybNineCostFull{} 元，与 27B 单次抽取的 \LlmCostFull{} 元相当——
+它的意义不在于省钱，而在于把对模型能力的要求降到了 9B 这个可以在笔记本上量化运行的规模。
+需要说明的是：这个方案是在看到测试集上的误差分析之后设计的，又用同一个测试集评估，结果应看作探索性的；
+不过它没有针对测试集做调参，判定标准没有改动过，提示词只改过一次输出格式，9B 与 27B 的对比也是在完全相同的条件下完成的。
+另外，岗位类别的判定仍然来自同规模模型的单次抽取，9B 在这一项上只有 \NineBRoleAcc\%。
+
+\subsection{讨论}
+\begin{itemize}
+  \item \textbf{“显式提及”的定义决定了谁占优。}标注规范要求只标 JD 明确提到的技能，不靠推断，这对“只看字面”的正则天然有利；
+        如果任务换成“推断岗位实际需要的技能”，正则根本无法完成。实际使用时，模型的输出更接近“核心技能”，正则的输出更接近“关键词命中”。
+  \item \textbf{实践建议。}如果只能用小模型，用“正则召回 + 小模型逐项判定”（F1 \HybNineKeepF\%），不要让小模型独立抽取，也不要让它自由补充；
+        如果能用 27B 模型，同样优先用判定式（F1 \HybTwentySevenKeepF\%）而不是单次抽取。判断岗位类别仍然需要 27B 模型（9B 只有 \NineBRoleAcc\%），
+        学历和经验可以直接用正则。无论用哪种，都得先处理一词多义的触发词。
+  \item \textbf{对提示工程的启示。}对这个 27B 模型，加示例比加“要抽全”的要求更有效；结构化输出只解决格式问题；
+        思考模式能提高召回率，但代价过高。模型漏掉职责段落里的技能，靠在提示词里提要求解决不了，
+        把任务拆成“规则找候选、模型做判断”就基本解决了（召回率从 \LlmR\% 升到 \HybTwentySevenKeepR\%，精确率不降反升）。
+\end{itemize}

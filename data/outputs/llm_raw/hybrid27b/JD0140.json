@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0140",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.13,
+ "prompt_chars": 7799,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "firewall",
+  "linux",
+  "shell_scripting",
+  "cloud",
+  "monitoring",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14\n排除: 9(原文未明确提及高可用或容灾要求)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3996,
+  "completion_tokens": 67,
+  "total_tokens": 4063,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3996
+ },
+ "ok": true
+}

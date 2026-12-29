@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0095",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.41,
+ "prompt_chars": 6162,
+ "content": "{\"学历要求\": \"未提及\", \"岗位类别\": \"安全攻防研究\", \"技能\": [\"ot_iot_security\", \"security_research\", \"reverse_engineering\", \"linux\", \"android\", \"ios\", \"scripting\"], \"经验要求\": \"未提及\"}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3093,
+  "completion_tokens": 58,
+  "total_tokens": 3151,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3093
+ },
+ "ok": true
+}

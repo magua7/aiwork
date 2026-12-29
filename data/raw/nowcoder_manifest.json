@@ -1,0 +1,397 @@
+{
+  "source": "nowcoder",
+  "user_agent": "JD-Skill-ResearchBot/1.0 (university course project on job-skill analysis; low-rate polite crawler)",
+  "robots_txt": {
+    "nowpick.nowcoder.com": "User-agent: *\nDisallow: /*.png$\nDisallow: /*.ttf$\nDisallow: /*.woff$\nDisallow: /*.js$\nDisallow: /*.json$\nDisallow: /admin/\nDisallow: /images/\nDisallow: /login/\nDisallow: /exam/\nDisallow: /ab2h/\nDisallow: /ab2g/\nDisallow: /remote/"
+  },
+  "crawl_window_utc": {
+    "start": "2026-12-29T14:37:55Z",
+    "end": "2026-12-29T14:43:19Z"
+  },
+  "requests_sent": 74,
+  "http_status_counts": {
+    "200": 74
+  },
+  "unique_jobs_total": 1623,
+  "unique_jobs_this_run": 1295,
+  "task_stats": [
+    {
+      "task": "kw:安全:1",
+      "pages": 4,
+      "items_fetched": 66,
+      "total_page_reported": 4
+    },
+    {
+      "task": "kw:安全:3",
+      "pages": 2,
+      "items_fetched": 29,
+      "total_page_reported": 2
+    },
+    {
+      "task": "kw:安全:2",
+      "pages": 3,
+      "items_fetched": 51,
+      "total_page_reported": 3
+    },
+    {
+      "task": "kw:IT:1",
+      "pages": 1,
+      "items_fetched": 1,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:IT:3",
+      "pages": 1,
+      "items_fetched": 2,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:IT:2",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:网络:1",
+      "pages": 3,
+      "items_fetched": 42,
+      "total_page_reported": 3
+    },
+    {
+      "task": "kw:网络:3",
+      "pages": 5,
+      "items_fetched": 95,
+      "total_page_reported": 5
+    },
+    {
+      "task": "kw:网络:2",
+      "pages": 8,
+      "items_fetched": 141,
+      "total_page_reported": 8
+    },
+    {
+      "task": "kw:系统管理员:1",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:系统管理员:3",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:系统管理员:2",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:云计算:1",
+      "pages": 2,
+      "items_fetched": 27,
+      "total_page_reported": 2
+    },
+    {
+      "task": "kw:云计算:3",
+      "pages": 2,
+      "items_fetched": 34,
+      "total_page_reported": 2
+    },
+    {
+      "task": "kw:云计算:2",
+      "pages": 4,
+      "items_fetched": 73,
+      "total_page_reported": 4
+    },
+    {
+      "task": "kw:技术支持:1",
+      "pages": 3,
+      "items_fetched": 60,
+      "total_page_reported": 3
+    },
+    {
+      "task": "kw:技术支持:3",
+      "pages": 4,
+      "items_fetched": 62,
+      "total_page_reported": 4
+    },
+    {
+      "task": "kw:技术支持:2",
+      "pages": 5,
+      "items_fetched": 97,
+      "total_page_reported": 5
+    },
+    {
+      "task": "kw:数据安全:1",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:数据安全:3",
+      "pages": 1,
+      "items_fetched": 2,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:数据安全:2",
+      "pages": 1,
+      "items_fetched": 2,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:云安全:1",
+      "pages": 1,
+      "items_fetched": 2,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:云安全:3",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:云安全:2",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:风控:1",
+      "pages": 1,
+      "items_fetched": 15,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:风控:3",
+      "pages": 1,
+      "items_fetched": 10,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:风控:2",
+      "pages": 7,
+      "items_fetched": 140,
+      "total_page_reported": 7
+    },
+    {
+      "task": "kw:密码:1",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:密码:3",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:密码:2",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:红队:1",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:红队:3",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:红队:2",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:桌面运维:1",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:桌面运维:3",
+      "pages": 1,
+      "items_fetched": 1,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:桌面运维:2",
+      "pages": 1,
+      "items_fetched": 4,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:IT服务:1",
+      "pages": 6,
+      "items_fetched": 92,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:IT服务:3",
+      "pages": 10,
+      "items_fetched": 200,
+      "total_page_reported": 13
+    },
+    {
+      "task": "kw:IT服务:2",
+      "pages": 6,
+      "items_fetched": 103,
+      "total_page_reported": 6
+    },
+    {
+      "task": "kw:网络安全工程师:1",
+      "pages": 1,
+      "items_fetched": 2,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:网络安全工程师:3",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:网络安全工程师:2",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:系统运维:1",
+      "pages": 1,
+      "items_fetched": 4,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:系统运维:3",
+      "pages": 1,
+      "items_fetched": 4,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:系统运维:2",
+      "pages": 1,
+      "items_fetched": 1,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:数据保护:1",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:数据保护:3",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:数据保护:2",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:漏洞挖掘:1",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:漏洞挖掘:3",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:漏洞挖掘:2",
+      "pages": 1,
+      "items_fetched": 1,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:运维实习:1",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:运维实习:3",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:运维实习:2",
+      "pages": 1,
+      "items_fetched": 14,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:安全合规:1",
+      "pages": 1,
+      "items_fetched": 2,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:安全合规:3",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:安全合规:2",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    }
+  ],
+  "failures": [],
+  "endpoint": "https://nowpick.nowcoder.com/u/job/square-search",
+  "config": {
+    "delay_seconds": [
+      3.0,
+      6.0
+    ],
+    "max_pages_per_task": 10,
+    "recruit_types": [
+      1,
+      3,
+      2
+    ],
+    "categories": [],
+    "keywords": [
+      "安全",
+      "IT",
+      "网络",
+      "系统管理员",
+      "云计算",
+      "技术支持",
+      "数据安全",
+      "云安全",
+      "风控",
+      "密码",
+      "红队",
+      "桌面运维",
+      "IT服务",
+      "网络安全工程师",
+      "系统运维",
+      "数据保护",
+      "漏洞挖掘",
+      "运维实习",
+      "安全合规"
+    ]
+  }
+}

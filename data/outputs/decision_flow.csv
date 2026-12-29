@@ -1,0 +1,13 @@
+system,regex_tp_kept,regex_tp_dropped,regex_fp_kept,regex_fp_removed,extra_tp,extra_fp
+regex,1051,0,190,0,0,0
+hybrid27b,1019,32,31,159,60,572
+hybrid27b_keeponly,1019,32,31,159,0,0
+hybrid9b,971,80,98,92,22,468
+hybrid9b_keeponly,971,80,98,92,0,0
+qwen27b_hints,855,196,4,186,76,53
+qwen27b_nohints,886,165,12,178,73,111
+qwen27b_recall,858,193,13,177,78,181
+qwen27b_structured,842,209,7,183,74,86
+qwen9b_hints,624,427,6,184,46,140
+hybrid_union,1051,0,190,0,76,53
+hybrid_intersect,855,196,4,186,0,0

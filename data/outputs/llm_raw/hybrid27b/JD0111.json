@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0111",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.86,
+ "prompt_chars": 7843,
+ "candidates": [
+  "incident_response",
+  "linux",
+  "shell_scripting",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "java",
+  "golang",
+  "software_testing",
+  "professionalism"
+ ],
+ "content": "保留：1,2,3,4,5,6,8,10,11,12,14\n排除：7(仅作为优先项提及，非明确要求);9(仅出现在兴趣描述中，非技能要求);13(原文未提及测试相关职责)\n补充：middleware",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4033,
+  "completion_tokens": 67,
+  "total_tokens": 4100,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4033
+ },
+ "ok": true
+}

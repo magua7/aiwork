@@ -1,0 +1,30 @@
+{
+ "jd_id": "JD0054",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.38,
+ "prompt_chars": 6049,
+ "candidates": [
+  "presales_solution",
+  "scripting",
+  "security_research",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"web_security\", \"security_research\", \"scripting\"],\n\"排除\": {\n\"presales_solution\": \"JD 原文中未提及售前、解决方案、客户交流等售前相关职责或要求，该候选技能与岗位内容无关。\"\n},\n\"补充\": [\"linux\", \"c_cpp\", \"python\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 2990,
+  "completion_tokens": 76,
+  "total_tokens": 3066,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2990
+ },
+ "ok": true
+}

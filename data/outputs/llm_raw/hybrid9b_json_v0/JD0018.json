@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0018",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.62,
+ "prompt_chars": 7342,
+ "candidates": [
+  "code_audit",
+  "communication",
+  "data_security",
+  "java",
+  "pentest",
+  "presales_solution",
+  "professionalism",
+  "security_compliance",
+  "software_testing",
+  "vulnerability_mgmt",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"vulnerability_mgmt\", \"pentest\", \"code_audit\", \"data_security\", \"security_compliance\", \"software_testing\", \"communication\", \"professionalism\"],\n\"排除\": {\"java\": \"JD 仅将 Java 列为‘优先’条件且要求是‘基础知识’，属于推测性技能或加分项，不符合‘明确用到求职者身上’的严格匹配标准（对比 pentest 等核心职责），且 JD 未明确写‘有 Java 经验’，仅写‘有...基础知识’，按规则 3 和 4 排除。\", \"web_dev\": \"JD 仅要求'WEB 前端开发基础知识’作为优先条件，未要求具备 Web 前后端开发能力，属于推测性技能，按规则 3 排除。\", \"presales_solution\": \"JD 中的‘解决方案’指‘业界电商最新安全漏洞、发展趋势和解决方案’，是名词指代行业方案，非要求求职者具备‘售前、解决方案与客户交流’的售前技能，按规则 4 排除。\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3700,
+  "completion_tokens": 231,
+  "total_tokens": 3931,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3700
+ },
+ "ok": true
+}

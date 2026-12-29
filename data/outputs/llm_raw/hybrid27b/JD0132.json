@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0132",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.65,
+ "prompt_chars": 8289,
+ "candidates": [
+  "pentest",
+  "secure_dev",
+  "security_research",
+  "security_mgmt",
+  "linux",
+  "virtualization",
+  "python",
+  "scripting",
+  "llm_app",
+  "communication",
+  "presales_solution"
+ ],
+ "content": "保留：2,5,6,7,8,9,10\n排除：1(安全测试不等于渗透测试);3(漏洞分析不等于漏洞挖掘);4(安全解决方案验证不等于体系建设);11(内部方案验证不等于售前)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4214,
+  "completion_tokens": 56,
+  "total_tokens": 4270,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4214
+ },
+ "ok": true
+}

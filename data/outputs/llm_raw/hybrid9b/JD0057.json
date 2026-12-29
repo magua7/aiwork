@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0057",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.71,
+ "prompt_chars": 7082,
+ "candidates": [
+  "security_research",
+  "containers",
+  "database",
+  "algorithms",
+  "data_analysis",
+  "llm_app",
+  "communication",
+  "documentation",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10\n排除: 无\n补充: security_research, containers, data_analysis, algorithms, communication, documentation, project_management, presales_solution",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3609,
+  "completion_tokens": 61,
+  "total_tokens": 3670,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3609
+ },
+ "ok": true
+}

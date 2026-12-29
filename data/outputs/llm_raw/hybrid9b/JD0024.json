@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0024",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.62,
+ "prompt_chars": 7264,
+ "candidates": [
+  "linux",
+  "shell_scripting",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "ha_performance",
+  "python",
+  "java",
+  "web_dev",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12\n排除: 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3652,
+  "completion_tokens": 39,
+  "total_tokens": 3691,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3652
+ },
+ "ok": true
+}

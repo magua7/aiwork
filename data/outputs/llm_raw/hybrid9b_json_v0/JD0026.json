@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0026",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.25,
+ "prompt_chars": 6880,
+ "candidates": [
+  "cloud",
+  "ha_performance",
+  "hardware_ops",
+  "monitoring",
+  "network_arch",
+  "routing_switching",
+  "secure_dev",
+  "security_mgmt",
+  "tcp_ip",
+  "vulnerability_mgmt"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"network_arch\", \"vulnerability_mgmt\", \"security_mgmt\", \"cloud\", \"monitoring\", \"ha_performance\", \"hardware_ops\"],\n\"排除\": {\n\"secure_dev\": \"JD 原文中职位名称虽含‘安全’，但职责描述为‘网络安全管理工作’、‘专项研究’，未提及‘安全开发’、‘代码审计’或‘安全架构设计’等 secure_dev 核心技能，且该候选命中片段仅为职位名称，不符合‘明确用到求职者身上’的判断标准。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3391,
+  "completion_tokens": 131,
+  "total_tokens": 3522,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3391
+ },
+ "ok": true
+}

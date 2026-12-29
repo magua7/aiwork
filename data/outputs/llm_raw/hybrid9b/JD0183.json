@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0183",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.57,
+ "prompt_chars": 8381,
+ "candidates": [
+  "network_arch",
+  "ids_ips",
+  "waf",
+  "security_products",
+  "secure_dev",
+  "security_research",
+  "endpoint_security",
+  "data_security",
+  "iam",
+  "cloud_security",
+  "ai_security",
+  "cloud",
+  "software_testing",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,7,8,9,10,11,12,13,14,15,16,17\n排除: 5(原文仅提运营维护，未提安全开发); 6(原文仅提产品测试，未提安全研究); 17(原文仅提 POC 交付，未提售前方案)\n补充: network_arch,security_fundamentals,security_products,endpoint_security,data_security,iam,cloud_security,ai_security,cloud,software_testing,communication,professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4309,
+  "completion_tokens": 124,
+  "total_tokens": 4433,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4309
+ },
+ "ok": true
+}

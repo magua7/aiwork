@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0022",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 11.88,
+ "prompt_chars": 7507,
+ "candidates": [
+  "business_security",
+  "communication",
+  "data_analysis",
+  "data_security",
+  "database",
+  "incident_response",
+  "monitoring",
+  "professionalism",
+  "secure_dev",
+  "security_compliance",
+  "security_mgmt",
+  "security_products"
+ ],
+ "content": "{\n\"保留\": [\"security_products\", \"incident_response\", \"data_security\", \"security_compliance\", \"security_mgmt\", \"monitoring\", \"database\", \"data_analysis\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"secure_dev\": \"JD 中职位名称为‘数据安全工程师’，职责描述为风险预防、事件运营、治理、监控及合规管理，未提及任何安全开发、SDL、DevSecOps 或代码审计等开发类工作内容，该技能属于根据行业惯例推测而非 JD 原文要求。\",\n\"business_security\": \"JD 中提到的‘风控策略能力’和‘数据风控’明确限定在‘数据安全’和‘数据风险’领域（如数据脱敏、数据权限治理），属于数据安全范畴，而非通用的业务安全、反欺诈或反作弊业务风控。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3740,
+  "completion_tokens": 184,
+  "total_tokens": 3924,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3740
+ },
+ "ok": true
+}

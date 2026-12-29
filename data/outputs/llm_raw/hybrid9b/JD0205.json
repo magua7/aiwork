@@ -1,0 +1,48 @@
+{
+ "jd_id": "JD0205",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.55,
+ "prompt_chars": 9278,
+ "candidates": [
+  "security_products",
+  "incident_response",
+  "vulnerability_mgmt",
+  "web_security",
+  "code_audit",
+  "secure_dev",
+  "red_blue",
+  "cryptography",
+  "iam",
+  "business_security",
+  "security_compliance",
+  "linux",
+  "cloud",
+  "automation_ops",
+  "database",
+  "ha_performance",
+  "c_cpp",
+  "golang",
+  "web_dev",
+  "algorithms",
+  "scripting",
+  "llm_app"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,11,12,13,14,15,16,17,18,19,20,21,22\n排除: 10(业务安全与风控反作弊未明确提及)\n补充: cloud_security,security_compliance,secure_dev,version_control,shell_scripting,monitoring,project_management,communication,documentation,professionalism,english,software_testing,algorithms,linux,containers,automation_ops,database,ha_performance,cryptography,iam,red_blue,incident_response,security_products,security_research,web_security,code_audit,secure_dev,cloud_security,security_compliance,security_mgmt,security_fundamentals,security_products,incident_response,red_blue,code_audit,secure_dev,web_security,security_research,threat_intel,endpoint_security,data_security,cloud_security,ot_iot_security,ai_security,classified_protection,security_compliance,security_mgmt,linux,shell_scripting,windows_ad,virtualization,cloud,containers,monitoring,automation_ops,database,middleware,storage,ha_performance,itil_itsm,hardware_ops,office_tools,python,java,c_cpp,golang,web_dev,network_programming,algorithms,version_control,software_testing,data_analysis,embedded,scripting,ml_dl,llm_app,cert_huawei,cert_cisco,cert_h3c,cert_cisp,cert_intl_security,cert_softexam,cert_oscp,cert_pmp,cert_ceh,cert_linux_k8s,cert_dengbao,cert_cloud_vendor,cert_english,communication,documentation,professionalism,english,project_management,presales_solution,customer_service",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4903,
+  "completion_tokens": 376,
+  "total_tokens": 5279,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4903
+ },
+ "ok": true
+}

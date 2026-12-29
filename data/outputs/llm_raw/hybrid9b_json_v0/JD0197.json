@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0197",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.18,
+ "prompt_chars": 7783,
+ "candidates": [
+  "ai_security",
+  "business_security",
+  "communication",
+  "data_analysis",
+  "ha_performance",
+  "llm_app",
+  "ml_dl",
+  "professionalism",
+  "software_testing"
+ ],
+ "content": "{\n\"保留\": [\"business_security\", \"ai_security\", \"ml_dl\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"ha_performance\": \"JD 原文仅提及'高吞吐、低延迟'场景和'推理加速'，属于模型工程化优化范畴，未明确提及'高可用'、'容灾'或'性能优化'等通用系统运维术语，且该技能点主要服务于模型推理而非系统架构的高可用建设。\",\n\"software_testing\": \"JD 原文中的'评估'、'灰度'、'难例挖掘'属于模型迭代与工程化流程，未提及针对软件或代码的'软件测试'、'测试用例'、'自动化测试'等具体测试活动。\",\n\"data_analysis\": \"JD 原文提及'数据分析'，但结合上下文（'通过数据分析驱动模型优化方向'），此处特指针对模型效果的数据分析，而非通用的'数据分析与大数据'技能领域（如数据挖掘、统计、可视化等），根据规则 4（词在原文里的意思和技能本身不同）应排除。\"\n},\n\"补充\": [\"security_fundamentals\", \"security_compliance\", \"data_security\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4005,
+  "completion_tokens": 257,
+  "total_tokens": 4262,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4005
+ },
+ "ok": true
+}

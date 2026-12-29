@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0084",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.62,
+ "prompt_chars": 7720,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "linux",
+  "hardware_ops",
+  "python",
+  "c_cpp",
+  "network_programming",
+  "embedded",
+  "llm_app",
+  "cert_huawei",
+  "cert_cisco"
+ ],
+ "content": "保留：1,2,3,4,6,7,8,11,12\n排除：5(硬件选型非运维职责);9(驱动开发属网络编程非嵌入式);10(AI 应用非大模型开发)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3927,
+  "completion_tokens": 57,
+  "total_tokens": 3984,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3927
+ },
+ "ok": true
+}

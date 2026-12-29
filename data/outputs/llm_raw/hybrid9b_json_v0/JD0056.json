@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0056",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 15.32,
+ "prompt_chars": 8353,
+ "candidates": [
+  "ai_security",
+  "c_cpp",
+  "cloud",
+  "cloud_security",
+  "code_audit",
+  "containers",
+  "cryptography",
+  "data_security",
+  "ha_performance",
+  "linux",
+  "llm_app",
+  "ml_dl",
+  "monitoring",
+  "python",
+  "scripting",
+  "secure_dev",
+  "storage",
+  "vulnerability_mgmt",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"ai_security\", \"data_security\", \"cryptography\", \"cloud_security\", \"containers\", \"linux\", \"python\", \"c_cpp\", \"ml_dl\", \"scripting\"],\n\"排除\": {\"vulnerability_mgmt\": \"JD 原文仅提及建立'安全扫描体系'，未明确出现'漏洞扫描'、'漏洞验证'或'漏洞加固'等对应词汇，且上下文侧重于恶意脚本和反序列化漏洞的防范，而非通用的漏洞管理流程。\", \"web_security\": \"JD 原文仅提及'Pickle 反序列化漏洞'，属于 Python 对象序列化漏洞，不属于 Web 安全（如 SQL 注入、XSS、CSRF 等）范畴。\", \"code_audit\": \"JD 原文提及'安全扫描'和'防止加载恶意脚本'，未明确要求对源代码或二进制代码进行审计。\", \"secure_dev\": \"JD 原文未提及'安全开发'、'SDL'、'DevSecOps'或'安全架构设计'等概念，仅提及'安全加固'和'安全架构'作为基础设施要求。\", \"monitoring\": \"JD 原文中的'监控'是指监控'横向移动风险'这一安全事件，而非通用的系统监控、日志收集或可观测性建设。\", \"storage\": \"JD 原文提及'加密存储'，侧重于数据保护机制，未涉及存储技术（如 Ceph、SAN、NAS）本身的选型或运维。\", \"ha_performance\": \"JD 原文中的'稳定性'指模型对抗攻击下的鲁棒性，与高可用、容灾或性能优化无关。\", \"llm_app\": \"JD 原文要求评估大模型鲁棒性、对齐和对抗攻击，属于 AI 安全研究范畴，而非大模型应用开发（如 RAG、Agent 构建）。\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4284,
+  "completion_tokens": 391,
+  "total_tokens": 4675,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4284
+ },
+ "ok": true
+}

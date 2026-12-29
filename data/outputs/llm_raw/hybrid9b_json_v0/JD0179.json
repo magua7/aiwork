@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0179",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.39,
+ "prompt_chars": 6951,
+ "candidates": [
+  "communication",
+  "customer_service",
+  "ha_performance",
+  "incident_response",
+  "monitoring",
+  "professionalism",
+  "routing_switching",
+  "sec_ops"
+ ],
+ "content": "{\n\"保留\": [\"routing_switching\", \"sec_ops\", \"incident_response\", \"monitoring\", \"communication\", \"professionalism\", \"customer_service\"],\n\"排除\": {\n\"ha_performance\": \"JD 原文仅提及‘保障公司基础网络稳定运营’和‘日常运营工作’，未出现‘高可用’、‘容灾’、‘性能优化’或‘性能调优’等明确词汇，不符合字面匹配标准。\"\n},\n\"补充\": [\"linux\", \"automation_ops\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3480,
+  "completion_tokens": 112,
+  "total_tokens": 3592,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3480
+ },
+ "ok": true
+}

@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0142",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.5,
+ "prompt_chars": 6868,
+ "candidates": [
+  "security_products",
+  "vulnerability_mgmt",
+  "pentest",
+  "code_audit",
+  "red_blue",
+  "security_research",
+  "cloud",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9\n排除: 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3482,
+  "completion_tokens": 30,
+  "total_tokens": 3512,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3482
+ },
+ "ok": true
+}

@@ -1,0 +1,30 @@
+{
+ "jd_id": "JD0059",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.6,
+ "prompt_chars": 6606,
+ "candidates": [
+  "ai_security",
+  "python",
+  "ml_dl",
+  "llm_app"
+ ],
+ "content": "保留: 1,2,3,4\n排除: 4(职位名称中提及大模型应用开发，但职责仅要求评测训练，未要求应用开发能力)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3362,
+  "completion_tokens": 42,
+  "total_tokens": 3404,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3362
+ },
+ "ok": true
+}

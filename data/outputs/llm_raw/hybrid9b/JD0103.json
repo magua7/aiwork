@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0103",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.11,
+ "prompt_chars": 8656,
+ "candidates": [
+  "tcp_ip",
+  "security_fundamentals",
+  "security_products",
+  "vulnerability_mgmt",
+  "pentest",
+  "web_security",
+  "secure_dev",
+  "ot_iot_security",
+  "security_compliance",
+  "security_mgmt",
+  "ha_performance",
+  "web_dev",
+  "professionalism",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留: 2,3,4,5,6,8,9,11,12,13,14\n排除: 1(专业背景非技能要求);7(仅职责描述，未提求职者需掌握);10(仅职位名称，无技能要求);15(社团活动非技能要求)\n补充: security_fundamentals,security_products,vulnerability_mgmt,pentest,web_security,secure_dev,ot_iot_security,security_compliance,ha_performance,web_dev,professionalism,project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4467,
+  "completion_tokens": 115,
+  "total_tokens": 4582,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4467
+ },
+ "ok": true
+}

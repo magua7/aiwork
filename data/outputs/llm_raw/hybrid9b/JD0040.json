@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0040",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.07,
+ "prompt_chars": 6833,
+ "candidates": [
+  "tcp_ip",
+  "firewall",
+  "waf",
+  "security_products",
+  "sec_ops",
+  "web_security",
+  "secure_dev",
+  "reverse_engineering",
+  "cloud_security",
+  "linux",
+  "communication"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,9,10,11\n排除: 8(逆向工程未在 JD 原文提及); 12(规则漏掉 security_fundamentals)\n补充: security_fundamentals",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3488,
+  "completion_tokens": 57,
+  "total_tokens": 3545,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3488
+ },
+ "ok": true
+}

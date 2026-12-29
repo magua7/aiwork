@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0209",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.43,
+ "prompt_chars": 8107,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "containers",
+  "ha_performance",
+  "hardware_ops",
+  "itil_itsm",
+  "linux",
+  "monitoring",
+  "network_programming",
+  "python",
+  "security_mgmt",
+  "shell_scripting",
+  "software_testing",
+  "virtualization"
+ ],
+ "content": "{\n\"保留\": [\"security_mgmt\", \"linux\", \"shell_scripting\", \"virtualization\", \"cloud\", \"containers\", \"monitoring\", \"automation_ops\", \"ha_performance\", \"itil_itsm\", \"hardware_ops\", \"python\", \"network_programming\", \"software_testing\"],\n\"排除\": {\n\"security_mgmt\": \"命中片段中‘搭建服务器安全保障体系’属于职责描述，未明确写出求职者需‘掌握’或‘熟悉’安全管理体系知识，且‘做好安全防护’是通用要求，不足以判定为技能要求。\",\n\"network_programming\": \"命中片段‘熟悉 IB 或 RoCEv2 RDMA 网络配置与排障’属于网络运维与故障排查技能，而非‘网络编程’（如 Socket、Epoll 等开发能力），词义不符。\",\n\"software_testing\": \"命中片段‘交付验收’指运维交付流程中的验收环节，并非指求职者具备‘软件测试’技能。\"\n},\n\"补充\": [\"cryptography\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4152,
+  "completion_tokens": 216,
+  "total_tokens": 4368,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4152
+ },
+ "ok": true
+}

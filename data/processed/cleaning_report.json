@@ -1,0 +1,40 @@
+{
+  "raw_records": 1738,
+  "by_source_raw": {
+    "nowcoder": 1623,
+    "tencent": 115
+  },
+  "after_exact_dedup": 1084,
+  "near_duplicates_removed": 133,
+  "after_dedup": 951,
+  "after_relevance": 228,
+  "manual_excluded": 18,
+  "corpus": 210,
+  "by_source": {
+    "nowcoder": 155,
+    "tencent": 55
+  },
+  "by_recruit_type": {
+    "社招": 101,
+    "实习": 57,
+    "校招": 52
+  },
+  "by_scope_family": {
+    "网络安全": 101,
+    "运维/技术支持": 73,
+    "网络工程": 36
+  },
+  "pii_masked_total": {},
+  "jd_with_pii": 0,
+  "text_len": {
+    "min": 76,
+    "median": 499.0,
+    "max": 4556
+  },
+  "excluded_by_reason": {
+    "网工/网安证据不足": 520,
+    "产品/销售/采购/职能类岗位": 125,
+    "非 IT 安全岗位": 78,
+    "人工复核剔除": 18
+  }
+}

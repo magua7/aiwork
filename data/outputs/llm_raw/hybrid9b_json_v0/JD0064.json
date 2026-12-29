@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0064",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.2,
+ "prompt_chars": 7448,
+ "candidates": [
+  "c_cpp",
+  "communication",
+  "golang",
+  "java",
+  "llm_app",
+  "packet_analysis",
+  "pentest",
+  "python",
+  "reverse_engineering",
+  "security_research",
+  "software_testing",
+  "web_dev",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"packet_analysis\", \"pentest\", \"web_security\", \"security_research\", \"reverse_engineering\", \"python\", \"java\", \"c_cpp\", \"golang\", \"llm_app\", \"communication\"],\n\"排除\": {\"software_testing\": \"JD 原文仅提及'漏洞挖掘'、'SRC 审核'及'漏洞分析'，未出现'软件测试'、'功能测试'、'自动化测试'等软件测试领域的关键词，且该岗位核心为安全研究而非软件质量保障。\", \"web_dev\": \"JD 原文虽提及'小程序'、'js'、'Android'，但语境均为'逆向'、'调试'、'抓包'等安全分析动作，而非'Web 前后端开发'的构建与维护职责，不符合'只作为加分项/优先条件'或'职责里明确用到'的判定标准。\"},\n\"补充\": [\"cert_cisp\", \"cert_oscp\", \"cert_ceh\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3763,
+  "completion_tokens": 211,
+  "total_tokens": 3974,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3763
+ },
+ "ok": true
+}

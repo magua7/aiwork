@@ -1,0 +1,29 @@
+{
+ "jd_id": "JD0034",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.6,
+ "prompt_chars": 6350,
+ "candidates": [
+  "routing_switching",
+  "ha_performance",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3\n排除: 无\n补充: network_services, network_arch, security_fundamentals, security_compliance, security_mgmt",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3162,
+  "completion_tokens": 33,
+  "total_tokens": 3195,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3162
+ },
+ "ok": true
+}

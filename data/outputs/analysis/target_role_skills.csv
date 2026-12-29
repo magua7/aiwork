@@ -1,0 +1,86 @@
+skill,name,category,n_target,share_target,share_other_security,diff
+ai_security,AI 与大模型安全,sec,40,1.0,0.0,1.0
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,16,0.4,0.171875,0.22812500000000002
+documentation,文档与报告撰写,soft,12,0.3,0.140625,0.159375
+cloud_security,云安全与容器安全,sec,8,0.2,0.046875,0.153125
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,8,0.2,0.046875,0.153125
+data_security,数据安全与隐私保护,sec,11,0.275,0.125,0.15000000000000002
+containers,容器与 Kubernetes,sys,7,0.175,0.03125,0.14375
+golang,Go,dev,12,0.3,0.171875,0.128125
+red_blue,红蓝对抗与攻防演练,sec,10,0.25,0.125,0.125
+iam,身份认证、权限管理与零信任,sec,8,0.2,0.078125,0.12187500000000001
+ml_dl,机器学习与深度学习,ai,12,0.3,0.1875,0.11249999999999999
+python,Python,dev,22,0.55,0.453125,0.09687500000000004
+database,数据库与 SQL,sys,8,0.2,0.109375,0.09062500000000001
+threat_intel,威胁情报,sec,4,0.1,0.015625,0.084375
+english,英语能力,soft,4,0.1,0.03125,0.06875
+cloud,云平台与云计算,sys,4,0.1,0.03125,0.06875
+monitoring,监控、日志与可观测性,sys,4,0.1,0.03125,0.06875
+security_mgmt,安全体系建设与安全管理,sec,5,0.125,0.0625,0.0625
+presales_solution,售前、解决方案与客户交流,soft,4,0.1,0.046875,0.053125000000000006
+rust,Rust,dev,2,0.05,0.0,0.05
+office_tools,办公软件（Office 等）,sys,2,0.05,0.0,0.05
+virtualization,虚拟化技术,sys,2,0.05,0.0,0.05
+firewall,防火墙与访问控制策略,sec,4,0.1,0.0625,0.037500000000000006
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,2,0.05,0.015625,0.034375
+automation_ops,自动化运维、CI/CD 与 IaC,sys,2,0.05,0.015625,0.034375
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,2,0.05,0.015625,0.034375
+waf,WAF（Web 应用防火墙）,sec,5,0.125,0.09375,0.03125
+security_compliance,安全合规、审计与风险管理,sec,5,0.125,0.09375,0.03125
+security_fundamentals,网络安全基础知识,sec,8,0.2,0.171875,0.02812500000000001
+incident_response,应急响应与安全事件处置,sec,8,0.2,0.171875,0.02812500000000001
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,1,0.025,0.0,0.025
+hardware_ops,硬件、机房与桌面运维,sys,1,0.025,0.0,0.025
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,2,0.05,0.03125,0.018750000000000003
+security_research,安全研究与漏洞挖掘,sec,11,0.275,0.265625,0.009375000000000022
+malware_analysis,恶意样本与病毒分析,sec,1,0.025,0.015625,0.009375000000000001
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,1,0.025,0.015625,0.009375000000000001
+cert_h3c,H3C 认证,cert,1,0.025,0.015625,0.009375000000000001
+ids_ips,IDS/IPS 入侵检测与防御,sec,4,0.1,0.09375,0.0062500000000000056
+routing_switching,路由交换与网络设备配置,net,2,0.05,0.046875,0.0031250000000000028
+cert_pmp,PMP/项目管理认证,cert,0,0.0,0.0,0.0
+cert_dengbao,等保测评师,cert,0,0.0,0.0,0.0
+csharp_dotnet,C#/.NET,dev,0,0.0,0.0,0.0
+storage,存储技术,sys,0,0.0,0.0,0.0
+ha_performance,高可用、容灾与性能优化,sys,0,0.0,0.0,0.0
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,0,0.0,0.0,0.0
+cert_english,英语等级证书（CET-4/6）,cert,0,0.0,0.0,0.0
+code_audit,代码审计与软件成分分析,sec,5,0.125,0.125,0.0
+scripting,脚本编写（泛指）,dev,3,0.075,0.078125,-0.0031250000000000028
+algorithms,数据结构与算法基础,dev,3,0.075,0.078125,-0.0031250000000000028
+c_cpp,C/C++,dev,11,0.275,0.28125,-0.006249999999999978
+version_control,Git/SVN 版本控制,dev,1,0.025,0.03125,-0.006249999999999999
+web_dev,Web 前后端开发,dev,1,0.025,0.03125,-0.006249999999999999
+middleware,中间件与消息队列,sys,2,0.05,0.0625,-0.012499999999999997
+software_testing,软件测试,dev,0,0.0,0.015625,-0.015625
+cyber_recon,网络空间测绘与信息收集,sec,0,0.0,0.015625,-0.015625
+linux,Linux 系统,sys,10,0.25,0.265625,-0.015625
+cert_oscp,OSCP/OSWE/OSEP 等 OffSec 认证,cert,0,0.0,0.015625,-0.015625
+cert_ceh,CEH/Security+ 等安全认证,cert,0,0.0,0.015625,-0.015625
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,0,0.0,0.015625,-0.015625
+customer_service,服务意识与售后支持,soft,1,0.025,0.046875,-0.021875
+cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,1,0.025,0.046875,-0.021875
+tcp_ip,TCP/IP 与网络协议基础,net,6,0.15,0.171875,-0.021875000000000006
+shell_scripting,Shell/PowerShell 脚本,sys,4,0.1,0.125,-0.024999999999999994
+sec_ops,安全运营与安全监控,sec,4,0.1,0.125,-0.024999999999999994
+endpoint_security,终端/主机安全（EDR 等）,sec,7,0.175,0.203125,-0.02812500000000001
+embedded,嵌入式与底层开发,dev,0,0.0,0.03125,-0.03125
+network_programming,网络编程与高性能网络,dev,0,0.0,0.03125,-0.03125
+network_arch,网络规划设计、组网与实施,net,1,0.025,0.0625,-0.0375
+packet_analysis,抓包与流量分析,net,1,0.025,0.0625,-0.0375
+classified_protection,网络安全等级保护（等保）,sec,1,0.025,0.0625,-0.0375
+reverse_engineering,逆向工程与二进制安全,sec,4,0.1,0.140625,-0.040624999999999994
+project_management,项目管理与协调推进,soft,2,0.05,0.09375,-0.04375
+security_products,安全设备与安全厂商产品,sec,2,0.05,0.09375,-0.04375
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,0,0.0,0.046875,-0.046875
+windows_ad,Windows Server 与域环境,sys,0,0.0,0.046875,-0.046875
+java,Java,dev,6,0.15,0.203125,-0.053125000000000006
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,6,0.15,0.21875,-0.06875
+cryptography,密码学与加密技术,sec,4,0.1,0.171875,-0.071875
+business_security,业务安全与风控反作弊,sec,2,0.05,0.125,-0.075
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,0,0.0,0.109375,-0.109375
+web_security,Web 安全与常见漏洞原理,sec,9,0.225,0.34375,-0.11875
+professionalism,学习能力、责任心与抗压,soft,15,0.375,0.515625,-0.140625
+data_analysis,数据分析与大数据,dev,5,0.125,0.28125,-0.15625
+pentest,渗透测试与攻防工具,sec,6,0.15,0.359375,-0.209375
+communication,沟通表达与团队协作,soft,20,0.5,0.71875,-0.21875

@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0091",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.18,
+ "prompt_chars": 6984,
+ "candidates": [
+  "data_security",
+  "security_compliance",
+  "monitoring",
+  "ha_performance",
+  "cert_intl_security",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留：1,2,5,6,7\n排除：3(监控指合规指标统计，非系统监控);4(高可用未提及)\n补充：security_fundamentals,security_compliance,documentation",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3546,
+  "completion_tokens": 46,
+  "total_tokens": 3592,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3546
+ },
+ "ok": true
+}

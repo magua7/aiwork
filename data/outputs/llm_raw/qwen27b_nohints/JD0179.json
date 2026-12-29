@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0179",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.67,
+ "prompt_chars": 3563,
+ "content": "{\"岗位类别\": \"网络工程\", \"学历要求\": \"本科\", \"经验要求\": \"3-5 年\", \"技能\": [\"routing_switching\", \"packet_analysis\", \"monitoring\", \"automation_ops\", \"communication\", \"professionalism\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 1758,
+  "completion_tokens": 52,
+  "total_tokens": 1810,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1758
+ },
+ "ok": true
+}

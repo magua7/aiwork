@@ -1,0 +1,48 @@
+{
+ "jd_id": "JD0148",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 19.03,
+ "prompt_chars": 9817,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "communication",
+  "containers",
+  "data_analysis",
+  "ha_performance",
+  "hardware_ops",
+  "incident_response",
+  "itil_itsm",
+  "linux",
+  "ml_dl",
+  "monitoring",
+  "network_programming",
+  "network_services",
+  "presales_solution",
+  "professionalism",
+  "python",
+  "routing_switching",
+  "scripting",
+  "shell_scripting",
+  "storage",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"linux\", \"shell_scripting\", \"cloud\", \"containers\", \"monitoring\", \"automation_ops\", \"storage\", \"network_programming\", \"data_analysis\", \"ml_dl\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"routing_switching\": \"JD 仅提及了解 TCP/IP、DNS、NAT、VLAN 等基础网络知识，未涉及路由器、交换机、路由协议或 OSPF 等路由交换设备配置要求。\",\n\"incident_response\": \"JD 原文为“参与值班和应急响应”，属于职责描述，符合“只在职责里出现、要求里没写的也算”的标准，故不应排除。\",\n\"hardware_ops\": \"JD 明确提到“配合机房、硬件厂商...处理 GPU 服务器硬件故障、备件更换和系统重装”，符合硬件运维要求。\",\n\"itil_itsm\": \"JD 明确提到“按流程记录、升级和闭环故障”、“处理日常用户咨询和工单”，符合 IT 服务管理流程要求。\",\n\"python\": \"JD 明确要求“掌握 Shell、Python 中至少一种脚本语言”，符合编程要求。\",\n\"network_services\": \"JD 明确列出 DNS、NAT 等网络服务知识，符合网络服务要求。\",\n\"presales_solution\": \"JD 提到“处理日常用户咨询和工单”，属于客服支持而非售前解决方案与客户交流。\"\n},\n\"补充\": [\"security_fundamentals\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4973,
+  "completion_tokens": 318,
+  "total_tokens": 5291,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4973
+ },
+ "ok": true
+}

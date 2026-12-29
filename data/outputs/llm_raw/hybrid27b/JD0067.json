@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0067",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 7.55,
+ "prompt_chars": 8027,
+ "candidates": [
+  "network_services",
+  "linux",
+  "shell_scripting",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "ha_performance",
+  "itil_itsm",
+  "python",
+  "scripting",
+  "communication",
+  "professionalism",
+  "project_management"
+ ],
+ "content": "保留：1,2,3,4,5,6,7,8,9,10,11,12,13,14\n排除：15(原文“项目经验”指开发经历，非项目管理技能)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4148,
+  "completion_tokens": 57,
+  "total_tokens": 4205,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4148
+ },
+ "ok": true
+}

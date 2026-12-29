@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0002",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.12,
+ "prompt_chars": 7251,
+ "candidates": [
+  "security_products",
+  "incident_response",
+  "vulnerability_mgmt",
+  "pentest",
+  "web_security",
+  "code_audit",
+  "security_compliance",
+  "security_mgmt",
+  "communication",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11\n排除: 无\n补充: documentation",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3687,
+  "completion_tokens": 35,
+  "total_tokens": 3722,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3687
+ },
+ "ok": true
+}

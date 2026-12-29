@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0173",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 34.97,
+ "prompt_chars": 7941,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_services",
+  "security_fundamentals",
+  "firewall",
+  "cryptography",
+  "iam",
+  "ai_security",
+  "ha_performance",
+  "python",
+  "c_cpp",
+  "golang",
+  "embedded",
+  "scripting",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,9,10,11,12,13,14,16,17\n排除: 8(职位名称含Agent不代表要求AI安全技能); 15(职位名称含Agent不代表要求大模型应用开发技能)\n补充: network_arch, network_programming, security_products, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_fundamentals, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data_security, cloud_security, security_research, reverse_engineering, security_fundamentals, security_mgmt, security_compliance, data",
+ "reasoning_chars": 0,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4030,
+  "completion_tokens": 1600,
+  "total_tokens": 5630,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4030
+ },
+ "ok": true
+}

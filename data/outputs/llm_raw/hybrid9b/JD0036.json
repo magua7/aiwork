@@ -1,0 +1,29 @@
+{
+ "jd_id": "JD0036",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.14,
+ "prompt_chars": 6283,
+ "candidates": [
+  "routing_switching",
+  "ha_performance",
+  "professionalism"
+ ],
+ "content": "保留: 1,2\n排除: 3(只描述职责动作，未要求求职者具备该素质)\n补充: routing_switching, network_services, network_arch, security_fundamentals, security_compliance, itil_itsm, communication, documentation, professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3129,
+  "completion_tokens": 57,
+  "total_tokens": 3186,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3129
+ },
+ "ok": true
+}

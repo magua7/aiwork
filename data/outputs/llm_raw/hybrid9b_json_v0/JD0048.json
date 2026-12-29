@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0048",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.16,
+ "prompt_chars": 7432,
+ "candidates": [
+  "classified_protection",
+  "communication",
+  "pentest",
+  "red_blue",
+  "secure_dev",
+  "security_compliance",
+  "security_mgmt",
+  "software_testing",
+  "vulnerability_mgmt"
+ ],
+ "content": "{\n  \"保留\": [\n    \"vulnerability_mgmt\",\n    \"pentest\",\n    \"red_blue\",\n    \"classified_protection\",\n    \"security_compliance\",\n    \"security_mgmt\",\n    \"communication\"\n  ],\n  \"排除\": {\n    \"secure_dev\": \"JD 原文仅提及职位名称，未涉及安全开发、SDL 或 DevSecOps 等具体技能要求。\",\n    \"software_testing\": \"JD 原文提到的 WebInspect、Nmap、Metasploit、BurpSuit 等均为安全测试/渗透测试工具，属于 pentest 范畴，而非通用的软件测试技能。\"\n  },\n  \"补充\": [\n    \"security_fundamentals\",\n    \"security_products\",\n    \"security_research\",\n    \"cryptography\"\n  ]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3786,
+  "completion_tokens": 180,
+  "total_tokens": 3966,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3786
+ },
+ "ok": true
+}

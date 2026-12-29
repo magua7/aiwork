@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0207",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.06,
+ "prompt_chars": 7482,
+ "candidates": [
+  "algorithms",
+  "c_cpp",
+  "communication",
+  "firewall",
+  "golang",
+  "ha_performance",
+  "llm_app",
+  "python",
+  "security_products",
+  "waf",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"1\", \"2\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\"],\n\"排除\": {\"3\": \"JD 原文仅提及对'用 AI 重构安全产品'有热情，属于通用素质或业务愿景，未明确要求求职者具备'安全设备与安全厂商产品'的具体操作或维护经验。\"},\n\"补充\": [\"10\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3748,
+  "completion_tokens": 97,
+  "total_tokens": 3845,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3748
+ },
+ "ok": true
+}

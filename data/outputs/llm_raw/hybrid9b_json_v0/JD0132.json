@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0132",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.26,
+ "prompt_chars": 8285,
+ "candidates": [
+  "communication",
+  "linux",
+  "llm_app",
+  "pentest",
+  "presales_solution",
+  "python",
+  "scripting",
+  "secure_dev",
+  "security_mgmt",
+  "security_research",
+  "virtualization"
+ ],
+ "content": "{\n\"保留\": [\"pentest\", \"secure_dev\", \"security_research\", \"security_mgmt\", \"linux\", \"virtualization\", \"python\", \"scripting\", \"llm_app\", \"communication\"],\n\"排除\": {\n\"presales_solution\": \"JD 中提到的“解决方案”是指技术解决方案的验证与开发，属于研发职责，未涉及售前销售、投标或客户交流等售前业务场景。\"\n},\n\"补充\": [\"cryptography\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4178,
+  "completion_tokens": 102,
+  "total_tokens": 4280,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4178
+ },
+ "ok": true
+}

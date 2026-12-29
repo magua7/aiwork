@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0007",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 25.22,
+ "prompt_chars": 7128,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "network_services",
+  "firewall",
+  "cloud",
+  "monitoring",
+  "ha_performance",
+  "hardware_ops",
+  "office_tools",
+  "communication"
+ ],
+ "content": "保留: 1,2,3,4,5,7,8,9,10,11\n排除: 6(VPC 是协议/技术，非云平台要求)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3650,
+  "completion_tokens": 46,
+  "total_tokens": 3696,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3650
+ },
+ "ok": true
+}

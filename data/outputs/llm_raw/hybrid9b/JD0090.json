@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0090",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.1,
+ "prompt_chars": 7392,
+ "candidates": [
+  "vulnerability_mgmt",
+  "pentest",
+  "web_security",
+  "secure_dev",
+  "ai_security",
+  "security_compliance",
+  "python",
+  "java",
+  "scripting",
+  "llm_app",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,7,8,9,10,11\n排除: 6(仅作为优先条件，非核心技能要求)\n补充: csharp_dotnet, golang, network_programming, software_testing, data_security, cryptography, cloud_security, business_security, security_research, reverse_engineering, malware_analysis, threat_intel, endpoint_security, ai_security, classified_protection, security_compliance, security_mgmt, communication, documentation, professionalism, english, project_management, presales_solution, customer_service",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3759,
+  "completion_tokens": 118,
+  "total_tokens": 3877,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3759
+ },
+ "ok": true
+}

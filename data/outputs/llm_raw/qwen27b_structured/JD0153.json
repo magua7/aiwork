@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0153",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 5.14,
+ "prompt_chars": 6382,
+ "content": "{\"学历要求\": \"未提及\", \"岗位类别\": \"网络工程\", \"技能\": [\"rust\", \"c_cpp\", \"linux\", \"containers\", \"virtualization\", \"network_programming\", \"communication\", \"professionalism\"], \"经验要求\": \"应届/在校\"}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3224,
+  "completion_tokens": 58,
+  "total_tokens": 3282,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3224
+ },
+ "ok": true
+}

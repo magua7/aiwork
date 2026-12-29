@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0114",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 17.2,
+ "prompt_chars": 8563,
+ "candidates": [
+  "automation_ops",
+  "cert_linux_k8s",
+  "cloud",
+  "communication",
+  "containers",
+  "firewall",
+  "ha_performance",
+  "itil_itsm",
+  "llm_app",
+  "monitoring",
+  "presales_solution",
+  "professionalism",
+  "python",
+  "scripting",
+  "security_compliance",
+  "shell_scripting",
+  "storage"
+ ],
+ "content": "{\n\"保留\": [\"cloud\", \"containers\", \"monitoring\", \"automation_ops\", \"storage\", \"ha_performance\", \"python\", \"scripting\", \"llm_app\", \"cert_linux_k8s\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"firewall\": \"JD 仅提及‘安全策略审查’这一动作，未要求求职者具备防火墙配置或策略编写等具体技能。\",\n\"security_compliance\": \"JD 仅提及‘合规风险’的注意点，未要求求职者具备安全合规体系构建、审计或风险管理等具体技能。\",\n\"shell_scripting\": \"JD 要求掌握 Shell 脚本能力，但‘shell_scripting'定义中明确包含'PowerShell'，而 JD 原文未提及 PowerShell，属于规则匹配过度。\",\n\"itil_itsm\": \"JD 提及‘推动运维流程规范建设’，但未明确提及 ITIL 方法论、工单系统或 ITSM 流程管理，属于根据行业惯例推测。\",\n\"presales_solution\": \"JD 提及‘制定业务相关运维技术方案’，这是内部技术方案的制定与落地，而非面向客户的售前解决方案或招投标工作。\",\n\"network_programming\": \"JD 要求熟悉‘相关网络’方案，但未明确要求求职者具备网络编程（如 Socket、epoll 等）能力。\"\n},\n\"补充\": [\"linux\", \"version_control\", \"security_fundamentals\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4382,
+  "completion_tokens": 306,
+  "total_tokens": 4688,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4382
+ },
+ "ok": true
+}

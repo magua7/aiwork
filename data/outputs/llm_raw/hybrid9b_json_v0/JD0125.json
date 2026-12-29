@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0125",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 10.37,
+ "prompt_chars": 7855,
+ "candidates": [
+  "cert_cisco",
+  "cert_h3c",
+  "cert_huawei",
+  "cloud",
+  "communication",
+  "customer_service",
+  "documentation",
+  "itil_itsm",
+  "llm_app",
+  "office_tools",
+  "presales_solution",
+  "professionalism",
+  "security_research",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"presales_solution\", \"communication\", \"documentation\", \"professionalism\", \"customer_service\", \"cert_h3c\", \"cert_cisco\", \"cert_huawei\"],\n\"排除\": {\n\"tcp_ip\": \"原文仅提及'网络工程'专业背景，未明确要求求职者具备 TCP/IP 协议基础技能。\",\n\"security_research\": \"原文提及'技术答疑'和'竞品收集'，属于售前通用职责，未明确要求具备安全研究与漏洞挖掘技能。\",\n\"cloud\": \"原文仅提及'云计算基础知识'作为入门门槛，未要求具备云平台操作或架构等具体运维/开发技能。\",\n\"itil_itsm\": \"原文提及'服务流程改进'，属于管理优化范畴，未明确要求求职者具备 ITIL 或工单系统操作技能。\",\n\"office_tools\": \"原文明确列举了 Visio、PPT、Excel，而该技能定义仅包含 Office 套件（Word/PPT/Excel），漏掉了 Visio，且 Visio 属于绘图工具，不完全等同于通用办公软件技能，故排除。\",\n\"llm_app\": \"原文仅提及'大模型基础知识'，未要求具备大模型应用开发（如 RAG、Agent 等）技能。\"\n},\n\"补充\": [\"network_arch\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3990,
+  "completion_tokens": 280,
+  "total_tokens": 4270,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3990
+ },
+ "ok": true
+}

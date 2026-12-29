@@ -1,0 +1,31 @@
+{
+ "jd_id": "JD0033",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.39,
+ "prompt_chars": 6328,
+ "candidates": [
+  "ha_performance",
+  "monitoring",
+  "presales_solution",
+  "routing_switching",
+  "software_testing"
+ ],
+ "content": "{\n\"保留\": [\"software_testing\", \"presales_solution\"],\n\"排除\": {\n\"routing_switching\": \"JD 仅要求熟悉设备品牌、故障处理经验及网络调试技能，未明确提及路由交换、路由器、交换机或路由协议等具体配置能力。\",\n\"monitoring\": \"JD 中的‘网络故障告警监控’属于岗位职责描述，指求职者需执行监控动作，而非要求求职者具备‘监控、日志与可观测性’这一特定技术栈（如 Zabbix/Prometheus）的掌握能力，且未出现监控工具关键词。\",\n\"ha_performance\": \"JD 中的‘性能指标分析’和‘优化方案’属于通用运维职责，未明确提及‘高可用’、‘容灾’或‘集群’等特定技能点。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3126,
+  "completion_tokens": 179,
+  "total_tokens": 3305,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3126
+ },
+ "ok": true
+}

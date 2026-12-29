@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0057",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 19.22,
+ "prompt_chars": 7082,
+ "candidates": [
+  "security_research",
+  "containers",
+  "database",
+  "algorithms",
+  "data_analysis",
+  "llm_app",
+  "communication",
+  "documentation",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留: 1, 2, 7, 8\n排除: 3(数据库仅指漏洞数据集，非通用数据库技能); 4(算法仅指比赛经历，非明确要求); 5(数据挖掘指漏洞数据，非通用数据分析); 6(智能体工作流非明确的大模型应用开发技能); 9(项目经验非项目管理能力); 10(学术交流非售前解决方案)\n补充: ai_security, ml_dl, python",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3609,
+  "completion_tokens": 97,
+  "total_tokens": 3706,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3609
+ },
+ "ok": true
+}

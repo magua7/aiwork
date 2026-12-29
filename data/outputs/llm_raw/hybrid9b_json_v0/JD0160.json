@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0160",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.61,
+ "prompt_chars": 7279,
+ "candidates": [
+  "business_security",
+  "communication",
+  "data_analysis",
+  "firewall",
+  "incident_response",
+  "monitoring",
+  "presales_solution",
+  "professionalism",
+  "sec_ops"
+ ],
+ "content": "{\n\"保留\": [\"sec_ops\", \"incident_response\", \"business_security\", \"data_analysis\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"firewall\": \"JD 仅提及推动安全策略落地，未明确要求求职者具备防火墙配置或策略编写等具体技能\",\n\"monitoring\": \"JD 要求搭建监控指标体系，属于业务层面的监控运营，未明确要求掌握 Zabbix/Prometheus 等具体监控工具技能\",\n\"presales_solution\": \"JD 要求输出 PRD 和需求文档，属于内部产品需求管理，非售前对客户交流或投标场景\"\n},\n\"补充\": [\"security_research\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3684,
+  "completion_tokens": 140,
+  "total_tokens": 3824,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3684
+ },
+ "ok": true
+}

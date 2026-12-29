@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0043",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 1.94,
+ "prompt_chars": 6134,
+ "content": "{\"岗位类别\": \"网络工程\", \"学历要求\": \"未提及\", \"经验要求\": \"应届/在校\", \"技能\": [\"communication\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3072,
+  "completion_tokens": 30,
+  "total_tokens": 3102,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3072
+ },
+ "ok": true
+}

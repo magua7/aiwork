@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0068",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.94,
+ "prompt_chars": 6794,
+ "candidates": [
+  "ai_security",
+  "communication",
+  "firewall",
+  "llm_app",
+  "professionalism",
+  "secure_dev",
+  "security_compliance",
+  "security_mgmt"
+ ],
+ "content": "{\n\"保留\": [\"ai_security\", \"security_mgmt\", \"security_compliance\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"firewall\": \"JD 仅提及‘安全策略’，未明确提及‘防火墙’设备或‘访问控制策略’的具体配置要求，属于通用描述而非特定技能。\",\n\"secure_dev\": \"JD 提及‘安全设计’和‘规范’，但未出现‘安全开发’、'SDL'、'DevSecOps'等明确关键词，且‘设计’不等于‘开发’。\",\n\"llm_app\": \"JD 明确是‘安全’方向，要求‘大模型安全设计’，而非‘大模型应用开发’（如 RAG、Agent 开发），技能方向不符。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3386,
+  "completion_tokens": 172,
+  "total_tokens": 3558,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3386
+ },
+ "ok": true
+}

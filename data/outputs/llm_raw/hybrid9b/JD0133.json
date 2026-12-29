@@ -1,0 +1,55 @@
+{
+ "jd_id": "JD0133",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 15.49,
+ "prompt_chars": 10686,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "packet_analysis",
+  "network_services",
+  "firewall",
+  "incident_response",
+  "vulnerability_mgmt",
+  "cyber_recon",
+  "linux",
+  "shell_scripting",
+  "windows_ad",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "web_dev",
+  "version_control",
+  "software_testing",
+  "scripting",
+  "llm_app",
+  "cert_cisco",
+  "cert_softexam",
+  "cert_linux_k8s",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29\n排除: 7(原文仅提安全基线，未提漏洞扫描验证); 8(原文仅提资产盘点，未提网络空间测绘); 15(原文仅提 SQL 语法，未提数据库管理运维); 26(原文仅提 CCNA 证书加分，未提思科认证技能要求); 27(原文仅提软考证书加分，未提软考技能要求)\n补充: security_fundamentals, security_products, monitoring, data_analysis, cloud_security, security_compliance, security_mgmt, data_security, network_programming, database, security_research, vulnerability_mgmt, pentest, code_audit, secure_dev, red_blue, threat_intel, endpoint_security, business_security, classified_protection, security_research, reverse_engineering, malware_analysis, cryptography, iam, ot_iot_security, ai_security, security_compliance, security_mgmt, communication, documentation, professionalism, english, project_management, presales_solution, customer_service",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5675,
+  "completion_tokens": 282,
+  "total_tokens": 5957,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5675
+ },
+ "ok": true
+}

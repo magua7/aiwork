@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0175",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.97,
+ "prompt_chars": 7732,
+ "candidates": [
+  "security_fundamentals",
+  "security_products",
+  "security_research",
+  "endpoint_security",
+  "iam",
+  "ai_security",
+  "security_mgmt",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,4,5,6,7,8,9,10,11,12\n排除: 3(原文仅描述业务目标与能力导向，未提及安全研究或漏洞挖掘技能); 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3942,
+  "completion_tokens": 58,
+  "total_tokens": 4000,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3942
+ },
+ "ok": true
+}

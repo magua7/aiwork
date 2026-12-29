@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0065",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.15,
+ "prompt_chars": 7195,
+ "candidates": [
+  "security_products",
+  "secure_dev",
+  "security_research",
+  "reverse_engineering",
+  "ai_security",
+  "algorithms",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "documentation"
+ ],
+ "content": "保留: 5,7,8,9,10\n排除: 1(安全设备与厂商产品未要求求职者具备); 2(安全开发架构未明确要求); 3(仅提及工具研发经历优先，非核心技能要求); 4(逆向工程未明确要求); 6(算法基础未明确提及); 补充: security_research,security_compliance,documentation,english,ml_dl",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3691,
+  "completion_tokens": 87,
+  "total_tokens": 3778,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3691
+ },
+ "ok": true
+}

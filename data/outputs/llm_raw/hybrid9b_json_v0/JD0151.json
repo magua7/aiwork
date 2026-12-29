@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0151",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.3,
+ "prompt_chars": 7242,
+ "candidates": [
+  "code_audit",
+  "llm_app",
+  "security_compliance",
+  "security_research",
+  "software_testing",
+  "vulnerability_mgmt",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"code_audit\", \"security_research\", \"web_security\", \"vulnerability_mgmt\", \"software_testing\", \"llm_app\"],\n\"排除\": {\"security_compliance\": \"JD 原文仅提及‘安全合规’作为‘安全研究’的并列词组，未单独列出对合规、审计或风险管理的具体要求，且上下文均为技术实施层面，不符合‘明确用到求职者身上’的独立技能要求标准。\"},\n\"补充\": [\"c_cpp\", \"algorithms\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3684,
+  "completion_tokens": 109,
+  "total_tokens": 3793,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3684
+ },
+ "ok": true
+}

@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0020",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 10.68,
+ "prompt_chars": 7141,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "communication",
+  "hardware_ops",
+  "linux",
+  "presales_solution",
+  "professionalism",
+  "storage",
+  "virtualization"
+ ],
+ "content": "{\n\"保留\": [\"1\", \"2\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\"],\n\"排除\": {\"3\": \"候选技能 cloud 的命中片段仅包含'AWS 支持经验'，该条件在 JD 中明确列为'Preferred'（加分项/优先条件），根据判断标准，只作为'加分项/优先条件'的也算，但此处需确认是否完全符合'算'的定义。重新审视标准：'只作为加分项/优先条件的也算'。因此候选 3 其实应该保留。但观察候选 3 的命中片段描述：'...语书面和口头沟通能力。 Preferred ： AWS 支持经验。'，这里将'沟通能力'和'AWS'混在一起。'沟通能力'属于候选 7。'AWS'属于候选 3。既然 AWS 是 Preferred，根据标准'只作为加分项/优先条件的也算'，候选 3 应该保留。\", \"3\": \"命中片段中'AWS 支持经验'在 JD 中为'Preferred'（优先条件），根据标准'只作为加分项/优先条件的也算'，故应保留。原判断逻辑有误，修正为保留。\", \"3\": \"命中片段包含'AWS 支持经验'，JD 中明确列为'Preferred'（优先条件），根据判断标准'只作为加分项/优先条件的也算'，因此该候选应被保留。\"],\n\"补充\": [\"cert_linux_k8s\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3538,
+  "completion_tokens": 319,
+  "total_tokens": 3857,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3538
+ },
+ "ok": true
+}

@@ -1,0 +1,211 @@
+jd_id,parse_ok,role,education,exp_class,skills,invalid_skills,raw_classes,ok,error,finish_reason,latency_s,prompt_tokens,completion_tokens,reasoning_tokens
+JD0001,True,运维/技术支持,大专,5年以上,automation_ops;communication;database;documentation;golang;hardware_ops;itil_itsm;middleware;python;shell_scripting;storage,,"{'岗位类别': '运维/技术支持', '学历要求': '专科', '经验要求': '5年以上'}",True,,stop,2.71,3474,88,0
+JD0002,True,安全运营服务,未提及,3-5年,code_audit;communication;documentation;incident_response;pentest;security_fundamentals;security_products,,"{'岗位类别': '安全运营服务', '学历要求': '未提及', '经验要求': '3-5年'}",True,,stop,2.94,3135,74,0
+JD0003,True,运维/技术支持,本科,不限,communication;database;linux;network_services;professionalism;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.37,3102,54,0
+JD0004,True,运维/技术支持,未提及,应届/在校,linux;shell_scripting,mysql,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,1.73,3124,46,0
+JD0005,True,安全攻防研究,本科,不限,communication;pentest;security_compliance;security_products,,"{'岗位类别': '安全攻防研究', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.79,3206,48,0
+JD0006,True,运维/技术支持,未提及,未提及,,,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,1.89,2994,35,0
+JD0007,True,网络工程,本科,3-5年,communication;documentation;network_arch;network_services;routing_switching;security_products,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,4.03,3150,66,0
+JD0008,True,运维/技术支持,本科,未提及,database;linux;network_services;shell_scripting;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.36,3086,52,0
+JD0009,True,运维/技术支持,本科,不限,communication;database;documentation;linux;shell_scripting;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '不限'}",True,,stop,1.79,3108,53,0
+JD0010,True,运维/技术支持,本科,3-5年,database,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,1.67,3125,38,0
+JD0011,True,运维/技术支持,未提及,3-5年,automation_ops;cloud;containers;database;hardware_ops;linux;monitoring;shell_scripting;storage;virtualization,,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '3-5年'}",True,,stop,3.79,3187,85,0
+JD0012,True,其他,未提及,应届/在校,embedded;linux;network_programming;rust,,"{'岗位类别': '其他', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,2.35,3158,47,0
+JD0013,True,安全研发,本科,未提及,c_cpp;code_audit;data_security;golang;java;linux;pentest;python;reverse_engineering;security_compliance;security_mgmt;security_products;security_research;shell_scripting;web_dev,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,4.08,3158,108,0
+JD0014,True,运维/技术支持,本科,应届/在校,ha_performance;linux;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,2.76,3112,56,0
+JD0015,True,安全攻防研究,未提及,应届/在校,security_research,,"{'岗位类别': '安全攻防研究', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,2.09,3047,40,0
+JD0016,True,运维/技术支持,本科,应届/在校,communication;csharp_dotnet;documentation;java;linux;monitoring;python;shell_scripting;tcp_ip,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,4.04,3205,79,0
+JD0017,True,运维/技术支持,本科,3-5年,automation_ops;cloud;communication;containers;database;documentation;linux;middleware;monitoring;professionalism;shell_scripting;version_control,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,3.08,3115,77,0
+JD0018,True,安全攻防研究,未提及,3-5年,business_security;code_audit;endpoint_security;pentest;security_products;web_security,,"{'岗位类别': '安全攻防研究', '学历要求': '未提及', '经验要求': '3-5年'}",True,,stop,3.46,3176,69,0
+JD0019,True,运维/技术支持,未提及,5年以上,automation_ops;containers;database;linux;monitoring;presales_solution;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '5年以上'}",True,,stop,3.07,3169,61,0
+JD0020,True,运维/技术支持,本科,未提及,automation_ops;cloud;communication;english;hardware_ops;linux;virtualization,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.06,3265,67,0
+JD0021,True,运维/技术支持,未提及,未提及,cloud;communication;containers;database;golang;java;linux;network_programming;python;storage;virtualization,,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,3.2,3208,84,0
+JD0022,True,安全运营服务,未提及,未提及,communication;data_security;incident_response;linux;professionalism;security_compliance;security_mgmt;security_products,sql_scripting,"{'岗位类别': '安全运营服务', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,3.16,3198,81,0
+JD0023,True,安全研发,未提及,未提及,data_security;ml_dl;python,,"{'岗位类别': '安全研发', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,2.06,3167,44,0
+JD0024,True,运维/技术支持,本科,1-3年,automation_ops;cloud;communication;containers;database;golang;java;linux;middleware;monitoring;professionalism;python;shell_scripting;web_dev,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '1-3年'}",True,,stop,8.31,3193,100,0
+JD0025,True,运维/技术支持,本科,应届/在校,database,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,3.36,3072,37,0
+JD0026,True,网络工程,本科,未提及,cloud;network_arch;routing_switching;security_compliance;security_fundamentals;security_products,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.72,3090,68,0
+JD0027,True,运维/技术支持,本科,未提及,communication;hardware_ops;linux;network_arch,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.95,3303,54,0
+JD0028,True,运维/技术支持,本科,应届/在校,cloud;communication;database;linux;network_programming;professionalism;shell_scripting;virtualization;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,2.74,3139,68,0
+JD0029,True,运维/技术支持,本科,应届/在校,c_cpp;cloud;data_analysis;database;english;java;linux;python,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,2.51,3255,60,0
+JD0030,True,运维/技术支持,本科,应届/在校,communication;documentation;professionalism,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,1.77,3324,50,0
+JD0031,True,安全研发,本科,应届/在校,cryptography;endpoint_security;pentest;red_blue;reverse_engineering;security_fundamentals;web_security,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,3.07,3211,73,0
+JD0032,True,网络工程,未提及,应届/在校,linux;network_services;routing_switching;shell_scripting,,"{'岗位类别': '网络工程', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,2.54,3048,58,0
+JD0033,True,运维/技术支持,大专,不限,hardware_ops;linux;network_services;security_products;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '大专', '经验要求': '不限'}",True,,stop,2.43,3065,52,0
+JD0034,True,运维/技术支持,大专,不限,hardware_ops;linux;network_arch;network_services;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '大专', '经验要求': '不限'}",True,,stop,1.94,3112,52,0
+JD0035,True,运维/技术支持,本科,不限,communication;documentation;linux;network_services;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.47,3171,57,0
+JD0036,True,运维/技术支持,大专,不限,automation_ops;cloud;communication;containers;customer_service;database;documentation;english;ha_performance;hardware_ops;itil_itsm;linux;middleware;monitoring;presales_solution;professionalism;project_management;shell_scripting;storage;virtualization;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '大专', '经验要求': '不限'}",True,,stop,2.14,3090,112,0
+JD0037,True,网络工程,大专,不限,hardware_ops;linux;network_arch;network_services,,"{'岗位类别': '网络工程', '学历要求': '大专', '经验要求': '不限'}",True,,stop,1.85,3085,46,0
+JD0038,True,安全管理合规,本科,不限,communication;cryptography;data_security;endpoint_security;firewall;ids_ips;presales_solution;project_management;security_products,,"{'岗位类别': '安全管理合规', '学历要求': '本科', '经验要求': '不限'}",True,,stop,3.28,3127,67,0
+JD0039,True,运维/技术支持,本科,不限,automation_ops;cloud;communication;containers;english;linux;monitoring;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '不限'}",True,,stop,1.94,3197,60,0
+JD0040,True,安全运营服务,本科,未提及,communication;linux;pentest;security_fundamentals;security_products;tcp_ip;web_security,,"{'岗位类别': '安全运营服务', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.13,3089,71,0
+JD0041,True,运维/技术支持,本科,应届/在校,communication;database;professionalism;python,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,1.95,3480,54,0
+JD0042,True,运维/技术支持,本科,未提及,c_cpp;communication;english;linux;python;virtualization,ruby;mysql;docker,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.75,3197,73,0
+JD0043,True,网络工程,未提及,应届/在校,communication,,"{'岗位类别': '网络工程', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,4.86,3072,37,0
+JD0044,True,网络工程,本科,不限,communication;documentation;network_arch;professionalism;routing_switching,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '不限'}",True,,stop,3.24,3230,58,0
+JD0045,True,网络工程,未提及,应届/在校,communication;hardware_ops;linux;network_programming;network_services;professionalism;shell_scripting;tcp_ip,,"{'岗位类别': '网络工程', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,6.17,3329,77,0
+JD0046,True,运维/技术支持,本科,应届/在校,c_cpp;communication;containers;golang;linux;network_programming;professionalism;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,2.27,3245,78,0
+JD0047,True,网络工程,本科,不限,cert_cisco;cert_h3c;network_arch;routing_switching;tcp_ip,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.44,3178,55,0
+JD0048,True,安全攻防研究,本科,不限,communication;pentest;security_compliance;security_products,,"{'岗位类别': '安全攻防研究', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.49,3283,48,0
+JD0049,True,运维/技术支持,本科,应届/在校,c_cpp;communication;java;linux;python,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,3.13,3106,50,0
+JD0050,True,运维/技术支持,本科,未提及,cloud;communication;database;linux;storage;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.7,3164,61,0
+JD0051,True,安全攻防研究,未提及,应届/在校,packet_analysis;pentest;security_fundamentals;security_research,,"{'岗位类别': '安全攻防研究', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,2.67,3071,61,0
+JD0052,True,安全运营服务,未提及,应届/在校,communication;incident_response;pentest;reverse_engineering;security_fundamentals;web_security,,"{'岗位类别': '安全运营服务', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,2.56,3209,70,0
+JD0053,True,其他,本科,应届/在校,golang;packet_analysis;python;security_fundamentals;security_research;shell_scripting;threat_intel,,"{'岗位类别': '其他', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,2.93,3216,73,0
+JD0054,True,安全攻防研究,未提及,应届/在校,scripting;web_security,,"{'岗位类别': '安全攻防研究', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,2.45,3024,43,0
+JD0055,True,安全研发,本科,应届/在校,cryptography;endpoint_security;pentest;red_blue;security_fundamentals;security_research;web_security,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,2.27,3235,73,0
+JD0056,True,,未提及,未提及,ai_security;c_cpp;cloud_security;containers;linux;ml_dl;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,3.36,3297,72,0
+JD0057,True,安全攻防研究,硕士,不限,ai_security;security_research,,"{'岗位类别': '安全攻防研究', '学历要求': '硕士', '经验要求': '不限'}",True,,stop,2.11,3223,41,0
+JD0058,True,运维/技术支持,未提及,未提及,documentation;linux;shell_scripting;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,2.45,3276,49,0
+JD0059,True,,硕士,不限,llm_app;ml_dl;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '硕士', '经验要求': '不限'}",True,,stop,2.44,3232,48,0
+JD0060,True,安全攻防研究,未提及,未提及,communication;documentation;english;golang;incident_response;python;security_research;web_security,,"{'岗位类别': '安全攻防研究', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,3.38,3722,73,0
+JD0061,True,运维/技术支持,未提及,1-3年,ai_security;cert_english;golang;linux;llm_app;monitoring;python;web_dev,docker,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '1-3 年'}",True,,stop,3.3,3804,83,0
+JD0062,True,安全研发,本科,不限,cryptography;endpoint_security;pentest;red_blue;security_fundamentals;security_research;web_security,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '不限'}",True,,stop,3.35,3179,71,0
+JD0063,True,安全研发,本科,不限,cryptography;endpoint_security;pentest;red_blue;security_fundamentals;security_research;web_security,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '不限'}",True,,stop,3.28,3214,71,0
+JD0064,True,安全攻防研究,本科,未提及,ai_security;c_cpp;golang;java;malware_analysis;pentest;python;reverse_engineering;web_security,,"{'岗位类别': '安全攻防研究', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.2,3182,79,0
+JD0065,True,安全研发,硕士,未提及,ai_security;communication;english;ml_dl,,"{'岗位类别': '安全研发', '学历要求': '硕士', '经验要求': '未提及'}",True,,stop,2.71,3161,53,0
+JD0066,True,运维/技术支持,硕士,应届/在校,database;golang;llm_app;middleware;python,,"{'岗位类别': '运维/技术支持', '学历要求': '硕士', '经验要求': '应届/在校'}",True,,stop,2.94,3255,59,0
+JD0067,True,运维/技术支持,本科,不限,automation_ops;cloud;communication;containers;linux;monitoring;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.52,3272,60,0
+JD0068,True,安全研发,本科,3-5年,ai_security;communication;security_compliance,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,2.48,3099,46,0
+JD0069,True,运维/技术支持,本科,3-5年,automation_ops;containers;database;golang;linux;middleware;shell_scripting;version_control,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '3-5 年'}",True,,stop,3.52,3232,75,0
+JD0070,True,,硕士,未提及,communication;llm_app;ml_dl;professionalism;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '硕士', '经验要求': '未提及'}",True,,stop,3.08,3715,64,0
+JD0071,True,其他,硕士,未提及,c_cpp;linux;network_programming;python,,"{'岗位类别': '其他', '学历要求': '硕士', '经验要求': '未提及'}",True,,stop,1.97,3135,46,0
+JD0072,True,运维/技术支持,本科,未提及,automation_ops;cloud;golang;linux;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.87,3165,55,0
+JD0073,True,,未提及,应届/在校,ai_security;llm_app,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,2.44,3245,48,0
+JD0074,True,运维/技术支持,本科,不限,communication;data_analysis;documentation;office_tools;project_management,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.42,3246,50,0
+JD0075,True,安全研发,本科,未提及,code_audit;incident_response;java;python;scripting;security_fundamentals;security_products;security_research;shell_scripting;web_security,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,1.84,3180,87,0
+JD0076,True,运维/技术支持,本科,未提及,communication;golang;linux;python;shell_scripting;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.72,3091,63,0
+JD0077,True,,未提及,应届/在校,ai_security;cryptography;data_security;linux;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,3.01,3267,57,0
+JD0078,True,网络工程,本科,未提及,algorithms;communication;containers;linux;network_arch;professionalism;shell_scripting;version_control,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.22,3159,73,0
+JD0079,True,,硕士,不限,llm_app;ml_dl;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '硕士', '经验要求': '不限'}",True,,stop,2.36,3165,48,0
+JD0080,True,运维/技术支持,本科,不限,communication;documentation;golang;linux;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.94,3197,61,0
+JD0081,True,网络工程,本科,未提及,communication;network_arch;network_services;professionalism;routing_switching;tcp_ip,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.6,3064,65,0
+JD0082,True,运维/技术支持,本科,未提及,communication;documentation;english;linux,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,1.35,3249,45,0
+JD0083,True,安全攻防研究,硕士,应届/在校,ai_security;c_cpp;code_audit;golang;incident_response;llm_app;pentest;python;security_research,,"{'岗位类别': '安全攻防研究', '学历要求': '硕士', '经验要求': '应届/在校'}",True,,stop,3.7,3505,81,0
+JD0084,True,网络工程,博士,未提及,c_cpp;linux;network_arch;network_programming;python;routing_switching,,"{'岗位类别': '网络工程', '学历要求': '博士', '经验要求': '未提及'}",True,,stop,2.11,3284,64,0
+JD0085,True,安全研发,未提及,应届/在校,ai_security;llm_app;scripting;web_security,,"{'岗位类别': '安全研发', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,2.83,3306,58,0
+JD0086,True,运维/技术支持,未提及,未提及,c_cpp;communication;documentation;java;linux;python;shell_scripting,k8s,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,2.98,3214,63,0
+JD0087,True,运维/技术支持,本科,未提及,automation_ops;cloud;communication;linux;monitoring;professionalism;shell_scripting;storage;virtualization,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.42,3152,78,0
+JD0088,True,运维/技术支持,本科,未提及,cloud;communication;database;linux;professionalism;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,1.57,3140,67,0
+JD0089,True,运维/技术支持,本科,未提及,algorithms;automation_ops;cloud;communication;containers;database;documentation;golang;hardware_ops;linux;monitoring;network_programming;python;shell_scripting;version_control;virtualization;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.99,3711,115,0
+JD0090,True,安全研发,本科,不限,ai_security;communication;golang;java;llm_app;pentest;professionalism;python;scripting;security_fundamentals;web_security,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '不限'}",True,,stop,3.36,3224,75,0
+JD0091,True,安全管理合规,本科,未提及,cert_cisp;cert_intl_security;communication;data_security;security_compliance;security_fundamentals,,"{'岗位类别': '安全管理合规', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.98,3226,69,0
+JD0092,True,运维/技术支持,本科,未提及,golang;linux;python;scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.52,3165,53,0
+JD0093,True,安全攻防研究,本科,未提及,incident_response;linux;pentest;python;security_fundamentals;security_research,,"{'岗位类别': '安全攻防研究', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.85,3103,67,0
+JD0094,True,安全研发,未提及,未提及,algorithms;code_audit;endpoint_security;golang;iam;linux;scripting;security_fundamentals;vulnerability_mgmt;waf;web_security,iot_iot_security,"{'岗位类别': '安全研发', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,3.68,3180,98,0
+JD0095,True,安全攻防研究,未提及,未提及,reverse_engineering;security_research,,"{'岗位类别': '安全攻防研究', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,2.94,3093,44,0
+JD0096,True,运维/技术支持,本科,不限,c_cpp;communication;english;linux;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.91,3161,53,0
+JD0097,True,运维/技术支持,本科,应届/在校,automation_ops;linux;middleware;monitoring;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,3.11,3142,56,0
+JD0098,True,运维/技术支持,本科,应届/在校,cloud;communication;containers;golang;java;linux;middleware;monitoring;network_programming;professionalism;project_management;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,3.87,3431,96,0
+JD0099,True,运维/技术支持,本科,不限,algorithms;automation_ops;database;golang;java;linux;llm_app;middleware;ml_dl;monitoring;network_programming;python;shell_scripting;version_control,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '不限'}",True,,stop,3.9,3227,86,0
+JD0100,True,运维/技术支持,本科,应届/在校,automation_ops;cloud;communication;containers;database;golang;linux;middleware;monitoring;python;shell_scripting;version_control,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,1.69,3443,76,0
+JD0101,True,运维/技术支持,未提及,未提及,automation_ops;communication;containers;documentation;linux;professionalism;shell_scripting,k8s,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,3.27,3174,74,0
+JD0102,True,运维/技术支持,硕士,未提及,communication;database;linux;monitoring,,"{'岗位类别': '运维/技术支持', '学历要求': '硕士', '经验要求': '未提及'}",True,,stop,1.8,3167,46,0
+JD0103,True,安全研发,本科,应届/在校,c_cpp;communication;golang;java;pentest;professionalism;python;security_fundamentals;security_products;web_dev;web_security,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,3.17,3599,88,0
+JD0104,True,运维/技术支持,本科,应届/在校,algorithms;cloud;communication;containers;database;golang;java;linux;monitoring;professionalism;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,2.29,3647,76,0
+JD0105,True,网络工程,本科,不限,communication;database;english;linux;python;shell_scripting;tcp_ip,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.43,3530,55,0
+JD0106,True,安全研发,未提及,应届/在校,ai_security;algorithms;c_cpp;code_audit;communication;golang;java;llm_app;python;security_fundamentals,,"{'岗位类别': '安全研发', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,3.3,3757,85,0
+JD0107,True,安全研发,本科,未提及,ai_security;c_cpp;cert_english;cloud_security;communication;containers;endpoint_security;golang;java;linux;python;security_fundamentals;security_products;security_research;shell_scripting;tcp_ip,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.12,3458,113,0
+JD0108,True,运维/技术支持,未提及,未提及,automation_ops;cloud;communication;containers;database;documentation;golang;linux;middleware;monitoring;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,2.79,3618,89,0
+JD0109,True,安全攻防研究,本科,不限,communication;pentest;security_compliance;security_products,,"{'岗位类别': '安全攻防研究', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.5,3283,48,0
+JD0110,True,运维/技术支持,未提及,未提及,automation_ops;cloud;communication;containers;database;linux;monitoring;network_programming;professionalism;shell_scripting;storage;version_control;virtualization;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,2.29,3185,103,0
+JD0111,True,运维/技术支持,未提及,未提及,automation_ops;cloud;containers;golang;java;linux;monitoring;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,3.07,3324,77,0
+JD0112,True,网络工程,本科,不限,firewall;network_arch;packet_analysis;routing_switching;tcp_ip,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.7,3446,60,0
+JD0113,True,运维/技术支持,本科,5年以上,cloud;communication;containers;english;linux;professionalism;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '5 年以上'}",True,,stop,2.8,3371,58,0
+JD0114,True,运维/技术支持,本科,5年以上,automation_ops;cloud;communication;containers;golang;linux;monitoring;professionalism;python;shell_scripting;version_control,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '5年以上'}",True,,stop,3.23,3372,86,0
+JD0115,True,运维/技术支持,本科,5年以上,automation_ops;cloud;communication;containers;golang;linux;monitoring;professionalism;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '5 年以上'}",True,,stop,3.41,3417,82,0
+JD0116,True,安全研发,未提及,未提及,ai_security;reverse_engineering;security_research,,"{'岗位类别': '安全研发', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,2.19,3123,47,0
+JD0117,True,安全攻防研究,未提及,未提及,documentation;java;linux;network_programming;pentest;python;reverse_engineering;scripting;security_products;security_research;web_security,,"{'岗位类别': '安全攻防研究', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,2.84,3084,91,0
+JD0118,True,运维/技术支持,未提及,未提及,communication;golang;linux;professionalism;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,2.46,3160,56,0
+JD0119,True,运维/技术支持,本科,5年以上,cloud;containers;database;golang;linux;python,network_fundamentals,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '5 年以上'}",True,,stop,2.81,3237,68,0
+JD0120,True,安全攻防研究,本科,未提及,ai_security;c_cpp;communication;golang;ids_ips;java;linux;pentest;professionalism;python;red_blue;security_fundamentals;security_products;security_research;shell_scripting,,"{'岗位类别': '安全攻防研究', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.24,3380,109,0
+JD0121,True,安全运营服务,本科,3-5年,cert_intl_security;firewall;ids_ips;incident_response;network_services;sec_ops;security_compliance;security_mgmt;security_products;vulnerability_mgmt;waf,,"{'岗位类别': '安全运营服务', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,3.77,3152,97,0
+JD0122,True,运维/技术支持,未提及,应届/在校,cloud;communication;database;documentation;english;linux;monitoring;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,3.07,3339,77,0
+JD0123,True,安全运营服务,硕士,3-5年,ai_security;classified_protection;incident_response;red_blue;scripting;sec_ops;security_products;threat_intel;vulnerability_mgmt,,"{'岗位类别': '安全运营服务', '学历要求': '硕士', '经验要求': '3-5年'}",True,,stop,3.5,3256,87,0
+JD0124,True,运维/技术支持,本科,不限,communication;documentation;golang;linux;python,docker;kubernetes,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.31,3131,63,0
+JD0125,True,安全管理合规,本科,未提及,cert_cisco;cert_h3c;cloud;communication;customer_service;documentation;llm_app;ml_dl;network_arch;presales_solution;professionalism;project_management;security_products,,"{'岗位类别': '安全管理合规', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,4.33,3315,102,0
+JD0126,True,安全攻防研究,硕士,未提及,c_cpp;classified_protection;cryptography;data_security;endpoint_security;incident_response;java;pentest;security_fundamentals;security_products;security_research;web_security,,"{'岗位类别': '安全攻防研究', '学历要求': '硕士', '经验要求': '未提及'}",True,,stop,4.54,3242,96,0
+JD0127,True,运维/技术支持,本科,未提及,cert_cisco;cert_h3c;communication;english,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,1.62,3175,50,0
+JD0128,True,运维/技术支持,本科,应届/在校,golang;linux;network_services;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,2.71,3075,53,0
+JD0129,True,运维/技术支持,本科,不限,database;linux;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '不限'}",True,,stop,2.43,3177,46,0
+JD0130,True,运维/技术支持,未提及,未提及,automation_ops;cloud;communication;containers;linux;monitoring;professionalism,,"{'岗位类别': '运维/技术支持', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,2.56,3230,58,0
+JD0131,True,其他,本科,1-3年,algorithms;c_cpp;communication;golang;java;linux;ml_dl;python;rust;tcp_ip;version_control;web_dev,,"{'岗位类别': '其他', '学历要求': '本科', '经验要求': '1-3年'}",True,,stop,2.51,3426,76,0
+JD0132,True,安全研发,本科,应届/在校,ai_security;llm_app;python;secure_dev;security_fundamentals,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,2.01,3358,63,0
+JD0133,True,运维/技术支持,本科,未提及,communication;containers;database;documentation;english;firewall;incident_response;linux;monitoring;network_services;professionalism;python;shell_scripting;tcp_ip;version_control,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.99,3672,105,0
+JD0134,True,运维/技术支持,本科,1-3年,communication;containers;database;documentation;hardware_ops;linux;middleware;monitoring;shell_scripting;virtualization,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '1-3 年'}",True,,stop,3.33,3497,84,0
+JD0135,True,安全攻防研究,未提及,3-5年,ai_security;algorithms;automation_ops;classified_protection;cloud;code_audit;communication;containers;cryptography;data_security;database;documentation;endpoint_security;english;golang;iam;incident_response;linux;middleware;monitoring;pentest;python;red_blue;reverse_engineering;sec_ops;security_compliance;security_fundamentals;security_mgmt;security_products;security_research;shell_scripting;version_control;virtualization;vulnerability_mgmt;web_security;windows_ad,,"{'岗位类别': '安全攻防研究', '学历要求': '未提及', '经验要求': '3-5 年'}",True,,stop,8.94,4417,216,0
+JD0136,True,运维/技术支持,本科,1-3年,communication;documentation;linux;professionalism;shell_scripting;tcp_ip,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '1-3年'}",True,,stop,2.74,3394,66,0
+JD0137,True,网络工程,未提及,5年以上,automation_ops;cert_cisco;cert_cloud_vendor;cert_huawei;cloud;linux;monitoring;network_arch;network_services;python;routing_switching;shell_scripting;tcp_ip,,"{'岗位类别': '网络工程', '学历要求': '未提及', '经验要求': '5年以上'}",True,,stop,4.03,3749,104,0
+JD0138,True,运维/技术支持,大专,应届/在校,hardware_ops;linux;network_services;office_tools;security_fundamentals;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '大专', '经验要求': '应届/在校'}",True,,stop,1.76,3156,68,0
+JD0139,True,运维/技术支持,本科,应届/在校,automation_ops;containers;golang;linux;monitoring;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,3.53,3356,69,0
+JD0140,True,网络工程,硕士,应届/在校,communication;linux;network_arch;network_services;professionalism;python;routing_switching;shell_scripting;tcp_ip,,"{'岗位类别': '网络工程', '学历要求': '硕士', '经验要求': '应届/在校'}",True,,stop,1.91,3207,80,0
+JD0141,True,运维/技术支持,硕士,应届/在校,automation_ops;cloud;containers;linux;llm_app;monitoring;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '硕士', '经验要求': '应届/在校'}",True,,stop,2.59,3184,61,0
+JD0142,True,安全攻防研究,硕士,应届/在校,ai_security;cloud_security;code_audit;endpoint_security;pentest;red_blue;security_products;security_research;web_security,,"{'岗位类别': '安全攻防研究', '学历要求': '硕士', '经验要求': '应届/在校'}",True,,stop,2.36,3161,83,0
+JD0143,True,运维/技术支持,本科,应届/在校,communication;hardware_ops;office_tools;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,2.5,3261,49,0
+JD0144,True,运维/技术支持,本科,应届/在校,communication;containers;golang;java;linux;professionalism;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,2.58,3387,62,0
+JD0145,True,安全研发,本科,3-5年,algorithms;communication;cryptography;endpoint_security;linux;python;reverse_engineering;security_research,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '3-5 年'}",True,,stop,4.8,3193,76,0
+JD0146,True,安全研发,本科,未提及,ai_security;algorithms;cloud_security;communication;containers;database;golang;linux;middleware;monitoring;security_products;version_control,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,4.34,3181,89,0
+JD0147,True,安全运营服务,本科,应届/在校,communication;documentation;network_services;security_fundamentals;security_products,,"{'岗位类别': '安全运营服务', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,3.7,3162,62,0
+JD0148,True,运维/技术支持,本科,1-3年,communication;containers;database;documentation;linux;monitoring;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '1-3 年'}",True,,stop,1.99,3494,74,0
+JD0149,True,运维/技术支持,本科,应届/在校,containers;linux;monitoring;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '应届/在校'}",True,,stop,1.68,3137,52,0
+JD0150,True,网络工程,本科,未提及,communication;golang;linux;network_arch;network_services;packet_analysis;python;routing_switching;shell_scripting;tcp_ip,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.8,3629,83,0
+JD0151,True,安全研发,硕士,3-5年,code_audit;python;security_research;web_security,,"{'岗位类别': '安全研发', '学历要求': '硕士', '经验要求': '3-5 年'}",True,,stop,2.6,3306,58,0
+JD0152,True,运维/技术支持,大专,1-3年,cloud;linux;office_tools;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '大专', '经验要求': '1-3 年'}",True,,stop,4.35,3121,50,0
+JD0153,True,其他,未提及,应届/在校,algorithms;c_cpp;communication;containers;golang;linux;network_programming;professionalism;shell_scripting;version_control;virtualization,,"{'岗位类别': '其他', '学历要求': '未提及', '经验要求': '应届/在校'}",True,,stop,3.34,3224,88,0
+JD0154,True,运维/技术支持,本科,未提及,communication;data_analysis;python,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,1.76,3084,43,0
+JD0155,True,安全研发,硕士,未提及,ai_security;c_cpp;cryptography;python,,"{'岗位类别': '安全研发', '学历要求': '硕士', '经验要求': '未提及'}",True,,stop,2.44,3099,52,0
+JD0156,True,,本科,3-5年,ai_security;communication;llm_app;ml_dl;professionalism;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,2.16,3432,71,0
+JD0157,True,运维/技术支持,本科,未提及,automation_ops;cloud;communication;containers;database;documentation;english;hardware_ops;linux;middleware;monitoring;professionalism;project_management;shell_scripting;storage;virtualization;windows_ad,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,4.81,3497,86,0
+JD0158,True,安全运营服务,未提及,3-5年,data_analysis;database;python;sec_ops,,"{'岗位类别': '安全运营服务', '学历要求': '未提及', '经验要求': '3-5年'}",True,,stop,2.3,3132,50,0
+JD0159,True,安全运营服务,未提及,3-5年,endpoint_security;incident_response;malware_analysis;red_blue;reverse_engineering;security_products;security_research,,"{'岗位类别': '安全运营服务', '学历要求': '未提及', '经验要求': '3-5年'}",True,,stop,3.06,3143,77,0
+JD0160,True,安全运营服务,本科,未提及,communication;data_analysis;project_management;sec_ops,,"{'岗位类别': '安全运营服务', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.34,3264,48,0
+JD0161,True,安全管理合规,未提及,5年以上,ai_security;cloud_security;communication;data_security;documentation;endpoint_security;security_compliance;security_mgmt;security_products,,"{'岗位类别': '安全管理合规', '学历要求': '未提及', '经验要求': '5 年以上'}",True,,stop,3.27,3470,80,0
+JD0162,True,网络工程,硕士,3-5年,communication;linux;ml_dl;network_arch;network_programming;project_management;python,,"{'岗位类别': '网络工程', '学历要求': '硕士', '经验要求': '3-5年'}",True,,stop,2.82,3255,70,0
+JD0163,True,,硕士,未提及,communication;ml_dl;professionalism;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '硕士', '经验要求': '未提及'}",True,,stop,2.15,3249,51,0
+JD0164,True,,硕士,5年以上,ai_security;business_security;communication;professionalism;red_blue;security_compliance;security_mgmt;security_research,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '硕士', '经验要求': '5年以上'}",True,,stop,2.68,3389,81,0
+JD0165,True,,本科,3-5年,ai_security;communication;llm_app;professionalism;red_blue,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,3.46,3309,59,0
+JD0166,True,安全运营服务,未提及,3-5年,communication;data_analysis;database;python;sec_ops,,"{'岗位类别': '安全运营服务', '学历要求': '未提及', '经验要求': '3-5年'}",True,,stop,2.79,3123,53,0
+JD0167,True,安全运营服务,未提及,3-5年,ai_security;business_security;c_cpp;communication;llm_app;project_management;python;security_products,,"{'岗位类别': '安全运营服务', '学历要求': '未提及', '经验要求': '3-5 年'}",True,,stop,3.01,3264,78,0
+JD0168,True,,硕士,未提及,c_cpp;communication;data_analysis;llm_app;ml_dl;professionalism;python,sql,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '硕士', '经验要求': '未提及'}",True,,stop,3.23,3394,76,0
+JD0169,True,,本科,未提及,data_analysis;database;java;llm_app;ml_dl;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.86,3209,67,0
+JD0170,True,安全运营服务,本科,5年以上,ai_security;data_analysis;database;incident_response;ml_dl;pentest;python;security_products,,"{'岗位类别': '安全运营服务', '学历要求': '本科', '经验要求': '5年以上'}",True,,stop,4.1,3168,73,0
+JD0171,True,,硕士,未提及,c_cpp;data_analysis;database;linux;llm_app;ml_dl;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '硕士', '经验要求': '未提及'}",True,,stop,3.25,3327,71,0
+JD0172,True,安全研发,硕士,3-5年,algorithms;c_cpp;communication;llm_app;ml_dl;python;red_blue;security_research,,"{'岗位类别': '安全研发', '学历要求': '硕士', '经验要求': '3-5年'}",True,,stop,3.19,3657,76,0
+JD0173,True,安全研发,本科,5年以上,algorithms;c_cpp;communication;golang;iam;linux;network_programming;professionalism;python;security_compliance;security_fundamentals;security_products;shell_scripting;version_control,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '5年以上'}",True,,stop,5.43,3232,104,0
+JD0174,True,网络工程,本科,3-5年,communication;network_arch;network_services;packet_analysis;professionalism;routing_switching,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,3.92,3176,67,0
+JD0175,True,安全管理合规,本科,5年以上,ai_security;communication;endpoint_security;iam;presales_solution;security_compliance,,"{'岗位类别': '安全管理合规', '学历要求': '本科', '经验要求': '5 年以上'}",True,,stop,2.68,3255,66,0
+JD0176,True,安全研发,未提及,5年以上,ai_security;c_cpp;cloud_security;golang;iam;python;red_blue,,"{'岗位类别': '安全研发', '学历要求': '未提及', '经验要求': '5 年以上'}",True,,stop,3.47,3150,68,0
+JD0177,True,安全攻防研究,本科,3-5年,ai_security;cloud_security;golang;pentest;python;reverse_engineering;security_research,,"{'岗位类别': '安全攻防研究', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,3.27,3344,73,0
+JD0178,True,网络工程,硕士,3-5年,cloud;communication;linux;network_arch;network_programming;network_services;project_management;security_fundamentals,,"{'岗位类别': '网络工程', '学历要求': '硕士', '经验要求': '3-5年'}",True,,stop,3.5,3230,77,0
+JD0179,True,网络工程,本科,3-5年,automation_ops;communication;linux;network_arch;network_services;routing_switching;sec_ops;shell_scripting;tcp_ip,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,3.17,3179,82,0
+JD0180,True,,本科,3-5年,communication;llm_app;ml_dl;professionalism;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,2.92,3383,58,0
+JD0181,True,,本科,未提及,llm_app;ml_dl;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.75,3321,55,0
+JD0182,True,,硕士,5年以上,communication;data_analysis;llm_app;ml_dl;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '硕士', '经验要求': '5 年以上'}",True,,stop,2.59,3490,57,0
+JD0183,True,安全运营服务,本科,未提及,ai_security;cloud_security;communication;incident_response;professionalism;sec_ops;security_products,,"{'岗位类别': '安全运营服务', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.72,3280,70,0
+JD0184,True,运维/技术支持,本科,3-5年,automation_ops;c_cpp;communication;golang;java;linux;network_programming;professionalism;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '3-5 年'}",True,,stop,3.34,3188,85,0
+JD0185,True,,未提及,未提及,ai_security;cloud_security;communication;database;linux;llm_app;presales_solution;python;security_compliance;security_products,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,2.66,3439,90,0
+JD0186,True,安全攻防研究,本科,5年以上,business_security;communication;data_analysis;llm_app;ml_dl;professionalism;python;security_research,,"{'岗位类别': '安全攻防研究', '学历要求': '本科', '经验要求': '5 年以上'}",True,,stop,4.81,3560,76,0
+JD0187,True,安全研发,未提及,5年以上,c_cpp;communication;endpoint_security;linux;professionalism;secure_dev;windows_ad,,"{'岗位类别': '安全研发', '学历要求': '未提及', '经验要求': '5年以上'}",True,,stop,3.01,3213,68,0
+JD0188,True,安全研发,本科,未提及,ai_security;c_cpp;cloud_security;communication;cryptography;data_security;golang;iam;java;professionalism;python;security_compliance;web_security,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.84,3451,93,0
+JD0189,True,其他,本科,5年以上,cloud;communication;containers;documentation;english;linux;network_arch;project_management;security_products;storage;virtualization,,"{'岗位类别': '其他', '学历要求': '本科', '经验要求': '5年以上'}",True,,stop,3.26,3764,82,0
+JD0190,True,安全攻防研究,本科,1-3年,incident_response;pentest;scripting;security_fundamentals;security_research;vulnerability_mgmt;web_security,,"{'岗位类别': '安全攻防研究', '学历要求': '本科', '经验要求': '1-3年'}",True,,stop,3.68,3109,78,0
+JD0191,True,安全攻防研究,本科,1-3年,endpoint_security;reverse_engineering;security_research,,"{'岗位类别': '安全攻防研究', '学历要求': '本科', '经验要求': '1-3年'}",True,,stop,3.94,3069,55,0
+JD0192,True,安全研发,本科,1-3年,cryptography;data_security;endpoint_security;llm_app;ml_dl;security_compliance,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '1-3年'}",True,,stop,4.05,3174,67,0
+JD0193,True,网络工程,本科,3-5年,c_cpp;communication;documentation;english;linux;network_arch;network_programming;python;security_fundamentals;tcp_ip,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,2.56,3254,84,0
+JD0194,True,网络工程,本科,3-5年,c_cpp;cloud;communication;containers;documentation;english;linux;network_arch;network_programming;python;security_products;tcp_ip,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,5.92,3236,90,0
+JD0195,True,安全运营服务,本科,1-3年,communication;english;incident_response;network_services;sec_ops;security_products;web_security,,"{'岗位类别': '安全运营服务', '学历要求': '本科', '经验要求': '1-3年'}",True,,stop,2.96,3385,71,0
+JD0196,True,安全研发,本科,3-5年,ai_security;cloud_security;communication;containers;data_security;database;endpoint_security;iam;linux;middleware;professionalism;python;security_fundamentals;security_research;shell_scripting,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,3.9,3245,108,0
+JD0197,True,,本科,未提及,ai_security;llm_app;ml_dl;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,2.91,3494,60,0
+JD0198,True,,硕士,未提及,ai_security;llm_app;ml_dl;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '硕士', '经验要求': '未提及'}",True,,stop,2.44,3293,53,0
+JD0199,True,,硕士,未提及,communication;llm_app;ml_dl;python,,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '硕士', '经验要求': '未提及'}",True,,stop,3.66,3265,59,0
+JD0200,True,,本科,未提及,communication;llm_app;ml_dl;professionalism;python,sql,"{'岗位类别': 'AI/大模型安全的研发岗', '学历要求': '本科', '经验要求': '未提及'}",True,,stop,3.42,3254,68,0
+JD0201,True,安全研发,未提及,1-3年,ai_security;c_cpp;data_analysis;linux;llm_app;reverse_engineering,,"{'岗位类别': '安全研发', '学历要求': '未提及', '经验要求': '1-3 年'}",True,,stop,2.16,3256,68,0
+JD0202,True,网络工程,本科,3-5年,communication;network_arch;network_services;project_management;routing_switching,,"{'岗位类别': '网络工程', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,2.81,3160,62,0
+JD0203,True,运维/技术支持,本科,3-5年,communication;containers;monitoring;network_services;routing_switching,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,2.66,3185,62,0
+JD0204,True,安全研发,未提及,5年以上,c_cpp;communication;data_analysis;endpoint_security;malware_analysis;professionalism;reverse_engineering;security_compliance;security_mgmt;security_products;security_research;windows_ad,,"{'岗位类别': '安全研发', '学历要求': '未提及', '经验要求': '5 年以上'}",True,,stop,3.73,3323,98,0
+JD0205,True,安全研发,本科,5年以上,ai_security;algorithms;code_audit;communication;database;iam;linux;professionalism;security_fundamentals;security_products;shell_scripting;version_control,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '5 年以上'}",True,,stop,2.56,3466,95,0
+JD0206,True,安全研发,未提及,5年以上,algorithms;c_cpp;cloud_security;communication;endpoint_security;golang;linux;security_fundamentals;security_research;windows_ad,,"{'岗位类别': '安全研发', '学历要求': '未提及', '经验要求': '5年以上'}",True,,stop,3.03,3166,74,0
+JD0207,True,安全研发,本科,3-5年,c_cpp;communication;golang;llm_app;network_programming;python;web_security,,"{'岗位类别': '安全研发', '学历要求': '本科', '经验要求': '3-5 年'}",True,,stop,3.68,3290,85,0
+JD0208,True,安全研发,未提及,未提及,c_cpp;endpoint_security;linux;scripting;security_products,,"{'岗位类别': '安全研发', '学历要求': '未提及', '经验要求': '未提及'}",True,,stop,3.61,3510,59,0
+JD0209,True,运维/技术支持,本科,5年以上,cloud;communication;containers;hardware_ops;linux;monitoring;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '5 年以上'}",True,,stop,4.16,3333,73,0
+JD0210,True,运维/技术支持,本科,3-5年,cloud;communication;containers;golang;linux;monitoring;professionalism;python;shell_scripting,,"{'岗位类别': '运维/技术支持', '学历要求': '本科', '经验要求': '3-5年'}",True,,stop,2.94,3550,67,0

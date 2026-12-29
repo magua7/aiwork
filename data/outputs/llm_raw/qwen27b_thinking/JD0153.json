@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0153",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 96.36,
+ "prompt_chars": 6382,
+ "content": "\n{\n  \"岗位类别\": \"网络工程\",\n  \"学历要求\": \"未提及\",\n  \"经验要求\": \"应届/在校\",\n  \"技能\": [\n    \"rust\",\n    \"c_cpp\",\n    \"containers\",\n    \"virtualization\",\n    \"linux\",\n    \"network_programming\",\n    \"embedded\",\n    \"professionalism\",\n    \"communication\",\n    \"algorithms\",\n    \"software_testing\"\n  ]\n}",
+ "reasoning_chars": 9292,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3222,
+  "completion_tokens": 3178,
+  "total_tokens": 6400,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3073
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3222
+ },
+ "ok": true
+}

@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0009",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 15.73,
+ "prompt_chars": 6718,
+ "candidates": [
+  "database",
+  "firewall",
+  "hardware_ops",
+  "linux",
+  "middleware",
+  "shell_scripting",
+  "windows_ad"
+ ],
+ "content": "{\"保留\": [\"linux\", \"shell_scripting\", \"windows_ad\", \"database\", \"middleware\", \"hardware_ops\"], \"排除\": {\"firewall\": \"该词出现在岗位职责描述的软件组件列表中（Postfix, Bind, Proxy, Firewall, Apache/IIS），属于求职者需要熟悉或使用的工具/组件，而非独立的技能要求，且已包含在 linux/windows_ad 等更广泛的系统管理要求中，符合“只作为加分项/优先条件”或“职责里出现”的判定，但根据排除规则中“只在职责里出现、要求里没写的也算”的补充说明，此处应保留。然而，根据排除规则 2“只是在描述公司产品或系统本身...不算”，若将 Firewall 视为产品组件而非技能，则排除。但结合上下文“了解...Firewall...的管理和应用”，这明显是技能要求。因此，firewall 不应被排除，应归入保留。但题目要求“排除”的是“不算的候选”。既然 firewall 算，就不在排除列表。等等，重新审视规则：规则说“只在职责里出现、要求里没写的也算”。这里防火墙在任职要求第 1 条明确列出，所以肯定算。那为什么会有排除项？检查其他候选。所有候选似乎都算。难道没有排除项？再检查规则 2：“只是在描述公司产品或系统本身...不算”。例如\"高可用的平台架构\"里的\"高可用\"。这里的 Firewall 是作为软件组件（如 Postfix, Bind, Firewall）并列，要求求职者了解其管理和应用，这是技能。所以 firewall 算。那排除列表为空？再看 hardware_ops。JD 提到“上架安装”、“桌面支持”，对应 hardware_ops 中的“硬件、机房与桌面运维”。算。database 提到 SQLServer, Oracle，算。shell_scripting 提到 Perl, shell，算。linux 提到 Linux 系统管理，算。windows_ad 提到 Windows 系统管理、AD Architecture，算。middleware 提到 Apache/IIS，算。firewall 提到 Firewall，算。所有候选都算？那排除列表为空。补充列表？JD 提到了 Perl，但词表里没有 perl_scripting。JD 提到了 Send Mail/Exchange，属于邮件系统，词表里没有 mail_admin。JD 提到了网络基本知识，但没具体写 tcp/ip 等，所以网络基础类不算补充。JD 没提证书。所以补充为空。结论：所有候选都算，排除为空，补充为空。\", \"\": \"\"}, \"补充\": []}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3252,
+  "completion_tokens": 528,
+  "total_tokens": 3780,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3252
+ },
+ "ok": true
+}

@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0176",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.65,
+ "prompt_chars": 7438,
+ "candidates": [
+  "ai_security",
+  "c_cpp",
+  "cloud",
+  "cloud_security",
+  "code_audit",
+  "golang",
+  "ha_performance",
+  "iam",
+  "llm_app",
+  "pentest",
+  "python",
+  "red_blue",
+  "rust",
+  "security_products",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"ai_security\", \"red_blue\", \"iam\", \"cloud_security\", \"python\", \"golang\", \"c_cpp\", \"rust\", \"llm_app\"],\n\"排除\": {\n\"security_products\": \"JD 仅提及负责'Agent 安全产品'的架构设计，未要求求职者具备安全设备或厂商产品的使用/管理经验。\",\n\"pentest\": \"JD 提及'红队测试'，属于 red_blue 范畴，未提及渗透测试工具或具体渗透测试技能。\",\n\"web_security\": \"JD 未提及 OWASP、SQL 注入、XSS 等 Web 安全具体技能。\",\n\"code_audit\": \"JD 未提及代码审计、SAST 或软件成分分析技能。\",\n\"cloud\": \"JD 提及'云原生安全'，属于 cloud_security 范畴，未明确要求通用的云平台（如阿里云、AWS）操作技能。\",\n\"ha_performance\": \"JD 提及'高并发'，属于性能要求，但未要求求职者具备高可用架构设计或容灾规划等 ha_performance 技能。\"\n},\n\"补充\": [\"network_programming\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3781,
+  "completion_tokens": 247,
+  "total_tokens": 4028,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3781
+ },
+ "ok": true
+}

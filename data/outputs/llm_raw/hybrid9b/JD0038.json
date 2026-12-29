@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0038",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 9.74,
+ "prompt_chars": 7219,
+ "candidates": [
+  "firewall",
+  "ids_ips",
+  "security_products",
+  "endpoint_security",
+  "cryptography",
+  "security_mgmt",
+  "data_analysis",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution",
+  "customer_service"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12\n排除: 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3617,
+  "completion_tokens": 39,
+  "total_tokens": 3656,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3617
+ },
+ "ok": true
+}

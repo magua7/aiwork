@@ -1,0 +1,44 @@
+{
+ "jd_id": "JD0206",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 13.13,
+ "prompt_chars": 8006,
+ "candidates": [
+  "ids_ips",
+  "security_products",
+  "pentest",
+  "secure_dev",
+  "endpoint_security",
+  "cloud_security",
+  "linux",
+  "windows_ad",
+  "cloud",
+  "containers",
+  "ha_performance",
+  "c_cpp",
+  "golang",
+  "web_dev",
+  "algorithms",
+  "embedded",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18\n排除: 2(仅描述岗位职责，未要求求职者具备安全设备产品知识); 3(仅描述开发调试工作，未要求渗透测试技能); 14(仅描述岗位职责，未要求求职者具备Web开发技能)\n补充: security_fundamentals, security_research, reverse_engineering, data_security, cloud_security, security_compliance, security_mgmt, security_products, security_ops, incident_response, vulnerability_mgmt, pentest, web_security, code_audit, secure_dev, red_blue, malware_analysis, threat_intel, endpoint_security, cryptography, iam, business_security, ot_iot_security, ai_security, classified_protection, security_compliance, security_mgmt, linux, shell_scripting, windows_ad, virtualization, containers, monitoring, automation_ops, database, middleware, storage, ha_performance, itil_itsm, hardware_ops, office_tools, python, java, c_cpp, csharp_dotnet, golang, rust, web_dev, network_programming, algorithms, version_control, software_testing, data_analysis, embedded, scripting, ml_dl, llm_app, cert_huawei, cert_cisco, cert_h3c, cert_cisp, cert_intl_security, cert_softexam, cert_oscp, cert_pmp, cert_ceh, cert_linux_k8s, cert_dengbao, cert_cloud_vendor, cert_english, communication, documentation, professionalism, english, project_management, presales_solution, customer_service",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4089,
+  "completion_tokens": 357,
+  "total_tokens": 4446,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4089
+ },
+ "ok": true
+}

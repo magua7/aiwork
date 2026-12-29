@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0174",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 8.44,
+ "prompt_chars": 7696,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "packet_analysis",
+  "security_compliance",
+  "virtualization",
+  "monitoring",
+  "ha_performance",
+  "network_programming",
+  "data_analysis",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,7,8,10,11,12\n排除: 5(安全评估非合规审计);6(NFV 非通用虚拟化);9(无网络编程要求)\n补充: cloud_security,automation_ops",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3925,
+  "completion_tokens": 59,
+  "total_tokens": 3984,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3925
+ },
+ "ok": true
+}

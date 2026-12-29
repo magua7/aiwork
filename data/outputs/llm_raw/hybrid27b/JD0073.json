@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0073",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.78,
+ "prompt_chars": 7087,
+ "candidates": [
+  "firewall",
+  "vulnerability_mgmt",
+  "data_security",
+  "ai_security",
+  "security_compliance",
+  "llm_app",
+  "communication"
+ ],
+ "content": "保留: 3,4,5,6\n排除: 1(命中 ACL 为会议名非访问控制);2(命中安全基线非漏洞扫描);7(命中协作非沟通要求)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3615,
+  "completion_tokens": 49,
+  "total_tokens": 3664,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3615
+ },
+ "ok": true
+}

@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0068",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.75,
+ "prompt_chars": 6798,
+ "candidates": [
+  "firewall",
+  "secure_dev",
+  "ai_security",
+  "security_compliance",
+  "security_mgmt",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 3,4,5,7,8\n排除: 1(仅提及策略落地，未明确要求防火墙技能);2(仅提及安全设计，未明确要求SDL/DevSecOps);6(仅提及大模型安全设计，非应用开发)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3422,
+  "completion_tokens": 61,
+  "total_tokens": 3483,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3422
+ },
+ "ok": true
+}

@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0117",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.75,
+ "prompt_chars": 6938,
+ "candidates": [
+  "packet_analysis",
+  "sec_ops",
+  "pentest",
+  "web_security",
+  "secure_dev",
+  "reverse_engineering",
+  "ot_iot_security",
+  "linux",
+  "python",
+  "java",
+  "web_dev",
+  "documentation"
+ ],
+ "content": "保留: 1,3,4,6,7,8,9,10,12\n排除: 2(仅优先条件且非核心技能要求); 5(仅职位名称出现，无技能要求); 11(仅提及语言，未要求Web开发能力)\n补充: pentest,reverse_engineering,endpoint_security,security_research,security_compliance",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3491,
+  "completion_tokens": 82,
+  "total_tokens": 3573,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3491
+ },
+ "ok": true
+}

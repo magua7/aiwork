@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0044",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.61,
+ "prompt_chars": 7884,
+ "candidates": [
+  "cert_cisco",
+  "cloud",
+  "communication",
+  "documentation",
+  "hardware_ops",
+  "itil_itsm",
+  "monitoring",
+  "network_arch",
+  "network_programming",
+  "pentest",
+  "presales_solution",
+  "professionalism",
+  "routing_switching",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"network_arch\", \"cloud\", \"monitoring\", \"itil_itsm\", \"hardware_ops\", \"cert_cisco\", \"communication\", \"documentation\", \"professionalism\"],\n\"排除\": {\"pentest\": \"JD 仅提及参与网络项目建设与维护，未要求渗透测试技能\", \"network_programming\": \"JD 仅提及网络系统建设与架构优化，未要求网络编程能力\", \"presales_solution\": \"JD 未涉及售前、解决方案编写或客户交流职责\"},\n\"补充\": [\"linux\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4012,
+  "completion_tokens": 125,
+  "total_tokens": 4137,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4012
+ },
+ "ok": true
+}

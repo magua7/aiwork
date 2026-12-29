@@ -1,0 +1,103 @@
+{
+  "source": "tencent",
+  "user_agent": "JD-Skill-ResearchBot/1.0 (university course project on job-skill analysis; low-rate polite crawler)",
+  "robots_txt": {
+    "careers.tencent.com": "<!DOCTYPE html><html><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content=\"IE=edge\"><meta name=viewport content=\"initial-scale=1,maximum-scale=1,user-scalable=no\"><meta name=keywords content=\"\"><meta name=description content=\"\"><meta name=apple-mobile-web-app-capable content=no><meta name=format-detection content=\"telephone=no\"><title>404 | 腾讯招聘</title><link rel=stylesheet href=https://cdn.multilingualres.hr.tencent.com/tencentcareer/static/css/main.css></head><body class=no-overflow><div id=app></div><script type=text/javascript src=https://cdn.multilingualres.hr.tencent.com/careersmlr/HeadFoot_zh-cn.js></script><script type=text/javascript src=https://cdn.multilingualres.hr.tencent.com/careersmlr/HostMsg_zh-cn.js></script><script type=text/javascript src=https://cdn.multilingualres.hr.tencent.com/careersmlr/404_zh-cn.js></script><script type=text/javascript src=https://cdn.multilingualres.hr.tencent.com/tencentcareer/static/js/vendor/config.js></script><script type=text/javascript src=https://cdn.multilingualres.hr.tencent.com/tencentcareer/static/js/vendor/jquery.min.js></script><script type=text/javascript src=https://cdn.multilingualres.hr.tencent.com/tencentcareer/static/js/vendor/jquery.ellipsis.js></script><script type=text/javascript src=https://cdn.multilingualres.hr.tencent.com/tencentcareer/static/js/vendor/report.js></script><script type=text/javascript src=https://cdn.multilingualres.hr.tencent.com/tencentcareer/static/js/manifest.build.js></script><script type=text/javascript src=https://cdn.multilingualres.hr.tencent.com/tencentcareer/static/js/vendor.build.js></script><script type=text/javascript src=https://cdn.multilingualres.hr.tencent.com/tencentcareer/static/js/p_zh-cn_404.build.js></script></body><script type=text/javascript src=https://cdn.multilingualres.hr.tencent.com/tencentcareer/static/js/vendor/common.js></script></html>"
+  },
+  "crawl_window_utc": {
+    "start": "2026-12-29T14:37:55Z",
+    "end": "2026-12-29T14:44:18Z"
+  },
+  "requests_sent": 84,
+  "http_status_counts": {
+    "200": 84
+  },
+  "unique_jobs_total": 115,
+  "unique_jobs_this_run": 115,
+  "task_stats": [
+    {
+      "task": "kw:安全",
+      "pages": 6,
+      "items_fetched": 113,
+      "total_page_reported": 6
+    },
+    {
+      "task": "kw:IT",
+      "pages": 2,
+      "items_fetched": 34,
+      "total_page_reported": 2
+    },
+    {
+      "task": "kw:信息安全管理",
+      "pages": 1,
+      "items_fetched": 0,
+      "total_page_reported": 0
+    },
+    {
+      "task": "kw:信息技术",
+      "pages": 1,
+      "items_fetched": 3,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:安全运营",
+      "pages": 1,
+      "items_fetched": 6,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:技术支持",
+      "pages": 1,
+      "items_fetched": 5,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:数据安全",
+      "pages": 1,
+      "items_fetched": 17,
+      "total_page_reported": 1
+    },
+    {
+      "task": "kw:系统",
+      "pages": 10,
+      "items_fetched": 200,
+      "total_page_reported": 25
+    },
+    {
+      "task": "kw:网络",
+      "pages": 10,
+      "items_fetched": 190,
+      "total_page_reported": 10
+    },
+    {
+      "task": "kw:运维",
+      "pages": 3,
+      "items_fetched": 58,
+      "total_page_reported": 3
+    }
+  ],
+  "failures": [],
+  "endpoints": [
+    "https://careers.tencent.com/tencentcareer/api/post/Query",
+    "https://careers.tencent.com/tencentcareer/api/post/ByPostId"
+  ],
+  "config": {
+    "delay_seconds": [
+      3.0,
+      6.0
+    ],
+    "max_pages_per_task": 10,
+    "keywords": [
+      "IT",
+      "信息安全管理",
+      "信息技术",
+      "安全",
+      "安全运营",
+      "技术支持",
+      "数据安全",
+      "系统",
+      "网络",
+      "运维"
+    ]
+  }
+}

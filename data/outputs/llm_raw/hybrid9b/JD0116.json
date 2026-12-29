@@ -1,0 +1,29 @@
+{
+ "jd_id": "JD0116",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.63,
+ "prompt_chars": 6154,
+ "candidates": [
+  "security_research",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 2\n排除: 1(职位名称描述非技能要求); 3(解决方案非具体技能)\n补充: security_research, security_fundamentals, secure_dev, ml_dl",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3066,
+  "completion_tokens": 41,
+  "total_tokens": 3107,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3066
+ },
+ "ok": true
+}

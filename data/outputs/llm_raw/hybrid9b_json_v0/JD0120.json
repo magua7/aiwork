@@ -1,0 +1,53 @@
+{
+ "jd_id": "JD0120",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 22.1,
+ "prompt_chars": 9469,
+ "candidates": [
+  "ai_security",
+  "business_security",
+  "c_cpp",
+  "cert_huawei",
+  "code_audit",
+  "cryptography",
+  "database",
+  "firewall",
+  "ids_ips",
+  "incident_response",
+  "java",
+  "linux",
+  "llm_app",
+  "malware_analysis",
+  "pentest",
+  "presales_solution",
+  "python",
+  "red_blue",
+  "rust",
+  "sec_ops",
+  "secure_dev",
+  "security_compliance",
+  "security_research",
+  "shell_scripting",
+  "software_testing",
+  "tcp_ip",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"firewall\", \"ids_ips\", \"sec_ops\", \"incident_response\", \"pentest\", \"web_security\", \"code_audit\", \"secure_dev\", \"red_blue\", \"security_research\", \"malware_analysis\", \"cryptography\", \"business_security\", \"ai_security\", \"security_compliance\", \"linux\", \"shell_scripting\", \"database\", \"python\", \"java\", \"c_cpp\", \"rust\", \"software_testing\", \"llm_app\", \"cert_huawei\", \"presales_solution\"],\n\"排除\": {\n\"cert_cisco\": \"JD 原文仅提及华为认证，未提及思科认证\",\n\"cert_cisp\": \"JD 原文仅提及知名网络安全证书，未明确列出 CISP 等具体认证\",\n\"cert_intl_security\": \"JD 原文未提及 CISSP 等国际安全认证\",\n\"cert_softexam\": \"JD 原文未提及软考\",\n\"cert_oscp\": \"JD 原文未提及 OSCP 等 OffSec 认证\",\n\"cert_linux_k8s\": \"JD 原文未提及 RHCE/CKA 等具体认证\",\n\"cert_dengbao\": \"JD 原文未提及等保测评师\",\n\"cert_cloud_vendor\": \"JD 原文未提及云厂商认证\",\n\"cert_english\": \"JD 原文未提及英语等级证书\",\n\"network_arch\": \"JD 原文仅提及网络基础知识，未要求网络规划或架构设计能力\",\n\"network_services\": \"JD 原文仅提及了解防火墙、入侵检测等，未明确要求 DNS/DHCP/VPN 等具体服务配置能力\",\n\"virtualization\": \"JD 原文未提及虚拟化技术\",\n\"containers\": \"JD 原文未提及容器或 Kubernetes\",\n\"monitoring\": \"JD 原文未提及监控或日志系统\",\n\"automation_ops\": \"JD 原文提及构建工具链，但未明确要求 Ansible/Jenkins 等具体自动化运维工具\",\n\"middleware\": \"JD 原文未提及中间件\",\n\"storage\": \"JD 原文未提及存储技术\",\n\"ha_performance\": \"JD 原文未提及高可用或性能优化\",\n\"itil_itsm\": \"JD 原文未提及 ITIL 或工单系统\",\n\"hardware_ops\": \"JD 原文未提及硬件运维\",\n\"office_tools\": \"JD 原文未提及办公软件\",\n\"algorithms\": \"JD 原文未明确要求数据结构与算法基础\",\n\"version_control\": \"JD 原文未提及 Git 等版本控制工具\",\n\"network_programming\": \"JD 原文未提及网络编程\",\n\"embedded\": \"JD 原文未提及嵌入式开发\",\n\"scripting\": \"JD 原文已明确列出 Shell 等具体脚本语言，未泛要求脚本编写能力\",\n\"ml_dl\": \"JD 原文提及 AI 安全和大模型应用，但未明确要求通用的机器学习或深度学习算法能力\",\n\"communication\": \"JD 原文未明确要求沟通表达或团队协作能力\",\n\"documentation\": \"JD 原文未明确要求文档撰写能力\",\n\"professionalism\": \"JD 原文未明确要求学习能力或责任心等素质\",\n\"english\": \"JD 原文未明确要求英语能力\",\n\"project_management\": \"JD 原文未明确要求项目管理能力\",\n\"customer_service\": \"JD 原文未明确要求客户服务意识\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4869,
+  "completion_tokens": 729,
+  "total_tokens": 5598,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4869
+ },
+ "ok": true
+}

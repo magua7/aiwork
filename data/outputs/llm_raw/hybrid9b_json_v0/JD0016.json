@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0016",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.56,
+ "prompt_chars": 7150,
+ "candidates": [
+  "automation_ops",
+  "communication",
+  "csharp_dotnet",
+  "ha_performance",
+  "incident_response",
+  "java",
+  "linux",
+  "monitoring",
+  "professionalism",
+  "python",
+  "shell_scripting",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"incident_response\", \"linux\", \"shell_scripting\", \"monitoring\", \"automation_ops\", \"python\", \"java\", \"csharp_dotnet\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"ha_performance\": \"JD 原文仅提到保障系统稳定性，未明确提及高可用、容灾或性能优化等具体技能要求，属于职责描述而非明确的技能要求。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3563,
+  "completion_tokens": 102,
+  "total_tokens": 3665,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3563
+ },
+ "ok": true
+}

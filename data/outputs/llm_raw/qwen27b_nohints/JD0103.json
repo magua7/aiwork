@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0103",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 6.42,
+ "prompt_chars": 4292,
+ "content": "{\"岗位类别\": \"安全研发\", \"学历要求\": \"本科\", \"经验要求\": \"应届/在校\", \"技能\": [\"security_fundamentals\", \"web_security\", \"pentest\", \"vulnerability_mgmt\", \"code_audit\", \"secure_dev\", \"web_dev\", \"python\", \"java\", \"c_cpp\", \"golang\", \"rust\", \"linux\", \"shell_scripting\", \"windows_ad\", \"cloud\", \"containers\", \"monitoring\", \"database\", \"middleware\", \"storage\", \"ha_performance\", \"version_control\", \"software_testing\", \"data_analysis\", \"scripting\", \"communication\", \"documentation\", \"professionalism\", \"english\", \"project_management\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 2178,
+  "completion_tokens": 143,
+  "total_tokens": 2321,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2178
+ },
+ "ok": true
+}

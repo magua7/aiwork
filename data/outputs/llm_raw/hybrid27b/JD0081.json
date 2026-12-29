@@ -1,0 +1,31 @@
+{
+ "jd_id": "JD0081",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.27,
+ "prompt_chars": 6298,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_programming",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,4,5\n排除: 3(原文未提及网络编程技能)\n补充: network_arch,packet_analysis",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3139,
+  "completion_tokens": 31,
+  "total_tokens": 3170,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3139
+ },
+ "ok": true
+}

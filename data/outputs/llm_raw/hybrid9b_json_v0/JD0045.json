@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0045",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.76,
+ "prompt_chars": 7628,
+ "candidates": [
+  "automation_ops",
+  "c_cpp",
+  "ha_performance",
+  "hardware_ops",
+  "monitoring",
+  "network_arch",
+  "network_programming",
+  "professionalism",
+  "python",
+  "routing_switching",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"network_programming\", \"c_cpp\", \"python\", \"professionalism\"],\n\"排除\": {\n\"routing_switching\": \"JD 仅提及网络故障诊断和通信问题，未要求具体的路由交换设备配置或协议（如 OSPF）能力。\",\n\"network_arch\": \"JD 提及数据中心网络方向兴趣，但未明确要求求职者具备网络规划设计或组网实施能力。\",\n\"monitoring\": \"JD 提及提升可观测性，但未明确要求求职者掌握具体的监控工具（如 Zabbix/Prometheus）或日志系统技能。\",\n\"automation_ops\": \"JD 提及提升运维效率，但未明确要求求职者具备自动化运维或 CI/CD 工具的使用经验。\",\n\"ha_performance\": \"JD 强调性能调优，但“高可用”（HA）和“容灾”并非 JD 原文明确要求的技能点，属于过度匹配。\",\n\"hardware_ops\": \"JD 提及对接驱动与固件层，但未要求求职者具备机房、服务器硬件维护或桌面运维等通用硬件操作技能。\",\n\"network_arch\": \"JD 提及数据中心网络方向兴趣，但未明确要求求职者具备网络规划设计或组网实施能力。\"\n},\n\"补充\": [\"golang\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3889,
+  "completion_tokens": 269,
+  "total_tokens": 4158,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3889
+ },
+ "ok": true
+}

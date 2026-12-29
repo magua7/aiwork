@@ -1,0 +1,86 @@
+skill,name,category,n_regex,n_llm,n_both,diff
+ha_performance,高可用、容灾与性能优化,sys,105,15,15,90
+presales_solution,售前、解决方案与客户交流,soft,64,9,9,55
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,80,34,34,46
+security_compliance,安全合规、审计与风险管理,sec,56,12,12,44
+hardware_ops,硬件、机房与桌面运维,sys,58,19,16,39
+documentation,文档与报告撰写,soft,23,61,21,-38
+monitoring,监控、日志与可观测性,sys,77,39,37,38
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,45,11,10,34
+software_testing,软件测试,dev,31,3,3,28
+firewall,防火墙与访问控制策略,sec,36,9,9,27
+business_security,业务安全与风控反作弊,sec,37,10,10,27
+cloud,云平台与云计算,sys,62,36,34,26
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,29,3,2,26
+data_analysis,数据分析与大数据,dev,53,29,28,24
+security_mgmt,安全体系建设与安全管理,sec,33,9,9,24
+automation_ops,自动化运维、CI/CD 与 IaC,sys,60,37,33,23
+incident_response,应急响应与安全事件处置,sec,45,22,19,23
+security_products,安全设备与安全厂商产品,sec,34,11,7,23
+sec_ops,安全运营与安全监控,sec,36,14,12,22
+scripting,脚本编写（泛指）,dev,36,15,11,21
+web_dev,Web 前后端开发,dev,29,8,6,21
+golang,Go,dev,37,56,35,-19
+security_fundamentals,网络安全基础知识,sec,4,23,3,-19
+routing_switching,路由交换与网络设备配置,net,41,23,22,18
+algorithms,数据结构与算法基础,dev,32,15,13,17
+professionalism,学习能力、责任心与抗压,soft,135,118,110,17
+storage,存储技术,sys,28,14,12,14
+project_management,项目管理与协调推进,soft,36,22,12,14
+embedded,嵌入式与底层开发,dev,15,2,2,13
+security_research,安全研究与漏洞挖掘,sec,41,28,26,13
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,32,20,13,12
+english,英语能力,soft,5,17,5,-12
+linux,Linux 系统,sys,84,95,84,-11
+network_programming,网络编程与高性能网络,dev,27,17,15,10
+database,数据库与 SQL,sys,59,49,44,10
+middleware,中间件与消息队列,sys,31,23,19,8
+reverse_engineering,逆向工程与二进制安全,sec,20,13,12,7
+code_audit,代码审计与软件成分分析,sec,20,13,11,7
+pentest,渗透测试与攻防工具,sec,35,29,24,6
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,23,17,14,6
+cryptography,密码学与加密技术,sec,21,15,14,6
+virtualization,虚拟化技术,sys,21,15,13,6
+network_arch,网络规划设计、组网与实施,net,22,27,17,-5
+red_blue,红蓝对抗与攻防演练,sec,23,18,14,5
+malware_analysis,恶意样本与病毒分析,sec,7,2,1,5
+customer_service,服务意识与售后支持,soft,22,17,10,5
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,0,5,0,-5
+ml_dl,机器学习与深度学习,ai,32,27,24,5
+data_security,数据安全与隐私保护,sec,25,20,18,5
+cyber_recon,网络空间测绘与信息收集,sec,5,1,1,4
+cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,0,4,0,-4
+python,Python,dev,103,107,103,-4
+tcp_ip,TCP/IP 与网络协议基础,net,54,57,44,-3
+containers,容器与 Kubernetes,sys,49,46,43,3
+threat_intel,威胁情报,sec,2,5,2,-3
+shell_scripting,Shell/PowerShell 脚本,sys,52,55,50,-3
+packet_analysis,抓包与流量分析,net,11,14,10,-3
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,10,7,6,3
+iam,身份认证、权限管理与零信任,sec,15,13,11,2
+version_control,Git/SVN 版本控制,dev,9,7,5,2
+cloud_security,云安全与容器安全,sec,13,11,10,2
+communication,沟通表达与团队协作,soft,140,142,133,-2
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,7,9,7,-2
+waf,WAF（Web 应用防火墙）,sec,12,11,10,1
+ids_ips,IDS/IPS 入侵检测与防御,sec,11,10,9,1
+web_security,Web 安全与常见漏洞原理,sec,33,32,26,1
+ai_security,AI 与大模型安全,sec,41,40,26,1
+classified_protection,网络安全等级保护（等保）,sec,6,5,5,1
+windows_ad,Windows Server 与域环境,sys,15,14,12,1
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,2,3,2,-1
+cert_oscp,OSCP/OSWE/OSEP 等 OffSec 认证,cert,0,1,0,-1
+java,Java,dev,32,33,32,-1
+csharp_dotnet,C#/.NET,dev,1,2,1,-1
+endpoint_security,终端/主机安全（EDR 等）,sec,19,20,16,-1
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,2,3,2,-1
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,10,11,10,-1
+cert_h3c,H3C 认证,cert,2,3,2,-1
+cert_ceh,CEH/Security+ 等安全认证,cert,0,1,0,-1
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,2,3,2,-1
+c_cpp,C/C++,dev,45,45,45,0
+office_tools,办公软件（Office 等）,sys,8,8,7,0
+rust,Rust,dev,5,5,5,0
+cert_pmp,PMP/项目管理认证,cert,0,0,0,0
+cert_dengbao,等保测评师,cert,0,0,0,0
+cert_english,英语等级证书（CET-4/6）,cert,0,0,0,0

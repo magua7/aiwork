@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0127",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 7.19,
+ "prompt_chars": 7168,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "cert_huawei",
+  "cert_cisco",
+  "cert_h3c",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution",
+  "customer_service"
+ ],
+ "content": "保留: 1, 3, 4, 5, 6, 7, 8, 9, 10\n排除: 2(仅描述工作内容，未要求掌握配置技能)\n补充: english, cert_cisco, cert_huawei, cert_h3c",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3661,
+  "completion_tokens": 63,
+  "total_tokens": 3724,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3661
+ },
+ "ok": true
+}

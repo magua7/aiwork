@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0087",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.64,
+ "prompt_chars": 7382,
+ "candidates": [
+  "security_products",
+  "sec_ops",
+  "linux",
+  "virtualization",
+  "cloud",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "hardware_ops",
+  "python",
+  "data_analysis",
+  "communication",
+  "professionalism",
+  "project_management"
+ ],
+ "content": "保留：3,4,5,6,7,8,10,12,13,14\n排除：1(堡垒机属运维工具非安全产品);2(运营管理非安全运营);9(软硬件指项目对象非硬件运维);11(ES 指运维非数据分析)\n补充：cert_huawei,cert_cloud_vendor",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3707,
+  "completion_tokens": 77,
+  "total_tokens": 3784,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3707
+ },
+ "ok": true
+}

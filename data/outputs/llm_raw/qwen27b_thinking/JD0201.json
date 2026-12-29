@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0201",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 225.72,
+ "prompt_chars": 6541,
+ "content": "\n\n{\n  \"岗位类别\": \"安全研发\",\n  \"学历要求\": \"未提及\",\n  \"经验要求\": \"1-3 年\",\n  \"技能\": [\n    \"c_cpp\",\n    \"web_dev\",\n    \"linux\",\n    \"ot_iot_security\",\n    \"reverse_engineering\",\n    \"database\",\n    \"llm_app\",\n    \"ai_security\",\n    \"business_security\",\n    \"data_analysis\",\n    \"endpoint_security\",\n    \"security_mgmt\"\n  ]\n}",
+ "reasoning_chars": 10306,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3254,
+  "completion_tokens": 3192,
+  "total_tokens": 6446,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3073
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3254
+ },
+ "ok": true
+}

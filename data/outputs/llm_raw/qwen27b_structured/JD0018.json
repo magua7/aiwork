@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0018",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 18.77,
+ "prompt_chars": 6324,
+ "content": "{\"学历要求\": \"未提及\", \"岗位类别\": \"安全攻防研究\", \"技能\": [\"pentest\", \"vulnerability_mgmt\", \"code_audit\", \"java\", \"communication\", \"professionalism\"], \"经验要求\": \"1-3年\"}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3176,
+  "completion_tokens": 55,
+  "total_tokens": 3231,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3176
+ },
+ "ok": true
+}

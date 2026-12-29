@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0112",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 10.35,
+ "prompt_chars": 7947,
+ "candidates": [
+  "cert_cisco",
+  "cert_huawei",
+  "cert_softexam",
+  "communication",
+  "customer_service",
+  "firewall",
+  "network_arch",
+  "packet_analysis",
+  "presales_solution",
+  "professionalism",
+  "project_management",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"network_arch\", \"packet_analysis\", \"firewall\", \"cert_huawei\", \"cert_cisco\", \"cert_softexam\", \"communication\", \"professionalism\", \"project_management\", \"presales_solution\", \"customer_service\"],\n\"排除\": {\"cert_huawei\": \"JD 原文仅列出 HCIP/HCIE 等认证名称，未明确提及“华为认证”字样，根据规则 3（根据岗位名称或行业惯例推测出来、JD 原文并没有写的），不能算作华为认证技能。\", \"cert_cisco\": \"JD 原文仅列出 CCNA/CCIE 等认证名称，未明确提及“思科认证”字样，根据规则 3，不能算作思科认证技能。\", \"cert_softexam\": \"JD 原文仅列出“网络软考”，未明确提及“软考”全称，根据规则 3，不能算作软考技能。\", \"presales_solution\": \"JD 原文要求“撰写实施和割接方案”，属于技术实施方案，而非“售前”或“解决方案销售”类的商务/售前活动，根据规则 4（词在原文里的意思和技能本身不同），不算售前技能。\", \"project_management\": \"JD 原文要求“独立完成...项目实施”，侧重于个人执行而非“项目管理与协调推进”的管理职能，根据规则 4，不算项目管理技能。\", \"communication\": \"JD 原文要求“有较强的沟通能力”，属于通用素质，但 JD 中未出现“团队协作”字样，而该技能定义包含“沟通表达与团队协作”，根据规则 4（词在原文里的意思和技能本身不同），仅命中沟通部分，未命中团队部分，故排除。\", \"customer_service\": \"JD 原文要求“客户服务意识”，属于通用素质，而该技能定义包含“售后支持”等具体操作，且 JD 中未明确出现“售后支持”字样，根据规则 4，不算售后支持技能。\", \"professionalism\": \"JD 原文要求“诚实守信...爱岗敬业”，属于通用素质，而该技能定义包含“学习能力、责任心与抗压”，JD 中未明确出现“学习能力”、“责任心”、“抗压”等对应词汇，根据规则 4，不算该技能。\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4073,
+  "completion_tokens": 482,
+  "total_tokens": 4555,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4073
+ },
+ "ok": true
+}

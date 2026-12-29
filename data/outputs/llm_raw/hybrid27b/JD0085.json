@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0085",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 35.9,
+ "prompt_chars": 7846,
+ "candidates": [
+  "vulnerability_mgmt",
+  "pentest",
+  "web_security",
+  "secure_dev",
+  "red_blue",
+  "security_research",
+  "data_security",
+  "business_security",
+  "ai_security",
+  "shell_scripting",
+  "database",
+  "python",
+  "algorithms",
+  "llm_app"
+ ],
+ "content": "保留：2,3,4,5,6,7,9,10,11,12,14\n排除：1(命中片段为职责描述，非明确要求技能);8(业务风险建模属职责，非业务安全/风控技能);13(原文未提及数据结构与算法)\n补充：ai_security,secure_dev,red_blue,security_research,data_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,ai_security,",
+ "reasoning_chars": 0,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4033,
+  "completion_tokens": 1600,
+  "total_tokens": 5633,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4033
+ },
+ "ok": true
+}

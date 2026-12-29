@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0126",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 12.11,
+ "prompt_chars": 7835,
+ "candidates": [
+  "vulnerability_mgmt",
+  "pentest",
+  "web_security",
+  "data_security",
+  "cryptography",
+  "ot_iot_security",
+  "classified_protection",
+  "security_compliance",
+  "database",
+  "java",
+  "c_cpp",
+  "algorithms",
+  "software_testing"
+ ],
+ "content": "保留: 1,2,3,4,5,7,8,10,11,13\n排除: 6(仅提及移动APP安全，非工控/物联网);9(仅作为漏洞类型提及，非数据库技能要求);12(原文未明确提及)\n补充: monitoring,automation_ops,scripting,version_control,security_products,incident_response,security_research,red_blue,security_mgmt,communication,documentation,professionalism,project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3957,
+  "completion_tokens": 102,
+  "total_tokens": 4059,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3957
+ },
+ "ok": true
+}

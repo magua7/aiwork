@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0026",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 11.89,
+ "prompt_chars": 6884,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "vulnerability_mgmt",
+  "secure_dev",
+  "security_mgmt",
+  "cloud",
+  "monitoring",
+  "ha_performance",
+  "hardware_ops"
+ ],
+ "content": "保留: 1,2,3,4,6,7,8\n排除: 5(仅出现在职位名称，非技能要求);9(原文未明确提及高可用或性能优化);10(原文未明确提及硬件或机房运维)\n补充: security_fundamentals,packet_analysis,security_products,incident_response,linux,shell_scripting,containers,communication,professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3427,
+  "completion_tokens": 83,
+  "total_tokens": 3510,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3427
+ },
+ "ok": true
+}

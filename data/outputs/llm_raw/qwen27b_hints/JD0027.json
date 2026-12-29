@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0027",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.05,
+ "prompt_chars": 6616,
+ "content": "{\"岗位类别\": \"运维/技术支持\", \"学历要求\": \"本科\", \"经验要求\": \"未提及\", \"技能\": [\"routing_switching\", \"network_programming\", \"communication\", \"documentation\", \"professionalism\", \"hardware_ops\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3303,
+  "completion_tokens": 50,
+  "total_tokens": 3353,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3303
+ },
+ "ok": true
+}

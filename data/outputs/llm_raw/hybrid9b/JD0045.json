@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0045",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.94,
+ "prompt_chars": 7632,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "monitoring",
+  "automation_ops",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "c_cpp",
+  "network_programming",
+  "professionalism"
+ ],
+ "content": "保留: 1, 6, 8, 9, 10, 11\n排除: 2(路由交换与网络设备配置未提及); 3(网络规划设计未提及); 4(监控日志未提及); 5(自动化运维未提及); 7(硬件运维未提及)\n补充: network_arch, network_services, security_fundamentals, data_security, cloud_security, ml_dl, llm_app",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3925,
+  "completion_tokens": 93,
+  "total_tokens": 4018,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3925
+ },
+ "ok": true
+}

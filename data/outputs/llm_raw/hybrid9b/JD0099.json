@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0099",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.05,
+ "prompt_chars": 7657,
+ "candidates": [
+  "sec_ops",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "itil_itsm",
+  "python",
+  "java",
+  "golang",
+  "web_dev",
+  "network_programming",
+  "algorithms",
+  "llm_app"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13\n排除: 无\n补充: network_programming,algorithms,web_dev,security_fundamentals,security_compliance,security_mgmt,linux,shell_scripting,monitoring,containers,automation_ops,database,middleware,storage,ha_performance,version_control,software_testing,data_analysis,scripting,communication,documentation,professionalism,english,project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3903,
+  "completion_tokens": 107,
+  "total_tokens": 4010,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3903
+ },
+ "ok": true
+}

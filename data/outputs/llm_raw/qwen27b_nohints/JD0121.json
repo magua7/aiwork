@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0121",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 40.46,
+ "prompt_chars": 3545,
+ "content": "{\"岗位类别\": \"安全运营服务\", \"学历要求\": \"本科\", \"经验要求\": \"3-5 年\", \"技能\": [\"security_fundamentals\", \"firewall\", \"ids_ips\", \"network_services\", \"security_products\", \"security_compliance\", \"classified_protection\", \"linux\", \"windows_ad\", \"cert_intl_security\", \"presales_solution\", \"customer_service\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 1731,
+  "completion_tokens": 83,
+  "total_tokens": 1814,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1731
+ },
+ "ok": true
+}

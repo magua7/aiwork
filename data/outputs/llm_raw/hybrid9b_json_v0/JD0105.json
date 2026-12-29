@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0105",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 9.59,
+ "prompt_chars": 9259,
+ "candidates": [
+  "database",
+  "golang",
+  "linux",
+  "network_arch",
+  "python",
+  "shell_scripting",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"linux\", \"shell_scripting\", \"python\", \"database\", \"communication\", \"english\"],\n\"排除\": {\n\"network_arch\": \"JD 原文仅提及'5G network architecture'作为求职者需要'理解'的对象，属于对通信网络架构知识的了解要求，而非要求求职者具备'网络规划设计、组网与实施'的工程能力；且 JD 未出现'规划'、'设计'、'组网'、'方案'等对应技能词。\",\n\"golang\": \"JD 原文中'go beyond'是'超越现状'的习语，与'Go 语言'无关，未提及 Go 语言技能。\",\n\"ml_dl\": \"JD 原文仅要求'Basic knowledge on Machine Learning'（机器学习基础知识），属于知识了解范畴，未达到技能词表中'机器学习与深度学习'所隐含的'掌握/使用/开发'等技能要求层级。\",\n\"data_analysis\": \"JD 原文仅要求'Basic knowledge on data analytics concept'（数据分析概念），属于知识了解范畴，未达到技能词表中'数据分析'所隐含的'分析/挖掘/统计'等技能要求层级。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3573,
+  "completion_tokens": 260,
+  "total_tokens": 3833,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3573
+ },
+ "ok": true
+}

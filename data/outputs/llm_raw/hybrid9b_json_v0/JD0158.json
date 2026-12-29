@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0158",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.47,
+ "prompt_chars": 6773,
+ "candidates": [
+  "business_security",
+  "data_analysis",
+  "database",
+  "monitoring",
+  "presales_solution",
+  "professionalism",
+  "python",
+  "sec_ops"
+ ],
+ "content": "{\"保留\": [\"sec_ops\", \"business_security\", \"monitoring\", \"database\", \"python\", \"data_analysis\", \"professionalism\"], \"排除\": {\"presales_solution\": \"JD 原文中虽出现“制定解决方案”，但语境为针对安全问题的技术/运营方案制定，属于内部运营动作，非售前销售或客户交流场景。\"}, \"补充\": []}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3362,
+  "completion_tokens": 79,
+  "total_tokens": 3441,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3362
+ },
+ "ok": true
+}

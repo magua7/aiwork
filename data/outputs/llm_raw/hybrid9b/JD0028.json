@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0028",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.69,
+ "prompt_chars": 7163,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "secure_dev",
+  "virtualization",
+  "database",
+  "hardware_ops",
+  "java",
+  "c_cpp",
+  "network_programming",
+  "communication",
+  "professionalism",
+  "project_management"
+ ],
+ "content": "保留: 1,4,5,6,7,8,10,11,12\n排除: 2(只提硬件故障处理，未提路由交换配置); 3(只提安全系统管理，未提安全开发); 9(只提网络系统管理，未提网络编程); 补充: linux,shell_scripting,monitoring,hardware_ops,communication,professionalism,project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3624,
+  "completion_tokens": 91,
+  "total_tokens": 3715,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3624
+ },
+ "ok": true
+}

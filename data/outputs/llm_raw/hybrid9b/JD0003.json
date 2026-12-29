@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0003",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.01,
+ "prompt_chars": 6926,
+ "candidates": [
+  "routing_switching",
+  "secure_dev",
+  "linux",
+  "database",
+  "middleware",
+  "hardware_ops",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留: 1,3,4,5,7,8,9,10\n排除: 2(安全开发未提及，仅涉及方案设计与交付); 6(巡检属职责描述，非求职者技能要求)\n补充: network_services, linux, database, middleware, communication, professionalism, project_management, presales_solution",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3490,
+  "completion_tokens": 71,
+  "total_tokens": 3561,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3490
+ },
+ "ok": true
+}

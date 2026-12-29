@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0167",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 215.72,
+ "prompt_chars": 6443,
+ "content": "? The skill table description for `ai_security` is \"AI 与大模型安全——如 大模型安全、llm 安全、模型安全、人工智能安全、提示词注入\". The JD is about using AI for Risk Control (Security). This is often categorized under Business Security or AI Security depending on the taxonomy. Given the explicit \"大模型\" in the title and \"大模型安全\" in the skill table examples, and the role is \"安全 - 大模型...\", `ai_security` is a strong candidate. However, `llm_app` covers the \"RAG/Agent\" tech stack explicitly mentioned. I will include `ai_security` because the domain is Security and the tech is Large Model, and the skill name is \"AI 与大模型安全\". Wait, strictly speaking, \"大模型风控\" is using LLM for security, not necessarily securing the LLM. But in many taxonomies, this falls under AI Security. Let's look at `business_security` again. \"业务安全与风控反作弊\". This is the core function. `ai_security` might be redundant or specific to securing the model. But the JD title is \"微信安全 - 大模型风控...\". I will include `ai_security` because \"大模型\" is a key keyword and the skill table has \"大模型安全\". Actually, looking closely at `ai_security` examples: \"大模型安全、llm 安全...\". The JD says \"大模型风控\". I'll include it as it's a security role involving large models.\n        8.  `communication`: \"跨团队\".\n        9.  `data_analysis`: \"数据分析\".\n\n    *   Re-evaluating `ai_security` vs `llm_app`.\n        *   `llm_app`: \"大模型应用开发（RAG/Agent/提示工程/AI 工具）\". JD: \"构建 RAG 风险知识库\", \"研发风控 Agent\". This is a perfect match for `llm_app`.\n        *   `ai_security`: \"AI 与大模型安全\". JD: \"大模型风控\". This is applying AI to security. Is it \"AI Security\"? Usually \"AI Security\" means protecting AI systems. \"Risk Control using AI\" is \"Business Security using AI\". However, the skill table might group them. Given the strict instruction \"JD 明确提到的技能\", \"大模型\" is mentioned. \"安全\" is mentioned. `ai_security` contains \"大模型安全\". I will include it because the role is explicitly \"安全 - 大模型\".\n        *   `business_security`: \"风控\", \"反诈\". Perfect match.\n        *   `python`, `c_cpp`: Explicit.\n        *   `data_analysis`: \"数据分析\" explicit.\n        *   `communication`: \"跨团队\" explicit.\n\n    *   Wait, check `security_research`? \"安全研究与漏洞挖掘\". JD: \"黑灰产对抗... 推演攻击路径\". This is research-like but for defense. `business_security` covers \"反作弊\".\n    *   Check `threat_intel`? \"黑产工具、链路与手法\". This is threat intelligence related. But keywords \"威胁情报\", \"ioc\", \"ttp\" are not in JD. I will skip to be rigorous.\n    *   Check `algorithms`? \"算法工程师\". JD: \"风控算法\". Skill: \"数据结构与算法基础\". I will skip `algorithms` as \"风控算法\" is domain specific, not necessarily CS fundamentals, though likely required. But \"Python/C++\" covers the engineering.\n    *   Check `professionalism`? \"技术水位\". Not explicit \"学习能力\".\n    *   Check `project_management`? \"推动跨团队落地\". \"定义问题、拆解目标\". This is project management/",
+ "reasoning_chars": 10038,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3262,
+  "completion_tokens": 3872,
+  "total_tokens": 7134,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3073
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3262
+ },
+ "ok": true
+}

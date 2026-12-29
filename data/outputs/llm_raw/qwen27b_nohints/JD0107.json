@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0107",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 38.77,
+ "prompt_chars": 4123,
+ "content": "{\"岗位类别\": \"安全运营服务\", \"学历要求\": \"本科\", \"经验要求\": \"未提及\", \"技能\": [\"security_products\", \"security_research\", \"ai_security\", \"secure_dev\", \"ot_iot_security\", \"linux\", \"tcp_ip\", \"python\", \"java\", \"golang\", \"c_cpp\", \"english\", \"communication\", \"professionalism\", \"containers\", \"automation_ops\", \"cloud\", \"vulnerability_mgmt\", \"code_audit\", \"data_security\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 2037,
+  "completion_tokens": 104,
+  "total_tokens": 2141,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2037
+ },
+ "ok": true
+}

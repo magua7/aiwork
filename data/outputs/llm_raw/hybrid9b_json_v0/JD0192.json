@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0192",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.12,
+ "prompt_chars": 7668,
+ "candidates": [
+  "communication",
+  "cryptography",
+  "cyber_recon",
+  "data_analysis",
+  "data_security",
+  "firewall",
+  "iam",
+  "incident_response",
+  "llm_app",
+  "presales_solution",
+  "professionalism",
+  "project_management",
+  "secure_dev",
+  "security_compliance",
+  "security_mgmt",
+  "storage"
+ ],
+ "content": "{\n\"保留\": [\"data_security\", \"security_compliance\", \"security_mgmt\", \"storage\", \"data_analysis\", \"llm_app\", \"communication\", \"project_management\"],\n\"排除\": {\n\"firewall\": \"JD 仅提及‘数据平台权限治理’和‘身份安全’，未明确提及防火墙设备或访问控制策略的具体技能要求。\",\n\"incident_response\": \"JD 原文为‘跟进相关事件响应、处置’，属于岗位职责描述（做什么），而非对求职者‘具备应急响应能力’的任职要求（会什么），且未出现‘熟悉/掌握/有……经验’等明确技能要求词汇。\",\n\"secure_dev\": \"JD 未提及安全开发、SDL 或 DevSecOps 相关技能要求。\",\n\"cyber_recon\": \"JD 提及‘数据资产发现’，属于数据治理范畴，并非网络空间测绘或信息收集技能。\",\n\"cryptography\": \"JD 提及‘数据加密’，属于数据安全应用范畴，未明确要求求职者具备密码学算法、国密等底层密码学技术技能。\",\n\"iam\": \"JD 提及‘身份安全’，属于数据安全控制范畴，未明确要求求职者具备身份认证、零信任、OAuth 等 IAM 专项技能。\",\n\"professionalism\": \"JD 原文‘具备较好的逻辑思维与执行力’属于通用素质描述，未出现‘学习能力、责任心、抗压’等 professionalism 词表中的具体关键词。\",\n\"presales_solution\": \"JD 未提及售前、解决方案编写或客户交流相关技能要求。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3818,
+  "completion_tokens": 338,
+  "total_tokens": 4156,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3818
+ },
+ "ok": true
+}

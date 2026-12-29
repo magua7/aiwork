@@ -1,0 +1,48 @@
+{
+ "jd_id": "JD0205",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.91,
+ "prompt_chars": 9274,
+ "candidates": [
+  "algorithms",
+  "automation_ops",
+  "business_security",
+  "c_cpp",
+  "cloud",
+  "code_audit",
+  "cryptography",
+  "database",
+  "golang",
+  "ha_performance",
+  "iam",
+  "incident_response",
+  "linux",
+  "llm_app",
+  "red_blue",
+  "scripting",
+  "secure_dev",
+  "security_compliance",
+  "security_products",
+  "vulnerability_mgmt",
+  "web_dev",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"1\", \"2\", \"3\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\", \"12\", \"13\", \"14\", \"15\", \"16\", \"17\", \"18\", \"19\", \"20\", \"21\", \"22\"],\n\"排除\": {},\n\"补充\": [\"cert_linux_k8s\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4867,
+  "completion_tokens": 102,
+  "total_tokens": 4969,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4867
+ },
+ "ok": true
+}

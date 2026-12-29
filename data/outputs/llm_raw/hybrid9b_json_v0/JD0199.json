@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0199",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.79,
+ "prompt_chars": 7124,
+ "candidates": [
+  "ai_security",
+  "algorithms",
+  "business_security",
+  "communication",
+  "llm_app",
+  "ml_dl",
+  "project_management"
+ ],
+ "content": "{\n\"保留\": [\"ml_dl\", \"llm_app\", \"algorithms\", \"communication\", \"project_management\"],\n\"排除\": {\n\"business_security\": \"JD 中提到的‘安全风控’是指利用大模型技术进行内容安全风控，属于算法应用场景，而非要求求职者具备业务安全、反作弊、反欺诈等业务安全领域的专业知识或经验。\",\n\"ai_security\": \"JD 中提到的‘内容安全’、‘大模型安全’是指算法模型在安全场景下的应用效果（如防止模型输出有害内容），属于算法研发范畴，而非要求求职者具备 AI 安全领域的防御技术、对抗攻击防御或模型安全架构等安全专业能力。\"\n},\n\"补充\": [\"cert_english\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3572,
+  "completion_tokens": 156,
+  "total_tokens": 3728,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3572
+ },
+ "ok": true
+}

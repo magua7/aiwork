@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0122",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.01,
+ "prompt_chars": 8132,
+ "candidates": [
+  "tcp_ip",
+  "network_services",
+  "linux",
+  "shell_scripting",
+  "cloud",
+  "monitoring",
+  "database",
+  "middleware",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "scripting",
+  "communication",
+  "documentation",
+  "professionalism"
+ ],
+ "content": "保留：1,2,3,4,5,6,7,11,12,13,14,15\n排除：8(缓存非中间件);9(高可用未明确要求);10(硬件运维未提及)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4186,
+  "completion_tokens": 59,
+  "total_tokens": 4245,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4186
+ },
+ "ok": true
+}

@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0120",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 28.15,
+ "prompt_chars": 6714,
+ "content": "{\"学历要求\": \"本科\", \"岗位类别\": \"安全攻防研究\", \"技能\": [\"tcp_ip\", \"linux\", \"security_fundamentals\", \"code_audit\", \"secure_dev\", \"vulnerability_mgmt\", \"pentest\", \"red_blue\", \"incident_response\", \"security_research\", \"threat_intel\", \"firewall\", \"ids_ips\", \"c_cpp\", \"java\", \"python\", \"shell_scripting\", \"golang\", \"rust\", \"database\", \"cert_huawei\", \"cert_cisp\", \"cert_intl_security\", \"cert_oscp\", \"cert_ceh\", \"cert_cloud_vendor\", \"cert_english\", \"communication\", \"documentation\", \"professionalism\", \"english\", \"project_management\", \"presales_solution\", \"customer_service\"], \"经验要求\": \"应届/在校\"}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3380,
+  "completion_tokens": 175,
+  "total_tokens": 3555,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3380
+ },
+ "ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0076",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.62,
+ "prompt_chars": 6849,
+ "candidates": [
+  "tcp_ip",
+  "linux",
+  "shell_scripting",
+  "windows_ad",
+  "python",
+  "golang",
+  "algorithms",
+  "scripting",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留：1,2,3,4,5,6,9,10\n排除：7(“计算机基础知识”未明确指代算法);8(原文指具体语言，非泛指脚本能力)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3367,
+  "completion_tokens": 49,
+  "total_tokens": 3416,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3367
+ },
+ "ok": true
+}

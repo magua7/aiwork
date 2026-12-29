@@ -1,0 +1,7 @@
+jd_id,parse_ok,role,education,exp_class,skills,invalid_skills,ok,error,finish_reason,latency_s,prompt_tokens,completion_tokens,reasoning_tokens
+JD0004,True,运维/技术支持,未提及,应届/在校,communication;data_security;database;ha_performance;linux;professionalism;scripting,,True,,stop,9.21,1683,53,0
+JD0010,True,运维/技术支持,本科,,communication;database;professionalism;scripting,,True,,stop,11.31,1684,43,0
+JD0015,True,安全攻防研究,未提及,应届/在校,communication;pentest;professionalism;scripting;security_research;vulnerability_mgmt,,True,,stop,2.14,1606,54,0
+JD0038,True,安全管理合规,本科,应届/在校,communication;cryptography;data_security;endpoint_security;firewall;ids_ips;presales_solution;professionalism,,True,,stop,2.13,1686,58,0
+JD0050,True,运维/技术支持,本科,应届/在校,communication;customer_service;linux;network_services;presales_solution;storage;windows_ad,,True,,stop,4.59,1723,53,0
+JD0184,True,安全研发,本科,未提及,communication;data_analysis;llm_app;ml_dl;professionalism,,True,,stop,3.69,1880,45,0

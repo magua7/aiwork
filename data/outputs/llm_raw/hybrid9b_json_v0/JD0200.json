@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0200",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 10.87,
+ "prompt_chars": 7536,
+ "candidates": [
+  "ai_security",
+  "algorithms",
+  "business_security",
+  "communication",
+  "data_analysis",
+  "database",
+  "llm_app",
+  "ml_dl",
+  "professionalism",
+  "python",
+  "red_blue",
+  "security_compliance",
+  "software_testing"
+ ],
+ "content": "{\n\"保留\": [\"red_blue\", \"business_security\", \"ai_security\", \"security_compliance\", \"database\", \"python\", \"algorithms\", \"software_testing\", \"data_analysis\", \"ml_dl\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"red_blue\": \"虽然 JD 提到'黑产攻防对抗经验'，但这是作为'优先'条件出现的加分项，且 JD 未明确使用'红蓝对抗'、'攻防演练'等该技能词表定义的核心词汇，根据规则'只在职责里出现、要求里没写的也算'，此处要求里未明确写'红蓝对抗'，故排除。\",\n\"business_security\": \"JD 中'黑产攻防对抗'属于业务安全范畴，但 JD 未明确出现'风控'、'反作弊'、'反欺诈'等该技能词表定义的核心词汇，仅作为优先条件提及，且未明确写'业务安全'，故排除。\",\n\"ai_security\": \"JD 中'内容安全识别'属于 AI 安全范畴，但 JD 未明确出现'AI 安全'、'大模型安全'等该技能词表定义的核心词汇，仅作为优先条件提及，故排除。\",\n\"security_compliance\": \"JD 中'生态安全治理'属于广义安全，但 JD 未明确出现'合规'、'审计'、'风险管理'等该技能词表定义的核心词汇，故排除。\",\n\"database\": \"JD 中'熟练使用 SQL'明确匹配'database'，保留。\",\n\"python\": \"JD 中'熟练掌握 Python'明确匹配'python'，保留。\",\n\"algorithms\": \"JD 中'SFT、RLHF/DPO/PPO 等算法'明确匹配'algorithms'，保留。\",\n\"software_testing\": \"JD 中'机审与人审的协同机制'、'离线实验'、'灰度'、'全量上线'明确涉及软件测试流程，保留。\",\n\"data_analysis\": \"JD 中'数据分析能力强'明确匹配'data_analysis'，保留。\",\n\"ml_dl\": \"JD 中'大模型'、'SFT、RLHF/DPO/PPO 等算法'、'PyTorch'明确匹配'ml_dl'，保留。\",\n\"llm_app\": \"JD 中'大模型'、'Agent'、'RAG'明确匹配'llm_app'，保留。\",\n\"communication\": \"JD 中'协同跨团队'明确匹配'communication'，保留。\",\n\"professionalism\": \"JD 中'自驱力'明确匹配'professionalism'，保留。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3828,
+  "completion_tokens": 587,
+  "total_tokens": 4415,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3828
+ },
+ "ok": true
+}

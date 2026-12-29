@@ -1,0 +1,55 @@
+{
+ "jd_id": "JD0133",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.31,
+ "prompt_chars": 10682,
+ "candidates": [
+  "automation_ops",
+  "cert_cisco",
+  "cert_linux_k8s",
+  "cert_softexam",
+  "containers",
+  "cyber_recon",
+  "database",
+  "firewall",
+  "ha_performance",
+  "hardware_ops",
+  "incident_response",
+  "itil_itsm",
+  "linux",
+  "llm_app",
+  "middleware",
+  "monitoring",
+  "network_services",
+  "packet_analysis",
+  "professionalism",
+  "python",
+  "routing_switching",
+  "scripting",
+  "shell_scripting",
+  "software_testing",
+  "tcp_ip",
+  "version_control",
+  "vulnerability_mgmt",
+  "web_dev",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"packet_analysis\", \"network_services\", \"firewall\", \"incident_response\", \"linux\", \"shell_scripting\", \"windows_ad\", \"containers\", \"monitoring\", \"automation_ops\", \"database\", \"middleware\", \"ha_performance\", \"itil_itsm\", \"hardware_ops\", \"python\", \"web_dev\", \"version_control\", \"software_testing\", \"scripting\", \"llm_app\", \"cert_cisco\", \"cert_softexam\", \"cert_linux_k8s\", \"professionalism\"],\n\"排除\": {\"vulnerability_mgmt\": \"JD 仅提及‘安全基线’，未明确提及漏洞扫描、验证或加固等具体动作。\", \"cyber_recon\": \"JD 提及的‘资产盘点’属于日常 IT 支持中的资产管理工作，而非网络空间测绘或信息收集技能。\"},\n\"补充\": [\"security_fundamentals\", \"security_compliance\", \"data_security\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5639,
+  "completion_tokens": 209,
+  "total_tokens": 5848,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5639
+ },
+ "ok": true
+}

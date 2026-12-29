@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0052",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.61,
+ "prompt_chars": 6391,
+ "content": "{\"学历要求\": \"未提及\", \"岗位类别\": \"安全运营服务\", \"技能\": [\"security_fundamentals\", \"web_security\", \"pentest\", \"sec_ops\", \"incident_response\", \"packet_analysis\", \"reverse_engineering\", \"red_blue\", \"c_cpp\", \"python\", \"java\", \"communication\", \"professionalism\"], \"经验要求\": \"应届/在校\"}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3209,
+  "completion_tokens": 82,
+  "total_tokens": 3291,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3209
+ },
+ "ok": true
+}

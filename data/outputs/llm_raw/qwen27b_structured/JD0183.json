@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0183",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 15.8,
+ "prompt_chars": 6523,
+ "content": "{\n\"学历要求\": \"本科\",\n\"岗位类别\": \"安全运营服务\",\n\"技能\": [\n\"cloud_security\",\n\"firewall\",\n\"ids_ips\",\n\"waf\",\n\"endpoint_security\",\n\"data_security\",\n\"iam\",\n\"ai_security\",\n\"cloud\",\n\"network_arch\",\n\"communication\",\n\"professionalism\",\n\"documentation\"\n],\n\"经验要求\": \"未提及\"\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3280,
+  "completion_tokens": 97,
+  "total_tokens": 3377,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3280
+ },
+ "ok": true
+}

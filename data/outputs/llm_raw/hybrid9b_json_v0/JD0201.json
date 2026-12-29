@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0201",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.63,
+ "prompt_chars": 7468,
+ "candidates": [
+  "business_security",
+  "c_cpp",
+  "data_analysis",
+  "database",
+  "linux",
+  "llm_app",
+  "reverse_engineering",
+  "scripting",
+  "secure_dev",
+  "security_mgmt",
+  "vulnerability_mgmt",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"vulnerability_mgmt\", \"secure_dev\", \"reverse_engineering\", \"business_security\", \"security_mgmt\", \"linux\", \"database\", \"c_cpp\", \"data_analysis\", \"scripting\", \"llm_app\"],\n\"排除\": {\n\"web_dev\": \"JD 明确要求 C++ 和 TypeScript 开发基础，未提及 Web 前后端开发职责或要求，且 TypeScript 属于脚本/语言范畴而非 Web 全栈开发技能。\",\n\"network_programming\": \"JD 提及协议模拟和脚本注入，但未明确要求求职者具备网络编程（如 Socket、Epoll）技能，属于根据行业推测。\"\n},\n\"补充\": [\"csharp_dotnet\", \"golang\", \"rust\", \"algorithms\", \"version_control\", \"software_testing\", \"embedded\", \"ml_dl\", \"cert_linux_k8s\", \"cert_ceh\", \"cert_cisp\", \"cert_softexam\", \"cert_english\", \"communication\", \"documentation\", \"professionalism\", \"english\", \"project_management\", \"presales_solution\", \"customer_service\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3696,
+  "completion_tokens": 232,
+  "total_tokens": 3928,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3696
+ },
+ "ok": true
+}

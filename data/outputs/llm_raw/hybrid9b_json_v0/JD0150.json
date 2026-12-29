@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0150",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 16.88,
+ "prompt_chars": 9111,
+ "candidates": [
+  "automation_ops",
+  "communication",
+  "data_analysis",
+  "firewall",
+  "golang",
+  "ha_performance",
+  "hardware_ops",
+  "itil_itsm",
+  "linux",
+  "monitoring",
+  "network_arch",
+  "network_programming",
+  "packet_analysis",
+  "professionalism",
+  "python",
+  "routing_switching",
+  "scripting",
+  "shell_scripting",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"network_arch\", \"packet_analysis\", \"firewall\", \"linux\", \"shell_scripting\", \"monitoring\", \"automation_ops\", \"ha_performance\", \"itil_itsm\", \"hardware_ops\", \"python\", \"golang\", \"network_programming\", \"data_analysis\", \"scripting\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"1. tcp_ip\": \"命中片段仅提及专业背景（通信网络或计算机专业），未提及对 TCP/IP 协议栈的具体技能要求，属于规则误匹配。\",\n\"2. routing_switching\": \"命中片段中关于交换机配置、路由协议（OSPF/BGP）的内容在 JD 原文的任职要求第 2、3、6 条中有明确体现，应归为保留而非排除。\",\n\"3. network_arch\": \"命中片段中关于 Overlay/SDN 组网技术的内容在 JD 原文任职要求第 4 条中有明确体现，应归为保留而非排除。\",\n\"4. packet_analysis\": \"命中片段中关于 tcpdump/Wireshark 抓包分析的内容在 JD 原文岗位职责第 3 条和任职要求第 9 条中有明确体现，应归为保留而非排除。\",\n\"5. firewall\": \"命中片段中关于防火墙基础策略的内容在 JD 原文任职要求第 5 条中有明确体现，应归为保留而非排除。\",\n\"6. linux\": \"命中片段中关于 Linux 常用命令的内容在 JD 原文任职要求第 8 条中有明确体现，应归为保留而非排除。\",\n\"7. shell_scripting\": \"命中片段中关于 Shell 脚本的内容在 JD 原文任职要求第 8 条中有明确体现，应归为保留而非排除。\",\n\"8. monitoring\": \"命中片段中关于监控、告警策略、可视化看板的内容在 JD 原文岗位职责第 2、7 条和任职要求第 4 条中有明确体现，应归为保留而非排除。\",\n\"9. automation_ops\": \"命中片段中关于编写运维工具（Python/Go）的内容在 JD 原文任职要求第 8 条中有明确体现，应归为保留而非排除。\",\n\"10. ha_performance\": \"命中片段中关于无损链路、性能优化、高可用技术（VRRP/堆叠）的内容在 JD 原文岗位职责第 1、2 条和任职要求第 2、6 条中有明确体现，应归为保留而非排除。\",\n\"11. itil_itsm\": \"命中片段中关于沟通、团队协作的内容在 JD 原文任职要求第 10 条中有明确体现，但 JD 原文未提及 ITIL、工单、流程管理等具体 IT 服务管理技能，属于规则误匹配。\",\n\"12. hardware_ops\": \"命中片段中关于带宽、延迟、拥塞瓶颈及优化落地的内容在 JD 原文岗位职责第 4 条中有明确体现，但 JD 原文未提及机房、服务器硬件、设备巡检等硬件运维技能，属于规则误匹配。\",\n\"13. python\": \"命中片段中关于 Python 编写运维工具的内容在 JD 原文任职要求第 8 条中有明确体现，应归为保留而非排除。\",\n\"14. golang\": \"命中片段中关于 Go 编写运维工具的内容在 JD 原文任职要求第 8 条中有明确体现，应归为保留而非排除。\",\n\"15. network_programming\": \"命中片段中关于 RoCEv2、拥塞控制、集合通信模型的内容在 JD 原文岗位职责第 1、2 条和任职要求第 7 条中有明确体现，应归为保留而非排除。\",\n\"16. data_analysis\": \"命中片段中关于日志、遥测数据、带宽/延迟/拥塞瓶颈分析的内容在 JD 原文岗位职责第 4 条中有明确体现，应归为保留而非排除。\",\n\"17. scripting\": \"命中片段中关于 Shell 脚本的内容在 JD 原文任职要求第 8 条中有明确体现，应归为保留而非排除。\",\n\"18. communication\": \"命中片段中关于沟通顺畅、跨团队协作的内容在 JD 原文任职要求第 10 条中有明确体现，应归为保留而非排除。\",\n\"19. professionalism\": \"命中片段中关于抗压能力、逻辑严谨的内容在 JD 原文任职要求第 10 条中有明确体现，应归为保留而非排除。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4764,
+  "completion_tokens": 990,
+  "total_tokens": 5754,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4764
+ },
+ "ok": true
+}

@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0166",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.57,
+ "prompt_chars": 6776,
+ "candidates": [
+  "sec_ops",
+  "business_security",
+  "security_compliance",
+  "monitoring",
+  "database",
+  "python",
+  "data_analysis",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9\n排除: 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3390,
+  "completion_tokens": 30,
+  "total_tokens": 3420,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3390
+ },
+ "ok": true
+}

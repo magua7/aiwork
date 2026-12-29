@@ -1,0 +1,30 @@
+{
+ "jd_id": "JD0054",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.15,
+ "prompt_chars": 6053,
+ "candidates": [
+  "web_security",
+  "security_research",
+  "scripting",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3\n排除: 4(售前与 JD 内容无关)\n补充: web_security,security_research,scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3026,
+  "completion_tokens": 33,
+  "total_tokens": 3059,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3026
+ },
+ "ok": true
+}

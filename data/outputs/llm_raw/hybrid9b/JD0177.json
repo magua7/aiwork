@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0177",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.88,
+ "prompt_chars": 8493,
+ "candidates": [
+  "security_products",
+  "pentest",
+  "web_security",
+  "code_audit",
+  "red_blue",
+  "security_research",
+  "reverse_engineering",
+  "ai_security",
+  "security_compliance",
+  "virtualization",
+  "cloud",
+  "containers",
+  "python",
+  "golang",
+  "scripting",
+  "llm_app",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,10,12,13,14,15,16\n排除: 9(仅出现\"评测报告\"，未要求合规知识)；11(仅出现在职位名称中)；17(仅出现\"Go\"，未要求售前能力)\n补充: security_research,reverse_engineering,containers,scripting,ai_security,security_compliance,cloud,linux,shell_scripting,version_control,software_testing,project_management,professionalism,english,documentation,communication",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4393,
+  "completion_tokens": 126,
+  "total_tokens": 4519,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4393
+ },
+ "ok": true
+}

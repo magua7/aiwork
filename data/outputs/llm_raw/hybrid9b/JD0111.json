@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0111",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.96,
+ "prompt_chars": 7843,
+ "candidates": [
+  "incident_response",
+  "linux",
+  "shell_scripting",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "java",
+  "golang",
+  "software_testing",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13,14\n排除: 13(原文未要求软件测试能力，仅提及故障排查SOP)\n补充: network_services,security_fundamentals,security_compliance,security_mgmt,linux,shell_scripting,containers,monitoring,automation_ops,ha_performance,hardware_ops,python,java,golang,software_testing,professionalism,communication,documentation,english,project_management,version_control,algorithms,data_analysis,embedded,scripting,communication,documentation,professionalism,english,project_management,version_control,algorithms,data_analysis,embedded,scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4033,
+  "completion_tokens": 151,
+  "total_tokens": 4184,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4033
+ },
+ "ok": true
+}

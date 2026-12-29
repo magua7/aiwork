@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0117",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 12.64,
+ "prompt_chars": 6934,
+ "candidates": [
+  "documentation",
+  "java",
+  "linux",
+  "ot_iot_security",
+  "packet_analysis",
+  "pentest",
+  "python",
+  "reverse_engineering",
+  "sec_ops",
+  "secure_dev",
+  "web_dev",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"pentest\", \"web_security\", \"reverse_engineering\", \"linux\", \"python\", \"java\", \"documentation\"],\n\"排除\": {\"packet_analysis\": \"JD 原文仅提及使用 Burp Suite 进行抓包操作，属于渗透测试工具的具体用法，未明确将“抓包与流量分析”列为独立的技能要求或知识领域，且该行为已包含在渗透测试职责中。\", \"sec_ops\": \"JD 原文提及 CTF、SRC 等经历为“优先条件”，属于加分项而非明确的岗位技能要求，不符合“算”的标准中关于明确要求的界定。\", \"secure_dev\": \"JD 原文提及“安全工具的开发”，但未明确提及“安全开发”、“SDL\"、“DevSecOps”等 secure_dev 词表中的核心概念，属于根据行业惯例推测。\", \"ot_iot_security\": \"JD 原文提及“智能 POS\"，但“智能 POS\"是具体的业务设备，JD 并未要求求职者具备“工控/物联网/车联网/移动端安全”这一领域的通用知识或技能，属于根据岗位名称或业务描述推测。\", \"web_dev\": \"JD 原文要求熟悉 Java/Kotlin/Python 及 Android 组件模型，属于移动端/后端开发技能，未提及 Web 前后端开发（如 HTML/CSS/JS 框架等），属于根据行业惯例推测。\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3455,
+  "completion_tokens": 299,
+  "total_tokens": 3754,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3455
+ },
+ "ok": true
+}

@@ -1,0 +1,44 @@
+{
+ "jd_id": "JD0195",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.18,
+ "prompt_chars": 8402,
+ "candidates": [
+  "cloud",
+  "cloud_security",
+  "communication",
+  "customer_service",
+  "ha_performance",
+  "incident_response",
+  "itil_itsm",
+  "middleware",
+  "monitoring",
+  "network_services",
+  "sec_ops",
+  "security_compliance",
+  "security_fundamentals",
+  "security_products",
+  "software_testing",
+  "waf",
+  "web_dev",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"network_services\", \"security_fundamentals\", \"waf\", \"security_products\", \"sec_ops\", \"incident_response\", \"web_security\", \"cloud_security\", \"security_compliance\", \"cloud\", \"monitoring\", \"middleware\", \"ha_performance\", \"itil_itsm\", \"communication\", \"customer_service\"],\n\"排除\": {\n\"web_dev\": \"JD 原文仅提到与研发团队协作，未要求求职者具备 Web 前后端开发技能。\",\n\"software_testing\": \"JD 原文提到‘预生产环境验证’和‘回滚方案’，属于运维变更管理流程，未要求求职者具备软件测试技能。\"\n},\n\"补充\": [\"linux\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4345,
+  "completion_tokens": 152,
+  "total_tokens": 4497,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4345
+ },
+ "ok": true
+}

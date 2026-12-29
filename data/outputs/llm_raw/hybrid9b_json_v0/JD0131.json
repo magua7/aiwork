@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0131",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.76,
+ "prompt_chars": 8646,
+ "candidates": [
+  "algorithms",
+  "automation_ops",
+  "c_cpp",
+  "communication",
+  "data_analysis",
+  "ha_performance",
+  "hardware_ops",
+  "java",
+  "llm_app",
+  "ml_dl",
+  "presales_solution",
+  "professionalism",
+  "project_management",
+  "python",
+  "rust",
+  "tcp_ip",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"automation_ops\", \"ha_performance\", \"hardware_ops\", \"python\", \"java\", \"c_cpp\", \"rust\", \"web_dev\", \"algorithms\", \"data_analysis\", \"ml_dl\", \"llm_app\", \"communication\", \"professionalism\", \"project_management\", \"presales_solution\"],\n\"排除\": {\n\"automation_ops\": \"JD 原文仅提及职位名称包含'AI运维'，但岗位职责和任职要求中未明确列出自动化运维、CI/CD、IaC 等具体技能要求，属于根据岗位名称推测。\",\n\"hardware_ops\": \"JD 原文仅提及'芯片硬件特点'作为算法优化的背景知识，未要求求职者具备硬件运维、机房或桌面运维等实际操作技能。\",\n\"web_dev\": \"JD 原文仅提及'配合前端...完成功能联调'，未明确要求求职者具备 Web 前后端开发能力，且该岗位核心为后端与 AI 算法。\",\n\"presales_solution\": \"JD 原文仅提及'参与需求分析'，未涉及售前、解决方案编写、投标或客户交流等售前工作。\"\n},\n\"补充\": [\"linux\", \"shell_scripting\", \"version_control\", \"software_testing\", \"cert_softexam\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4384,
+  "completion_tokens": 270,
+  "total_tokens": 4654,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4384
+ },
+ "ok": true
+}

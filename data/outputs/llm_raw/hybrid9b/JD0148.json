@@ -1,0 +1,48 @@
+{
+ "jd_id": "JD0148",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 54.71,
+ "prompt_chars": 9821,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_services",
+  "incident_response",
+  "linux",
+  "shell_scripting",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "network_programming",
+  "data_analysis",
+  "scripting",
+  "ml_dl",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22\n排除: 无\n补充: network_arch,security_fundamentals,security_compliance,security_mgmt,security_ops,security_research,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops,security_products,security_recon,endpoint_security,cloud_security,security_research,security_compliance,security_mgmt,security_ops",
+ "reasoning_chars": 0,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5009,
+  "completion_tokens": 1600,
+  "total_tokens": 6609,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5009
+ },
+ "ok": true
+}

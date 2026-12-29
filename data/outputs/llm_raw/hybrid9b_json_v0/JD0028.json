@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0028",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.77,
+ "prompt_chars": 7159,
+ "candidates": [
+  "c_cpp",
+  "communication",
+  "database",
+  "hardware_ops",
+  "java",
+  "network_programming",
+  "professionalism",
+  "project_management",
+  "routing_switching",
+  "secure_dev",
+  "tcp_ip",
+  "virtualization"
+ ],
+ "content": "{\n\"保留\": [\"hardware_ops\", \"database\", \"java\", \"c_cpp\", \"communication\", \"professionalism\", \"project_management\"],\n\"排除\": {\n\"tcp_ip\": \"原文仅提及'计算机网络'作为专业背景或了解范围，未明确要求求职者具备 TCP/IP 协议的具体技能或经验。\",\n\"routing_switching\": \"原文仅提及'网络故障'处理，未明确要求求职者具备路由交换或网络设备配置的具体技能。\",\n\"secure_dev\": \"原文提及'安全系统'的管理维护，属于运维职责，未要求求职者具备安全开发或架构设计能力。\",\n\"virtualization\": \"原文提及'服务器虚拟化'的管理维护，属于运维职责，未要求求职者具备虚拟化技术的设计或开发能力。\",\n\"network_programming\": \"原文提及'网络系统'的管理维护，未要求求职者具备网络编程能力。\"\n},\n\"补充\": [\"linux\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3588,
+  "completion_tokens": 195,
+  "total_tokens": 3783,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3588
+ },
+ "ok": true
+}

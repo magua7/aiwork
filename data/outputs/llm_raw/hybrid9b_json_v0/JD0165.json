@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0165",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.82,
+ "prompt_chars": 8330,
+ "candidates": [
+  "ai_security",
+  "business_security",
+  "communication",
+  "data_analysis",
+  "firewall",
+  "incident_response",
+  "llm_app",
+  "ml_dl",
+  "monitoring",
+  "presales_solution",
+  "professionalism",
+  "red_blue",
+  "secure_dev",
+  "security_compliance",
+  "security_research",
+  "software_testing"
+ ],
+ "content": "{\n\"保留\": [\"firewall\", \"incident_response\", \"secure_dev\", \"red_blue\", \"security_research\", \"business_security\", \"ai_security\", \"security_compliance\", \"monitoring\", \"software_testing\", \"data_analysis\", \"ml_dl\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"presales_solution\": \"JD 原文仅提及‘安全方案落地支持’和‘方案评估’，属于内部技术方案的实施与评估，未涉及售前、招投标或与客户交流等售前业务场景。\"\n},\n\"补充\": [\"cryptography\", \"data_security\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4279,
+  "completion_tokens": 134,
+  "total_tokens": 4413,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4279
+ },
+ "ok": true
+}

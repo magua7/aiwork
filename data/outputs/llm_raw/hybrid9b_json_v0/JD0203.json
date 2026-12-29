@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0203",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 14.48,
+ "prompt_chars": 7502,
+ "candidates": [
+  "cloud",
+  "communication",
+  "containers",
+  "customer_service",
+  "firewall",
+  "ha_performance",
+  "incident_response",
+  "monitoring",
+  "network_services",
+  "professionalism",
+  "routing_switching",
+  "sec_ops"
+ ],
+ "content": "{\n\"保留\": [\"routing_switching\", \"network_services\", \"sec_ops\", \"incident_response\", \"cloud\", \"containers\", \"monitoring\", \"communication\", \"professionalism\", \"customer_service\"],\n\"排除\": {\n\"firewall\": \"JD 原文仅提及 ACL、NAT、IPSec 等具体技术，未出现“防火墙”这一设备或策略的通用术语，且 ACL/NAT/IPSec 在技能词表中已分别归属于 routing_switching 和 network_services，故不单独算作 firewall。\",\n\"network_arch\": \"JD 原文提到“设计和搭建...系统”，但结合上下文（设备管理、监控告警、故障诊断）更侧重于日常运营、监控和自动化运维，而非网络架构的顶层规划与设计，且未出现“网络规划”、“网络设计”、“网络架构”等明确词汇。\",\n\"automation_ops\": \"JD 原文提到“变更自动化”、“网络自动化”，但“自动化”在技能词表中被归类为 scripting（脚本编写），且 JD 未明确提及 Ansible、Jenkins 等自动化运维工具或 CI/CD 流程，故不匹配 automation_ops。\",\n\"linux\": \"JD 原文未明确提及 Linux 系统、CentOS、Ubuntu 等操作系统名称，仅提及“网络工程”背景，无法直接判定要求 Linux 技能。\",\n\"shell_scripting\": \"JD 原文未明确提及 Shell、Bash、PowerShell 等脚本语言或“脚本编写”要求，仅提及“自动化”，无法直接判定要求脚本技能。\",\n\"hardware_ops\": \"JD 原文未提及硬件维护、机房、服务器硬件、设备巡检等硬件运维相关内容。\",\n\"office_tools\": \"JD 原文未提及 Office、Excel、Word 等办公软件要求。\",\n\"version_control\": \"JD 原文未提及 Git、SVN、版本控制等要求。\",\n\"software_testing\": \"JD 原文未提及软件测试、功能测试、自动化测试等要求。\",\n\"project_management\": \"JD 原文未提及项目管理、进度管理、项目协调等要求。\",\n\"english\": \"JD 原文未提及英语能力要求。\",\n\"cert_huawei\": \"JD 原文未提及华为认证。\",\n\"cert_cisco\": \"JD 原文未提及思科认证。\",\n\"cert_h3c\": \"JD 原文未提及 H3C 认证。\",\n\"cert_cisp\": \"JD 原文未提及 CISP 等国内安全认证。\",\n\"cert_intl_security\": \"JD 原文未提及 CISSP 等国际安全认证。\",\n\"cert_softexam\": \"JD 原文未提及软考。\",\n\"cert_oscp\": \"JD 原文未提及 OSCP 等 OffSec 认证。\",\n\"cert_pmp\": \"JD 原文未提及 PMP 认证。\",\n\"cert_ceh\": \"JD 原文未提及 CEH 认证。\",\n\"cert_linux_k8s\": \"JD 原文未提及 RHCE、CKA 等认证。\",\n\"cert_dengbao\": \"JD 原文未提及等保测评师认证。\",\n\"cert_cloud_vendor\": \"JD 原文虽提及腾讯云，但未明确要求“腾讯云认证”。\",\n\"cert_english\": \"JD 原文未提及英语证书。\",\n\"documentation\": \"JD 原文未明确提及文档撰写、报告撰写等要求。\",\n\"presales_solution\": \"JD 原文未提及售前、解决方案、投标等要求。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3779,
+  "completion_tokens": 763,
+  "total_tokens": 4542,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3779
+ },
+ "ok": true
+}

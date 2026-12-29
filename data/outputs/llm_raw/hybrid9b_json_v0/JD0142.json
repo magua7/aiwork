@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0142",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.83,
+ "prompt_chars": 6864,
+ "candidates": [
+  "cloud",
+  "code_audit",
+  "communication",
+  "pentest",
+  "professionalism",
+  "red_blue",
+  "security_products",
+  "security_research",
+  "vulnerability_mgmt"
+ ],
+ "content": "{\n\"保留\": [\"security_products\", \"vulnerability_mgmt\", \"pentest\", \"code_audit\", \"red_blue\", \"security_research\", \"communication\", \"professionalism\"],\n\"排除\": {},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3446,
+  "completion_tokens": 51,
+  "total_tokens": 3497,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3446
+ },
+ "ok": true
+}

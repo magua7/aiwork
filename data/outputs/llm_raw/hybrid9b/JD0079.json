@@ -1,0 +1,31 @@
+{
+ "jd_id": "JD0079",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.22,
+ "prompt_chars": 6764,
+ "candidates": [
+  "business_security",
+  "python",
+  "ml_dl",
+  "llm_app",
+  "project_management"
+ ],
+ "content": "保留: 2,3,4\n排除: 1(业务安全与风控反作弊仅作为行业背景描述，未要求求职者具备该技能); 5(项目经验属于经历而非技能，且JD未明确要求项目管理技能)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3419,
+  "completion_tokens": 55,
+  "total_tokens": 3474,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3419
+ },
+ "ok": true
+}

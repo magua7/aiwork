@@ -1,0 +1,50 @@
+{
+ "jd_id": "JD0060",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.24,
+ "prompt_chars": 9654,
+ "candidates": [
+  "firewall",
+  "waf",
+  "sec_ops",
+  "incident_response",
+  "secure_dev",
+  "security_research",
+  "data_security",
+  "business_security",
+  "cloud_security",
+  "security_compliance",
+  "security_mgmt",
+  "shell_scripting",
+  "cloud",
+  "database",
+  "hardware_ops",
+  "python",
+  "golang",
+  "software_testing",
+  "scripting",
+  "llm_app",
+  "communication",
+  "english",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,6,7,12,14,16,17,18,19,20,21,22,23\n排除: 5(原文仅描述公司技术积累，未要求求职者具备安全开发能力); 8(原文仅提及业务安全背景，未要求求职者具备业务安全技能); 9(原文仅描述云安全解决方案，未要求求职者具备云安全技能); 10(原文仅提及审计记录，未要求求职者具备安全合规技能); 11(原文仅描述团队研发背景，未要求求职者具备安全体系建设能力); 13(原文仅描述云环境安全目标，未要求求职者具备云平台运维技能); 15(原文仅提及巡检任务，未要求求职者具备硬件运维技能); 24(原文仅提及解决方案背景，未要求求职者具备售前技能)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5087,
+  "completion_tokens": 198,
+  "total_tokens": 5285,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5087
+ },
+ "ok": true
+}

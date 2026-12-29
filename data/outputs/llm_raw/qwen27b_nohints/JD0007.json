@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0007",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 37.51,
+ "prompt_chars": 3487,
+ "content": "{\"岗位类别\": \"网络工程\", \"学历要求\": \"本科\", \"经验要求\": \"3-5年\", \"技能\": [\"network_arch\", \"packet_analysis\", \"network_services\", \"firewall\", \"monitoring\", \"linux\", \"communication\", \"documentation\", \"professionalism\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 1729,
+  "completion_tokens": 60,
+  "total_tokens": 1789,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1729
+ },
+ "ok": true
+}

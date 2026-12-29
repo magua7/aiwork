@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0114",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.91,
+ "prompt_chars": 8567,
+ "candidates": [
+  "firewall",
+  "security_compliance",
+  "shell_scripting",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "ha_performance",
+  "itil_itsm",
+  "python",
+  "scripting",
+  "llm_app",
+  "cert_linux_k8s",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17\n排除: 无\n补充: linux, network_arch, network_services, security_fundamentals, security_compliance, database, middleware, monitoring, version_control, scripting, data_analysis, cloud_security, security_mgmt, automation_ops, containers, llm_app, cert_linux_k8s, cert_cloud_vendor",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4418,
+  "completion_tokens": 107,
+  "total_tokens": 4525,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4418
+ },
+ "ok": true
+}

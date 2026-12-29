@@ -1,0 +1,31 @@
+{
+ "jd_id": "JD0079",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.77,
+ "prompt_chars": 6760,
+ "candidates": [
+  "business_security",
+  "llm_app",
+  "ml_dl",
+  "project_management",
+  "python"
+ ],
+ "content": "{\n\"保留\": [\"llm_app\", \"ml_dl\", \"python\"],\n\"排除\": {\n\"business_security\": \"JD 原文仅提及‘基于安全风控行业特性’和‘内容安全措施’，这是业务场景描述，未明确要求求职者具备‘业务安全、风控、反作弊’等具体技能或经验。\",\n\"project_management\": \"JD 原文仅提及‘大模型训练等项目经验’，此处‘项目’指代具体的研发任务，而非‘项目管理’职能或能力。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3383,
+  "completion_tokens": 118,
+  "total_tokens": 3501,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3383
+ },
+ "ok": true
+}

@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0006",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 1.89,
+ "prompt_chars": 5990,
+ "content": "{\"岗位类别\": \"运维/技术支持\", \"学历要求\": \"未提及\", \"经验要求\": \"应届/在校\", \"技能\": [\"hardware_ops\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 2994,
+  "completion_tokens": 32,
+  "total_tokens": 3026,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2994
+ },
+ "ok": true
+}

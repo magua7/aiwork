@@ -1,0 +1,47 @@
+{
+ "jd_id": "JD0208",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.53,
+ "prompt_chars": 9022,
+ "candidates": [
+  "c_cpp",
+  "communication",
+  "containers",
+  "embedded",
+  "endpoint_security",
+  "golang",
+  "ha_performance",
+  "ids_ips",
+  "linux",
+  "llm_app",
+  "middleware",
+  "network_programming",
+  "professionalism",
+  "python",
+  "security_products",
+  "security_research",
+  "software_testing",
+  "tcp_ip",
+  "virtualization",
+  "vulnerability_mgmt",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"ids_ips\", \"security_products\", \"vulnerability_mgmt\", \"security_research\", \"endpoint_security\", \"linux\", \"virtualization\", \"containers\", \"middleware\", \"ha_performance\", \"python\", \"c_cpp\", \"golang\", \"network_programming\", \"software_testing\", \"embedded\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"web_dev\": \"JD 明确岗位为客户端开发工程师，职责涉及进程、文件、网络、容器等底层能力，未提及 Web 前后端开发技能要求。\",\n\"llm_app\": \"JD 中出现的'Agent'指代主机安全客户端中的代理程序（Agent），属于系统软件范畴，并非大模型应用开发（RAG/提示工程等）技能。\"\n},\n\"补充\": [\"shell_scripting\", \"version_control\", \"data_security\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4627,
+  "completion_tokens": 188,
+  "total_tokens": 4815,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4627
+ },
+ "ok": true
+}

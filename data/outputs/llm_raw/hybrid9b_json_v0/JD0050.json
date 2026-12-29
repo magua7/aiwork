@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0050",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.92,
+ "prompt_chars": 7070,
+ "candidates": [
+  "communication",
+  "customer_service",
+  "database",
+  "linux",
+  "presales_solution",
+  "professionalism",
+  "project_management",
+  "storage",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"1\", \"2\", \"5\", \"6\", \"7\", \"8\", \"9\"],\n\"排除\": {\n\"3\": \"原文仅将数据库列为求职者未来需要掌握的综合知识之一，未作为当前岗位的明确技能要求或优先条件列出。\",\n\"4\": \"原文仅将存储列为求职者未来需要掌握的综合知识之一，且岗位职责中仅要求学习公司存储产品知识，未明确要求具备通用的存储技术技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3499,
+  "completion_tokens": 109,
+  "total_tokens": 3608,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3499
+ },
+ "ok": true
+}

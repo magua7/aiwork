@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0001",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 25.23,
+ "prompt_chars": 8686,
+ "candidates": [
+  "sec_ops",
+  "shell_scripting",
+  "automation_ops",
+  "database",
+  "middleware",
+  "storage",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "golang",
+  "data_analysis",
+  "communication"
+ ],
+ "content": "保留: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12\n排除: 无\n补充: linux, network_arch, documentation",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4454,
+  "completion_tokens": 54,
+  "total_tokens": 4508,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4454
+ },
+ "ok": true
+}

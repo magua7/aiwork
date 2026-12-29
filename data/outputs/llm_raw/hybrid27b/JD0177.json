@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0177",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 7.71,
+ "prompt_chars": 8493,
+ "candidates": [
+  "security_products",
+  "pentest",
+  "web_security",
+  "code_audit",
+  "red_blue",
+  "security_research",
+  "reverse_engineering",
+  "ai_security",
+  "security_compliance",
+  "virtualization",
+  "cloud",
+  "containers",
+  "python",
+  "golang",
+  "scripting",
+  "llm_app",
+  "presales_solution"
+ ],
+ "content": "保留：2,3,5,6,7,8,10,12,13,14,15,16\n排除：1(仅提及评测对象非要求掌握);4(供应链投毒属研究场景非代码审计技能);9(安全评估非合规审计);11(仅出现在公司名);17(无售前相关描述)\n补充：security_fundamentals,threat_intel,documentation",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4393,
+  "completion_tokens": 94,
+  "total_tokens": 4487,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4393
+ },
+ "ok": true
+}

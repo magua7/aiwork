@@ -1,0 +1,32 @@
+{
+ "jd_id": "JD0015",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.48,
+ "prompt_chars": 6290,
+ "candidates": [
+  "communication",
+  "professionalism",
+  "red_blue",
+  "scripting",
+  "sec_ops",
+  "security_research"
+ ],
+ "content": "{\n\"保留\": [\"sec_ops\", \"red_blue\", \"security_research\", \"scripting\", \"communication\", \"professionalism\"],\n\"排除\": {},\n\"补充\": [\"vulnerability_mgmt\", \"reverse_engineering\", \"security_compliance\", \"incident_response\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3132,
+  "completion_tokens": 60,
+  "total_tokens": 3192,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3132
+ },
+ "ok": true
+}

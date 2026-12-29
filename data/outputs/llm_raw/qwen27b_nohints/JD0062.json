@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0062",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 18.76,
+ "prompt_chars": 3563,
+ "content": "{\"岗位类别\": \"安全攻防研究\", \"学历要求\": \"本科\", \"经验要求\": \"应届/在校\", \"技能\": [\"security_fundamentals\", \"pentest\", \"red_blue\", \"web_security\", \"endpoint_security\", \"ot_iot_security\", \"security_research\", \"cryptography\", \"communication\", \"professionalism\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 1758,
+  "completion_tokens": 71,
+  "total_tokens": 1829,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1758
+ },
+ "ok": true
+}

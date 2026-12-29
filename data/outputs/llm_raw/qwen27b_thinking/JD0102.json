@@ -1,0 +1,8 @@
+{
+ "jd_id": "JD0102",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 844.04,
+ "prompt_chars": 6304,
+ "ok": false,
+ "error": "ReadTimeout: HTTPSConnectionPool(host='api.siliconflow.cn', port=443): Read timed out. (read timeout=120)"
+}

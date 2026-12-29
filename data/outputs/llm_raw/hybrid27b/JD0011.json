@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0011",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.05,
+ "prompt_chars": 7700,
+ "candidates": [
+  "linux",
+  "shell_scripting",
+  "virtualization",
+  "cloud",
+  "containers",
+  "monitoring",
+  "database",
+  "middleware",
+  "storage",
+  "ha_performance",
+  "python",
+  "c_cpp"
+ ],
+ "content": "保留：1,2,3,4,5,6,7,8,9,10,11,12\n排除：无\n补充：golang",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3920,
+  "completion_tokens": 37,
+  "total_tokens": 3957,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3920
+ },
+ "ok": true
+}

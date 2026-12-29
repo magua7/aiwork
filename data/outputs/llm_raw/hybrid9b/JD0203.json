@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0203",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.92,
+ "prompt_chars": 7506,
+ "candidates": [
+  "routing_switching",
+  "network_services",
+  "firewall",
+  "sec_ops",
+  "incident_response",
+  "cloud",
+  "containers",
+  "monitoring",
+  "ha_performance",
+  "communication",
+  "professionalism",
+  "customer_service"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12\n排除: 无\n补充: network_arch,security_products,linux,shell_scripting,automation_ops,monitoring,incident_response,cloud_security,security_compliance,security_mgmt",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3815,
+  "completion_tokens": 67,
+  "total_tokens": 3882,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3815
+ },
+ "ok": true
+}

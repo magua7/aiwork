@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0125",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.73,
+ "prompt_chars": 7859,
+ "candidates": [
+  "tcp_ip",
+  "security_research",
+  "cloud",
+  "itil_itsm",
+  "office_tools",
+  "llm_app",
+  "cert_huawei",
+  "cert_cisco",
+  "cert_h3c",
+  "communication",
+  "documentation",
+  "professionalism",
+  "presales_solution",
+  "customer_service"
+ ],
+ "content": "保留: 1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14\n排除: 2(原文仅提及汇报职责，未要求安全研究技能); 4(原文仅提及学历专业，未要求ITIL/工单技能)\n补充: network_arch, security_fundamentals, cloud_security, linux, shell_scripting, python, java, c_cpp, golang, web_dev, ml_dl, llm_app, communication, documentation, professionalism, english, presales_solution, customer_service",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4026,
+  "completion_tokens": 132,
+  "total_tokens": 4158,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4026
+ },
+ "ok": true
+}

@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0055",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 8.72,
+ "prompt_chars": 7345,
+ "candidates": [
+  "pentest",
+  "web_security",
+  "secure_dev",
+  "security_research",
+  "reverse_engineering",
+  "malware_analysis",
+  "endpoint_security",
+  "cryptography",
+  "ot_iot_security",
+  "security_mgmt",
+  "ha_performance",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,7,8,9,10,12,13\n排除: 6(描述防护目标而非分析技能);11(描述系统属性而非求职者技能)\n补充: red_blue,threat_intel",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3719,
+  "completion_tokens": 59,
+  "total_tokens": 3778,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3719
+ },
+ "ok": true
+}

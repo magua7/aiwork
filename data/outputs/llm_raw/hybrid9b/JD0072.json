@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0072",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.35,
+ "prompt_chars": 7243,
+ "candidates": [
+  "tcp_ip",
+  "linux",
+  "shell_scripting",
+  "automation_ops",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "web_dev",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,7,8,10,11\n排除: 6(只出现在职责描述中，未明确列为任职要求)；9(职责提到后端架构设计，但任职要求未明确要求Web开发技能)；12(职责提到技术方案，但任职要求未明确要求售前技能)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3635,
+  "completion_tokens": 76,
+  "total_tokens": 3711,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3635
+ },
+ "ok": true
+}

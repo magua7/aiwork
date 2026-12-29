@@ -1,0 +1,36 @@
+# 密钥与本地配置，绝不提交
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 模型文件与大型缓存（仓库只放代码、清洗后的数据集与图表）
+*.gguf
+*.safetensors
+*.bin
+models/
+.cache/
+
+# 临时文件
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# LaTeX 编译中间文件（保留 .tex 源码与最终 PDF）
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.xdv
+
+# pytest
+.pytest_cache/

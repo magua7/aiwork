@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0114",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 357.69,
+ "prompt_chars": 6690,
+ "content": "\" (Bonus). Rule: \"仅作为'加分项/优先'的也算提到\". So include.\n            *   Re-evaluating `security_compliance`: JD says \"安全策略审查\". Is this strong enough? It's in requirement 5. \"能用于...安全策略审查\". It implies the skill of reviewing security policies. `security_compliance` covers \"审计\". I will include it.\n            *   Re-evaluating `network_arch`: JD says \"网络...方案\". `network_arch` covers \"网络规划\".\n            *   Re-evaluating `storage`: JD says \"存储方案\". `storage` covers \"存储\".\n\n    *   **Refining Skills List:**\n        *   `containers`: \"Kubernetes\", \"容器\", \"EKS\", \"ACK\".\n        *   `cloud`: \"云平台\", \"阿里云\", \"AWS\", \"多云\".\n        *   `ha_performance`: \"高可用\", \"容量规划\".\n        *   `automation_ops`: \"Terraform\", \"GitOps\", \"CI/CD\", \"IaC\".\n        *   `shell_scripting`: \"Shell\".\n        *   `python`: \"Python\".\n        *   `golang`: \"Go\".\n        *   `scripting`: \"脚本开发\".\n        *   `monitoring`: \"日志分析\".\n        *   `communication`: \"沟通协作\".\n        *   `professionalism`: \"责任心\", \"抗压\".\n        *   `documentation`: \"文档\".\n        *   `llm_app`: \"AI 工具\", \"Prompt\".\n        *   `cert_linux_k8s`: \"CKA/CKS\".\n        *   `cert_cloud_vendor`: \"AWS 专业认证\".\n        *   `security_compliance`: \"安全策略审查\". (Maybe `security_mgmt` is better? \"安全策略\" is management. But \"审查\" is audit/compliance. I'll pick `security_compliance` as it's more specific to review/audit). Actually, looking at `security_mgmt`: \"安全体系...安全管理\". `security_compliance`: \"安全合规、审计...\". \"审查\" is closer to audit.\n        *   `network_arch`: \"网络...方案\".\n        *   `storage`: \"存储方案\".\n\n    *   **Double Check Constraints:**\n        *   \"只依据给出的 JD 原文作答\".\n        *   \"只输出一个 JSON 对象\".\n        *   \"技能 id\" from the table.\n        *   \"加分项...也算提到\".\n\n    *   **Final Selection for Skills:**\n        *   `containers` (Kubernetes, 容器)\n        *   `cloud` (云平台，阿里云，AWS)\n        *   `ha_performance` (高可用，容量规划)\n        *   `automation_ops` (Terraform, CI/CD, IaC, GitOps)\n        *   `shell_scripting` (Shell)\n        *   `python` (Python)\n        *   `golang` (Go)\n        *   `scripting` (脚本开发)\n        *   `monitoring` (日志分析)\n        *   `communication` (沟通协作)\n        *   `professionalism` (责任心，抗压)\n        *   `documentation` (文档)\n        *   `llm_app` (AI 工具，Prompt)\n        *   `cert_linux_k8s` (CKA/CKS)\n        *   `cert_cloud_vendor` (AWS 专业认证)\n        *   `security_compliance` (安全策略审查)\n        *   `network_arch` (网络...方案)\n        *   `storage` (存储方案)\n\n",
+ "reasoning_chars": 10225,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3370,
+  "completion_tokens": 3872,
+  "total_tokens": 7242,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3073
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3370
+ },
+ "ok": true
+}

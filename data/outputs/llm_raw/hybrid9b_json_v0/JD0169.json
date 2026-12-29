@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0169",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 11.88,
+ "prompt_chars": 7636,
+ "candidates": [
+  "business_security",
+  "communication",
+  "data_analysis",
+  "database",
+  "firewall",
+  "incident_response",
+  "java",
+  "llm_app",
+  "ml_dl",
+  "professionalism",
+  "python",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"1\", \"2\", \"3\", \"4\", \"5\", \"6\", \"8\", \"9\", \"10\", \"11\", \"12\"],\n\"排除\": {\n\"7\": \"JD 原文仅提及‘深入研究公众号/小程序/搜索业务场景’，这是业务场景描述，未要求求职者具备 Web 前后端开发技能。\",\n\"1\": \"JD 原文提及‘制定并完善信息安全策略’，属于职责描述，未明确要求求职者具备‘防火墙与访问控制策略’的具体技术技能。\",\n\"12\": \"JD 原文提及‘能够在压力下高效完成工作’，属于通用素质描述，未明确要求‘学习能力、责任心与抗压’中的‘学习能力’和‘责任心’作为特定技能要求。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3807,
+  "completion_tokens": 176,
+  "total_tokens": 3983,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3807
+ },
+ "ok": true
+}

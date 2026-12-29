@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0008",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.58,
+ "prompt_chars": 6689,
+ "candidates": [
+  "database",
+  "firewall",
+  "hardware_ops",
+  "linux",
+  "middleware",
+  "shell_scripting",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"linux\", \"shell_scripting\", \"windows_ad\", \"database\", \"middleware\", \"hardware_ops\"],\n\"排除\": {\n\"firewall\": \"该词出现在岗位职责描述的软件组件列表中（Postfix, Bind, Proxy, Firewall...），属于求职者需要熟悉或管理的工具/组件，而非作为独立的技能要求条目被明确列出（如“熟悉防火墙配置”），且已包含在 Windows/系统管理上下文中，根据规则“只在职责里出现、要求里没写的”需结合上下文判断，但此处更倾向于作为系统组件提及，而非独立技能考核点，故排除。\"\n},\n\"补充\": [\"network_fundamentals\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3230,
+  "completion_tokens": 146,
+  "total_tokens": 3376,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3230
+ },
+ "ok": true
+}

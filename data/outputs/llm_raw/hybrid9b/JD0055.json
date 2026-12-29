@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0055",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.73,
+ "prompt_chars": 7345,
+ "candidates": [
+  "pentest",
+  "web_security",
+  "secure_dev",
+  "security_research",
+  "reverse_engineering",
+  "malware_analysis",
+  "endpoint_security",
+  "cryptography",
+  "ot_iot_security",
+  "security_mgmt",
+  "ha_performance",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,8,10,12,13\n排除: 6(职责仅提防病毒木马，未要求分析恶意样本); 7(职责仅提主机安全，未要求终端安全); 9(职责仅提移动安全，未要求工控/物联网安全); 11(职责仅提高可用，未要求性能优化)\n补充: security_fundamentals, security_compliance, security_research, reverse_engineering, data_security, cloud_security, security_products, security_ops, incident_response, vulnerability_mgmt, pentest, web_security, secure_dev, red_blue, threat_intel, endpoint_security, cryptography, business_security, classified_protection, security_mgmt",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3719,
+  "completion_tokens": 155,
+  "total_tokens": 3874,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3719
+ },
+ "ok": true
+}

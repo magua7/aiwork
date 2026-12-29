@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0187",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.15,
+ "prompt_chars": 7242,
+ "candidates": [
+  "firewall",
+  "security_products",
+  "iam",
+  "ai_security",
+  "linux",
+  "windows_ad",
+  "c_cpp",
+  "web_dev",
+  "data_analysis",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 7,10,12\n排除: 1(职责中仅提及跨团队协同，未要求沟通技能本身); 2(仅出现在职位名称中，非技能要求); 3(仅出现在职位名称中，非技能要求); 4(仅出现在职位名称中，非技能要求); 5(仅出现在跨平台列表中，未要求 Linux 系统技能); 6(仅出现在跨平台列表中，未要求 Windows 域环境技能); 8(仅提及后端团队协同，未要求 Web 开发技能); 9(仅提及数据分析能力，未要求数据分析与大数据技能); 11(仅提及跨团队对齐，未要求沟通表达技能)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3675,
+  "completion_tokens": 151,
+  "total_tokens": 3826,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3675
+ },
+ "ok": true
+}

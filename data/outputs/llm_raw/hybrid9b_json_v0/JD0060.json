@@ -1,0 +1,50 @@
+{
+ "jd_id": "JD0060",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.09,
+ "prompt_chars": 9650,
+ "candidates": [
+  "business_security",
+  "cloud",
+  "cloud_security",
+  "communication",
+  "data_security",
+  "database",
+  "english",
+  "firewall",
+  "golang",
+  "hardware_ops",
+  "incident_response",
+  "llm_app",
+  "presales_solution",
+  "project_management",
+  "python",
+  "scripting",
+  "sec_ops",
+  "secure_dev",
+  "security_compliance",
+  "security_mgmt",
+  "security_research",
+  "shell_scripting",
+  "software_testing",
+  "waf"
+ ],
+ "content": "{\n\"保留\": [\"firewall\", \"waf\", \"sec_ops\", \"incident_response\", \"security_research\", \"data_security\", \"business_security\", \"shell_scripting\", \"python\", \"golang\", \"software_testing\", \"scripting\", \"llm_app\", \"communication\", \"english\", \"project_management\"],\n\"排除\": {\n\"secure_dev\": \"原文仅提及‘与产品和研发共同确定检测位置’，未要求求职者具备安全开发、SDL 或 DevSecOps 能力，且‘全防护’出现在公司介绍中，非对求职者技能要求。\",\n\"cloud_security\": \"原文‘云环境’仅作为业务场景描述，未要求求职者具备云安全或容器安全的具体技能。\",\n\"security_compliance\": \"原文‘审计记录’指日志审计，‘公开报告’指情报来源，未要求求职者具备合规、审计或风险管理技能。\",\n\"security_mgmt\": \"原文‘安全部门’、‘安全部门深厚的技术积累’仅描述团队背景，未要求求职者具备安全体系建设或管理技能。\",\n\"hardware_ops\": \"原文‘巡检任务’指对自动化策略或系统的检查，非对机房硬件或桌面设备的运维。\",\n\"database\": \"原文仅要求‘熟练使用 SQL'，属于数据查询能力，未要求数据库架构、设计或管理技能。\",\n\"presales_solution\": \"原文‘为客户提供规模化安全防护’是业务目标描述，未要求售前、解决方案编写或客户交流技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5051,
+  "completion_tokens": 323,
+  "total_tokens": 5374,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5051
+ },
+ "ok": true
+}

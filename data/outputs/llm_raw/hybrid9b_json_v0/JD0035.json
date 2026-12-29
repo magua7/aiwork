@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0035",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.9,
+ "prompt_chars": 7356,
+ "candidates": [
+  "cert_cisco",
+  "cloud",
+  "communication",
+  "ha_performance",
+  "hardware_ops",
+  "itil_itsm",
+  "linux",
+  "monitoring",
+  "network_services",
+  "presales_solution",
+  "routing_switching",
+  "storage",
+  "tcp_ip",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"network_services\", \"linux\", \"windows_ad\", \"monitoring\", \"storage\", \"ha_performance\", \"itil_itsm\", \"hardware_ops\", \"cert_cisco\", \"communication\", \"presales_solution\"],\n\"排除\": {\n\"routing_switching\": \"JD 仅提及网络基础知识（TCP/IP、DNS、VPN）及故障处理，未明确要求路由交换、路由器或交换机等具体设备配置技能。\",\n\"cert_huawei\": \"JD 明确列出的认证为 CompTIA A+、CCNA、阿里云运维，未提及华为认证。\",\n\"cert_cisp\": \"JD 未提及 CISP 等国内安全认证。\",\n\"cert_intl_security\": \"JD 未提及 CISSP 等国际安全认证。\",\n\"cert_oscp\": \"JD 未提及 OSCP 等渗透测试认证。\",\n\"cert_linux_k8s\": \"JD 未提及 RHCE、CKA 等 Linux 或云原生认证。\",\n\"cert_dengbao\": \"JD 未提及等保测评师认证。\",\n\"cert_cloud_vendor\": \"JD 仅提及“阿里云运维”作为加分项，未明确提及“阿里云认证”这一证书资质。\",\n\"cert_english\": \"JD 未提及英语等级证书要求。\",\n\"cert_pmp\": \"JD 未提及 PMP 认证。\",\n\"cert_ceh\": \"JD 未提及 CEH 认证。\",\n\"cert_softexam\": \"JD 未提及软考证书。\",\n\"cert_h3c\": \"JD 未提及 H3C 认证。\"\n},\n\"补充\": [\"cert_cloud_vendor\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3751,
+  "completion_tokens": 371,
+  "total_tokens": 4122,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3751
+ },
+ "ok": true
+}

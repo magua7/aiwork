@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0072",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.97,
+ "prompt_chars": 7243,
+ "candidates": [
+  "tcp_ip",
+  "linux",
+  "shell_scripting",
+  "automation_ops",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "web_dev",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留：1, 2, 3, 4, 5, 8, 10, 11\n排除：6(流程非ITIL标准); 7(业务巡检非硬件运维); 9(后端架构非Web开发); 12(运维方案非售前)\n补充：golang",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3635,
+  "completion_tokens": 69,
+  "total_tokens": 3704,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3635
+ },
+ "ok": true
+}

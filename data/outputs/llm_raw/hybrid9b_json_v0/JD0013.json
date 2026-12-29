@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0013",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.04,
+ "prompt_chars": 7787,
+ "candidates": [
+  "c_cpp",
+  "cloud",
+  "code_audit",
+  "cryptography",
+  "data_security",
+  "database",
+  "golang",
+  "java",
+  "linux",
+  "middleware",
+  "pentest",
+  "presales_solution",
+  "professionalism",
+  "python",
+  "reverse_engineering",
+  "secure_dev",
+  "security_mgmt",
+  "security_research",
+  "vulnerability_mgmt"
+ ],
+ "content": "{\n\"保留\": [\"vulnerability_mgmt\", \"pentest\", \"code_audit\", \"secure_dev\", \"security_research\", \"reverse_engineering\", \"data_security\", \"cryptography\", \"security_mgmt\", \"linux\", \"cloud\", \"database\", \"middleware\", \"python\", \"java\", \"c_cpp\", \"golang\", \"professionalism\"],\n\"排除\": {\"presales_solution\": \"JD 原文仅提及“安全解决方案”作为安全测试领域的特长之一，属于技术能力范畴，未涉及售前、客户交流或投标等售前业务职责。\"},\n\"补充\": [\"network_programming\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3899,
+  "completion_tokens": 131,
+  "total_tokens": 4030,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3899
+ },
+ "ok": true
+}

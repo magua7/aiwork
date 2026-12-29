@@ -1,0 +1,30 @@
+{
+ "jd_id": "JD0043",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.96,
+ "prompt_chars": 6155,
+ "candidates": [
+  "communication",
+  "ha_performance",
+  "professionalism",
+  "routing_switching"
+ ],
+ "content": "{\"保留\": [\"communication\", \"professionalism\"], \"排除\": {\"routing_switching\": \"JD 仅提及‘网络运维’和‘排查网络故障’，未明确提及‘路由交换’、‘路由器’、‘交换机’或‘路由协议’等具体技能点，属于根据岗位名称推测。\", \"ha_performance\": \"JD 提及‘基础设施的运行和维护’，但未明确提及‘高可用’、‘容灾’、‘集群’或‘性能优化’等具体技能点，属于根据岗位名称推测。\"}, \"补充\": []}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3043,
+  "completion_tokens": 118,
+  "total_tokens": 3161,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3043
+ },
+ "ok": true
+}

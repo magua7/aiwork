@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0093",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.38,
+ "prompt_chars": 7083,
+ "candidates": [
+  "firewall",
+  "incident_response",
+  "vulnerability_mgmt",
+  "pentest",
+  "security_research",
+  "security_compliance",
+  "security_mgmt",
+  "linux",
+  "ha_performance",
+  "python",
+  "java",
+  "web_dev"
+ ],
+ "content": "保留：2,3,4,5,8,10,11\n排除：1(命中片段未提及防火墙);6(安全评估非合规审计);7(安全基线非体系建设);9(无高可用相关描述);12(语言要求非Web开发)\n补充：code_audit,web_security,security_fundamentals",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3562,
+  "completion_tokens": 74,
+  "total_tokens": 3636,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3562
+ },
+ "ok": true
+}

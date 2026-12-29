@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0141",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.82,
+ "prompt_chars": 7426,
+ "candidates": [
+  "vulnerability_mgmt",
+  "linux",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "ha_performance",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11\n排除: 无\n补充: linux,shell_scripting,containers,monitoring,automation_ops,storage,ha_performance,communication,professionalism,english,project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3792,
+  "completion_tokens": 62,
+  "total_tokens": 3854,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3792
+ },
+ "ok": true
+}

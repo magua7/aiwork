@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0023",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.95,
+ "prompt_chars": 7172,
+ "candidates": [
+  "algorithms",
+  "data_analysis",
+  "data_security",
+  "database",
+  "ha_performance",
+  "ml_dl",
+  "monitoring",
+  "professionalism",
+  "python",
+  "sec_ops",
+  "secure_dev",
+  "security_compliance"
+ ],
+ "content": "{\n\"保留\": [\"data_security\", \"security_compliance\", \"monitoring\", \"python\", \"algorithms\", \"data_analysis\", \"ml_dl\", \"professionalism\"],\n\"排除\": {\"sec_ops\": \"JD 原文仅提及建立监测体系和监控风险行为，未出现“安全运营”、\"SOC\"、\"态势感知”或“告警处置”等 sec_ops 定义中的核心关键词，且该岗位为实习岗，侧重数据资产分析与模型训练，而非安全运营流程。\", \"secure_dev\": \"JD 原文虽提及职位名称为“安全开发工程师”，但职责描述完全聚焦于数据资产分析、监测体系构建、日志方案设计及机器学习模型训练，未涉及安全架构设计、SDL 流程、DevSecOps 落地或安全编码规范等 secure_dev 的核心要求。\", \"database\": \"JD 原文仅将 SQL 列为数据分析工具之一，未要求具备数据库管理、SQL 开发或数据库架构能力，不符合 database 技能定义。\", \"ha_performance\": \"JD 原文未提及高可用、容灾、性能优化或调优相关内容，该候选命中片段实为对“处置工作”的误匹配。\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3568,
+  "completion_tokens": 255,
+  "total_tokens": 3823,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3568
+ },
+ "ok": true
+}

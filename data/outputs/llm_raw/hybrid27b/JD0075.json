@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0075",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.83,
+ "prompt_chars": 7812,
+ "candidates": [
+  "tcp_ip",
+  "ids_ips",
+  "waf",
+  "sec_ops",
+  "pentest",
+  "web_security",
+  "code_audit",
+  "secure_dev",
+  "security_research",
+  "iam",
+  "business_security",
+  "ot_iot_security",
+  "security_compliance",
+  "shell_scripting",
+  "python",
+  "java",
+  "algorithms",
+  "software_testing",
+  "data_analysis"
+ ],
+ "content": "保留: 1, 2, 3, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16\n排除: 4(仅描述社区活跃非运营); 8(未明确提及 SDL/DevSecOps); 13(审计指代码审计非合规); 17(未明确提及算法); 18(测试指安全测试非通用测试); 19(指安全数据分析非通用)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4003,
+  "completion_tokens": 118,
+  "total_tokens": 4121,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4003
+ },
+ "ok": true
+}

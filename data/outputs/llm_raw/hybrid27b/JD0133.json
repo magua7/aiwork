@@ -1,0 +1,55 @@
+{
+ "jd_id": "JD0133",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 14.19,
+ "prompt_chars": 10686,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "packet_analysis",
+  "network_services",
+  "firewall",
+  "incident_response",
+  "vulnerability_mgmt",
+  "cyber_recon",
+  "linux",
+  "shell_scripting",
+  "windows_ad",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "web_dev",
+  "version_control",
+  "software_testing",
+  "scripting",
+  "llm_app",
+  "cert_cisco",
+  "cert_softexam",
+  "cert_linux_k8s",
+  "professionalism"
+ ],
+ "content": "保留：1,2,3,4,5,6,7,9,10,11,12,13,14,15,16,17,19,20,21,22,23,24,25,26,27,28,29\n排除：8(出现在资产盘点描述，非技能要求)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 5675,
+  "completion_tokens": 92,
+  "total_tokens": 5767,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5675
+ },
+ "ok": true
+}

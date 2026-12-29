@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0083",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.54,
+ "prompt_chars": 8269,
+ "candidates": [
+  "incident_response",
+  "vulnerability_mgmt",
+  "code_audit",
+  "secure_dev",
+  "red_blue",
+  "security_research",
+  "reverse_engineering",
+  "cryptography",
+  "ai_security",
+  "python",
+  "c_cpp",
+  "version_control",
+  "llm_app",
+  "communication"
+ ],
+ "content": "保留：1,2,3,5,6,7,8,9,10,11,12,13\n排除：4(仅出现在职位名称，非能力要求);14(原文未提及沟通协作要求)\n补充：golang,ml_dl",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4295,
+  "completion_tokens": 60,
+  "total_tokens": 4355,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4295
+ },
+ "ok": true
+}

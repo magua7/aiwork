@@ -1,0 +1,46 @@
+{
+ "jd_id": "JD0104",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 6.28,
+ "prompt_chars": 9424,
+ "candidates": [
+  "tcp_ip",
+  "network_services",
+  "linux",
+  "shell_scripting",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "storage",
+  "ha_performance",
+  "python",
+  "java",
+  "algorithms",
+  "version_control",
+  "data_analysis",
+  "llm_app",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留：1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19\n排除：2(负载均衡是分布式概念非网络服务); 20(兴趣社团非售前技能)\n补充：golang, go, sql",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4837,
+  "completion_tokens": 96,
+  "total_tokens": 4933,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4837
+ },
+ "ok": true
+}

@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0134",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.21,
+ "prompt_chars": 8862,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "communication",
+  "containers",
+  "customer_service",
+  "database",
+  "ha_performance",
+  "hardware_ops",
+  "linux",
+  "middleware",
+  "monitoring",
+  "network_services",
+  "python",
+  "shell_scripting",
+  "storage",
+  "virtualization"
+ ],
+ "content": "{\n\"保留\": [\"linux\", \"shell_scripting\", \"virtualization\", \"cloud\", \"containers\", \"monitoring\", \"automation_ops\", \"database\", \"middleware\", \"storage\", \"ha_performance\", \"hardware_ops\", \"python\", \"communication\"],\n\"排除\": {\n\"network_services\": \"JD 原文仅提及'Web 等常见服务'及具体中间件（Nginx、Mysql），未明确提及 DNS、DHCP、VPN 或负载均衡等网络服务的具体配置与管理要求，且'负载均衡'在职责中仅作为中间件 LVS 出现，未作为独立网络服务技能要求。\",\n\"customer_service\": \"JD 原文提及'协同...售后团队'，这是描述求职者需要与售后部门协作，而非要求求职者具备'客户服务'或'售后支持'的岗位技能。\"\n},\n\"补充\": [\"network_programming\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4538,
+  "completion_tokens": 190,
+  "total_tokens": 4728,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4538
+ },
+ "ok": true
+}

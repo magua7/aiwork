@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0179",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 20.63,
+ "prompt_chars": 6955,
+ "candidates": [
+  "routing_switching",
+  "sec_ops",
+  "incident_response",
+  "monitoring",
+  "ha_performance",
+  "communication",
+  "professionalism",
+  "customer_service"
+ ],
+ "content": "保留: 1,2,3,4,6,7,8\n排除: 5(仅描述保障稳定运营，非明确要求高可用/容灾技能)\n补充: automation_ops,linux",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3516,
+  "completion_tokens": 44,
+  "total_tokens": 3560,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3516
+ },
+ "ok": true
+}

@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0154",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.54,
+ "prompt_chars": 6613,
+ "candidates": [
+  "business_security",
+  "communication",
+  "data_analysis",
+  "monitoring",
+  "professionalism",
+  "python",
+  "scripting"
+ ],
+ "content": "{\n\"保留\": [\"python\", \"scripting\", \"data_analysis\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"business_security\": \"JD 仅提及运维‘风控等系统’，未要求求职者具备业务安全、风控或反作弊技能，属于对现有系统的操作而非技能要求。\",\n\"monitoring\": \"JD 提及‘运维监控’现有系统，属于岗位职责描述，未明确要求求职者具备监控、日志或可观测性领域的专业技能（如 Zabbix、Prometheus 等）或相关经验。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3280,
+  "completion_tokens": 125,
+  "total_tokens": 3405,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3280
+ },
+ "ok": true
+}

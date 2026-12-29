@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0153",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.44,
+ "prompt_chars": 7509,
+ "candidates": [
+  "linux",
+  "virtualization",
+  "containers",
+  "ha_performance",
+  "hardware_ops",
+  "c_cpp",
+  "rust",
+  "network_programming",
+  "embedded",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,6,7,8,9,10,11\n排除: 4(高并发是编程能力，非高可用/容灾); 5(驱动开发属底层开发，非硬件运维)\n补充: algorithms, version_control, scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3881,
+  "completion_tokens": 63,
+  "total_tokens": 3944,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3881
+ },
+ "ok": true
+}

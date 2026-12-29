@@ -1,0 +1,54 @@
+{
+ "jd_id": "JD0107",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 17.21,
+ "prompt_chars": 10127,
+ "candidates": [
+  "algorithms",
+  "automation_ops",
+  "c_cpp",
+  "cloud",
+  "code_audit",
+  "communication",
+  "containers",
+  "customer_service",
+  "documentation",
+  "embedded",
+  "golang",
+  "java",
+  "linux",
+  "llm_app",
+  "ot_iot_security",
+  "pentest",
+  "presales_solution",
+  "professionalism",
+  "project_management",
+  "python",
+  "secure_dev",
+  "security_compliance",
+  "security_mgmt",
+  "security_products",
+  "security_research",
+  "tcp_ip",
+  "vulnerability_mgmt",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"security_products\", \"vulnerability_mgmt\", \"pentest\", \"web_security\", \"code_audit\", \"secure_dev\", \"security_research\", \"ot_iot_security\", \"security_compliance\", \"security_mgmt\", \"linux\", \"cloud\", \"containers\", \"automation_ops\", \"python\", \"java\", \"c_cpp\", \"golang\", \"algorithms\", \"embedded\", \"llm_app\", \"communication\", \"documentation\", \"professionalism\", \"project_management\", \"presales_solution\", \"customer_service\"],\n\"排除\": {\n\"security_compliance\": \"JD 原文仅提及'第三方风险管理'，未出现'合规'、'审计'、'等保'、'ISO'等明确指向安全合规领域的词汇，且'风险管理'在通用业务语境下不等于安全合规技能。\",\n\"security_research\": \"JD 原文要求'安全技术研究'，但结合上下文（产品能力建设、POC 验证、Demo 建设），此处指针对产品功能的技术调研与验证，而非安全领域特有的'漏洞挖掘'、'0day'、'逆向'等攻击性研究技能。\",\n\"security_mgmt\": \"JD 原文提及'安全体系建设'，但结合'安全解决方案工程师'的售前/技术支持属性，此处指构建解决方案体系，而非企业内部的'安全管理制度'、'安全运营体系'或'安全治理'管理职能。\",\n\"security_compliance\": \"JD 原文未提及任何具体的合规标准（如等保、ISO27001、GDPR 等）或合规审计工作，'风险管理'在此处为通用业务术语。\",\n\"security_research\": \"JD 原文中的'安全技术研究'侧重于产品技术能力的验证与方案建设，而非安全研究员特有的漏洞挖掘、逆向分析等技能。\",\n\"security_mgmt\": \"JD 原文中的'安全体系建设'侧重于售前解决方案的构建，而非企业内部的安全管理制度、流程或运营体系建设。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5144,
+  "completion_tokens": 428,
+  "total_tokens": 5572,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5144
+ },
+ "ok": true
+}

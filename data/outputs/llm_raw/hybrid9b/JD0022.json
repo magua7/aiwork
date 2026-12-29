@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0022",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.62,
+ "prompt_chars": 7511,
+ "candidates": [
+  "security_products",
+  "incident_response",
+  "secure_dev",
+  "data_security",
+  "business_security",
+  "security_compliance",
+  "security_mgmt",
+  "monitoring",
+  "database",
+  "data_analysis",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,4,6,7,8,9,10,11,12\n排除: 3(职位名称非技能要求); 5(原文仅提及风控策略能力，未明确提及业务安全或反作弊)\n补充: data_security, security_compliance, security_mgmt",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3776,
+  "completion_tokens": 67,
+  "total_tokens": 3843,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3776
+ },
+ "ok": true
+}

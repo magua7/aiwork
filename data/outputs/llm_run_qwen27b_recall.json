@@ -1,0 +1,25 @@
+{
+  "run_tag": "qwen27b_recall",
+  "model": "Qwen/Qwen3.5-27B",
+  "base_url": "https://api.siliconflow.cn/v1",
+  "ran_at_utc": "2026-12-29T16:02:10Z",
+  "params": {
+    "temperature": 0.0,
+    "thinking": false,
+    "thinking_budget": null,
+    "structured": false,
+    "with_hints": true,
+    "recall_mode": true,
+    "max_tokens": 800,
+    "concurrency": 4
+  },
+  "jds": 210,
+  "api_ok": 210,
+  "parse_ok": 210,
+  "jds_with_invalid_skills": 1,
+  "skills_per_jd_mean": 10.1,
+  "prompt_tokens_total": 702415,
+  "completion_tokens_total": 14253,
+  "reasoning_tokens_total": 0,
+  "latency_s_mean": 9.75
+}

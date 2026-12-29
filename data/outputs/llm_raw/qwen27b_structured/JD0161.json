@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0161",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 10.51,
+ "prompt_chars": 6807,
+ "content": "{\"学历要求\": \"未提及\", \"岗位类别\": \"安全管理合规\", \"技能\": [\"security_mgmt\", \"data_security\", \"endpoint_security\", \"iam\", \"cloud_security\", \"ai_security\", \"security_compliance\", \"documentation\", \"communication\", \"project_management\"], \"经验要求\": \"5年以上\"}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3470,
+  "completion_tokens": 66,
+  "total_tokens": 3536,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3470
+ },
+ "ok": true
+}

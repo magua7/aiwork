@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0066",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.52,
+ "prompt_chars": 7690,
+ "candidates": [
+  "algorithms",
+  "automation_ops",
+  "communication",
+  "containers",
+  "database",
+  "golang",
+  "ha_performance",
+  "llm_app",
+  "middleware",
+  "monitoring",
+  "professionalism",
+  "python",
+  "security_compliance",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"monitoring\", \"automation_ops\", \"database\", \"middleware\", \"ha_performance\", \"python\", \"golang\", \"web_dev\", \"algorithms\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"security_compliance\": \"命中片段描述的是证券从业人员的监管办法和执业条件，属于行业合规要求，而非该岗位求职者需具备的技术技能。\",\n\"containers\": \"命中片段中的'常用集合容器'指编程语言（如 Go/Python）中的数据结构（如 map/set/list），并非指 Docker/Kubernetes 等容器化技术。\",\n\"network_programming\": \"JD 原文未提及 socket、epoll、dpdk 等网络编程相关技能，仅提及 Web 框架和数据库。\",\n\"scripting\": \"JD 原文未提及通用的脚本编写能力，仅明确列出了 Go 和 Python 语言。\"\n},\n\"补充\": [\"cert_softexam\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3874,
+  "completion_tokens": 207,
+  "total_tokens": 4081,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3874
+ },
+ "ok": true
+}

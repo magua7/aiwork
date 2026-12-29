@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0074",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.42,
+ "prompt_chars": 6494,
+ "content": "{\n\"岗位类别\": \"运维/技术支持\",\n\"学历要求\": \"本科\",\n\"经验要求\": \"不限\",\n\"技能\": [\"communication\", \"documentation\", \"project_management\", \"data_analysis\", \"office_tools\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3246,
+  "completion_tokens": 50,
+  "total_tokens": 3296,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3246
+ },
+ "ok": true
+}

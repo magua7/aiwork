@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0117",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 14.23,
+ "prompt_chars": 6938,
+ "candidates": [
+  "packet_analysis",
+  "sec_ops",
+  "pentest",
+  "web_security",
+  "secure_dev",
+  "reverse_engineering",
+  "ot_iot_security",
+  "linux",
+  "python",
+  "java",
+  "web_dev",
+  "documentation"
+ ],
+ "content": "保留：1,3,4,6,8,9,10,12\n排除：2(仅作为优先条件且未明确提及安全运营);5(仅出现在职位名称，非技能要求);7(仅作为优先条件且未明确提及工控/物联网安全);11(原文未提及 Web 前后端开发)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3491,
+  "completion_tokens": 76,
+  "total_tokens": 3567,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3491
+ },
+ "ok": true
+}

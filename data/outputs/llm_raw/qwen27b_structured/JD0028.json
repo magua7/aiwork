@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0028",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 10.44,
+ "prompt_chars": 6255,
+ "content": "{\"学历要求\": \"本科\", \"岗位类别\": \"运维/技术支持\", \"技能\": [\"csharp_dotnet\", \"java\", \"c_cpp\", \"database\", \"virtualization\", \"hardware_ops\", \"linux\", \"communication\", \"professionalism\"], \"经验要求\": \"应届/在校\"}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3139,
+  "completion_tokens": 64,
+  "total_tokens": 3203,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3139
+ },
+ "ok": true
+}

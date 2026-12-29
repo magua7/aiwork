@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0097",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 17.09,
+ "prompt_chars": 7358,
+ "candidates": [
+  "automation_ops",
+  "database",
+  "ha_performance",
+  "incident_response",
+  "itil_itsm",
+  "linux",
+  "middleware",
+  "monitoring",
+  "network_services",
+  "python",
+  "shell_scripting",
+  "vulnerability_mgmt",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"network_services\", \"incident_response\", \"vulnerability_mgmt\", \"web_security\", \"linux\", \"shell_scripting\", \"monitoring\", \"automation_ops\", \"database\", \"middleware\", \"ha_performance\", \"itil_itsm\", \"python\"],\n\"排除\": {\n\"network_services\": \"JD 原文仅列出 haproxy/nginx/mysql/redis/mongodb 等中间件，未提及 DNS/DHCP/VPN 等网络服务技能要求。\",\n\"incident_response\": \"JD 原文中‘高效响应’指运维流程响应，‘安全事件跟进’指处理 Web 漏洞/DDOS 等具体技术事件，未明确提及‘应急响应’这一独立的安全运营技能。\",\n\"vulnerability_mgmt\": \"JD 原文仅提及‘Web 漏洞处理’和‘安全加固’，未明确提及‘漏洞扫描’、‘漏洞验证’或‘漏洞管理’等完整流程技能。\",\n\"web_security\": \"JD 原文仅提及‘Web 漏洞处理’，未提及 OWASP、SQL 注入、XSS 等 Web 安全原理或常见漏洞知识。\",\n\"shell_scripting\": \"JD 原文仅提及‘shell 编程语言’，未明确提及‘脚本编写’或‘脚本开发’能力要求。\",\n\"middleware\": \"JD 原文将 haproxy/nginx 等列为‘中间件’，但 JD 核心侧重运维与开发，未明确强调‘中间件与消息队列’这一特定技能领域的深度要求（通常指 MQ 等），且 haproxy/nginx 在 JD 语境下更偏向负载均衡/反向代理服务。\",\n\"ha_performance\": \"JD 原文提及‘性能调优’，但‘高可用、容灾’在 JD 中未明确体现（仅提及‘数据备份’，未明确为容灾方案）。\",\n\"itil_itsm\": \"JD 原文提及‘参与运维流程制定’，但未明确提及 ITIL、工单系统或 IT 服务管理标准。\",\n\"python\": \"JD 原文提及‘掌握 python’，但‘运维开发’通常包含脚本编写，若严格区分‘Python 语言’与‘脚本编写’，此处可能存在归类重叠，但根据规则‘掌握’算，故保留。不过考虑到‘shell_scripting’被排除，此处‘python’作为语言掌握是明确的。\",\n\"database\": \"JD 原文提及 mysql/mongodb，属于数据库，保留。\",\n\"monitoring\": \"JD 原文提及 Prometheus、夜莺，属于监控，保留。\",\n\"automation_ops\": \"JD 原文提及 ansible、terraform，属于自动化运维，保留。\",\n\"linux\": \"JD 原文提及 linux、centos，属于 Linux 系统，保留。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3622,
+  "completion_tokens": 602,
+  "total_tokens": 4224,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3622
+ },
+ "ok": true
+}

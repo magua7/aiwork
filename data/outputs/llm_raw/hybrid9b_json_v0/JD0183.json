@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0183",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.03,
+ "prompt_chars": 8377,
+ "candidates": [
+  "ai_security",
+  "cloud",
+  "cloud_security",
+  "communication",
+  "data_security",
+  "endpoint_security",
+  "iam",
+  "ids_ips",
+  "llm_app",
+  "network_arch",
+  "presales_solution",
+  "professionalism",
+  "secure_dev",
+  "security_products",
+  "security_research",
+  "software_testing",
+  "waf"
+ ],
+ "content": "{\n\"保留\": [\"network_arch\", \"ids_ips\", \"waf\", \"security_products\", \"endpoint_security\", \"data_security\", \"iam\", \"cloud_security\", \"ai_security\", \"cloud\", \"software_testing\", \"llm_app\", \"communication\", \"professionalism\", \"presales_solution\"],\n\"排除\": {\n\"secure_dev\": \"JD 原文仅提及‘安全功能指导’和‘安全能力建设’，未明确要求求职者具备‘安全开发’、'SDL'或'DevSecOps'等具体开发或架构实施能力，且该词在原文中未出现。\",\n\"security_research\": \"JD 原文提及‘深入学习 AI 安全产品能力’和‘产品改进’，属于产品运营与技术支持范畴，未明确要求求职者具备‘安全研究’或‘漏洞挖掘’等研发类技能。\"\n},\n\"补充\": [\"security_compliance\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4273,
+  "completion_tokens": 191,
+  "total_tokens": 4464,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4273
+ },
+ "ok": true
+}

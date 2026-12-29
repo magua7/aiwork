@@ -1,0 +1,41 @@
+jd_id,title,source,recruit_type,role,city,education,exp_class,salary_text,company_industry,skills
+JD0056,AI安全与隐私安全工程师_AI模型与Infra安全,nowcoder,实习,安全研发,东莞,未提及,未提及,300-350元/天,硬件,ai_security、c_cpp、cloud_security、containers、cryptography、data_security、linux、ml_dl、python
+JD0059,多模态大模型安全评测和训练,nowcoder,实习,安全研发,上海,本科,应届/在校,300-400元/天,未知,ai_security、ml_dl、python
+JD0060,AI攻防安全专家（攻击工具与行为研究） - 安全与风控,nowcoder,社招,安全攻防研究,深圳,未提及,未提及,40-60K·12薪,互联网综合 ,ai_security、communication、database、documentation、english、golang、incident_response、python、threat_intel、waf、web_security
+JD0065,AI算法安全研究员（北京）（实习）,nowcoder,实习,安全攻防研究,北京,硕士,应届/在校,200-220元/天,信息安全,ai_security、documentation、english、ml_dl、security_research
+JD0068,信息安全(AI方向）,nowcoder,社招,安全研发,北京,本科,3-5年,薪资面议,金融,ai_security、communication、security_mgmt、threat_intel
+JD0070,日常实习生-AI安全算法工程师-Qwen基础模型,nowcoder,实习,安全研发,杭州,硕士,应届/在校,400-600元/天,电商,ai_security、llm_app、ml_dl、python、red_blue
+JD0073,【27秋招】AI安全与隐私工程师（实习）,nowcoder,实习,安全研发,深圳,本科,应届/在校,300-500元/天,硬件,ai_security、ml_dl
+JD0077,【27秋招】AI安全与隐私研究员（实习）,nowcoder,实习,安全攻防研究,深圳,本科,应届/在校,200-500元/天,硬件,ai_security、cryptography、data_security、ml_dl、python、reverse_engineering、security_research
+JD0079,大模型应用算法工程师-安全方向,nowcoder,校招,安全研发,"北京,深圳",硕士,应届/在校,薪资面议,互联网综合 ,ai_security、business_security、llm_app、ml_dl、python
+JD0083,【快Star】安全工程师-安全攻防Agentic AI方向,nowcoder,校招,安全攻防研究,北京,本科,应届/在校,薪资面议,互联网综合 ,ai_security、c_cpp、code_audit、communication、documentation、golang、incident_response、llm_app、ml_dl、professionalism、python、security_research
+JD0085,AI安全与隐私工程师,nowcoder,实习,安全攻防研究,上海,本科,应届/在校,400-600元/天,硬件,ai_security、data_security、llm_app、python、red_blue、security_research、web_security
+JD0090,应用安全工程师,nowcoder,校招,安全研发,新加坡,本科,应届/在校,薪资面议,硬件,ai_security、golang、java、llm_app、pentest、professionalism、python、scripting、secure_dev、web_security
+JD0106,Agent安全能力建设实习生,nowcoder,实习,安全研发,杭州,未提及,应届/在校,10-510元/天,互联网综合 ,ai_security、algorithms、c_cpp、code_audit、communication、data_security、golang、java、llm_app、python、red_blue、secure_dev、security_fundamentals、security_research、tcp_ip、vulnerability_mgmt、web_security
+JD0107,安全解决方案工程师,nowcoder,社招,安全运营服务,上海,本科,未提及,15-25K·12薪,通信电子,ai_security、automation_ops、c_cpp、cloud、code_audit、communication、containers、documentation、english、golang、java、linux、llm_app、presales_solution、professionalism、python、secure_dev、security_fundamentals、tcp_ip、web_security
+JD0116,【理想+】操作系统安全研究员-杭州,nowcoder,校招,安全攻防研究,杭州,本科,应届/在校,薪资面议,汽车制造业 ,ai_security、cryptography、data_security、endpoint_security、malware_analysis、professionalism、reverse_engineering、secure_dev、security_fundamentals、security_research
+JD0120,网络安全,nowcoder,校招,安全攻防研究,广州,本科,应届/在校,薪资面议,硬件,ai_security、c_cpp、cert_cisp、cert_huawei、code_audit、database、firewall、golang、ids_ips、incident_response、java、linux、pentest、python、red_blue、rust、secure_dev、security_fundamentals、security_research、shell_scripting、tcp_ip、threat_intel、vulnerability_mgmt
+JD0122,游戏运维实习生,nowcoder,实习,运维/技术支持,北京,未提及,应届/在校,200-300元/天,企业服务,ai_security、cloud、communication、database、documentation、english、linux、monitoring、network_services、professionalism、python、shell_scripting、tcp_ip
+JD0123,【社招】 网络安全岗(J10472),nowcoder,社招,安全运营服务,上海,硕士,3-5年,薪资面议,交易所 ,ai_security、classified_protection、endpoint_security、firewall、ids_ips、incident_response、pentest、red_blue、scripting、sec_ops、security_compliance、security_fundamentals、security_mgmt、security_products、threat_intel、vulnerability_mgmt、waf
+JD0125,服务售前工程师(J19081),nowcoder,校招,安全管理合规,"北京,杭州",未提及,应届/在校,11-15K·14薪,硬件,ai_security、cert_cisco、cert_h3c、cert_huawei、cloud、communication、customer_service、documentation、office_tools、presales_solution、professionalism、tcp_ip
+JD0132,安全软件工程师实习生-AI与TDX安全,nowcoder,实习,安全研发,上海,本科,应届/在校,280-370元/天,研究所,ai_security、linux、llm_app、python、scripting、secure_dev、virtualization
+JD0133,平台运维开发工程师,nowcoder,社招,运维/技术支持,杭州,本科,未提及,10-15K·15薪,数据服务,ai_security、cert_cisco、cert_linux_k8s、cert_softexam、communication、containers、database、documentation、hardware_ops、linux、monitoring、network_services、office_tools、packet_analysis、professionalism、python、routing_switching、shell_scripting、tcp_ip、version_control
+JD0135,高级安全工程师,nowcoder,社招,安全运营服务,北京,未提及,3-5年,25-40K·14薪,未知,ai_security、automation_ops、cloud、cloud_security、code_audit、communication、containers、data_security、documentation、endpoint_security、firewall、golang、iam、incident_response、linux、llm_app、middleware、monitoring、pentest、professionalism、project_management、python、red_blue、sec_ops、secure_dev、security_compliance、security_fundamentals、security_research、shell_scripting、vulnerability_mgmt、web_security
+JD0146,安全研发工程师,nowcoder,校招,安全研发,武汉,本科,未提及,12-20K·15薪,数据服务,ai_security、algorithms、c_cpp、cloud_security、containers、database、endpoint_security、golang、incident_response、java、middleware、monitoring、sec_ops、waf
+JD0147,安全工程师,nowcoder,校招,安全运营服务,北京,本科,应届/在校,11-21K·15薪,数据服务,ai_security、communication、documentation、firewall、ids_ips、incident_response、professionalism、routing_switching、sec_ops、security_fundamentals、security_products、vulnerability_mgmt、waf
+JD0161,腾讯游戏-供应链安全治理高级工程师-供应链安全,tencent,社招,安全管理合规,深圳,未提及,5年以上,未标注,,ai_security、cloud_security、communication、data_security、documentation、endpoint_security、iam、security_compliance、security_mgmt
+JD0164,微信安全-大模型安全高级工程师,tencent,社招,安全研发,深圳,硕士,5年以上,未标注,,ai_security、communication、data_analysis、data_security、documentation、llm_app、professionalism、project_management、red_blue、security_compliance、security_mgmt、security_research
+JD0165,微信安全-大模型安全工程师,tencent,社招,安全研发,深圳,本科,1-3年,未标注,,ai_security、communication、data_analysis、llm_app、professionalism、red_blue
+JD0171,微信开放平台-大模型安全算法工程师,tencent,社招,安全研发,广州,硕士,未提及,未标注,,ai_security、c_cpp、data_analysis、linux、llm_app、ml_dl、python
+JD0175,Agent安全产品解决方案架构师（北京/上海）,tencent,社招,安全管理合规,深圳,本科,5年以上,未标注,,ai_security、communication、endpoint_security、iam、presales_solution、professionalism、security_fundamentals
+JD0176,Agent安全专家,tencent,社招,安全研发,深圳,未提及,5年以上,未标注,,ai_security、c_cpp、cloud_security、golang、iam、llm_app、python、red_blue、rust
+JD0177,腾讯云-AI产品安全能力测试工程师,tencent,社招,安全攻防研究,深圳,本科,3-5年,未标注,,ai_security、containers、golang、pentest、python、reverse_engineering、security_research、virtualization
+JD0183,腾讯云安全 PoC 工程师,tencent,社招,安全运营服务,北京,本科,未提及,未标注,,ai_security、cloud_security、communication、data_security、documentation、endpoint_security、iam、ids_ips、network_arch、professionalism、waf
+JD0185,腾讯云客户成功AI 安全架构师（北京/上海）,tencent,社招,安全研发,深圳,未提及,未提及,未标注,,ai_security、cloud_security、communication、containers、cryptography、data_security、database、iam、presales_solution、python
+JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),tencent,社招,安全研发,深圳,本科,未提及,未标注,,ai_security、business_security、c_cpp、cloud_security、communication、data_security、golang、iam、java、professionalism、python、security_compliance、security_mgmt、web_security
+JD0190,微信安全-应用运维安全工程师,tencent,社招,安全攻防研究,广州,本科,应届/在校,未标注,,ai_security、incident_response、pentest、python、security_research、vulnerability_mgmt、web_dev、web_security
+JD0197,微信安全-多模态大模型算法工程师-视频号安全方向,tencent,社招,安全研发,深圳,本科,未提及,未标注,,ai_security、communication、data_analysis、llm_app、ml_dl、professionalism
+JD0198,微信安全-大模型算法工程师-多模态方向,tencent,社招,安全研发,北京,硕士,未提及,未标注,,ai_security、communication、ml_dl
+JD0199,微信安全-大模型算法工程师-强化学习方向,tencent,社招,安全研发,北京,硕士,未提及,未标注,,ai_security、communication、llm_app、ml_dl
+JD0201,微信安全-客户端安全研发工程师,tencent,社招,安全研发,广州,未提及,1-3年,未标注,,ai_security、c_cpp、data_analysis、database、linux、llm_app、reverse_engineering
+JD0205,WorkBuddy-账号与权限后台开发高级工程师,tencent,社招,安全研发,北京,本科,5年以上,未标注,,ai_security、algorithms、c_cpp、database、golang、iam、linux、red_blue、secure_dev、web_security

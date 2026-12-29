@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0187",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 6.0,
+ "prompt_chars": 7242,
+ "candidates": [
+  "firewall",
+  "security_products",
+  "iam",
+  "ai_security",
+  "linux",
+  "windows_ad",
+  "c_cpp",
+  "web_dev",
+  "data_analysis",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留：3,5,7,9,11,12\n排除：1(安全策略是业务对象非技能要求);2(安全产品是研发对象非技能要求);4(AI 安全未明确提及);6(仅提及 Windows 平台非域环境技能);8(后端团队是协作方非技能要求);10(Agent 是产品形态非大模型应用技能)\n补充：macos,embedded",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3675,
+  "completion_tokens": 93,
+  "total_tokens": 3768,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3675
+ },
+ "ok": true
+}

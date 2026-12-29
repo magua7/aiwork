@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0053",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.92,
+ "prompt_chars": 7377,
+ "candidates": [
+  "tcp_ip",
+  "packet_analysis",
+  "sec_ops",
+  "threat_intel",
+  "cyber_recon",
+  "shell_scripting",
+  "python",
+  "golang",
+  "network_programming",
+  "data_analysis",
+  "documentation",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12\n排除: 无\n补充: network_arch,security_fundamentals,security_research,endpoint_security,cloud_security,security_compliance,security_mgmt,version_control,software_testing,communication,english,project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3709,
+  "completion_tokens": 74,
+  "total_tokens": 3783,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3709
+ },
+ "ok": true
+}

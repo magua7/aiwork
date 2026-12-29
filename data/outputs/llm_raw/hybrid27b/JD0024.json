@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0024",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 7.04,
+ "prompt_chars": 7264,
+ "candidates": [
+  "linux",
+  "shell_scripting",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "ha_performance",
+  "python",
+  "java",
+  "web_dev",
+  "professionalism"
+ ],
+ "content": "保留：1, 2, 3, 4, 5, 6, 7, 9, 10, 12\n排除：8(原文“优化”指集群优化，非通用性能调优技能); 11(原文仅列语言，未明确要求 Web 前后端开发能力)\n补充：golang, version_control, software_testing",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3652,
+  "completion_tokens": 81,
+  "total_tokens": 3733,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3652
+ },
+ "ok": true
+}

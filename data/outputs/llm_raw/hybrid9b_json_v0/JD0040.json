@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0040",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.07,
+ "prompt_chars": 6829,
+ "candidates": [
+  "cloud_security",
+  "communication",
+  "firewall",
+  "linux",
+  "reverse_engineering",
+  "sec_ops",
+  "secure_dev",
+  "security_products",
+  "tcp_ip",
+  "waf",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"firewall\", \"waf\", \"security_products\", \"sec_ops\", \"web_security\", \"linux\", \"communication\"],\n\"排除\": {\n\"secure_dev\": \"JD 原文仅提及‘负责 UCLOUD 自身安全建设’，未明确提及‘安全开发’、'SDL'、'DevSecOps'或‘安全架构’等 secure_dev 定义中的具体技能点，属于根据行业惯例推测。\",\n\"reverse_engineering\": \"JD 原文未提及‘逆向’、‘二进制安全’、'IDA'、'Ghidra'等 reverse_engineering 定义中的具体技能点，属于根据行业惯例推测。\",\n\"cloud_security\": \"JD 原文虽提及‘云安全产品’，但这是指负责运营的对象（产品），而非要求求职者具备‘云安全’（如容器安全、K8s 安全、云原生安全）这一具体技术领域的技能，符合‘只作为产品描述不算’的规则。\"\n},\n\"补充\": [\"cryptography\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3452,
+  "completion_tokens": 226,
+  "total_tokens": 3678,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3452
+ },
+ "ok": true
+}

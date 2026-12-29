@@ -1,0 +1,95 @@
+% 大模型时代网络工程 / 网络安全就业分析、岗位画像与学习路径设计 —— 课程大作业报告
+% 编译：在 report 目录下运行 tectonic main.tex（需要能访问 figures/ 与 tables/）
+\documentclass[UTF8,a4paper,zihao=-4,fontset=none]{ctexart}
+\newif\ifwinfonts
+\IfFontExistsTF{SimSun}{\winfontstrue}{}
+\ifwinfonts
+  \setCJKmainfont[BoldFont=SimHei,ItalicFont=KaiTi]{SimSun}
+  \setCJKsansfont{Microsoft YaHei}
+  \setCJKmonofont{FangSong}
+  \newcommand{\songti}{\CJKfamily{rm}}
+  \newcommand{\heiti}{\CJKfamily{sf}}
+  \newcommand{\fangsong}{\CJKfamily{tt}}
+  \newcommand{\kaishu}{\CJKfamily{it}}
+  \songti
+\else
+  \setCJKmainfont[BoldFont=Noto Serif CJK SC Bold]{Noto Serif CJK SC}
+  \setCJKsansfont{Noto Sans CJK SC}
+  \setCJKmonofont{Noto Sans Mono CJK SC}
+  \newcommand{\songti}{\CJKfamily{rm}}
+  \newcommand{\heiti}{\CJKfamily{sf}}
+  \newcommand{\fangsong}{\CJKfamily{tt}}
+  \newcommand{\kaishu}{\CJKfamily{rm}}
+\fi
+% ①②③④、≠ ≤ ≥ 不在默认的拉丁字体里，不交给中文字体排版就会被静默丢掉
+\xeCJKDeclareCharClass{CJK}{"2260, "2264, "2265, "2460 -> "2473}
+
+\usepackage[top=2.5cm,bottom=2.5cm,left=2.6cm,right=2.6cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,multirow,makecell,array,longtable}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{verbatim}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\usepackage[numbers,super]{gbt7714}   % GB/T 7714 参考文献，上标数字引用
+\hypersetup{pdftitle={大模型时代网络工程/网络安全就业分析、岗位画像与学习路径设计},pdfauthor={陈陆洋}}
+
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+\setlist{nosep,leftmargin=2em}
+\setlength{\parskip}{2pt}
+\linespread{1.25}
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.7}
+\renewcommand{\textfraction}{0.08}\renewcommand{\floatpagefraction}{0.85}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\emergencystretch}{2em}   % 行尾遇到不可断的长路径时允许多留一点弹性，避免文字伸出页边
+\pagestyle{fancy}\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}
+
+\input{numbers}   % 由 src/report_tables.py 从实验输出生成的关键数字
+
+\begin{document}
+
+\begin{center}
+  {\zihao{3}\heiti 大模型时代网络工程 / 网络安全就业分析、\\岗位画像与学习路径设计}\\[10pt]
+  {\zihao{-4} 课程“人工智能1”大作业报告}\\[10pt]
+  {\zihao{4} 陈陆洋\quad 长沙理工大学 计算机与通信工程学院 网安2401班\quad 学号 202408060105}\\[4pt]
+  {\zihao{-5} 2026 年 12 月}
+\end{center}
+
+\begin{abstract}
+\noindent
+本报告采集并清洗了 \CorpusN{} 条公开的网络工程 / 网络安全类招聘 JD（牛客 \NowcoderN{} 条、腾讯招聘 \TencentN{} 条），
+构造了 \TaxSkills{} 项、七大类的技能词表，分别用正则表达式和开源大模型 Qwen3.5-27B 完成岗位类别、学历、经验和技能四项信息抽取，
+在 \GoldJDs{} 条经逐对复核的标注测试集上评估并做误差分析，随后做技能统计与聚类，并据此选择“AI / 大模型安全工程师”作为目标岗位，
+梳理岗位画像并设计分阶段、带可验证产出的学习路径。评估显示：大模型的技能抽取精确率为 \LlmP\%，明显高于正则基线的 \RegexP\%，
+但召回率为 \LlmR\%，低于正则基线的 \RegexR\%；两者的微平均 F1 分别为 \LlmF\% 与 \RegexF\%，自助法置信区间高度重叠，差异不显著。
+两者优势互补，把正则结果并入模型输出（取并集）后召回升至 \UnionR\%。
+误差分析表明，模型的主要问题是只盯着“任职要求”而漏掉只在“岗位职责”里出现的技能，以及漏掉通用素质类和“优先 / 加分项”里的技能；正则的主要问题是一词多义和词表覆盖不全。
+针对作业“优先开源小模型”的约束，报告把抽取拆成“正则召回候选 + 模型逐项判定”：9B 小模型按这种方式抽取的精确率 \HybNineKeepP\%、召回率 \HybNineKeepR\%、F1 \HybNineKeepF\%，
+与 27B 单次抽取没有显著差异，而它独立抽取的 F1 只有 \NineBF\%；27B 按同样方式抽取的 F1 达到 \HybTwentySevenKeepF\%，是全部方案中最高的。
+在岗位类别分类上，大模型的准确率（\LlmRoleAcc\%）远高于基于标题规则的基线（\RegexRoleAcc\%）。
+统计方面，语料中提到 AI / 大模型相关表述的 JD 占 \AiAny\%，其中 \TargetN{} 条以“AI 与大模型安全”为核心技能，
+由此选定目标岗位，并对照 OWASP LLM Top 10、NIST AI RMF、GB/T 45654—2025 等规范给出能力要求和学习路径。
+
+\vspace{4pt}\noindent{\heiti 关键词：}开源大模型；小模型；招聘 JD；技能抽取；Qwen3.5；标注评估；聚类分析；大模型安全；学习路径
+\end{abstract}
+
+% 目录单独用小一号字、更紧的行距，控制在两页以内
+{\zihao{-5}\linespread{1.15}\selectfont
+\tableofcontents\par}
+\newpage
+
+\input{sec1}
+\input{sec2}
+\input{sec3}
+\input{sec4}
+\input{sec5}
+\input{sec6}
+\input{sec7}
+
+\bibliographystyle{gbt7714-numerical}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0197",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.63,
+ "prompt_chars": 7787,
+ "candidates": [
+  "business_security",
+  "ai_security",
+  "ha_performance",
+  "software_testing",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,5,6,7,8,9\n排除: 3(高可用/容灾与性能优化仅出现在职责描述中，非求职者技能要求); 4(软件测试仅出现在职责描述中，非求职者技能要求)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4041,
+  "completion_tokens": 61,
+  "total_tokens": 4102,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4041
+ },
+ "ok": true
+}

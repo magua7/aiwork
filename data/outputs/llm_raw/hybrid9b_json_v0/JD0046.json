@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0046",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.55,
+ "prompt_chars": 7767,
+ "candidates": [
+  "ai_security",
+  "automation_ops",
+  "c_cpp",
+  "communication",
+  "containers",
+  "ha_performance",
+  "hardware_ops",
+  "linux",
+  "llm_app",
+  "network_programming",
+  "presales_solution",
+  "professionalism",
+  "python",
+  "routing_switching",
+  "shell_scripting",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"linux\", \"shell_scripting\", \"containers\", \"automation_ops\", \"ha_performance\", \"hardware_ops\", \"python\", \"c_cpp\", \"network_programming\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"routing_switching\": \"JD 仅提及网络协议和 Socket 编程，未涉及路由交换、路由器、交换机等具体设备配置或路由协议。\",\n\"ai_security\": \"JD 提及使用 AI 技术解决运维问题，属于通用 AI 应用，未涉及大模型安全、提示词注入等安全领域。\",\n\"llm_app\": \"JD 提及使用 AI 技术，未明确提及大模型应用开发、RAG、Agent 等具体 LLM 开发场景。\",\n\"presales_solution\": \"JD 提及设计运维解决方案，属于技术架构设计，非售前与客户交流、投标等商务活动。\"\n},\n\"补充\": [\"golang\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3883,
+  "completion_tokens": 207,
+  "total_tokens": 4090,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3883
+ },
+ "ok": true
+}

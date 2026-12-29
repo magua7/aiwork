@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0163",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.24,
+ "prompt_chars": 7299,
+ "candidates": [
+  "sec_ops",
+  "business_security",
+  "ha_performance",
+  "python",
+  "java",
+  "c_cpp",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,10,11\n排除: 9(职位名称提及非技能要求);12(方案指业务方案非售前技能)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3702,
+  "completion_tokens": 52,
+  "total_tokens": 3754,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3702
+ },
+ "ok": true
+}

@@ -1,0 +1,48 @@
+{
+ "jd_id": "JD0196",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 9.02,
+ "prompt_chars": 8512,
+ "candidates": [
+  "ai_security",
+  "automation_ops",
+  "c_cpp",
+  "communication",
+  "containers",
+  "data_analysis",
+  "data_security",
+  "database",
+  "golang",
+  "ha_performance",
+  "iam",
+  "linux",
+  "llm_app",
+  "middleware",
+  "monitoring",
+  "professionalism",
+  "python",
+  "sec_ops",
+  "security_compliance",
+  "shell_scripting",
+  "tcp_ip",
+  "vulnerability_mgmt"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"sec_ops\", \"vulnerability_mgmt\", \"data_security\", \"iam\", \"ai_security\", \"security_compliance\", \"linux\", \"shell_scripting\", \"containers\", \"monitoring\", \"automation_ops\", \"database\", \"middleware\", \"ha_performance\", \"python\", \"c_cpp\", \"golang\", \"data_analysis\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {\"data_security\": \"JD 原文仅提到 DLP 模块作为职责范围，未明确要求求职者具备数据安全与隐私保护的技能或经验。\", \"security_compliance\": \"JD 原文提到'风险评估'和'安全分析'，属于安全运营范畴，未提及合规、审计或风险管理等具体合规技能。\", \"data_analysis\": \"JD 原文提到处理'海量终端日志和行为数据'，属于安全运营（sec_ops）的数据处理职责，未明确要求求职者具备通用的数据分析与大数据技能。\", \"ai_security\": \"JD 原文提到'AI 安全治理'，但结合上下文（Agent 身份权限、MCP 调用管控），这属于零信任架构下的身份与访问控制（iam）范畴，而非通用的 AI 与大模型安全技能。\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4314,
+  "completion_tokens": 266,
+  "total_tokens": 4580,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4314
+ },
+ "ok": true
+}

@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0129",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.75,
+ "prompt_chars": 7651,
+ "candidates": [
+  "automation_ops",
+  "communication",
+  "containers",
+  "data_security",
+  "database",
+  "ha_performance",
+  "incident_response",
+  "itil_itsm",
+  "linux",
+  "monitoring",
+  "professionalism",
+  "python",
+  "scripting",
+  "shell_scripting"
+ ],
+ "content": "{\n\"保留\": [\"incident_response\", \"data_security\", \"linux\", \"shell_scripting\", \"containers\", \"monitoring\", \"automation_ops\", \"database\", \"ha_performance\", \"python\", \"scripting\", \"communication\", \"professionalism\"],\n\"排除\": {},\n\"补充\": [\"database\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3839,
+  "completion_tokens": 67,
+  "total_tokens": 3906,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3839
+ },
+ "ok": true
+}

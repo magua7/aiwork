@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0126",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.89,
+ "prompt_chars": 7831,
+ "candidates": [
+  "algorithms",
+  "c_cpp",
+  "classified_protection",
+  "cryptography",
+  "data_security",
+  "database",
+  "java",
+  "ot_iot_security",
+  "pentest",
+  "security_compliance",
+  "software_testing",
+  "vulnerability_mgmt",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"vulnerability_mgmt\", \"pentest\", \"web_security\", \"data_security\", \"cryptography\", \"classified_protection\", \"security_compliance\", \"database\", \"java\", \"c_cpp\", \"algorithms\", \"software_testing\"],\n\"排除\": {\n\"ot_iot_security\": \"JD 原文仅提及“移动应用安全”，未明确提及“工控/物联网/车联网”等 OT/IoT 领域，且“移动端”在技能词表中归类为 OT/IoT 而非通用移动开发，根据规则 3 和 4 不应算作该特定技能。\",\n\"network_programming\": \"JD 原文未提及 socket、epoll、dpdk 等网络编程相关技能，仅提及搭建测试环境和网络测试，属于职责描述而非对求职者编程能力的明确要求。\",\n\"security_research\": \"JD 原文提到“研究并引入新等安全测试技术”，但这是岗位职责（工作内容），而非对求职者“具备安全研究能力”的任职要求（如要求有漏洞挖掘、0day 经验等），根据规则 1 和 2 的界限，职责中的研究动作不等于要求求职者具备研究技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3921,
+  "completion_tokens": 262,
+  "total_tokens": 4183,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3921
+ },
+ "ok": true
+}

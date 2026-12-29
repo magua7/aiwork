@@ -1,0 +1,530 @@
+{
+ "doi": {
+  "nist_airmf": {
+   "source": "https://api.crossref.org/works/10.6028/NIST.AI.100-1",
+   "doi": "10.6028/NIST.AI.100-1",
+   "doi_ok": true,
+   "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+   "subtitle": "",
+   "authors": [
+    [
+     "Tabassi",
+     "Elham"
+    ]
+   ],
+   "year": 2023,
+   "year_source": "crossref",
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "page": null,
+   "publisher": "National Institute of Standards and Technology (U.S.)",
+   "type": "report"
+  },
+  "nist_ai600": {
+   "source": "https://api.crossref.org/works/10.6028/NIST.AI.600-1",
+   "doi": "10.6028/NIST.AI.600-1",
+   "doi_ok": true,
+   "title": "Artificial intelligence risk management framework :",
+   "subtitle": "generative artificial intelligence profile",
+   "authors": [
+    [
+     "National Institute of Standards and Technology (US)",
+     ""
+    ]
+   ],
+   "year": 2024,
+   "year_source": "crossref",
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "page": null,
+   "publisher": "National Institute of Standards and Technology (U.S.)",
+   "type": "report"
+  },
+  "nist_csf": {
+   "source": "https://api.crossref.org/works/10.6028/NIST.CSWP.29",
+   "doi": "10.6028/NIST.CSWP.29",
+   "doi_ok": true,
+   "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+   "subtitle": "",
+   "authors": [
+    [
+     "National Institute of Standards and Technology",
+     ""
+    ]
+   ],
+   "year": 2024,
+   "year_source": "crossref",
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "page": null,
+   "publisher": "National Institute of Standards and Technology",
+   "type": "report"
+  },
+  "nist_80061": {
+   "source": "https://api.crossref.org/works/10.6028/NIST.SP.800-61r2",
+   "doi": "10.6028/NIST.SP.800-61r2",
+   "doi_ok": true,
+   "title": "Computer Security Incident Handling Guide : Recommendations of the National Institute of Standards and Technology",
+   "subtitle": "",
+   "authors": [
+    [
+     "Cichonski",
+     "Paul"
+    ],
+    [
+     "Millar",
+     "Tom"
+    ],
+    [
+     "Grance",
+     "Tim"
+    ],
+    [
+     "Scarfone",
+     "Karen"
+    ]
+   ],
+   "year": 2012,
+   "year_source": "crossref",
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "page": null,
+   "publisher": "National Institute of Standards and Technology",
+   "type": "report"
+  },
+  "broder1997": {
+   "source": "https://api.crossref.org/works/10.1109/SEQUEN.1997.666900",
+   "doi": "10.1109/SEQUEN.1997.666900",
+   "doi_ok": true,
+   "title": "On the resemblance and containment of documents",
+   "subtitle": "",
+   "authors": [
+    [
+     "Broder",
+     "A.Z."
+    ]
+   ],
+   "year": 1997,
+   "year_source": "doi",
+   "container": "Proceedings. Compression and Complexity of SEQUENCES 1997 (Cat. No.97TB100171)",
+   "volume": null,
+   "issue": null,
+   "page": "21-29",
+   "publisher": "IEEE Comput. Soc",
+   "type": "proceedings-article"
+  },
+  "blondel2008": {
+   "source": "https://api.crossref.org/works/10.1088/1742-5468/2008/10/P10008",
+   "doi": "10.1088/1742-5468/2008/10/P10008",
+   "doi_ok": true,
+   "title": "Fast unfolding of communities in large networks",
+   "subtitle": "",
+   "authors": [
+    [
+     "Blondel",
+     "Vincent D"
+    ],
+    [
+     "Guillaume",
+     "Jean-Loup"
+    ],
+    [
+     "Lambiotte",
+     "Renaud"
+    ],
+    [
+     "Lefebvre",
+     "Etienne"
+    ]
+   ],
+   "year": 2008,
+   "year_source": "crossref",
+   "container": "Journal of Statistical Mechanics: Theory and Experiment",
+   "volume": "2008",
+   "issue": "10",
+   "page": "P10008",
+   "publisher": "IOP Publishing",
+   "type": "journal-article"
+  },
+  "efron1994": {
+   "source": "https://api.crossref.org/works/10.1201/9780429246593",
+   "doi": "10.1201/9780429246593",
+   "doi_ok": true,
+   "title": "An Introduction to the Bootstrap",
+   "subtitle": "",
+   "authors": [
+    [
+     "Efron",
+     "Bradley"
+    ],
+    [
+     "Tibshirani",
+     "R.J."
+    ]
+   ],
+   "year": 1994,
+   "year_source": "crossref",
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "page": null,
+   "publisher": "Chapman and Hall/CRC",
+   "type": "book"
+  },
+  "dietterich1998": {
+   "source": "https://api.crossref.org/works/10.1162/089976698300017197",
+   "doi": "10.1162/089976698300017197",
+   "doi_ok": true,
+   "title": "Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms",
+   "subtitle": "",
+   "authors": [
+    [
+     "Dietterich",
+     "Thomas G."
+    ]
+   ],
+   "year": 1998,
+   "year_source": "crossref",
+   "container": "Neural Computation",
+   "volume": "10",
+   "issue": "7",
+   "page": "1895-1923",
+   "publisher": "MIT Press",
+   "type": "journal-article"
+  },
+  "greshake2023": {
+   "source": "https://api.crossref.org/works/10.1145/3605764.3623985",
+   "doi": "10.1145/3605764.3623985",
+   "doi_ok": true,
+   "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+   "subtitle": "",
+   "authors": [
+    [
+     "Greshake",
+     "Kai"
+    ],
+    [
+     "Abdelnabi",
+     "Sahar"
+    ],
+    [
+     "Mishra",
+     "Shailesh"
+    ],
+    [
+     "Endres",
+     "Christoph"
+    ],
+    [
+     "Holz",
+     "Thorsten"
+    ],
+    [
+     "Fritz",
+     "Mario"
+    ]
+   ],
+   "year": 2023,
+   "year_source": "crossref",
+   "container": "Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security",
+   "volume": null,
+   "issue": null,
+   "page": "79-90",
+   "publisher": "ACM",
+   "type": "proceedings-article"
+  },
+  "nguyen2024": {
+   "source": "https://api.crossref.org/works/10.18653/v1/2024.nlp4hr-1.3",
+   "doi": "10.18653/v1/2024.nlp4hr-1.3",
+   "doi_ok": true,
+   "title": "Rethinking Skill Extraction in the Job Market Domain using Large Language Models",
+   "subtitle": "",
+   "authors": [
+    [
+     "Nguyen",
+     "Khanh"
+    ],
+    [
+     "Zhang",
+     "Mike"
+    ],
+    [
+     "Montariol",
+     "Syrielle"
+    ],
+    [
+     "Bosselut",
+     "Antoine"
+    ]
+   ],
+   "year": 2024,
+   "year_source": "crossref",
+   "container": "Proceedings of the First Workshop on Natural Language Processing for Human Resources (NLP4HR 2024)",
+   "volume": null,
+   "issue": null,
+   "page": "27-42",
+   "publisher": "Association for Computational Linguistics",
+   "type": "proceedings-article"
+  },
+  "senger2024": {
+   "source": "https://api.crossref.org/works/10.18653/v1/2024.nlp4hr-1.1",
+   "doi": "10.18653/v1/2024.nlp4hr-1.1",
+   "doi_ok": true,
+   "title": "Deep Learning-based Computational Job Market Analysis: A Survey on Skill Extraction and Classification from Job Postings",
+   "subtitle": "",
+   "authors": [
+    [
+     "Senger",
+     "Elena"
+    ],
+    [
+     "Zhang",
+     "Mike"
+    ],
+    [
+     "van der Goot",
+     "Rob"
+    ],
+    [
+     "Plank",
+     "Barbara"
+    ]
+   ],
+   "year": 2024,
+   "year_source": "crossref",
+   "container": "Proceedings of the First Workshop on Natural Language Processing for Human Resources (NLP4HR 2024)",
+   "volume": null,
+   "issue": null,
+   "page": "1-15",
+   "publisher": "Association for Computational Linguistics",
+   "type": "proceedings-article"
+  },
+  "menezes2026": {
+   "source": "https://api.crossref.org/works/10.1016/j.mex.2026.103907",
+   "doi": "10.1016/j.mex.2026.103907",
+   "doi_ok": true,
+   "title": "SKORE: Skill-oriented extraction engine from job advertisements using large language models",
+   "subtitle": "",
+   "authors": [
+    [
+     "Menezes",
+     "Pedro C."
+    ],
+    [
+     "Sakiyama",
+     "Kenzo M."
+    ],
+    [
+     "Marcacini",
+     "Ricardo M."
+    ],
+    [
+     "Jacob",
+     "Antonio F.L."
+    ],
+    [
+     "Lobato",
+     "Fábio M.F."
+    ]
+   ],
+   "year": 2026,
+   "year_source": "crossref",
+   "container": "MethodsX",
+   "volume": "16",
+   "issue": null,
+   "page": "103907",
+   "publisher": "Elsevier BV",
+   "type": "journal-article"
+  },
+  "rfc9309": {
+   "source": "https://api.crossref.org/works/10.17487/RFC9309",
+   "doi": "10.17487/RFC9309",
+   "doi_ok": true,
+   "title": "Robots Exclusion Protocol",
+   "subtitle": "",
+   "authors": [
+    [
+     "Koster",
+     "M."
+    ],
+    [
+     "Illyes",
+     "G."
+    ],
+    [
+     "Zeller",
+     "H."
+    ],
+    [
+     "Sassman",
+     "L."
+    ]
+   ],
+   "year": 2022,
+   "year_source": "crossref",
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "page": null,
+   "publisher": "RFC Editor",
+   "type": "report"
+  }
+ },
+ "arxiv": {
+  "qwen3": {
+   "source": "http://export.arxiv.org/api/query?id_list=2505.09388",
+   "arxiv_id": "2505.09388",
+   "ok": true,
+   "title": "Qwen3 Technical Report",
+   "authors": [
+    "An Yang",
+    "Anfeng Li",
+    "Baosong Yang",
+    "Beichen Zhang",
+    "Binyuan Hui",
+    "Bo Zheng",
+    "Bowen Yu",
+    "Chang Gao",
+    "Chengen Huang",
+    "Chenxu Lv",
+    "Chujie Zheng",
+    "Dayiheng Liu",
+    "Fan Zhou",
+    "Fei Huang",
+    "Feng Hu",
+    "Hao Ge",
+    "Haoran Wei",
+    "Huan Lin",
+    "Jialong Tang",
+    "Jian Yang",
+    "Jianhong Tu",
+    "Jianwei Zhang",
+    "Jianxin Yang",
+    "Jiaxi Yang",
+    "Jing Zhou",
+    "Jingren Zhou",
+    "Junyang Lin",
+    "Kai Dang",
+    "Keqin Bao",
+    "Kexin Yang",
+    "Le Yu",
+    "Lianghao Deng",
+    "Mei Li",
+    "Mingfeng Xue",
+    "Mingze Li",
+    "Pei Zhang",
+    "Peng Wang",
+    "Qin Zhu",
+    "Rui Men",
+    "Ruize Gao",
+    "Shixuan Liu",
+    "Shuang Luo",
+    "Tianhao Li",
+    "Tianyi Tang",
+    "Wenbiao Yin",
+    "Xingzhang Ren",
+    "Xinyu Wang",
+    "Xinyu Zhang",
+    "Xuancheng Ren",
+    "Yang Fan",
+    "Yang Su",
+    "Yichang Zhang",
+    "Yinger Zhang",
+    "Yu Wan",
+    "Yuqiong Liu",
+    "Zekun Wang",
+    "Zeyu Cui",
+    "Zhenru Zhang",
+    "Zhipeng Zhou",
+    "Zihan Qiu"
+   ],
+   "year": "2025"
+  },
+  "qwen35omni": {
+   "source": "http://export.arxiv.org/api/query?id_list=2604.15804",
+   "arxiv_id": "2604.15804",
+   "ok": true,
+   "title": "Qwen3.5-Omni Technical Report",
+   "authors": [
+    " Qwen Team"
+   ],
+   "year": "2026"
+  },
+  "garak2024": {
+   "source": "http://export.arxiv.org/api/query?id_list=2406.11036",
+   "arxiv_id": "2406.11036",
+   "ok": true,
+   "title": "garak: A Framework for Security Probing Large Language Models",
+   "authors": [
+    "Leon Derczynski",
+    "Erick Galinkin",
+    "Jeffrey Martin",
+    "Subho Majumdar",
+    "Nanna Inie"
+   ],
+   "year": "2024"
+  }
+ },
+ "web": {
+  "owasp2021": {
+   "source": "https://owasp.org/Top10/",
+   "ok": true,
+   "status": 200,
+   "title": "OWASP Top 10"
+  },
+  "cac2023": {
+   "source": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+   "ok": true,
+   "status": 200,
+   "title": "生成式人工智能服务管理暂行办法_中央网络安全和信息化委员会办公室"
+  }
+ },
+ "gb": {
+  "gbt45654": {
+   "source": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=45654",
+   "ok": true,
+   "code": "GB/T 45654-2025",
+   "name": "网络安全技术 生成式人工智能服务安全基本要求",
+   "state": "现行",
+   "issued": "2025-04-25",
+   "effective": "2025-11-01",
+   "hcno": "F67D3F376E0A0A0FF5317FB36B32A30A"
+  },
+  "gbt22239": {
+   "source": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=22239",
+   "ok": true,
+   "code": "GB/T 22239-2019",
+   "name": "信息安全技术 网络安全等级保护基本要求",
+   "state": "现行",
+   "issued": "2019-05-10",
+   "effective": "2019-12-01",
+   "hcno": "BAFB47E8874764186BDB7865E8344DAF"
+  }
+ },
+ "github": {
+  "owasp_llm_top10_2025": {
+   "source": "https://api.github.com/repos/OWASP/www-project-top-10-for-large-language-model-applications",
+   "ok": true,
+   "html_url": "https://github.com/OWASP/www-project-top-10-for-large-language-model-applications",
+   "description": "OWASP Top 10 for Large Language Model Apps (Part of the GenAI Security Project)",
+   "files": [
+    "2_0_vulns/LLM00_Preface.md",
+    "2_0_vulns/LLM01_PromptInjection.md",
+    "2_0_vulns/LLM02_SensitiveInformationDisclosure.md",
+    "2_0_vulns/LLM03_SupplyChain.md",
+    "2_0_vulns/LLM04_DataModelPoisoning.md",
+    "2_0_vulns/LLM05_ImproperOutputHandling.md",
+    "2_0_vulns/LLM06_ExcessiveAgency.md",
+    "2_0_vulns/LLM07_SystemPromptLeakage.md",
+    "2_0_vulns/LLM08_VectorAndEmbeddingWeaknesses.md",
+    "2_0_vulns/LLM09_Misinformation.md",
+    "2_0_vulns/LLM10_UnboundedConsumption.md"
+   ],
+   "preface_mentions_2025": true
+  }
+ }
+}

@@ -1,0 +1,17 @@
+system_a,system_b,a_only_correct,b_only_correct,p_value,significant_0.05,subset_n
+qwen27b_hints,regex,262,249,1.0,False,
+qwen27b_hints,hybrid27b,636,238,2.7705366452015978e-42,True,
+qwen27b_hints,hybrid27b_keeponly,117,231,1.9765496476200703e-09,True,
+qwen27b_hints,hybrid9b,669,222,1.944836246335198e-52,True,
+qwen27b_hints,hybrid9b_keeponly,224,223,1.0,False,
+qwen27b_hints,qwen27b_nohints,144,106,0.03819705730156269,True,
+qwen27b_hints,qwen27b_recall,217,85,3.631298514391403e-14,True,
+qwen27b_hints,qwen27b_structured,111,60,0.00023643664974741646,True,
+qwen27b_hints,qwen9b_hints,426,76,8.880063327834288e-60,True,
+qwen27b_hints,hybrid_union,186,196,1.0,False,
+qwen27b_hints,hybrid_intersect,76,53,0.10464706644783713,False,
+hybrid9b,regex,114,548,1.2683250034446802e-68,True,
+hybrid9b_keeponly,regex,92,80,0.8033670731010113,False,
+hybrid27b,regex,219,604,4.138719408573778e-42,True,
+qwen27b_thinking,qwen27b_hints,74,82,1.0,,39.0
+qwen27b_thinking,regex,91,105,0.7062817102133289,,39.0

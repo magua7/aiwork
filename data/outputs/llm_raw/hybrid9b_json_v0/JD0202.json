@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0202",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.55,
+ "prompt_chars": 7186,
+ "candidates": [
+  "communication",
+  "data_analysis",
+  "ha_performance",
+  "monitoring",
+  "network_arch",
+  "professionalism",
+  "project_management",
+  "routing_switching",
+  "security_compliance",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"network_arch\", \"security_compliance\", \"monitoring\", \"ha_performance\", \"data_analysis\", \"communication\", \"professionalism\", \"project_management\"],\n\"排除\": {},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3640,
+  "completion_tokens": 58,
+  "total_tokens": 3698,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3640
+ },
+ "ok": true
+}

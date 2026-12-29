@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0171",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.87,
+ "prompt_chars": 8158,
+ "candidates": [
+  "business_security",
+  "ai_security",
+  "security_compliance",
+  "linux",
+  "database",
+  "ha_performance",
+  "python",
+  "c_cpp",
+  "web_dev",
+  "algorithms",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "project_management"
+ ],
+ "content": "保留：1,2,4,5,7,8,10,11,12,13\n排除：3(风险治理非合规审计);6(稳定性非高可用架构);9(小程序非Web开发);14(项目经验非项目管理)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4202,
+  "completion_tokens": 63,
+  "total_tokens": 4265,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4202
+ },
+ "ok": true
+}

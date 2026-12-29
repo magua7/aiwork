@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0012",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 5.59,
+ "prompt_chars": 6426,
+ "content": "{\"岗位类别\": \"其他\", \"学历要求\": \"未提及\", \"经验要求\": \"应届/在校\", \"技能\": [\"rust\", \"linux\", \"network_programming\", \"embedded\", \"communication\", \"professionalism\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3235,
+  "completion_tokens": 47,
+  "total_tokens": 3282,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3235
+ },
+ "ok": true
+}

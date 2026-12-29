@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0029",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 16.1,
+ "prompt_chars": 7511,
+ "candidates": [
+  "linux",
+  "virtualization",
+  "cloud",
+  "automation_ops",
+  "database",
+  "python",
+  "java",
+  "c_cpp",
+  "data_analysis",
+  "ml_dl",
+  "professionalism",
+  "english"
+ ],
+ "content": "保留：1, 2, 3, 5, 6, 7, 8, 9, 11, 12\n排除：4(仅提及领域名称，非技能要求); 10(仅作为行业背景提及，非岗位要求)\n补充：network_arch, routing_switching, tcp_ip, network_services, security_fundamentals, firewall, ids_ips, waf, security_products, sec_ops, incident_response, vulnerability_mgmt, pentest, web_security, code_audit, secure_dev, red_blue, security_research, reverse_engineering, malware_analysis, threat_intel, cyber_recon, endpoint_security, data_security, cryptography, iam, business_security, cloud_security, ot_iot_security, ai_security, classified_protection, security_compliance, security_mgmt, windows_ad, monitoring, storage, ha_performance, itil_itsm, hardware_ops, office_tools, web_dev, network_programming, algorithms, version_control, software_testing, embedded, scripting, llm_app, cert_huawei, cert_cisco, cert_h3c, cert_cisp, cert_intl_security, cert_softexam, cert_oscp, cert_pmp, cert_ceh, cert_linux_k8s, cert_dengbao, cert_cloud_vendor, cert_english, communication, documentation, project_management, presales_solution, customer_service",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3787,
+  "completion_tokens": 285,
+  "total_tokens": 4072,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3787
+ },
+ "ok": true
+}

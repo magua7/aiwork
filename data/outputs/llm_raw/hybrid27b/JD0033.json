@@ -1,0 +1,31 @@
+{
+ "jd_id": "JD0033",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.98,
+ "prompt_chars": 6332,
+ "candidates": [
+  "routing_switching",
+  "monitoring",
+  "ha_performance",
+  "software_testing",
+  "presales_solution"
+ ],
+ "content": "保留：1, 2, 4\n排除：3(原文未提及高可用或容灾); 5(原文未提及售前或招投标)\n补充：network_services, packet_analysis, linux, shell_scripting, documentation",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3162,
+  "completion_tokens": 49,
+  "total_tokens": 3211,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3162
+ },
+ "ok": true
+}

@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0182",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.79,
+ "prompt_chars": 8030,
+ "candidates": [
+  "security_research",
+  "data_security",
+  "business_security",
+  "ai_security",
+  "ha_performance",
+  "python",
+  "java",
+  "c_cpp",
+  "algorithms",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留：3,5,6,7,8,9,10,11,12,13,14\n排除：1(原文指挖掘攻击手法而非安全研究);2(原文指技术预研方向非数据安全要求);4(原文未提及 AI 安全技能)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4182,
+  "completion_tokens": 68,
+  "total_tokens": 4250,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4182
+ },
+ "ok": true
+}

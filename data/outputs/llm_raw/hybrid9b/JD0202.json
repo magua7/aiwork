@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0202",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.38,
+ "prompt_chars": 7190,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "security_compliance",
+  "monitoring",
+  "ha_performance",
+  "data_analysis",
+  "communication",
+  "professionalism",
+  "project_management"
+ ],
+ "content": "保留: 1,2,3,5,6,7,8,9,10\n排除: 4(安全评估仅作为职责动作，未要求求职者具备安全合规知识或经验)\n补充: network_arch,security_fundamentals,incident_response,automation_ops,version_control,linux,shell_scripting,hardware_ops,communication,professionalism,project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3676,
+  "completion_tokens": 80,
+  "total_tokens": 3756,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3676
+ },
+ "ok": true
+}

@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0085",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.37,
+ "prompt_chars": 7846,
+ "candidates": [
+  "vulnerability_mgmt",
+  "pentest",
+  "web_security",
+  "secure_dev",
+  "red_blue",
+  "security_research",
+  "data_security",
+  "business_security",
+  "ai_security",
+  "shell_scripting",
+  "database",
+  "python",
+  "algorithms",
+  "llm_app"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13,14\n排除: 无\n补充: security_research, data_security, secure_dev, red_blue, ai_security, llm_app, business_security, shell_scripting, database, python, algorithms",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4033,
+  "completion_tokens": 75,
+  "total_tokens": 4108,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4033
+ },
+ "ok": true
+}

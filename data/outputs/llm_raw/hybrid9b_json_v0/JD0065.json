@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0065",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.08,
+ "prompt_chars": 7191,
+ "candidates": [
+  "ai_security",
+  "algorithms",
+  "communication",
+  "documentation",
+  "llm_app",
+  "ml_dl",
+  "reverse_engineering",
+  "secure_dev",
+  "security_products",
+  "security_research"
+ ],
+ "content": "{\n\"保留\": [\"security_research\", \"ai_security\", \"ml_dl\", \"communication\", \"documentation\"],\n\"排除\": {\n\"security_products\": \"JD 仅提及参与'AI 安全产品研发'，未明确要求求职者具备安全设备、安全厂商产品等具体产品的使用或管理经验，且'研发'不等于'产品'技能。\",\n\"secure_dev\": \"JD 未提及安全开发、SDL、DevSecOps 或安全架构设计，仅提及参与产品研发，不符合该技能定义。\",\n\"reverse_engineering\": \"JD 提及'静态分析'，但未明确提及'逆向工程'、'二进制安全'、'IDA'、'Ghidra'等该技能核心关键词，静态分析不等于逆向工程。\",\n\"algorithms\": \"JD 要求熟悉'深度学习算法框架'，属于 ML/DL 范畴，未单独要求通用的'数据结构与算法基础'（如 LeetCode 刷题、算法竞赛等），且该词在原文中未作为独立技能点出现。\",\n\"llm_app\": \"JD 聚焦于'大模型安全攻防'、'静态分析'、'模糊测试'等安全研究，而非大模型应用开发（如 RAG、Agent 构建、提示工程应用），方向不符。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3655,
+  "completion_tokens": 280,
+  "total_tokens": 3935,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3655
+ },
+ "ok": true
+}

@@ -1,0 +1,47 @@
+{
+ "jd_id": "JD0208",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.92,
+ "prompt_chars": 9026,
+ "candidates": [
+  "tcp_ip",
+  "ids_ips",
+  "security_products",
+  "vulnerability_mgmt",
+  "security_research",
+  "endpoint_security",
+  "linux",
+  "virtualization",
+  "containers",
+  "middleware",
+  "ha_performance",
+  "python",
+  "c_cpp",
+  "golang",
+  "web_dev",
+  "network_programming",
+  "software_testing",
+  "embedded",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,4,6,7,8,9,10,11,12,13,14,16,17,18,20,21\n排除: 3(描述的是产品功能而非求职者技能); 5(描述的是产品概念而非求职者技能); 15(职责描述而非技能要求); 19(原文仅提及Agent开发经验，未明确提及大模型应用开发技能)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4663,
+  "completion_tokens": 106,
+  "total_tokens": 4769,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4663
+ },
+ "ok": true
+}

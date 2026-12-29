@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0092",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 32.88,
+ "prompt_chars": 6753,
+ "candidates": [
+  "linux",
+  "automation_ops",
+  "ha_performance",
+  "python",
+  "golang",
+  "data_analysis",
+  "professionalism"
+ ],
+ "content": "保留：1, 2, 3, 4, 5, 7\n排除：6(仅出现在职位名称和优先条件，非核心技能要求)\n补充：containers, database, middleware, monitoring, scripting, version_control, software_testing, algorithms, cloud, virtualization, storage, ha_performance, itil_itsm, office_tools, communication, documentation, project_management, presales_solution, customer_service, english, professionalism, data_analysis, ml_dl, llm_app, cert_huawei, cert_cisco, cert_h3c, cert_cisp, cert_intl_security, cert_softexam, cert_oscp, cert_pmp, cert_ceh, cert_linux_k8s, cert_dengbao, cert_cloud_vendor, cert_english, security_fundamentals, firewall, ids_ips, waf, security_products, sec_ops, incident_response, vulnerability_mgmt, pentest, web_security, code_audit, secure_dev, red_blue, security_research, reverse_engineering, malware_analysis, threat_intel, cyber_recon, endpoint_security, data_security, cryptography, iam, business_security, cloud_security, ot_iot_security, ai_security, classified_protection, security_compliance, security_mgmt, tcp_ip, routing_switching, network_arch, packet_analysis, network_services, linux, shell_scripting, windows_ad, virtualization, cloud, containers, monitoring, automation_ops, database, middleware, storage, ha_performance, itil_itsm, hardware_ops, office_tools, python, java, c_cpp, csharp_dotnet, golang, rust, web_dev, network_programming, algorithms, version_control, software_testing, data_analysis, embedded, scripting, ml_dl, llm_app, cert_huawei, cert_cisco, cert_h3c, cert_cisp, cert_intl_security, cert_softexam, cert_oscp, cert_pmp, cert_ceh, cert_linux_k8s, cert_dengbao, cert_cloud_vendor, cert_english, communication, documentation, professionalism, english, project_management, presales_solution, customer_service\n无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3376,
+  "completion_tokens": 436,
+  "total_tokens": 3812,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3376
+ },
+ "ok": true
+}

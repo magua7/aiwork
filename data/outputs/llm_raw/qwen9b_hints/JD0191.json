@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0191",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.94,
+ "prompt_chars": 6126,
+ "content": "{\n\"岗位类别\": \"安全攻防研究\",\n\"学历要求\": \"本科\",\n\"经验要求\": \"1-3年\",\n\"技能\": [\n\"reverse_engineering\",\n\"security_research\",\n\"endpoint_security\"\n]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3069,
+  "completion_tokens": 55,
+  "total_tokens": 3124,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3069
+ },
+ "ok": true
+}

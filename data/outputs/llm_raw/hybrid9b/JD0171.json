@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0171",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.73,
+ "prompt_chars": 8158,
+ "candidates": [
+  "business_security",
+  "ai_security",
+  "security_compliance",
+  "linux",
+  "database",
+  "ha_performance",
+  "python",
+  "c_cpp",
+  "web_dev",
+  "algorithms",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "project_management"
+ ],
+ "content": "保留: 1,2,7,8,10,12,13\n排除: 3(仅描述业务场景未要求求职者具备合规技能);4(仅要求基本操作，未明确“熟悉”或“掌握”);5(仅要求熟悉，未明确“掌握”);6(仅描述系统稳定性，未要求求职者具备高可用技能);9(仅描述业务场景，未要求求职者具备Web开发技能);11(仅要求熟悉，未明确“掌握”);14(仅描述项目经验，未明确要求项目管理能力)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4202,
+  "completion_tokens": 126,
+  "total_tokens": 4328,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4202
+ },
+ "ok": true
+}

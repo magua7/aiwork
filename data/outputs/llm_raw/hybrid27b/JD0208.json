@@ -1,0 +1,47 @@
+{
+ "jd_id": "JD0208",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 13.03,
+ "prompt_chars": 9026,
+ "candidates": [
+  "tcp_ip",
+  "ids_ips",
+  "security_products",
+  "vulnerability_mgmt",
+  "security_research",
+  "endpoint_security",
+  "linux",
+  "virtualization",
+  "containers",
+  "middleware",
+  "ha_performance",
+  "python",
+  "c_cpp",
+  "golang",
+  "web_dev",
+  "network_programming",
+  "software_testing",
+  "embedded",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留：1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 16, 20\n排除：10(描述扫描缓存非中间件); 15(客户端开发非 Web 开发); 17(灰度非软件测试); 18(系统软件非嵌入式); 19(Agent 非大模型应用); 21(保障完整性非责任心)\n补充：network_programming, secure_dev, code_audit, reverse_engineering, malware_analysis, threat_intel, cryptography, data_security, security_compliance, security_mgmt, project_management, documentation, english, communication, professionalism, presales_solution, customer_service, itil_itsm, office_tools, hardware_ops, storage, database, middleware, automation_ops, monitoring, virtualization, cloud, containers, linux, shell_scripting, windows_ad, python, java, c_cpp, csharp_dotnet, golang, rust, web_dev, network_programming, algorithms, version_control, software_testing, data_analysis, embedded, scripting, ml_dl, llm_app, cert_huawei, cert_cisco, cert_h3c, cert_cisp, cert_intl_security, cert_softexam, cert_oscp, cert_pmp, cert_ceh, cert_linux_k8s, cert_dengbao, cert_cloud_vendor, cert_english, communication, documentation, professionalism, english, project_management, presales_solution, customer_service",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4663,
+  "completion_tokens": 327,
+  "total_tokens": 4990,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4663
+ },
+ "ok": true
+}

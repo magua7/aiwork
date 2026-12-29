@@ -1,0 +1,21 @@
+{
+  "jds_in_test": 117,
+  "systems_evaluated": [
+    "hybrid27b",
+    "hybrid27b_keeponly",
+    "hybrid9b",
+    "hybrid9b_keeponly",
+    "hybrid_intersect",
+    "hybrid_union",
+    "qwen27b_hints",
+    "qwen27b_nohints",
+    "qwen27b_recall",
+    "qwen27b_structured",
+    "qwen9b_hints",
+    "regex"
+  ],
+  "gold_skill_pairs": 1167,
+  "borderline_pairs_excluded": 307,
+  "edu_gold_vs_site_agreement": 0.8421052631578947,
+  "edu_pairs_compared": 38
+}

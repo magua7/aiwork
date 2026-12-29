@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0030",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.85,
+ "prompt_chars": 7369,
+ "candidates": [
+  "network_arch",
+  "incident_response",
+  "code_audit",
+  "virtualization",
+  "monitoring",
+  "hardware_ops",
+  "communication",
+  "documentation",
+  "professionalism",
+  "project_management"
+ ],
+ "content": "保留: 1,2,7,8,9,10\n排除: 3(代码审计与软件成分分析，JD 未提及代码审计要求); 4(虚拟化技术，JD 仅作为业务描述提及，未要求求职者具备该技能); 5(监控、日志与可观测性，JD 仅提及硬件监控预警，未要求求职者具备监控技能); 6(硬件、机房与桌面运维，JD 仅提及硬件研发与运维业务，未要求求职者具备硬件运维技能)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3695,
+  "completion_tokens": 116,
+  "total_tokens": 3811,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3695
+ },
+ "ok": true
+}

@@ -1,0 +1,31 @@
+{
+ "run_tag": "hybrid9b_json_v0",
+ "model": "Qwen/Qwen3.5-9B",
+ "base_url": "https://api.siliconflow.cn/v1",
+ "ran_at_utc": "2026-12-29T16:57:22Z",
+ "params": {
+  "strategy": "regex_candidates_judge",
+  "output_format": "json_with_reasons",
+  "temperature": 0.0,
+  "thinking": false,
+  "with_hints": true,
+  "max_tokens": 1600,
+  "concurrency": 3,
+  "class_from": "qwen9b_hints",
+  "test_set_only": false
+ },
+ "jds": 210,
+ "api_ok": 210,
+ "parse_ok": 202,
+ "jds_with_invalid_skills": 18,
+ "candidates_per_jd_mean": 12.5,
+ "kept_per_jd_mean": 8.48,
+ "dropped_per_jd_mean": 4.08,
+ "added_per_jd_mean": 0.97,
+ "skills_per_jd_mean": 10.02,
+ "prompt_tokens_total": 810839,
+ "completion_tokens_total": 55023,
+ "reasoning_tokens_total": 0,
+ "latency_s_mean": 8.27,
+ "note": "第一版输出格式（JSON，排除项带理由）。9B 模型有 8 条解析失败、18 条用序号作答，改用逐行文本格式后重跑；原始返回保存在 llm_raw/hybrid9b_json_v0/，本文件由运行日志誊录，只用于统计费用。"
+}

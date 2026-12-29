@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0136",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 11.27,
+ "prompt_chars": 8558,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "communication",
+  "customer_service",
+  "embedded",
+  "ha_performance",
+  "hardware_ops",
+  "incident_response",
+  "itil_itsm",
+  "linux",
+  "office_tools",
+  "packet_analysis",
+  "presales_solution",
+  "python",
+  "routing_switching",
+  "scripting",
+  "shell_scripting",
+  "tcp_ip",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"packet_analysis\", \"linux\", \"shell_scripting\", \"python\", \"cloud\", \"automation_ops\", \"communication\", \"documentation\", \"hardware_ops\", \"office_tools\"],\n\"排除\": {\n\"routing_switching\": \"JD 仅提及‘网络故障处理’和‘网络协议基础’，未明确要求路由交换、路由器或交换机等具体设备配置技能。\",\n\"incident_response\": \"JD 提及‘应急事件处理’，但结合岗位名称‘技术售后工程师’及职责描述（侧重文档、终端运维、技术支持），该词在此处更偏向于服务响应机制而非安全领域的‘应急响应’（Incident Response），且未出现 IDS/IPS 等安全上下文，故排除。\",\n\"windows_ad\": \"JD 仅提及熟悉 Windows 桌面操作系统维护，未涉及 Windows Server 或 AD 域环境管理。\",\n\"embedded\": \"JD 未提及嵌入式开发、单片机或驱动开发相关内容。\",\n\"scripting\": \"JD 已明确列出 Shell/Python/Perl 等具体脚本语言，‘脚本编写’作为泛指技能被更具体的技能覆盖，且非独立新增要求。\",\n\"presales_solution\": \"JD 职责为‘产品技术支持’和‘解决方案’，侧重于售后支持和问题解决，而非售前阶段的客户交流与方案投标。\",\n\"customer_service\": \"JD 虽为‘售后’岗位，但‘服务意识’属于通用素质，且 JD 中未出现‘客户服务’、‘售后支持’等明确关键词，根据规则不补充。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4323,
+  "completion_tokens": 342,
+  "total_tokens": 4665,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4323
+ },
+ "ok": true
+}

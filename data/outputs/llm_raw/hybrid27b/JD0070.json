@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0070",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.24,
+ "prompt_chars": 8258,
+ "candidates": [
+  "firewall",
+  "red_blue",
+  "business_security",
+  "ai_security",
+  "security_compliance",
+  "ha_performance",
+  "python",
+  "ml_dl",
+  "llm_app"
+ ],
+ "content": "保留：2, 4, 7, 8, 9\n排除：1(仅出现在会议名称中，非技能要求); 3(原文未提及业务安全或风控反作弊); 5(原文未提及合规审计或风险管理); 6(高并发低延迟是系统指标，非求职者技能)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4244,
+  "completion_tokens": 73,
+  "total_tokens": 4317,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4244
+ },
+ "ok": true
+}

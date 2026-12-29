@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0123",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 32.71,
+ "prompt_chars": 8406,
+ "candidates": [
+  "classified_protection",
+  "endpoint_security",
+  "firewall",
+  "iam",
+  "ids_ips",
+  "incident_response",
+  "monitoring",
+  "pentest",
+  "professionalism",
+  "red_blue",
+  "scripting",
+  "sec_ops",
+  "secure_dev",
+  "security_compliance",
+  "security_mgmt",
+  "security_products",
+  "threat_intel",
+  "vulnerability_mgmt",
+  "waf"
+ ],
+ "content": "{\n\"保留\": [\"firewall\", \"ids_ips\", \"waf\", \"security_products\", \"sec_ops\", \"incident_response\", \"vulnerability_mgmt\", \"pentest\", \"red_blue\", \"threat_intel\", \"endpoint_security\", \"iam\", \"classified_protection\", \"security_compliance\", \"security_mgmt\", \"monitoring\", \"scripting\", \"professionalism\"],\n\"排除\": {\n\"secure_dev\": \"JD 原文仅提及‘安全建设’和‘安全能力落地’，未明确要求‘安全开发’、'SDL'或'DevSecOps'等具体开发/架构技能，且该候选命中片段中未包含这些关键词。\",\n\"cert_huawei\": \"JD 原文未提及任何华为认证（HCIA/HCIP/HCIE）要求。\",\n\"cert_cisco\": \"JD 原文未提及任何思科认证（CCNA/CCNP/CCIE）要求。\",\n\"cert_h3c\": \"JD 原文未提及任何 H3C 认证要求。\",\n\"cert_cisp\": \"JD 原文未提及 CISP/NISP 等国内安全认证要求。\",\n\"cert_intl_security\": \"JD 原文未提及 CISSP/CISM 等国际安全认证要求。\",\n\"cert_softexam\": \"JD 原文未提及软考要求。\",\n\"cert_oscp\": \"JD 原文未提及 OSCP 等 OffSec 认证要求。\",\n\"cert_pmp\": \"JD 原文未提及 PMP 项目管理认证要求。\",\n\"cert_ceh\": \"JD 原文未提及 CEH/Security+ 等安全认证要求。\",\n\"cert_linux_k8s\": \"JD 原文未提及 RHCE/CKA 等 Linux 或云原生认证要求。\",\n\"cert_dengbao\": \"JD 原文虽提及‘等保’，但要求的是‘熟悉等保 2.0/关保/密评等合规测评要求’，属于合规知识（security_compliance），未明确要求求职者具备‘等保测评师’资质。\",\n\"cert_cloud_vendor\": \"JD 原文未提及云厂商认证要求。\",\n\"cert_english\": \"JD 原文未提及英语等级证书要求。\",\n\"communication\": \"JD 原文未明确提及‘沟通’、‘团队协作’等通用素质要求。\",\n\"documentation\": \"JD 原文未明确提及‘文档撰写’要求。\",\n\"english\": \"JD 原文未提及英语能力要求。\",\n\"project_management\": \"JD 原文未提及‘项目管理’要求。\",\n\"presales_solution\": \"JD 原文未提及‘售前’或‘解决方案’要求。\",\n\"customer_service\": \"JD 原文未提及‘客户服务’要求。\",\n\"algorithms\": \"JD 原文要求‘数据化分析问题能力’，未明确提及‘数据结构与算法’。\",\n\"version_control\": \"JD 原文未提及 Git/SVN 等版本控制要求。\",\n\"software_testing\": \"JD 原文未提及软件测试要求。\",\n\"data_analysis\": \"JD 原文要求‘数据化分析问题能力’，但未明确提及‘数据分析’、‘数据挖掘’或‘大数据’技能。\",\n\"embedded\": \"JD 原文未提及嵌入式开发要求。\",\n\"ml_dl\": \"JD 原文仅提及'AI+安全实践经验’，未明确提及‘机器学习’或‘深度学习’技能。\",\n\"llm_app\": \"JD 原文仅提及'AI+安全实践经验’，未明确提及‘大模型应用’、'RAG'或'Agent'等具体技能。\",\n\"network_programming\": \"JD 原文未提及网络编程要求。\",\n\"database\": \"JD 原文未提及数据库技能要求。\",\n\"middleware\": \"JD 原文未提及中间件技能要求。\",\n\"storage\": \"JD 原文未提及存储技术技能要求。\",\n\"ha_performance\": \"JD 原文未提及高可用或性能优化技能要求。\",\n\"itil_itsm\": \"JD 原文未提及 ITIL 或工单流程管理要求。\",\n\"hardware_ops\": \"JD 原文未提及硬件运维要求。\",\n\"office_tools\": \"JD 原文未提及办公软件要求。\",\n\"cryptography\": \"JD 原文未提及密码学技能要求。\",\n\"reverse_engineering\": \"JD 原文未提及逆向工程技能要求。\",\n\"malware_analysis\": \"JD 原文未提及恶意样本分析技能要求。\",\n\"cyber_recon\": \"JD 原文未提及网络空间测绘技能要求。\",\n\"cloud_security\": \"JD 原文未提及云安全技能要求。\",\n\"ot_iot_security\": \"JD 原文未提及工控或物联网安全技能要求。\",\n\"ai_security\": \"JD 原文提及'AI+安全实践经验’，但根据规则，若 JD 未明确写出'AI 安全’、'大模型安全’等特定词汇，且仅作为优先项，通常不直接映射为具体的 ai_security 技能点（除非明确写了相关术语）。此处严格依据‘只依据给出的 JD 原文’，原文仅写'AI+安全’，未展开为'AI 安全’或'大模型安全’，故不补充。\",\n\"classified_protection\": \"已在保留列表中，此处不重复。\",\n\"security_compliance\": \"已在保留列表中，此处不重复。\",\n\"security_mgmt\": \"已在保留列表中，此处不重复。\",\n\"monitoring\": \"已在保留列表中，此处不重复。\",\n\"scripting\": \"已在保留列表中，此处不重复。\",\n\"professionalism\": \"已在保留列表中，此处不重复。\",\n\"red_blue\": \"已在保留列表中，此处不重复。\",\n\"pentest\": \"已在保留列表中，此处不重复。\",\n\"incident_response\": \"已在保留列表中，此处不重复。\",\n\"sec_ops\": \"已在保留列表中，此处不重复。\",\n\"threat_intel\": \"已在保留列表中，此处不重复。\",\n\"endpoint_security\": \"已在保留列表中，此处不重复。\",\n\"iam\": \"已在保留列表中，此处不重复。\",\n\"vulnerability_mgmt\": \"已在保留列表中，此处不重复。\",\n\"firewall\": \"已在保留列表中，此处不重复。\",\n\"ids_ips\": \"已在保留列表中，此处不重复。\",\n\"waf\": \"已在保留列表中，此处不重复。\",\n\"security_products\": \"已在保留列表中，此处不重复。\",\n\"linux\": \"JD 原文未明确提及 Linux 系统技能要求。\",\n\"shell_scripting\": \"JD 原文提及‘脚本’，但未明确提及 Shell 或 PowerShell 具体技能。\",\n\"windows_ad\": \"JD 原文未提及 Windows Server 或域环境技能要求。\",\n\"virtualization\": \"JD 原文未提及虚拟化技术技能要求。\",\n\"cloud\": \"JD 原文未提及云平台技能要求。\",\n\"containers\": \"JD 原文未提及容器或 Kubernetes 技能要求。\",\n\"automation_ops\": \"JD 原文未提及自动化运维或 CI/CD 技能要求。\",\n\"network_arch\": \"JD 原文提及‘安全体系规划’，但未明确提及‘网络规划’或‘网络设计’技能。\",\n\"routing_switching\": \"JD 原文未提及路由交换技能要求。\",\n\"",
+ "reasoning_chars": 0,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4390,
+  "completion_tokens": 1600,
+  "total_tokens": 5990,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4390
+ },
+ "ok": true
+}

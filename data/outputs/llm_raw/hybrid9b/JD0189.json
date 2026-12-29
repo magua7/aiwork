@@ -1,0 +1,44 @@
+{
+ "jd_id": "JD0189",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.23,
+ "prompt_chars": 9808,
+ "candidates": [
+  "network_arch",
+  "business_security",
+  "virtualization",
+  "cloud",
+  "containers",
+  "database",
+  "middleware",
+  "storage",
+  "ha_performance",
+  "web_dev",
+  "network_programming",
+  "data_analysis",
+  "llm_app",
+  "communication",
+  "documentation",
+  "professionalism",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18\n排除: 无\n补充: cloud_security,linux,shell_scripting,containers,monitoring,automation_ops,version_control,project_management,english",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5181,
+  "completion_tokens": 79,
+  "total_tokens": 5260,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5181
+ },
+ "ok": true
+}

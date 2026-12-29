@@ -1,0 +1,30 @@
+{
+ "jd_id": "JD0037",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.11,
+ "prompt_chars": 6407,
+ "candidates": [
+  "ha_performance",
+  "hardware_ops",
+  "network_programming",
+  "routing_switching"
+ ],
+ "content": "{\n\"保留\": [\"routing_switching\", \"hardware_ops\"],\n\"排除\": {\n\"ha_performance\": \"JD 仅提及‘提高设备性能’，属于设备维护动作而非对求职者‘性能优化’能力的要求；且‘高可用、容灾’等核心概念未出现。\",\n\"network_programming\": \"JD 提及‘网络调试’和‘维护工具’，属于运维操作范畴，未要求求职者具备‘网络编程’（如 Socket、epoll 等）的开发能力。\"\n},\n\"补充\": [\"network_services\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3175,
+  "completion_tokens": 122,
+  "total_tokens": 3297,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3175
+ },
+ "ok": true
+}

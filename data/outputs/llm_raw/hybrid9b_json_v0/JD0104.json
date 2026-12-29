@@ -1,0 +1,46 @@
+{
+ "jd_id": "JD0104",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.3,
+ "prompt_chars": 9420,
+ "candidates": [
+  "algorithms",
+  "automation_ops",
+  "cloud",
+  "containers",
+  "data_analysis",
+  "database",
+  "ha_performance",
+  "java",
+  "linux",
+  "llm_app",
+  "middleware",
+  "monitoring",
+  "network_services",
+  "presales_solution",
+  "professionalism",
+  "python",
+  "shell_scripting",
+  "storage",
+  "tcp_ip",
+  "version_control"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"linux\", \"shell_scripting\", \"cloud\", \"containers\", \"monitoring\", \"automation_ops\", \"database\", \"middleware\", \"storage\", \"ha_performance\", \"python\", \"java\", \"algorithms\", \"version_control\", \"data_analysis\", \"llm_app\", \"professionalism\"],\n\"排除\": {\n\"network_services\": \"JD 仅提及‘负载均衡’作为分布式系统概念，未要求求职者具备 DNS/DHCP/VPN 等具体网络服务配置或管理经验。\",\n\"presales_solution\": \"JD 原文中‘技术交流’出现在兴趣社团福利描述中，与岗位售前职责无关。\"\n},\n\"补充\": [\"network_arch\", \"security_fundamentals\", \"c_cpp\", \"golang\", \"data_security\", \"security_compliance\", \"cert_softexam\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4801,
+  "completion_tokens": 182,
+  "total_tokens": 4983,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4801
+ },
+ "ok": true
+}

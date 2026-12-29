@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0120",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 5.79,
+ "prompt_chars": 6838,
+ "content": "{\"岗位类别\": \"安全攻防研究\", \"学历要求\": \"本科\", \"经验要求\": \"应届/在校\", \"技能\": [\"ai_security\", \"code_audit\", \"security_research\", \"malware_analysis\", \"pentest\", \"red_blue\", \"secure_dev\", \"sec_ops\", \"incident_response\", \"tcp_ip\", \"linux\", \"security_fundamentals\", \"firewall\", \"ids_ips\", \"c_cpp\", \"java\", \"python\", \"shell_scripting\", \"golang\", \"rust\", \"database\", \"cert_huawei\", \"cert_cisp\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3457,
+  "completion_tokens": 122,
+  "total_tokens": 3579,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3457
+ },
+ "ok": true
+}

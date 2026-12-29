@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0055",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 9.39,
+ "prompt_chars": 7341,
+ "candidates": [
+  "communication",
+  "cryptography",
+  "endpoint_security",
+  "ha_performance",
+  "malware_analysis",
+  "ot_iot_security",
+  "pentest",
+  "professionalism",
+  "reverse_engineering",
+  "secure_dev",
+  "security_mgmt",
+  "security_research",
+  "web_security"
+ ],
+ "content": "{\n  \"保留\": [\"pentest\", \"web_security\", \"secure_dev\", \"security_research\", \"reverse_engineering\", \"endpoint_security\", \"cryptography\", \"ot_iot_security\", \"security_mgmt\", \"communication\", \"professionalism\"],\n  \"排除\": {\n    \"malware_analysis\": \"JD 原文仅提到防止主机遭受病毒、木马等攻击，属于防御目标描述，未明确要求求职者具备恶意样本分析或病毒分析的具体技能。\",\n    \"ha_performance\": \"JD 原文提到‘高可用’是安全应用的设计目标，而非要求求职者具备高可用架构设计或性能优化的技能。\"\n  },\n  \"补充\": [\"linux\", \"shell_scripting\", \"data_security\", \"cloud_security\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3683,
+  "completion_tokens": 161,
+  "total_tokens": 3844,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3683
+ },
+ "ok": true
+}

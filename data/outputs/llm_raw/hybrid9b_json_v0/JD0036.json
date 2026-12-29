@@ -1,0 +1,29 @@
+{
+ "jd_id": "JD0036",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.73,
+ "prompt_chars": 6279,
+ "candidates": [
+  "ha_performance",
+  "professionalism",
+  "routing_switching"
+ ],
+ "content": "{\n  \"保留\": [\n    \"routing_switching\",\n    \"ha_performance\",\n    \"professionalism\"\n  ],\n  \"排除\": {\n    \"routing_switching\": \"虽然 JD 提到了'网络设备'和'网络调试'，但'路由交换'特指路由器和交换机的配置（如 OSPF、VLAN 等），JD 原文仅泛泛提及'网络设备'和'维护工具'，未明确指向路由交换技术栈，属于过度推断。\",\n    \"ha_performance\": \"JD 原文提到'确保系统网络的性能、稳定性'，但'高可用'（HA）和'容灾'是具体的架构能力，原文仅要求保证'性能'和'稳定性'，未明确要求具备高可用或容灾设计/实施能力，属于概念偷换。\",\n    \"professionalism\": \"JD 原文'服从领导安排和调动'属于服从性要求，而非'学习能力、责任心与抗压'等通用职业素养的明确描述，且'编制汇总报告'属于具体职责而非素质要求，匹配依据不足。\"\n  },\n  \"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3093,
+  "completion_tokens": 242,
+  "total_tokens": 3335,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3093
+ },
+ "ok": true
+}

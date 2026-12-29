@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0096",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.13,
+ "prompt_chars": 7137,
+ "candidates": [
+  "c_cpp",
+  "customer_service",
+  "documentation",
+  "embedded",
+  "ha_performance",
+  "linux",
+  "packet_analysis",
+  "presales_solution",
+  "python",
+  "security_research",
+  "shell_scripting",
+  "storage"
+ ],
+ "content": "{\"保留\": [\"packet_analysis\", \"linux\", \"shell_scripting\", \"storage\", \"ha_performance\", \"python\", \"c_cpp\", \"documentation\", \"presales_solution\", \"customer_service\"], \"排除\": {\"security_research\": \"JD 原文仅提及'Firmware 验证'和'产品导入'，未涉及安全研究、漏洞挖掘或相关安全技能要求。\", \"embedded\": \"JD 原文提及'体系结构'、'操作系统'及'Linux Kernel'，属于通用系统/存储知识，未明确要求'嵌入式开发'或'单片机'等嵌入式岗位特有的技能。\"}, \"补充\": []}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3573,
+  "completion_tokens": 132,
+  "total_tokens": 3705,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3573
+ },
+ "ok": true
+}

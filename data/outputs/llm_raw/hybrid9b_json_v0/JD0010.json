@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0010",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.21,
+ "prompt_chars": 6773,
+ "candidates": [
+  "automation_ops",
+  "communication",
+  "database",
+  "documentation",
+  "hardware_ops",
+  "incident_response",
+  "presales_solution",
+  "professionalism",
+  "sec_ops"
+ ],
+ "content": "{\n\"保留\": [\"sec_ops\", \"incident_response\", \"automation_ops\", \"database\", \"hardware_ops\", \"communication\", \"documentation\", \"professionalism\"],\n\"排除\": {\n\"presales_solution\": \"JD 中虽有‘解答用户咨询’，但属于售后支持范畴，未提及售前、招投标或解决方案编写等售前工作内容。\"\n},\n\"补充\": [\"linux\", \"shell_scripting\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3340,
+  "completion_tokens": 91,
+  "total_tokens": 3431,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3340
+ },
+ "ok": true
+}

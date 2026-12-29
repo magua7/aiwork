@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0198",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.21,
+ "prompt_chars": 7257,
+ "candidates": [
+  "ai_security",
+  "algorithms",
+  "business_security",
+  "communication",
+  "llm_app",
+  "ml_dl",
+  "project_management"
+ ],
+ "content": "{\n\"保留\": [\"business_security\", \"ai_security\", \"algorithms\", \"ml_dl\", \"llm_app\", \"communication\", \"project_management\"],\n\"排除\": {},\n\"补充\": [\"cryptography\", \"data_security\", \"software_testing\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3712,
+  "completion_tokens": 56,
+  "total_tokens": 3768,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3712
+ },
+ "ok": true
+}

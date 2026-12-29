@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0142",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.05,
+ "prompt_chars": 6868,
+ "candidates": [
+  "security_products",
+  "vulnerability_mgmt",
+  "pentest",
+  "code_audit",
+  "red_blue",
+  "security_research",
+  "cloud",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留：1,2,3,4,5,6,8,9\n排除：7(云原生指攻击面而非云平台技能)\n补充：documentation",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3482,
+  "completion_tokens": 35,
+  "total_tokens": 3517,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3482
+ },
+ "ok": true
+}

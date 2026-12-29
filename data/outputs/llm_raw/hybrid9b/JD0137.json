@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0137",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.98,
+ "prompt_chars": 10135,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "network_services",
+  "firewall",
+  "sec_ops",
+  "shell_scripting",
+  "cloud",
+  "monitoring",
+  "automation_ops",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "data_analysis",
+  "scripting",
+  "cert_huawei",
+  "cert_cisco",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,6,7,8,9,10,11,12,13,14,15,16,17,18,19\n排除: 5(ACL 属于访问控制策略，归类于 firewall 更精准，但 ACL 本身是防火墙核心功能，此处保留 firewall 即可，无需单独排除 firewall 候选，若必须排除则因 ACL 已覆盖)；注：经复核，ACL 是防火墙的核心功能，JD 中\"ACL\"出现在\"熟悉...ACL...等网络技术\"，这直接对应 firewall 技能点的\"访问控制策略\"，因此 firewall 候选是算的。原候选列表中的 firewall 是算的。\n补充: network_arch, network_programming, vulnerability_mgmt, data_security, cloud_security, version_control, software_testing, english, project_management\n无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5314,
+  "completion_tokens": 191,
+  "total_tokens": 5505,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5314
+ },
+ "ok": true
+}

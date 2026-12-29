@@ -1,0 +1,46 @@
+{
+ "jd_id": "JD0100",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.34,
+ "prompt_chars": 9737,
+ "candidates": [
+  "linux",
+  "shell_scripting",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "storage",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "golang",
+  "version_control",
+  "scripting",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "project_management"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20\n排除: 无\n补充: network_services",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4973,
+  "completion_tokens": 63,
+  "total_tokens": 5036,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4973
+ },
+ "ok": true
+}

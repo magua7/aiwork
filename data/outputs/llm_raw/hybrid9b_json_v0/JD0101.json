@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0101",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.41,
+ "prompt_chars": 7471,
+ "candidates": [
+  "automation_ops",
+  "communication",
+  "containers",
+  "ha_performance",
+  "itil_itsm",
+  "linux",
+  "middleware",
+  "network_programming",
+  "professionalism",
+  "python",
+  "scripting",
+  "shell_scripting",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"linux\", \"shell_scripting\", \"containers\", \"automation_ops\", \"middleware\", \"ha_performance\", \"itil_itsm\", \"python\", \"network_programming\", \"scripting\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"network_programming\": \"JD 原文仅提到理解'网络协议栈'等基本概念，属于网络基础范畴，未明确要求具备'网络编程'（如 socket、epoll 等）的开发能力。\",\n\"itil_itsm\": \"JD 原文仅提到'责任心'和'抗压能力'，属于通用素质（professionalism），未提及 ITIL、工单系统或流程管理等具体 IT 服务管理技能。\",\n\"ha_performance\": \"JD 原文提到'保障服务稳定'，这是职责目标而非对求职者'高可用、容灾、性能优化'技能的明确要求；'常见问题排查'中的 CPU/内存/磁盘问题属于 Linux 基础运维，未上升到性能调优或高可用架构设计层面。\",\n\"scripting\": \"JD 已明确列出'python'和'shell_scripting'，'scripting'作为泛指技能被重复命中，且 JD 未体现除这两者外的其他脚本能力要求，属于冗余匹配。\",\n\"middleware\": \"JD 原文提到维护'kafka'集群，这属于容器/集群运维的具体对象，而非要求求职者具备通用的'中间件'（如 Nginx、Tomcat 等）配置或开发能力。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3786,
+  "completion_tokens": 333,
+  "total_tokens": 4119,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3786
+ },
+ "ok": true
+}

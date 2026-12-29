@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0062",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.25,
+ "prompt_chars": 7295,
+ "candidates": [
+  "communication",
+  "cryptography",
+  "endpoint_security",
+  "ha_performance",
+  "malware_analysis",
+  "ot_iot_security",
+  "pentest",
+  "professionalism",
+  "reverse_engineering",
+  "secure_dev",
+  "security_mgmt",
+  "security_research",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"pentest\", \"web_security\", \"secure_dev\", \"security_research\", \"reverse_engineering\", \"endpoint_security\", \"cryptography\", \"ot_iot_security\", \"security_mgmt\"],\n\"排除\": {\n\"malware_analysis\": \"JD 原文仅提及防止主机遭受病毒、木马等攻击，属于防御目标描述，未明确要求求职者具备恶意样本分析或病毒分析的具体技能。\",\n\"ha_performance\": \"JD 原文提及‘高可用’是所开发应用系统的属性要求，而非对求职者个人技能（如高可用架构设计、容灾演练等）的明确要求，符合‘描述公司产品或系统本身’的排除标准。\",\n\"communication\": \"JD 原文‘沟通合作能力强’属于通用素质要求，未明确指向‘沟通表达与团队协作’这一特定技能领域的实操能力（如文档撰写、会议组织等），且该词在通用素养中通常不作为核心技能项单独列出，此处判定为不匹配。\",\n\"professionalism\": \"JD 原文‘责任心、自我驱动’属于通用素质要求，未明确指向‘学习能力、责任心与抗压’这一特定技能领域的实操能力，且该词在通用素养中通常不作为核心技能项单独列出，此处判定为不匹配。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3648,
+  "completion_tokens": 277,
+  "total_tokens": 3925,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3648
+ },
+ "ok": true
+}

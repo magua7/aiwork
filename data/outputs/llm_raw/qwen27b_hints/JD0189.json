@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0189",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 9.36,
+ "prompt_chars": 7364,
+ "content": "{\"岗位类别\": \"其他\", \"学历要求\": \"本科\", \"经验要求\": \"5 年以上\", \"技能\": [\"network_arch\", \"cloud\", \"containers\", \"database\", \"middleware\", \"storage\", \"virtualization\", \"security_fundamentals\", \"documentation\", \"communication\", \"professionalism\", \"project_management\", \"presales_solution\", \"english\", \"llm_app\", \"cert_cloud_vendor\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3764,
+  "completion_tokens": 86,
+  "total_tokens": 3850,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3764
+ },
+ "ok": true
+}

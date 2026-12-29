@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0194",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 10.03,
+ "prompt_chars": 7891,
+ "candidates": [
+  "c_cpp",
+  "cloud",
+  "communication",
+  "containers",
+  "documentation",
+  "english",
+  "ha_performance",
+  "hardware_ops",
+  "linux",
+  "monitoring",
+  "network_programming",
+  "python",
+  "routing_switching",
+  "software_testing",
+  "tcp_ip",
+  "virtualization"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"linux\", \"c_cpp\", \"python\", \"network_programming\", \"software_testing\", \"communication\", \"documentation\", \"english\"],\n\"排除\": {\n\"routing_switching\": \"JD 仅提及云网络组件（VPC/SDN/OVS/DPDK）及虚拟化，未要求具体的路由交换设备配置或协议（如 OSPF、ACL 等）技能。\",\n\"virtualization\": \"JD 虽提及‘虚拟化’，但明确指向‘云网络与虚拟化高级研发’中的‘虚拟机/容器网络虚拟化’及‘硬件卸载’，属于网络底层研发范畴，而非通用的虚拟化技术（如 VMware/ESXi 管理）运维或开发。\",\n\"cloud\": \"JD 虽为云网络岗位，但‘云平台与云计算’技能点通常指云资源管理、PaaS/SaaS 服务开发等，JD 核心聚焦于云底层的网络协议栈、DPDK、DPU 等网络基础设施研发，未体现通用云平台开发要求。\",\n\"containers\": \"JD 仅提及‘容器网络虚拟化’，属于网络功能实现的一部分，未要求通用的容器编排（K8s/Docker 管理）或容器应用开发技能。\",\n\"monitoring\": \"JD 提及‘可观测’，但结合上下文‘构建云网络可观测、故障自愈与自动化测试体系’，更偏向于网络性能监控与自动化测试体系构建，而非通用的监控工具（Prometheus/Zabbix）使用或日志分析技能。\",\n\"ha_performance\": \"JD 提及‘性能优化’，但属于网络组件研发的具体任务，未要求通用的‘高可用、容灾’架构设计或‘容量规划’等运维技能。\",\n\"hardware_ops\": \"JD 提及‘硬件卸载’和‘DPU’，属于网络加速技术，而非机房硬件维护、设备巡检或桌面运维等‘硬件运维’工作。\",\n\"project_management\": \"JD 未提及项目管理、进度协调或资源分配等职责。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4044,
+  "completion_tokens": 441,
+  "total_tokens": 4485,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4044
+ },
+ "ok": true
+}

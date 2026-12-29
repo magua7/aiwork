@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0121",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.32,
+ "prompt_chars": 7781,
+ "candidates": [
+  "cert_intl_security",
+  "classified_protection",
+  "customer_service",
+  "firewall",
+  "ids_ips",
+  "linux",
+  "network_services",
+  "presales_solution",
+  "project_management",
+  "routing_switching",
+  "security_compliance",
+  "security_mgmt",
+  "security_products",
+  "vulnerability_mgmt",
+  "waf",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"routing_switching\", \"network_services\", \"firewall\", \"ids_ips\", \"waf\", \"security_products\", \"vulnerability_mgmt\", \"classified_protection\", \"security_compliance\", \"security_mgmt\", \"linux\", \"windows_ad\", \"cert_intl_security\", \"project_management\", \"presales_solution\", \"customer_service\"],\n\"排除\": {},\n\"补充\": [\"security_fundamentals\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3851,
+  "completion_tokens": 93,
+  "total_tokens": 3944,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3851
+ },
+ "ok": true
+}

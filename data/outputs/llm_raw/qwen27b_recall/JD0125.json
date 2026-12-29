@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0125",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 42.92,
+ "prompt_chars": 6701,
+ "content": "{\"岗位类别\": \"安全管理合规\", \"学历要求\": \"未提及\", \"经验要求\": \"应届/在校\", \"技能\": [\"network_arch\", \"presales_solution\", \"communication\", \"documentation\", \"professionalism\", \"customer_service\", \"cert_huawei\", \"cert_cisco\", \"cert_h3c\", \"office_tools\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3392,
+  "completion_tokens": 71,
+  "total_tokens": 3463,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3392
+ },
+ "ok": true
+}

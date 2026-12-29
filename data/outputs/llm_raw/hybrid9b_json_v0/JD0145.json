@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0145",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.51,
+ "prompt_chars": 7558,
+ "candidates": [
+  "algorithms",
+  "communication",
+  "cryptography",
+  "endpoint_security",
+  "hardware_ops",
+  "linux",
+  "pentest",
+  "reverse_engineering",
+  "secure_dev",
+  "security_mgmt",
+  "security_products",
+  "virtualization",
+  "web_dev",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"security_products\", \"pentest\", \"reverse_engineering\", \"secure_dev\", \"endpoint_security\", \"cryptography\", \"security_mgmt\", \"linux\", \"virtualization\", \"algorithms\", \"communication\"],\n\"排除\": {\n\"web_security\": \"JD 原文仅提及‘应用安全’这一宽泛领域，未具体列出 OWASP、SQL 注入、XSS 等 Web 安全特有的技术点或场景，不符合‘明确用到求职者身上’的判定标准。\",\n\"web_dev\": \"JD 原文要求的是‘应用架构与开发’，属于通用软件开发能力，未明确提及 Web 前后端开发（如 HTML/CSS/JS 框架等）这一特定技能。\",\n\"hardware_ops\": \"JD 原文提及‘硬件安全’，指对硬件层面的安全机制（如可信执行环境）的理解，而非‘硬件、机房与桌面运维’中的物理设备维护、上架巡检等运维工作。\"\n},\n\"补充\": [\"data_security\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3804,
+  "completion_tokens": 217,
+  "total_tokens": 4021,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3804
+ },
+ "ok": true
+}

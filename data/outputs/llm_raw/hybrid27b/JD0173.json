@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0173",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.99,
+ "prompt_chars": 7941,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_services",
+  "security_fundamentals",
+  "firewall",
+  "cryptography",
+  "iam",
+  "ai_security",
+  "ha_performance",
+  "python",
+  "c_cpp",
+  "golang",
+  "embedded",
+  "scripting",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留：1,2,3,5,6,7,9,10,11,12,13,14,16,17\n排除：4(仅出现在技术背景描述，非能力要求);8(职位名称含 Agent 非技能要求);15(职位名称含 Agent 非技能要求)\n补充：secure_dev,web_dev,version_control,software_testing",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4030,
+  "completion_tokens": 86,
+  "total_tokens": 4116,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4030
+ },
+ "ok": true
+}

@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0071",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.92,
+ "prompt_chars": 7209,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_services",
+  "linux",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "c_cpp",
+  "network_programming",
+  "embedded",
+  "ml_dl",
+  "llm_app"
+ ],
+ "content": "保留：1,2,3,4,7,8,9,10\n排除：5(仅描述任务目标非技能要求);6(指驱动开发非硬件运维);11(仅描述业务场景非技能要求);12(仅描述业务场景非技能要求)\n补充：rdma, cuda, nccl, deep_ep",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3676,
+  "completion_tokens": 75,
+  "total_tokens": 3751,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3676
+ },
+ "ok": true
+}

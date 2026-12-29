@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0014",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.55,
+ "prompt_chars": 6744,
+ "candidates": [
+  "linux",
+  "automation_ops",
+  "ha_performance",
+  "python",
+  "network_programming",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留：1,2,3,4,6,7\n排除：5(高性能网络系统调优指运维调优，非网络编程开发)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3367,
+  "completion_tokens": 37,
+  "total_tokens": 3404,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3367
+ },
+ "ok": true
+}

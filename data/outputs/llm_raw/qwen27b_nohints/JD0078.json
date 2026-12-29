@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0078",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.0,
+ "prompt_chars": 3517,
+ "content": "{\"岗位类别\": \"网络工程\", \"学历要求\": \"本科\", \"经验要求\": \"应届/在校\", \"技能\": [\"network_arch\", \"network_services\", \"monitoring\", \"automation_ops\", \"data_analysis\", \"c_cpp\", \"golang\", \"java\", \"algorithms\", \"communication\", \"scripting\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 1738,
+  "completion_tokens": 68,
+  "total_tokens": 1806,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1738
+ },
+ "ok": true
+}

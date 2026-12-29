@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0082",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.92,
+ "prompt_chars": 7226,
+ "candidates": [
+  "tcp_ip",
+  "itil_itsm",
+  "hardware_ops",
+  "communication",
+  "documentation",
+  "professionalism",
+  "english",
+  "presales_solution",
+  "customer_service"
+ ],
+ "content": "保留: 1,2,4,5,6,7,8,9\n排除: 3(职位名称出现，职责未要求硬件运维); tcp_ip(仅要求理解原理，未要求熟悉协议或工具)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3643,
+  "completion_tokens": 53,
+  "total_tokens": 3696,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3643
+ },
+ "ok": true
+}

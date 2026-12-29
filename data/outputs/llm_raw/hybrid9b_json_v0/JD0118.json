@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0118",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 16.58,
+ "prompt_chars": 6640,
+ "candidates": [
+  "algorithms",
+  "linux",
+  "llm_app",
+  "professionalism",
+  "python",
+  "scripting",
+  "security_research",
+  "shell_scripting"
+ ],
+ "content": "{\n\"保留\": [\"linux\", \"shell_scripting\", \"python\", \"llm_app\", \"professionalism\"],\n\"排除\": {\n\"security_research\": \"JD 原文仅将“漏洞挖掘”列为加分项中的兴趣经历（玩过 CTF、靶场），未将其作为岗位对求职者的核心技能要求（如“具备漏洞挖掘能力”或“负责漏洞管理”），且该词在技能词表中属于“安全研究与漏洞挖掘”，而 JD 语境下更偏向于个人爱好或加分项，不符合“明确用到求职者身上”的严格筛选标准（参考判断标准中“只在职责里出现、要求里没写的”或“只作为加分项”的边界，此处虽为加分项，但 JD 未明确将其定义为岗位所需技能，而是个人经历描述，且对比其他明确要求的技能，此项匹配度较低，倾向于排除或视为非核心技能要求。但根据规则“只作为加分项/优先条件的也算”，此项应保留。重新审视：规则说“只作为加分项/优先条件的也算”。JD 中“玩过安全攻防...漏洞挖掘”在加分项里。所以应该保留。\",\n\"algorithms\": \"JD 原文未提及“数据结构与算法”、“算法基础”或“算法能力”等关键词，仅提到“计算机基础扎实”，未明确指向算法技能。\",\n\"scripting\": \"JD 原文明确列出了具体的脚本语言（Python/Shell/Go），并归类为“脚本语言”，未使用泛指的“脚本编写”或“脚本能力”作为独立技能点，且已有更具体的 shell_scripting 和 python 覆盖，故排除泛指项。\"\n},\n\"补充\": [\"security_research\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3346,
+  "completion_tokens": 367,
+  "total_tokens": 3713,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3346
+ },
+ "ok": true
+}

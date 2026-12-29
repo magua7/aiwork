@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0074",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.61,
+ "prompt_chars": 7394,
+ "candidates": [
+  "communication",
+  "data_analysis",
+  "hardware_ops",
+  "incident_response",
+  "itil_itsm",
+  "office_tools",
+  "professionalism",
+  "project_management",
+  "routing_switching",
+  "sec_ops",
+  "security_compliance"
+ ],
+ "content": "{\n\"保留\": [\"1\", \"5\", \"6\", \"7\", \"9\", \"10\", \"11\"],\n\"排除\": {\n\"2\": \"JD 原文中‘执行和管理各种IDC相关的运营流程’指的是管理外包团队和业务流程，而非要求求职者具备‘安全运营与安全监控’（sec_ops）的技术能力。\",\n\"3\": \"JD 原文中‘应对应急响应事件’指的是组织团队处理业务或运维层面的突发事件，而非要求求职者具备‘应急响应与安全事件处置’（incident_response）的安全技术能力。\",\n\"4\": \"JD 原文中‘定期审计盘点’指的是资产管理的财务/实物核对，而非‘安全合规、审计与风险管理’（security_compliance）中的安全审计或合规性审计。\",\n\"8\": \"JD 原文中‘有一定的数据分析能力’属于通用素质要求，未明确指向‘数据分析与大数据’（data_analysis）这一专业技能领域，且该词在技能词表中通常指代更专业的数据挖掘/分析技能，此处匹配过于宽泛且非核心技能要求。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3667,
+  "completion_tokens": 238,
+  "total_tokens": 3905,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3667
+ },
+ "ok": true
+}

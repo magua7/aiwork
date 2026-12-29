@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0005",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.65,
+ "prompt_chars": 7331,
+ "candidates": [
+  "vulnerability_mgmt",
+  "pentest",
+  "secure_dev",
+  "red_blue",
+  "classified_protection",
+  "security_compliance",
+  "security_mgmt",
+  "software_testing",
+  "communication"
+ ],
+ "content": "保留: 1,2,4,5,6,7,9\n排除: 3(仅出现在职位名称，非技能要求);8(原文指安全测试工具，非通用软件测试)\n补充: security_fundamentals,web_security,shell_scripting,linux",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3693,
+  "completion_tokens": 58,
+  "total_tokens": 3751,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3693
+ },
+ "ok": true
+}

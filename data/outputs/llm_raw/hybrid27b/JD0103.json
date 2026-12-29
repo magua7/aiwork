@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0103",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 36.56,
+ "prompt_chars": 8656,
+ "candidates": [
+  "tcp_ip",
+  "security_fundamentals",
+  "security_products",
+  "vulnerability_mgmt",
+  "pentest",
+  "web_security",
+  "secure_dev",
+  "ot_iot_security",
+  "security_compliance",
+  "security_mgmt",
+  "ha_performance",
+  "web_dev",
+  "professionalism",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留：1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14\n排除：3(描述产品功能非技能要求); 10(仅出现在职位名称); 15(出现在福利社团描述)\n补充：golang, java, python, c_cpp, golang, rust, web_dev, network_programming, algorithms, version_control, software_testing, data_analysis, embedded, scripting, ml_dl, llm_app, cert_huawei, cert_cisco, cert_h3c, cert_cisp, cert_intl_security, cert_softexam, cert_oscp, cert_pmp, cert_ceh, cert_linux_k8s, cert_dengbao, cert_cloud_vendor, cert_english, communication, documentation, english, project_management, presales_solution, customer_service, linux, shell_scripting, windows_ad, virtualization, cloud, containers, monitoring, automation_ops, database, middleware, storage, ha_performance, itil_itsm, hardware_ops, office_tools, security_fundamentals, firewall, ids_ips, waf, security_products, sec_ops, incident_response, vulnerability_mgmt, pentest, web_security, code_audit, secure_dev, red_blue, security_research, reverse_engineering, malware_analysis, threat_intel, cyber_recon, endpoint_security, data_security, cryptography, iam, business_security, cloud_security, ot_iot_security, ai_security, classified_protection, security_compliance, security_mgmt, tcp_ip, routing_switching, network_arch, packet_analysis, network_services\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4467,
+  "completion_tokens": 345,
+  "total_tokens": 4812,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4467
+ },
+ "ok": true
+}

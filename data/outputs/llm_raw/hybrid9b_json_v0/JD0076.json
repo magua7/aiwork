@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0076",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.06,
+ "prompt_chars": 6845,
+ "candidates": [
+  "algorithms",
+  "communication",
+  "golang",
+  "linux",
+  "professionalism",
+  "python",
+  "scripting",
+  "shell_scripting",
+  "tcp_ip",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"linux\", \"shell_scripting\", \"windows_ad\", \"python\", \"golang\", \"scripting\", \"communication\", \"professionalism\"],\n\"排除\": {\"algorithms\": \"JD 原文仅要求'扎实的计算机基础知识'，未明确提及'数据结构与算法'或'算法基础'的具体技能要求，属于根据行业惯例推测。\"},\n\"补充\": [\"windows_ad\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3331,
+  "completion_tokens": 93,
+  "total_tokens": 3424,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3331
+ },
+ "ok": true
+}

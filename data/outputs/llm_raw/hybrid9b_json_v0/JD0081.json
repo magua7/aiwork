@@ -1,0 +1,31 @@
+{
+ "jd_id": "JD0081",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.35,
+ "prompt_chars": 6294,
+ "candidates": [
+  "communication",
+  "network_programming",
+  "professionalism",
+  "routing_switching",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"network_programming\": \"JD 原文仅提到‘对网络数据进行深度分析’，属于数据分析或故障排查范畴，未提及‘网络编程’、'socket'、'epoll'等编程开发技能，不符合编程类技能定义。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3103,
+  "completion_tokens": 89,
+  "total_tokens": 3192,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3103
+ },
+ "ok": true
+}

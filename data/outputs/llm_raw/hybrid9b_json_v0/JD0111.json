@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0111",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 12.56,
+ "prompt_chars": 7839,
+ "candidates": [
+  "automation_ops",
+  "containers",
+  "database",
+  "golang",
+  "ha_performance",
+  "hardware_ops",
+  "incident_response",
+  "java",
+  "linux",
+  "monitoring",
+  "professionalism",
+  "python",
+  "shell_scripting",
+  "software_testing"
+ ],
+ "content": "{\n\"保留\": [\"incident_response\", \"linux\", \"shell_scripting\", \"containers\", \"monitoring\", \"automation_ops\", \"database\", \"ha_performance\", \"hardware_ops\", \"python\", \"java\", \"golang\", \"software_testing\", \"professionalism\"],\n\"排除\": {\n\"incident_response\": \"虽然 JD 提到了'故障应急'和'应急预案'，但候选词'incident_response'的命中片段中包含了'混沌演练'，而 JD 原文中'混沌演练'出现在'部署提效与稳定性治理'职责下，用于检验高可用，并非作为应急响应技能的要求，且候选片段将两者混淆，导致匹配逻辑不严谨。\",\n\"linux\": \"候选词'linux'的命中片段中包含了'Unix/Linux操作系统'，但 JD 原文仅将其列为'热爱'的领域，并未像其他技能（如 Java、Python）那样明确要求'熟悉'或'掌握'，且'热爱'属于通用素质而非具体技能要求。\",\n\"shell_scripting\": \"候选词'shell_scripting'的命中片段中包含了'容器化 k8s'，而 JD 原文中'容器化 k8s'是作为'优先'条件列出的，并非核心技能要求，且候选片段将核心要求与优先条件混杂。\",\n\"containers\": \"候选词'containers'的命中片段中包含了'ServiceMesh'，而 JD 原文中'ServiceMesh'是作为'优先'条件列出的，并非核心技能要求，且候选片段将核心要求与优先条件混杂。\",\n\"monitoring\": \"候选词'monitoring'的命中片段中包含了'容量规划'，而 JD 原文中'容量规划'是作为'高可用、容灾与性能优化'职责下的具体工作内容，并非监控技能本身，且候选片段将不同职责下的内容混杂。\",\n\"automation_ops\": \"候选词'automation_ops'的命中片段中包含了职位名称和投递时间等无关信息，且 JD 原文中'自动化运维'是岗位职责描述，而非对求职者'熟悉'或'掌握'的具体技能要求（尽管隐含，但按严格字面匹配标准，JD 未出现'熟悉自动化运维'等表述）。\",\n\"database\": \"候选词'database'的命中片段中包含了'Redis'，而 JD 原文中'Redis'是作为'优先'条件列出的，并非核心技能要求，且候选片段将核心要求与优先条件混杂。\",\n\"ha_performance\": \"候选词'ha_performance'的命中片段中包含了'混沌演练'，而 JD 原文中'混沌演练'是用于检验高可用的手段，属于稳定性治理职责，而非高可用技能本身，且候选片段将不同职责下的内容混杂。\",\n\"hardware_ops\": \"候选词'hardware_ops'的命中片段中包含了'算法框架'，而 JD 原文中'算法框架'是作为'优先'条件列出的，并非核心技能要求，且候选片段将核心要求与优先条件混杂。\",\n\"software_testing\": \"候选词'software_testing'的命中片段中包含了'故障应急'和'应急预案'等内容，这些属于运维职责而非软件测试技能，且 JD 原文中并未提及任何与软件测试相关的技能要求。\",\n\"professionalism\": \"候选词'professionalism'的命中片段中包含了'勇于迎接挑战'等通用素质描述，而 JD 原文中'勇于迎接挑战'是作为'乐于尝试新事物'的具体表现，属于通用素质而非专业技能要求。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3997,
+  "completion_tokens": 756,
+  "total_tokens": 4753,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3997
+ },
+ "ok": true
+}

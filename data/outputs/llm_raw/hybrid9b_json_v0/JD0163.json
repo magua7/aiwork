@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0163",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.24,
+ "prompt_chars": 7295,
+ "candidates": [
+  "business_security",
+  "c_cpp",
+  "communication",
+  "data_analysis",
+  "ha_performance",
+  "java",
+  "llm_app",
+  "ml_dl",
+  "presales_solution",
+  "professionalism",
+  "python",
+  "sec_ops"
+ ],
+ "content": "{\n\"保留\": [\"sec_ops\", \"business_security\", \"ha_performance\", \"python\", \"java\", \"c_cpp\", \"data_analysis\", \"ml_dl\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"presales_solution\": \"JD 原文中‘方案设计与工程落地’指的是技术方案的落地实施，而非售前销售或客户交流，且未出现‘售前’、‘投标’、‘客户’等关键词。\"\n},\n\"补充\": [\"security_fundamentals\", \"security_research\", \"scripting\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3666,
+  "completion_tokens": 123,
+  "total_tokens": 3789,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3666
+ },
+ "ok": true
+}

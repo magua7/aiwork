@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0170",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 9.44,
+ "prompt_chars": 3562,
+ "content": "{\"岗位类别\": \"安全运营服务\", \"学历要求\": \"本科\", \"经验要求\": \"5 年以上\", \"技能\": [\"sec_ops\", \"incident_response\", \"vulnerability_mgmt\", \"pentest\", \"web_security\", \"cloud_security\", \"data_security\", \"ai_security\", \"database\", \"python\", \"data_analysis\", \"ml_dl\", \"communication\", \"professionalism\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 1747,
+  "completion_tokens": 82,
+  "total_tokens": 1829,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1747
+ },
+ "ok": true
+}

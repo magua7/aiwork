@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0167",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.64,
+ "prompt_chars": 6997,
+ "candidates": [
+  "business_security",
+  "c_cpp",
+  "communication",
+  "data_analysis",
+  "llm_app",
+  "pentest",
+  "presales_solution",
+  "python"
+ ],
+ "content": "{\n\"保留\": [\"pentest\", \"business_security\", \"python\", \"c_cpp\", \"data_analysis\", \"llm_app\", \"communication\"],\n\"排除\": {\n\"presales_solution\": \"JD 中提到的‘解决方案’是指内部风控策略与自动化处置的技术方案，而非面向客户的售前销售或投标活动。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3550,
+  "completion_tokens": 80,
+  "total_tokens": 3630,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3550
+ },
+ "ok": true
+}

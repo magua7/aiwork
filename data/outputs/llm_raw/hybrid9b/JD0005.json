@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0005",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.48,
+ "prompt_chars": 7331,
+ "candidates": [
+  "vulnerability_mgmt",
+  "pentest",
+  "secure_dev",
+  "red_blue",
+  "classified_protection",
+  "security_compliance",
+  "security_mgmt",
+  "software_testing",
+  "communication"
+ ],
+ "content": "保留: 1,2,4,5,6,7,8,9\n排除: 3(职位名称出现不代表要求技能); 无\n补充: security_fundamentals, security_research, security_compliance, communication",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3693,
+  "completion_tokens": 49,
+  "total_tokens": 3742,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3693
+ },
+ "ok": true
+}

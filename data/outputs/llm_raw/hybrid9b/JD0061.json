@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0061",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 9.02,
+ "prompt_chars": 8822,
+ "candidates": [
+  "pentest",
+  "linux",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "ha_performance",
+  "python",
+  "golang",
+  "web_dev",
+  "version_control",
+  "software_testing",
+  "llm_app",
+  "professionalism"
+ ],
+ "content": "保留: 3,7,8,9,11,12,13\n排除: 1(大模型经验非渗透测试);2(原文未提及 Linux 系统，仅提及 Linux 基本功);4(原文未提及监控工具名称，仅提及搭建体系);5(原文未提及自动化运维工具，仅提及编写逻辑);6(原文未提及高可用架构，仅提及稳定性保障);10(原文提及 AI 工具，未提及 Git 版本控制);12(原文提及 Agent 框架，但\"职位名称\"和\"岗位背景\"中的大模型描述属于公司业务描述而非求职者技能要求，仅加分项第 4 点明确提及 LLM SDK/Agent 框架，故该候选部分命中但主要依据不足，且原文未明确写\"大模型应用开发\"这一技能点，仅列举了具体框架);13(原文\"解决问题的能力\"属于通用素质，未明确写\"学习能力\"或\"责任心\"等具体词汇，且\"钻研能力\"不等于\"学习能力\"，\"责任心\"在期望特质中明确提及，但\"学习能力\"未明确提及，故排除)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4565,
+  "completion_tokens": 245,
+  "total_tokens": 4810,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4565
+ },
+ "ok": true
+}

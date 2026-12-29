@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0131",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 9.15,
+ "prompt_chars": 8650,
+ "candidates": [
+  "tcp_ip",
+  "automation_ops",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "java",
+  "c_cpp",
+  "rust",
+  "web_dev",
+  "algorithms",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留: 1, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16\n排除: 2(职位名称含词非技能要求); 3(描述系统属性非求职者技能); 4(描述芯片硬件非运维技能); 13(未明确提及大模型应用开发); 17(职责描述非售前技能)\n补充: web_dev, ml_dl, algorithms, python, java, c_cpp, rust, data_analysis, communication, professionalism, project_management, tcp_ip",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4420,
+  "completion_tokens": 130,
+  "total_tokens": 4550,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4420
+ },
+ "ok": true
+}

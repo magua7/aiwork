@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0168",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 12.21,
+ "prompt_chars": 7955,
+ "candidates": [
+  "ai_security",
+  "algorithms",
+  "business_security",
+  "c_cpp",
+  "communication",
+  "data_analysis",
+  "database",
+  "llm_app",
+  "ml_dl",
+  "professionalism",
+  "python",
+  "security_compliance"
+ ],
+ "content": "{\"保留\": [\"business_security\", \"ai_security\", \"security_compliance\", \"database\", \"python\", \"c_cpp\", \"algorithms\", \"data_analysis\", \"ml_dl\", \"llm_app\", \"communication\", \"professionalism\"], \"排除\": {\"security_compliance\": \"原文仅提及‘风险控制’、‘用户安全’等业务场景，未出现‘合规’、‘审计’、‘风险管理’等对应技能词，且‘风险控制’属于业务目标而非合规技能。\", \"business_security\": \"原文虽提及‘反作弊’、‘风控’，但结合岗位名称‘算法工程师’及上下文，此处指利用算法解决业务问题，而非要求求职者具备‘业务安全与风控反作弊’这一独立的安全领域专业技能（如反欺诈策略制定、风控体系建设等），属于业务场景描述而非技能要求。\"}, \"补充\": [\"llm_app\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4012,
+  "completion_tokens": 184,
+  "total_tokens": 4196,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4012
+ },
+ "ok": true
+}

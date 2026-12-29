@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0077",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 6.61,
+ "prompt_chars": 7557,
+ "candidates": [
+  "vulnerability_mgmt",
+  "reverse_engineering",
+  "data_security",
+  "cryptography",
+  "ai_security",
+  "security_compliance",
+  "storage",
+  "ha_performance",
+  "algorithms",
+  "embedded",
+  "ml_dl",
+  "llm_app"
+ ],
+ "content": "保留：1, 3, 4, 5, 11\n排除：2(反向工程是攻击手段，非要求掌握逆向技能); 6(安全审计指工具开发，非合规审计); 7(存储机制指模型参数，非通用存储技术); 8(机密计算非高可用容灾); 9(顶会成果非算法基础要求); 10(TEE 是机密计算，非嵌入式开发); 12(大模型安全非应用开发)\n补充：security_research, secure_dev, code_audit",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3847,
+  "completion_tokens": 119,
+  "total_tokens": 3966,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3847
+ },
+ "ok": true
+}

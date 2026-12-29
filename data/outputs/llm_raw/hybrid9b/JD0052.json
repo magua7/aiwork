@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0052",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.57,
+ "prompt_chars": 7791,
+ "candidates": [
+  "packet_analysis",
+  "security_products",
+  "sec_ops",
+  "incident_response",
+  "web_security",
+  "red_blue",
+  "reverse_engineering",
+  "monitoring",
+  "database",
+  "python",
+  "java",
+  "c_cpp",
+  "embedded",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16\n排除: 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3995,
+  "completion_tokens": 51,
+  "total_tokens": 4046,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3995
+ },
+ "ok": true
+}

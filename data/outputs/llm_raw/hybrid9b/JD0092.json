@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0092",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.68,
+ "prompt_chars": 6753,
+ "candidates": [
+  "linux",
+  "automation_ops",
+  "ha_performance",
+  "python",
+  "golang",
+  "data_analysis",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,7\n排除: 6(职位名称含大数据但职责未要求数据分析技能); 无\n补充: data_analysis,linux",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3376,
+  "completion_tokens": 39,
+  "total_tokens": 3415,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3376
+ },
+ "ok": true
+}

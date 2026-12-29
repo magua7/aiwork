@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0035",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.43,
+ "prompt_chars": 3528,
+ "content": "{\"岗位类别\": \"运维/技术支持\", \"学历要求\": \"本科\", \"经验要求\": \"应届/在校\", \"技能\": [\"tcp_ip\", \"network_services\", \"linux\", \"windows_ad\", \"monitoring\", \"hardware_ops\", \"cert_cisco\", \"cert_cloud_vendor\", \"communication\", \"documentation\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 1750,
+  "completion_tokens": 66,
+  "total_tokens": 1816,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1750
+ },
+ "ok": true
+}

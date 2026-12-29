@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0088",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 5.57,
+ "prompt_chars": 7341,
+ "candidates": [
+  "security_compliance",
+  "linux",
+  "shell_scripting",
+  "cloud",
+  "monitoring",
+  "database",
+  "middleware",
+  "ha_performance",
+  "data_analysis",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 2,3,4,5,6,7,9,10,11\n排除: 1(仅出现在业务描述中，非技能要求);8(原文未明确提及高可用/容灾/性能优化);12(方案制定属职责描述，非售前/解决方案技能)\n补充: python,containers",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3667,
+  "completion_tokens": 74,
+  "total_tokens": 3741,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3667
+ },
+ "ok": true
+}

@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0032",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.68,
+ "prompt_chars": 6559,
+ "candidates": [
+  "routing_switching",
+  "network_arch",
+  "security_products",
+  "security_compliance",
+  "linux",
+  "shell_scripting",
+  "cert_huawei",
+  "cert_cisco"
+ ],
+ "content": "保留: 1,2,3,5,6,7,8\n排除: 4(风险评估不等于安全合规/审计/风险管理)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3285,
+  "completion_tokens": 36,
+  "total_tokens": 3321,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3285
+ },
+ "ok": true
+}

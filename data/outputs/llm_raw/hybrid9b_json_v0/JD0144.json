@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0144",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.12,
+ "prompt_chars": 8255,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "containers",
+  "data_analysis",
+  "ha_performance",
+  "java",
+  "linux",
+  "llm_app",
+  "monitoring",
+  "professionalism",
+  "project_management",
+  "python",
+  "scripting",
+  "shell_scripting"
+ ],
+ "content": "{\n\"保留\": [\"linux\", \"shell_scripting\", \"cloud\", \"containers\", \"monitoring\", \"automation_ops\", \"python\", \"java\", \"scripting\", \"llm_app\", \"professionalism\", \"project_management\"],\n\"排除\": {\"data_analysis\": \"JD 中仅提及专业名称包含'数据科学'，未要求求职者具备数据分析技能；'数据处理'在优先条件中仅指代项目经验类型，非具体技能要求。\"},\n\"补充\": [\"network_arch\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4225,
+  "completion_tokens": 109,
+  "total_tokens": 4334,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4225
+ },
+ "ok": true
+}

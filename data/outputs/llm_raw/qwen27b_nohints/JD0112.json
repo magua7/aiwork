@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0112",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 30.37,
+ "prompt_chars": 3987,
+ "content": "{\"岗位类别\": \"网络工程\", \"学历要求\": \"本科\", \"经验要求\": \"应届/在校\", \"技能\": [\"routing_switching\", \"network_arch\", \"firewall\", \"tcp_ip\", \"packet_analysis\", \"cert_huawei\", \"cert_cisco\", \"cert_softexam\", \"communication\", \"customer_service\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 2025,
+  "completion_tokens": 70,
+  "total_tokens": 2095,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2025
+ },
+ "ok": true
+}

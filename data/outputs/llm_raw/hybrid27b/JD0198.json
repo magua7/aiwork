@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0198",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 37.98,
+ "prompt_chars": 7261,
+ "candidates": [
+  "business_security",
+  "ai_security",
+  "algorithms",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "project_management"
+ ],
+ "content": "保留：1,2,4,6\n排除：3(原文未明确提及数据结构与算法基础);5(原文侧重模型研发与训练，未提及 RAG/Agent 等应用开发);7(原文仅提及项目经验，未要求项目管理能力)\n补充：python,java,c_cpp,web_dev,scripting,ml_dl,algorithms,version_control,software_testing,data_analysis,embedded,communication,documentation,professionalism,english,project_management,presales_solution,customer_service,linux,shell_scripting,windows_ad,virtualization,cloud,containers,monitoring,automation_ops,database,middleware,storage,ha_performance,itil_itsm,hardware_ops,office_tools,python,java,c_cpp,csharp_dotnet,golang,rust,web_dev,network_programming,algorithms,version_control,software_testing,data_analysis,embedded,scripting,ml_dl,llm_app,cert_huawei,cert_cisco,cert_h3c,cert_cisp,cert_intl_security,cert_softexam,cert_oscp,cert_pmp,cert_ceh,cert_linux_k8s,cert_dengbao,cert_cloud_vendor,cert_english,communication,documentation,professionalism,english,project_management,presales_solution,customer_service,security_fundamentals,firewall,ids_ips,waf,security_products,sec_ops,incident_response,vulnerability_mgmt,pentest,web_security,code_audit,secure_dev,red_blue,security_research,reverse_engineering,malware_analysis,threat_intel,cyber_recon,endpoint_security,data_security,cryptography,iam,business_security,cloud_security,ot_iot_security,ai_security,classified_protection,security_compliance,security_mgmt,tcp_ip,routing_switching,network_arch,packet_analysis,network_services",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3748,
+  "completion_tokens": 379,
+  "total_tokens": 4127,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3748
+ },
+ "ok": true
+}

@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0145",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.49,
+ "prompt_chars": 7562,
+ "candidates": [
+  "security_products",
+  "pentest",
+  "web_security",
+  "secure_dev",
+  "reverse_engineering",
+  "endpoint_security",
+  "cryptography",
+  "security_mgmt",
+  "linux",
+  "virtualization",
+  "hardware_ops",
+  "web_dev",
+  "algorithms",
+  "communication"
+ ],
+ "content": "保留: 1,2,4,5,6,7,8,9,10,11,12,13,14\n排除: 3(原文仅列举领域，未明确要求该技能)\n补充: security_products,reverse_engineering,endpoint_security,security_mgmt,linux,hardware_ops,algorithms,communication",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3840,
+  "completion_tokens": 74,
+  "total_tokens": 3914,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3840
+ },
+ "ok": true
+}

@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0090",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.45,
+ "prompt_chars": 7388,
+ "candidates": [
+  "ai_security",
+  "java",
+  "llm_app",
+  "pentest",
+  "professionalism",
+  "python",
+  "scripting",
+  "secure_dev",
+  "security_compliance",
+  "vulnerability_mgmt",
+  "web_security"
+ ],
+ "content": "{\n  \"保留\": [\"vulnerability_mgmt\", \"pentest\", \"web_security\", \"secure_dev\", \"ai_security\", \"security_compliance\", \"python\", \"java\", \"scripting\", \"llm_app\", \"professionalism\"],\n  \"排除\": {},\n  \"补充\": [\"cryptography\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3723,
+  "completion_tokens": 69,
+  "total_tokens": 3792,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3723
+ },
+ "ok": true
+}

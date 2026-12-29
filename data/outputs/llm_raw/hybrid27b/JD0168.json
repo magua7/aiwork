@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0168",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 5.25,
+ "prompt_chars": 7959,
+ "candidates": [
+  "business_security",
+  "ai_security",
+  "security_compliance",
+  "database",
+  "python",
+  "c_cpp",
+  "algorithms",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留：1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12\n排除：3(仅描述业务场景，非合规审计要求)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4048,
+  "completion_tokens": 55,
+  "total_tokens": 4103,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4048
+ },
+ "ok": true
+}

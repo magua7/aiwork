@@ -1,0 +1,964 @@
+skill,name,category,tp,pred_n,gold_n,precision,recall,f1,system
+communication,沟通表达与团队协作,soft,75,76,76,0.9868421052631579,0.9868421052631579,0.9868421052631579,regex
+professionalism,学习能力、责任心与抗压,soft,69,72,70,0.9583333333333334,0.9857142857142858,0.971830985915493,regex
+python,Python,dev,55,55,56,1.0,0.9821428571428571,0.9909909909909909,regex
+linux,Linux 系统,sys,46,46,47,1.0,0.9787234042553191,0.989247311827957,regex
+tcp_ip,TCP/IP 与网络协议基础,net,30,30,39,1.0,0.7692307692307693,0.8695652173913044,regex
+monitoring,监控、日志与可观测性,sys,33,35,33,0.9428571428571428,1.0,0.9705882352941176,regex
+documentation,文档与报告撰写,soft,12,12,33,1.0,0.36363636363636365,0.5333333333333333,regex
+database,数据库与 SQL,sys,31,34,31,0.9117647058823529,1.0,0.9538461538461539,regex
+golang,Go,dev,21,21,31,1.0,0.6774193548387096,0.8076923076923077,regex
+shell_scripting,Shell/PowerShell 脚本,sys,27,27,28,1.0,0.9642857142857143,0.9818181818181818,regex
+automation_ops,自动化运维、CI/CD 与 IaC,sys,24,27,27,0.8888888888888888,0.8888888888888888,0.8888888888888888,regex
+data_analysis,数据分析与大数据,dev,24,24,24,1.0,1.0,1.0,regex
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,22,26,23,0.8461538461538461,0.9565217391304348,0.8979591836734695,regex
+ha_performance,高可用、容灾与性能优化,sys,23,47,23,0.48936170212765956,1.0,0.6571428571428571,regex
+c_cpp,C/C++,dev,22,22,22,1.0,1.0,1.0,regex
+containers,容器与 Kubernetes,sys,21,21,21,1.0,1.0,1.0,regex
+cloud,云平台与云计算,sys,21,27,21,0.7777777777777778,1.0,0.8750000000000001,regex
+web_security,Web 安全与常见漏洞原理,sec,17,17,20,1.0,0.85,0.9189189189189189,regex
+security_research,安全研究与漏洞挖掘,sec,18,20,19,0.9,0.9473684210526315,0.9230769230769231,regex
+routing_switching,路由交换与网络设备配置,net,17,19,18,0.8947368421052632,0.9444444444444444,0.918918918918919,regex
+ml_dl,机器学习与深度学习,ai,15,18,18,0.8333333333333334,0.8333333333333334,0.8333333333333334,regex
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,12,18,18,0.6666666666666666,0.6666666666666666,0.6666666666666666,regex
+java,Java,dev,17,17,17,1.0,1.0,1.0,regex
+hardware_ops,硬件、机房与桌面运维,sys,16,31,17,0.5161290322580645,0.9411764705882353,0.6666666666666666,regex
+middleware,中间件与消息队列,sys,16,17,16,0.9411764705882353,1.0,0.9696969696969697,regex
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,15,16,16,0.9375,0.9375,0.9375,regex
+customer_service,服务意识与售后支持,soft,11,13,16,0.8461538461538461,0.6875,0.7586206896551724,regex
+pentest,渗透测试与攻防工具,sec,15,19,15,0.7894736842105263,1.0,0.8823529411764706,regex
+security_compliance,安全合规、审计与风险管理,sec,14,17,15,0.8235294117647058,0.9333333333333333,0.8749999999999999,regex
+ai_security,AI 与大模型安全,sec,14,19,15,0.7368421052631579,0.9333333333333333,0.8235294117647058,regex
+business_security,业务安全与风控反作弊,sec,14,16,14,0.875,1.0,0.9333333333333333,regex
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,12,12,14,1.0,0.8571428571428571,0.923076923076923,regex
+data_security,数据安全与隐私保护,sec,13,13,13,1.0,1.0,1.0,regex
+scripting,脚本编写（泛指）,dev,13,14,13,0.9285714285714286,1.0,0.962962962962963,regex
+iam,身份认证、权限管理与零信任,sec,10,10,13,1.0,0.7692307692307693,0.8695652173913044,regex
+network_arch,网络规划设计、组网与实施,net,11,12,12,0.9166666666666666,0.9166666666666666,0.9166666666666666,regex
+endpoint_security,终端/主机安全（EDR 等）,sec,9,9,12,1.0,0.75,0.8571428571428571,regex
+security_mgmt,安全体系建设与安全管理,sec,10,14,12,0.7142857142857143,0.8333333333333334,0.7692307692307692,regex
+network_programming,网络编程与高性能网络,dev,11,13,11,0.8461538461538461,1.0,0.9166666666666666,regex
+red_blue,红蓝对抗与攻防演练,sec,7,7,11,1.0,0.6363636363636364,0.7777777777777778,regex
+sec_ops,安全运营与安全监控,sec,9,13,11,0.6923076923076923,0.8181818181818182,0.7500000000000001,regex
+firewall,防火墙与访问控制策略,sec,11,20,11,0.55,1.0,0.7096774193548387,regex
+incident_response,应急响应与安全事件处置,sec,9,20,11,0.45,0.8181818181818182,0.5806451612903226,regex
+windows_ad,Windows Server 与域环境,sys,10,10,10,1.0,1.0,1.0,regex
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,6,6,10,1.0,0.6,0.7499999999999999,regex
+presales_solution,售前、解决方案与客户交流,soft,10,29,10,0.3448275862068966,1.0,0.5128205128205129,regex
+storage,存储技术,sys,9,9,9,1.0,1.0,1.0,regex
+cryptography,密码学与加密技术,sec,9,9,9,1.0,1.0,1.0,regex
+english,英语能力,soft,3,3,9,1.0,0.3333333333333333,0.5,regex
+virtualization,虚拟化技术,sys,8,9,8,0.8888888888888888,1.0,0.9411764705882353,regex
+code_audit,代码审计与软件成分分析,sec,8,10,8,0.8,1.0,0.888888888888889,regex
+security_products,安全设备与安全厂商产品,sec,7,11,8,0.6363636363636364,0.875,0.7368421052631579,regex
+project_management,项目管理与协调推进,soft,7,16,8,0.4375,0.875,0.5833333333333334,regex
+security_fundamentals,网络安全基础知识,sec,2,2,8,1.0,0.25,0.4,regex
+cloud_security,云安全与容器安全,sec,7,7,7,1.0,1.0,1.0,regex
+algorithms,数据结构与算法基础,dev,7,17,7,0.4117647058823529,1.0,0.5833333333333334,regex
+packet_analysis,抓包与流量分析,net,6,6,6,1.0,1.0,1.0,regex
+waf,WAF（Web 应用防火墙）,sec,6,6,6,1.0,1.0,1.0,regex
+web_dev,Web 前后端开发,dev,5,12,6,0.4166666666666667,0.8333333333333334,0.5555555555555556,regex
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,5,5,5,1.0,1.0,1.0,regex
+office_tools,办公软件（Office 等）,sys,5,5,5,1.0,1.0,1.0,regex
+ids_ips,IDS/IPS 入侵检测与防御,sec,5,5,5,1.0,1.0,1.0,regex
+version_control,Git/SVN 版本控制,dev,4,4,5,1.0,0.8,0.888888888888889,regex
+reverse_engineering,逆向工程与二进制安全,sec,5,7,5,0.7142857142857143,1.0,0.8333333333333333,regex
+embedded,嵌入式与底层开发,dev,4,5,5,0.8,0.8,0.8000000000000002,regex
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,4,4,4,1.0,1.0,1.0,regex
+classified_protection,网络安全等级保护（等保）,sec,3,3,3,1.0,1.0,1.0,regex
+rust,Rust,dev,3,3,3,1.0,1.0,1.0,regex
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,2,2,3,1.0,0.6666666666666666,0.8,regex
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,2,2,2,1.0,1.0,1.0,regex
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,2,2,2,1.0,1.0,1.0,regex
+software_testing,软件测试,dev,2,11,2,0.18181818181818182,1.0,0.3076923076923077,regex
+threat_intel,威胁情报,sec,0,0,2,0.0,0.0,0.0,regex
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,1,1,1.0,1.0,1.0,regex
+cert_h3c,H3C 认证,cert,1,1,1,1.0,1.0,1.0,regex
+malware_analysis,恶意样本与病毒分析,sec,1,1,1,1.0,1.0,1.0,regex
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,0,0,1,0.0,0.0,0.0,regex
+cyber_recon,网络空间测绘与信息收集,sec,0,2,0,0.0,0.0,0.0,regex
+communication,沟通表达与团队协作,soft,75,82,76,0.9146341463414634,0.9868421052631579,0.949367088607595,hybrid27b
+professionalism,学习能力、责任心与抗压,soft,70,75,70,0.9333333333333333,1.0,0.9655172413793104,hybrid27b
+python,Python,dev,56,63,56,0.8888888888888888,1.0,0.9411764705882353,hybrid27b
+linux,Linux 系统,sys,46,57,47,0.8070175438596491,0.9787234042553191,0.8846153846153846,hybrid27b
+tcp_ip,TCP/IP 与网络协议基础,net,32,35,39,0.9142857142857143,0.8205128205128205,0.8648648648648648,hybrid27b
+monitoring,监控、日志与可观测性,sys,32,40,33,0.8,0.9696969696969697,0.8767123287671234,hybrid27b
+documentation,文档与报告撰写,soft,25,32,33,0.78125,0.7575757575757576,0.7692307692307692,hybrid27b
+database,数据库与 SQL,sys,31,37,31,0.8378378378378378,1.0,0.911764705882353,hybrid27b
+golang,Go,dev,29,36,31,0.8055555555555556,0.9354838709677419,0.8656716417910448,hybrid27b
+shell_scripting,Shell/PowerShell 脚本,sys,27,41,28,0.6585365853658537,0.9642857142857143,0.782608695652174,hybrid27b
+automation_ops,自动化运维、CI/CD 与 IaC,sys,26,31,27,0.8387096774193549,0.9629629629629629,0.896551724137931,hybrid27b
+data_analysis,数据分析与大数据,dev,22,25,24,0.88,0.9166666666666666,0.8979591836734694,hybrid27b
+ha_performance,高可用、容灾与性能优化,sys,22,28,23,0.7857142857142857,0.9565217391304348,0.8627450980392156,hybrid27b
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,21,26,23,0.8076923076923077,0.9130434782608695,0.8571428571428572,hybrid27b
+c_cpp,C/C++,dev,22,27,22,0.8148148148148148,1.0,0.8979591836734693,hybrid27b
+containers,容器与 Kubernetes,sys,21,30,21,0.7,1.0,0.8235294117647058,hybrid27b
+cloud,云平台与云计算,sys,18,25,21,0.72,0.8571428571428571,0.782608695652174,hybrid27b
+web_security,Web 安全与常见漏洞原理,sec,19,27,20,0.7037037037037037,0.95,0.8085106382978724,hybrid27b
+security_research,安全研究与漏洞挖掘,sec,18,24,19,0.75,0.9473684210526315,0.8372093023255814,hybrid27b
+routing_switching,路由交换与网络设备配置,net,18,23,18,0.782608695652174,1.0,0.878048780487805,hybrid27b
+ml_dl,机器学习与深度学习,ai,16,21,18,0.7619047619047619,0.8888888888888888,0.8205128205128205,hybrid27b
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,15,22,18,0.6818181818181818,0.8333333333333334,0.7499999999999999,hybrid27b
+hardware_ops,硬件、机房与桌面运维,sys,17,23,17,0.7391304347826086,1.0,0.85,hybrid27b
+java,Java,dev,17,24,17,0.7083333333333334,1.0,0.8292682926829268,hybrid27b
+middleware,中间件与消息队列,sys,16,24,16,0.6666666666666666,1.0,0.8,hybrid27b
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,15,22,16,0.6818181818181818,0.9375,0.7894736842105263,hybrid27b
+customer_service,服务意识与售后支持,soft,13,19,16,0.6842105263157895,0.8125,0.742857142857143,hybrid27b
+security_compliance,安全合规、审计与风险管理,sec,15,20,15,0.75,1.0,0.8571428571428571,hybrid27b
+pentest,渗透测试与攻防工具,sec,15,23,15,0.6521739130434783,1.0,0.7894736842105263,hybrid27b
+ai_security,AI 与大模型安全,sec,14,22,15,0.6363636363636364,0.9333333333333333,0.7567567567567568,hybrid27b
+business_security,业务安全与风控反作弊,sec,12,16,14,0.75,0.8571428571428571,0.7999999999999999,hybrid27b
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,10,19,14,0.5263157894736842,0.7142857142857143,0.6060606060606061,hybrid27b
+iam,身份认证、权限管理与零信任,sec,12,16,13,0.75,0.9230769230769231,0.8275862068965517,hybrid27b
+data_security,数据安全与隐私保护,sec,13,19,13,0.6842105263157895,1.0,0.8125000000000001,hybrid27b
+scripting,脚本编写（泛指）,dev,13,32,13,0.40625,1.0,0.5777777777777777,hybrid27b
+network_arch,网络规划设计、组网与实施,net,11,17,12,0.6470588235294118,0.9166666666666666,0.7586206896551724,hybrid27b
+security_mgmt,安全体系建设与安全管理,sec,10,17,12,0.5882352941176471,0.8333333333333334,0.6896551724137931,hybrid27b
+endpoint_security,终端/主机安全（EDR 等）,sec,9,15,12,0.6,0.75,0.6666666666666665,hybrid27b
+red_blue,红蓝对抗与攻防演练,sec,11,18,11,0.6111111111111112,1.0,0.7586206896551725,hybrid27b
+firewall,防火墙与访问控制策略,sec,11,19,11,0.5789473684210527,1.0,0.7333333333333334,hybrid27b
+sec_ops,安全运营与安全监控,sec,9,15,11,0.6,0.8181818181818182,0.6923076923076923,hybrid27b
+network_programming,网络编程与高性能网络,dev,8,15,11,0.5333333333333333,0.7272727272727273,0.6153846153846153,hybrid27b
+incident_response,应急响应与安全事件处置,sec,10,29,11,0.3448275862068966,0.9090909090909091,0.5000000000000001,hybrid27b
+presales_solution,售前、解决方案与客户交流,soft,9,16,10,0.5625,0.9,0.6923076923076923,hybrid27b
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,7,11,10,0.6363636363636364,0.7,0.6666666666666666,hybrid27b
+windows_ad,Windows Server 与域环境,sys,8,15,10,0.5333333333333333,0.8,0.64,hybrid27b
+cryptography,密码学与加密技术,sec,9,15,9,0.6,1.0,0.7499999999999999,hybrid27b
+storage,存储技术,sys,9,16,9,0.5625,1.0,0.72,hybrid27b
+english,英语能力,soft,5,13,9,0.38461538461538464,0.5555555555555556,0.4545454545454546,hybrid27b
+code_audit,代码审计与软件成分分析,sec,8,14,8,0.5714285714285714,1.0,0.7272727272727273,hybrid27b
+virtualization,虚拟化技术,sys,8,14,8,0.5714285714285714,1.0,0.7272727272727273,hybrid27b
+project_management,项目管理与协调推进,soft,7,16,8,0.4375,0.875,0.5833333333333334,hybrid27b
+security_products,安全设备与安全厂商产品,sec,6,15,8,0.4,0.75,0.5217391304347827,hybrid27b
+security_fundamentals,网络安全基础知识,sec,4,16,8,0.25,0.5,0.3333333333333333,hybrid27b
+cloud_security,云安全与容器安全,sec,7,16,7,0.4375,1.0,0.6086956521739131,hybrid27b
+algorithms,数据结构与算法基础,dev,6,14,7,0.42857142857142855,0.8571428571428571,0.5714285714285714,hybrid27b
+waf,WAF（Web 应用防火墙）,sec,6,12,6,0.5,1.0,0.6666666666666666,hybrid27b
+web_dev,Web 前后端开发,dev,6,13,6,0.46153846153846156,1.0,0.631578947368421,hybrid27b
+packet_analysis,抓包与流量分析,net,6,13,6,0.46153846153846156,1.0,0.631578947368421,hybrid27b
+embedded,嵌入式与底层开发,dev,5,10,5,0.5,1.0,0.6666666666666666,hybrid27b
+reverse_engineering,逆向工程与二进制安全,sec,5,10,5,0.5,1.0,0.6666666666666666,hybrid27b
+ids_ips,IDS/IPS 入侵检测与防御,sec,5,11,5,0.45454545454545453,1.0,0.625,hybrid27b
+office_tools,办公软件（Office 等）,sys,4,10,5,0.4,0.8,0.5333333333333333,hybrid27b
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,3,9,5,0.3333333333333333,0.6,0.42857142857142855,hybrid27b
+version_control,Git/SVN 版本控制,dev,3,17,5,0.17647058823529413,0.6,0.2727272727272727,hybrid27b
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,4,11,4,0.36363636363636365,1.0,0.5333333333333333,hybrid27b
+rust,Rust,dev,3,8,3,0.375,1.0,0.5454545454545454,hybrid27b
+classified_protection,网络安全等级保护（等保）,sec,3,10,3,0.3,1.0,0.4615384615384615,hybrid27b
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,2,9,3,0.2222222222222222,0.6666666666666666,0.3333333333333333,hybrid27b
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,2,9,2,0.2222222222222222,1.0,0.3636363636363636,hybrid27b
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,2,9,2,0.2222222222222222,1.0,0.3636363636363636,hybrid27b
+software_testing,软件测试,dev,2,10,2,0.2,1.0,0.33333333333333337,hybrid27b
+threat_intel,威胁情报,sec,0,6,2,0.0,0.0,0.0,hybrid27b
+malware_analysis,恶意样本与病毒分析,sec,1,7,1,0.14285714285714285,1.0,0.25,hybrid27b
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,8,1,0.125,1.0,0.2222222222222222,hybrid27b
+cert_h3c,H3C 认证,cert,1,8,1,0.125,1.0,0.2222222222222222,hybrid27b
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,0,7,1,0.0,0.0,0.0,hybrid27b
+cert_ceh,CEH/Security+ 等安全认证,cert,0,7,0,0.0,0.0,0.0,hybrid27b
+cert_dengbao,等保测评师,cert,0,7,0,0.0,0.0,0.0,hybrid27b
+cert_oscp,OSCP/OSWE/OSEP 等 OffSec 认证,cert,0,7,0,0.0,0.0,0.0,hybrid27b
+csharp_dotnet,C#/.NET,dev,0,6,0,0.0,0.0,0.0,hybrid27b
+cert_pmp,PMP/项目管理认证,cert,0,7,0,0.0,0.0,0.0,hybrid27b
+cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,0,7,0,0.0,0.0,0.0,hybrid27b
+cert_english,英语等级证书（CET-4/6）,cert,0,7,0,0.0,0.0,0.0,hybrid27b
+cyber_recon,网络空间测绘与信息收集,sec,0,5,0,0.0,0.0,0.0,hybrid27b
+communication,沟通表达与团队协作,soft,75,75,76,1.0,0.9868421052631579,0.9933774834437086,hybrid27b_keeponly
+professionalism,学习能力、责任心与抗压,soft,69,71,70,0.971830985915493,0.9857142857142858,0.9787234042553192,hybrid27b_keeponly
+python,Python,dev,55,55,56,1.0,0.9821428571428571,0.9909909909909909,hybrid27b_keeponly
+linux,Linux 系统,sys,46,46,47,1.0,0.9787234042553191,0.989247311827957,hybrid27b_keeponly
+tcp_ip,TCP/IP 与网络协议基础,net,30,30,39,1.0,0.7692307692307693,0.8695652173913044,hybrid27b_keeponly
+monitoring,监控、日志与可观测性,sys,32,33,33,0.9696969696969697,0.9696969696969697,0.9696969696969697,hybrid27b_keeponly
+documentation,文档与报告撰写,soft,12,12,33,1.0,0.36363636363636365,0.5333333333333333,hybrid27b_keeponly
+database,数据库与 SQL,sys,31,32,31,0.96875,1.0,0.9841269841269841,hybrid27b_keeponly
+golang,Go,dev,20,20,31,1.0,0.6451612903225806,0.7843137254901961,hybrid27b_keeponly
+shell_scripting,Shell/PowerShell 脚本,sys,27,27,28,1.0,0.9642857142857143,0.9818181818181818,hybrid27b_keeponly
+automation_ops,自动化运维、CI/CD 与 IaC,sys,23,23,27,1.0,0.8518518518518519,0.92,hybrid27b_keeponly
+data_analysis,数据分析与大数据,dev,22,22,24,1.0,0.9166666666666666,0.9565217391304348,hybrid27b_keeponly
+ha_performance,高可用、容灾与性能优化,sys,22,23,23,0.9565217391304348,0.9565217391304348,0.9565217391304348,hybrid27b_keeponly
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,21,21,23,1.0,0.9130434782608695,0.9545454545454545,hybrid27b_keeponly
+c_cpp,C/C++,dev,22,22,22,1.0,1.0,1.0,hybrid27b_keeponly
+containers,容器与 Kubernetes,sys,21,21,21,1.0,1.0,1.0,hybrid27b_keeponly
+cloud,云平台与云计算,sys,18,20,21,0.9,0.8571428571428571,0.8780487804878048,hybrid27b_keeponly
+web_security,Web 安全与常见漏洞原理,sec,17,17,20,1.0,0.85,0.9189189189189189,hybrid27b_keeponly
+security_research,安全研究与漏洞挖掘,sec,17,17,19,1.0,0.8947368421052632,0.9444444444444444,hybrid27b_keeponly
+routing_switching,路由交换与网络设备配置,net,17,17,18,1.0,0.9444444444444444,0.9714285714285714,hybrid27b_keeponly
+ml_dl,机器学习与深度学习,ai,15,15,18,1.0,0.8333333333333334,0.9090909090909091,hybrid27b_keeponly
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,11,12,18,0.9166666666666666,0.6111111111111112,0.7333333333333334,hybrid27b_keeponly
+java,Java,dev,17,17,17,1.0,1.0,1.0,hybrid27b_keeponly
+hardware_ops,硬件、机房与桌面运维,sys,16,17,17,0.9411764705882353,0.9411764705882353,0.9411764705882353,hybrid27b_keeponly
+middleware,中间件与消息队列,sys,16,16,16,1.0,1.0,1.0,hybrid27b_keeponly
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,15,15,16,1.0,0.9375,0.967741935483871,hybrid27b_keeponly
+customer_service,服务意识与售后支持,soft,11,12,16,0.9166666666666666,0.6875,0.7857142857142857,hybrid27b_keeponly
+pentest,渗透测试与攻防工具,sec,15,16,15,0.9375,1.0,0.967741935483871,hybrid27b_keeponly
+security_compliance,安全合规、审计与风险管理,sec,14,14,15,1.0,0.9333333333333333,0.9655172413793104,hybrid27b_keeponly
+ai_security,AI 与大模型安全,sec,13,14,15,0.9285714285714286,0.8666666666666667,0.896551724137931,hybrid27b_keeponly
+business_security,业务安全与风控反作弊,sec,12,13,14,0.9230769230769231,0.8571428571428571,0.888888888888889,hybrid27b_keeponly
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,10,10,14,1.0,0.7142857142857143,0.8333333333333333,hybrid27b_keeponly
+data_security,数据安全与隐私保护,sec,13,13,13,1.0,1.0,1.0,hybrid27b_keeponly
+scripting,脚本编写（泛指）,dev,13,14,13,0.9285714285714286,1.0,0.962962962962963,hybrid27b_keeponly
+iam,身份认证、权限管理与零信任,sec,10,10,13,1.0,0.7692307692307693,0.8695652173913044,hybrid27b_keeponly
+security_mgmt,安全体系建设与安全管理,sec,10,10,12,1.0,0.8333333333333334,0.9090909090909091,hybrid27b_keeponly
+network_arch,网络规划设计、组网与实施,net,10,10,12,1.0,0.8333333333333334,0.9090909090909091,hybrid27b_keeponly
+endpoint_security,终端/主机安全（EDR 等）,sec,9,9,12,1.0,0.75,0.8571428571428571,hybrid27b_keeponly
+firewall,防火墙与访问控制策略,sec,11,13,11,0.8461538461538461,1.0,0.9166666666666666,hybrid27b_keeponly
+sec_ops,安全运营与安全监控,sec,9,10,11,0.9,0.8181818181818182,0.8571428571428572,hybrid27b_keeponly
+network_programming,网络编程与高性能网络,dev,8,8,11,1.0,0.7272727272727273,0.8421052631578948,hybrid27b_keeponly
+red_blue,红蓝对抗与攻防演练,sec,7,7,11,1.0,0.6363636363636364,0.7777777777777778,hybrid27b_keeponly
+incident_response,应急响应与安全事件处置,sec,9,19,11,0.47368421052631576,0.8181818181818182,0.6,hybrid27b_keeponly
+presales_solution,售前、解决方案与客户交流,soft,9,10,10,0.9,0.9,0.9,hybrid27b_keeponly
+windows_ad,Windows Server 与域环境,sys,8,8,10,1.0,0.8,0.888888888888889,hybrid27b_keeponly
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,5,5,10,1.0,0.5,0.6666666666666666,hybrid27b_keeponly
+storage,存储技术,sys,9,9,9,1.0,1.0,1.0,hybrid27b_keeponly
+cryptography,密码学与加密技术,sec,9,9,9,1.0,1.0,1.0,hybrid27b_keeponly
+english,英语能力,soft,3,3,9,1.0,0.3333333333333333,0.5,hybrid27b_keeponly
+code_audit,代码审计与软件成分分析,sec,8,8,8,1.0,1.0,1.0,hybrid27b_keeponly
+virtualization,虚拟化技术,sys,8,8,8,1.0,1.0,1.0,hybrid27b_keeponly
+project_management,项目管理与协调推进,soft,7,7,8,1.0,0.875,0.9333333333333333,hybrid27b_keeponly
+security_products,安全设备与安全厂商产品,sec,5,7,8,0.7142857142857143,0.625,0.6666666666666666,hybrid27b_keeponly
+security_fundamentals,网络安全基础知识,sec,2,2,8,1.0,0.25,0.4,hybrid27b_keeponly
+cloud_security,云安全与容器安全,sec,7,7,7,1.0,1.0,1.0,hybrid27b_keeponly
+algorithms,数据结构与算法基础,dev,6,7,7,0.8571428571428571,0.8571428571428571,0.8571428571428571,hybrid27b_keeponly
+packet_analysis,抓包与流量分析,net,6,6,6,1.0,1.0,1.0,hybrid27b_keeponly
+waf,WAF（Web 应用防火墙）,sec,6,6,6,1.0,1.0,1.0,hybrid27b_keeponly
+web_dev,Web 前后端开发,dev,5,5,6,1.0,0.8333333333333334,0.9090909090909091,hybrid27b_keeponly
+reverse_engineering,逆向工程与二进制安全,sec,5,5,5,1.0,1.0,1.0,hybrid27b_keeponly
+ids_ips,IDS/IPS 入侵检测与防御,sec,5,5,5,1.0,1.0,1.0,hybrid27b_keeponly
+office_tools,办公软件（Office 等）,sys,4,4,5,1.0,0.8,0.888888888888889,hybrid27b_keeponly
+embedded,嵌入式与底层开发,dev,4,4,5,1.0,0.8,0.888888888888889,hybrid27b_keeponly
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,3,3,5,1.0,0.6,0.7499999999999999,hybrid27b_keeponly
+version_control,Git/SVN 版本控制,dev,3,3,5,1.0,0.6,0.7499999999999999,hybrid27b_keeponly
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,4,4,4,1.0,1.0,1.0,hybrid27b_keeponly
+classified_protection,网络安全等级保护（等保）,sec,3,3,3,1.0,1.0,1.0,hybrid27b_keeponly
+rust,Rust,dev,3,3,3,1.0,1.0,1.0,hybrid27b_keeponly
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,2,2,3,1.0,0.6666666666666666,0.8,hybrid27b_keeponly
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,2,2,2,1.0,1.0,1.0,hybrid27b_keeponly
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,2,2,2,1.0,1.0,1.0,hybrid27b_keeponly
+software_testing,软件测试,dev,2,2,2,1.0,1.0,1.0,hybrid27b_keeponly
+threat_intel,威胁情报,sec,0,0,2,0.0,0.0,0.0,hybrid27b_keeponly
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,1,1,1.0,1.0,1.0,hybrid27b_keeponly
+cert_h3c,H3C 认证,cert,1,1,1,1.0,1.0,1.0,hybrid27b_keeponly
+malware_analysis,恶意样本与病毒分析,sec,1,1,1,1.0,1.0,1.0,hybrid27b_keeponly
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,0,0,1,0.0,0.0,0.0,hybrid27b_keeponly
+communication,沟通表达与团队协作,soft,76,86,76,0.8837209302325582,1.0,0.9382716049382717,hybrid9b
+professionalism,学习能力、责任心与抗压,soft,68,77,70,0.8831168831168831,0.9714285714285714,0.9251700680272108,hybrid9b
+python,Python,dev,52,54,56,0.9629629629629629,0.9285714285714286,0.9454545454545454,hybrid9b
+linux,Linux 系统,sys,44,51,47,0.8627450980392157,0.9361702127659575,0.8979591836734694,hybrid9b
+tcp_ip,TCP/IP 与网络协议基础,net,26,26,39,1.0,0.6666666666666666,0.8,hybrid9b
+monitoring,监控、日志与可观测性,sys,31,40,33,0.775,0.9393939393939394,0.8493150684931509,hybrid9b
+documentation,文档与报告撰写,soft,15,24,33,0.625,0.45454545454545453,0.5263157894736842,hybrid9b
+database,数据库与 SQL,sys,28,36,31,0.7777777777777778,0.9032258064516129,0.835820895522388,hybrid9b
+golang,Go,dev,21,26,31,0.8076923076923077,0.6774193548387096,0.7368421052631579,hybrid9b
+shell_scripting,Shell/PowerShell 脚本,sys,25,37,28,0.6756756756756757,0.8928571428571429,0.7692307692307693,hybrid9b
+automation_ops,自动化运维、CI/CD 与 IaC,sys,25,29,27,0.8620689655172413,0.9259259259259259,0.8928571428571429,hybrid9b
+data_analysis,数据分析与大数据,dev,20,28,24,0.7142857142857143,0.8333333333333334,0.7692307692307692,hybrid9b
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,22,28,23,0.7857142857142857,0.9565217391304348,0.8627450980392156,hybrid9b
+ha_performance,高可用、容灾与性能优化,sys,21,34,23,0.6176470588235294,0.9130434782608695,0.7368421052631579,hybrid9b
+c_cpp,C/C++,dev,21,21,22,1.0,0.9545454545454546,0.9767441860465117,hybrid9b
+containers,容器与 Kubernetes,sys,21,24,21,0.875,1.0,0.9333333333333333,hybrid9b
+cloud,云平台与云计算,sys,17,23,21,0.7391304347826086,0.8095238095238095,0.7727272727272727,hybrid9b
+web_security,Web 安全与常见漏洞原理,sec,17,20,20,0.85,0.85,0.85,hybrid9b
+security_research,安全研究与漏洞挖掘,sec,16,28,19,0.5714285714285714,0.8421052631578947,0.6808510638297872,hybrid9b
+routing_switching,路由交换与网络设备配置,net,16,16,18,1.0,0.8888888888888888,0.9411764705882353,hybrid9b
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,11,14,18,0.7857142857142857,0.6111111111111112,0.6875000000000001,hybrid9b
+ml_dl,机器学习与深度学习,ai,13,22,18,0.5909090909090909,0.7222222222222222,0.65,hybrid9b
+java,Java,dev,16,18,17,0.8888888888888888,0.9411764705882353,0.9142857142857143,hybrid9b
+hardware_ops,硬件、机房与桌面运维,sys,15,26,17,0.5769230769230769,0.8823529411764706,0.6976744186046512,hybrid9b
+middleware,中间件与消息队列,sys,16,22,16,0.7272727272727273,1.0,0.8421052631578948,hybrid9b
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,14,19,16,0.7368421052631579,0.875,0.7999999999999999,hybrid9b
+customer_service,服务意识与售后支持,soft,11,19,16,0.5789473684210527,0.6875,0.6285714285714286,hybrid9b
+ai_security,AI 与大模型安全,sec,14,19,15,0.7368421052631579,0.9333333333333333,0.8235294117647058,hybrid9b
+pentest,渗透测试与攻防工具,sec,13,21,15,0.6190476190476191,0.8666666666666667,0.7222222222222222,hybrid9b
+security_compliance,安全合规、审计与风险管理,sec,14,34,15,0.4117647058823529,0.9333333333333333,0.5714285714285713,hybrid9b
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,11,23,14,0.4782608695652174,0.7857142857142857,0.5945945945945946,hybrid9b
+business_security,业务安全与风控反作弊,sec,9,18,14,0.5,0.6428571428571429,0.5625000000000001,hybrid9b
+scripting,脚本编写（泛指）,dev,13,23,13,0.5652173913043478,1.0,0.7222222222222222,hybrid9b
+data_security,数据安全与隐私保护,sec,13,25,13,0.52,1.0,0.6842105263157895,hybrid9b
+iam,身份认证、权限管理与零信任,sec,7,11,13,0.6363636363636364,0.5384615384615384,0.5833333333333334,hybrid9b
+network_arch,网络规划设计、组网与实施,net,10,15,12,0.6666666666666666,0.8333333333333334,0.7407407407407408,hybrid9b
+security_mgmt,安全体系建设与安全管理,sec,11,28,12,0.39285714285714285,0.9166666666666666,0.55,hybrid9b
+endpoint_security,终端/主机安全（EDR 等）,sec,5,13,12,0.38461538461538464,0.4166666666666667,0.4,hybrid9b
+red_blue,红蓝对抗与攻防演练,sec,10,12,11,0.8333333333333334,0.9090909090909091,0.8695652173913043,hybrid9b
+network_programming,网络编程与高性能网络,dev,11,17,11,0.6470588235294118,1.0,0.7857142857142858,hybrid9b
+sec_ops,安全运营与安全监控,sec,9,12,11,0.75,0.8181818181818182,0.7826086956521738,hybrid9b
+firewall,防火墙与访问控制策略,sec,11,18,11,0.6111111111111112,1.0,0.7586206896551725,hybrid9b
+incident_response,应急响应与安全事件处置,sec,7,21,11,0.3333333333333333,0.6363636363636364,0.43749999999999994,hybrid9b
+windows_ad,Windows Server 与域环境,sys,7,9,10,0.7777777777777778,0.7,0.7368421052631577,hybrid9b
+presales_solution,售前、解决方案与客户交流,soft,10,21,10,0.47619047619047616,1.0,0.6451612903225806,hybrid9b
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,3,8,10,0.375,0.3,0.33333333333333326,hybrid9b
+storage,存储技术,sys,9,15,9,0.6,1.0,0.7499999999999999,hybrid9b
+cryptography,密码学与加密技术,sec,9,15,9,0.6,1.0,0.7499999999999999,hybrid9b
+english,英语能力,soft,4,15,9,0.26666666666666666,0.4444444444444444,0.33333333333333337,hybrid9b
+virtualization,虚拟化技术,sys,7,9,8,0.7777777777777778,0.875,0.823529411764706,hybrid9b
+code_audit,代码审计与软件成分分析,sec,7,12,8,0.5833333333333334,0.875,0.7000000000000001,hybrid9b
+security_products,安全设备与安全厂商产品,sec,6,18,8,0.3333333333333333,0.75,0.46153846153846156,hybrid9b
+project_management,项目管理与协调推进,soft,7,27,8,0.25925925925925924,0.875,0.39999999999999997,hybrid9b
+security_fundamentals,网络安全基础知识,sec,4,32,8,0.125,0.5,0.2,hybrid9b
+algorithms,数据结构与算法基础,dev,7,19,7,0.3684210526315789,1.0,0.5384615384615384,hybrid9b
+cloud_security,云安全与容器安全,sec,7,26,7,0.2692307692307692,1.0,0.42424242424242425,hybrid9b
+packet_analysis,抓包与流量分析,net,6,6,6,1.0,1.0,1.0,hybrid9b
+waf,WAF（Web 应用防火墙）,sec,5,6,6,0.8333333333333334,0.8333333333333334,0.8333333333333334,hybrid9b
+web_dev,Web 前后端开发,dev,5,8,6,0.625,0.8333333333333334,0.7142857142857143,hybrid9b
+ids_ips,IDS/IPS 入侵检测与防御,sec,4,5,5,0.8,0.8,0.8000000000000002,hybrid9b
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,5,8,5,0.625,1.0,0.7692307692307693,hybrid9b
+embedded,嵌入式与底层开发,dev,4,6,5,0.6666666666666666,0.8,0.7272727272727272,hybrid9b
+office_tools,办公软件（Office 等）,sys,5,9,5,0.5555555555555556,1.0,0.7142857142857143,hybrid9b
+reverse_engineering,逆向工程与二进制安全,sec,5,17,5,0.29411764705882354,1.0,0.45454545454545453,hybrid9b
+version_control,Git/SVN 版本控制,dev,4,18,5,0.2222222222222222,0.8,0.3478260869565218,hybrid9b
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,2,5,4,0.4,0.5,0.4444444444444445,hybrid9b
+rust,Rust,dev,3,4,3,0.75,1.0,0.8571428571428571,hybrid9b
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,2,5,3,0.4,0.6666666666666666,0.5,hybrid9b
+classified_protection,网络安全等级保护（等保）,sec,3,10,3,0.3,1.0,0.4615384615384615,hybrid9b
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,1,4,2,0.25,0.5,0.3333333333333333,hybrid9b
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,1,4,2,0.25,0.5,0.3333333333333333,hybrid9b
+software_testing,软件测试,dev,2,15,2,0.13333333333333333,1.0,0.23529411764705882,hybrid9b
+threat_intel,威胁情报,sec,0,6,2,0.0,0.0,0.0,hybrid9b
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,1,4,1,0.25,1.0,0.4,hybrid9b
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,4,1,0.25,1.0,0.4,hybrid9b
+malware_analysis,恶意样本与病毒分析,sec,1,6,1,0.16666666666666666,1.0,0.2857142857142857,hybrid9b
+cert_h3c,H3C 认证,cert,0,3,1,0.0,0.0,0.0,hybrid9b
+cert_ceh,CEH/Security+ 等安全认证,cert,0,3,0,0.0,0.0,0.0,hybrid9b
+cert_dengbao,等保测评师,cert,0,3,0,0.0,0.0,0.0,hybrid9b
+cert_oscp,OSCP/OSWE/OSEP 等 OffSec 认证,cert,0,3,0,0.0,0.0,0.0,hybrid9b
+cert_pmp,PMP/项目管理认证,cert,0,3,0,0.0,0.0,0.0,hybrid9b
+cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,0,3,0,0.0,0.0,0.0,hybrid9b
+cert_english,英语等级证书（CET-4/6）,cert,0,3,0,0.0,0.0,0.0,hybrid9b
+csharp_dotnet,C#/.NET,dev,0,3,0,0.0,0.0,0.0,hybrid9b
+cyber_recon,网络空间测绘与信息收集,sec,0,1,0,0.0,0.0,0.0,hybrid9b
+communication,沟通表达与团队协作,soft,75,76,76,0.9868421052631579,0.9868421052631579,0.9868421052631579,hybrid9b_keeponly
+professionalism,学习能力、责任心与抗压,soft,67,70,70,0.9571428571428572,0.9571428571428572,0.9571428571428572,hybrid9b_keeponly
+python,Python,dev,52,52,56,1.0,0.9285714285714286,0.962962962962963,hybrid9b_keeponly
+linux,Linux 系统,sys,43,43,47,1.0,0.9148936170212766,0.9555555555555556,hybrid9b_keeponly
+tcp_ip,TCP/IP 与网络协议基础,net,26,26,39,1.0,0.6666666666666666,0.8,hybrid9b_keeponly
+monitoring,监控、日志与可观测性,sys,31,32,33,0.96875,0.9393939393939394,0.9538461538461539,hybrid9b_keeponly
+documentation,文档与报告撰写,soft,11,11,33,1.0,0.3333333333333333,0.5,hybrid9b_keeponly
+database,数据库与 SQL,sys,28,31,31,0.9032258064516129,0.9032258064516129,0.9032258064516129,hybrid9b_keeponly
+golang,Go,dev,20,20,31,1.0,0.6451612903225806,0.7843137254901961,hybrid9b_keeponly
+shell_scripting,Shell/PowerShell 脚本,sys,25,25,28,1.0,0.8928571428571429,0.9433962264150945,hybrid9b_keeponly
+automation_ops,自动化运维、CI/CD 与 IaC,sys,23,24,27,0.9583333333333334,0.8518518518518519,0.9019607843137256,hybrid9b_keeponly
+data_analysis,数据分析与大数据,dev,20,20,24,1.0,0.8333333333333334,0.9090909090909091,hybrid9b_keeponly
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,22,24,23,0.9166666666666666,0.9565217391304348,0.9361702127659574,hybrid9b_keeponly
+ha_performance,高可用、容灾与性能优化,sys,21,32,23,0.65625,0.9130434782608695,0.7636363636363634,hybrid9b_keeponly
+c_cpp,C/C++,dev,21,21,22,1.0,0.9545454545454546,0.9767441860465117,hybrid9b_keeponly
+containers,容器与 Kubernetes,sys,21,21,21,1.0,1.0,1.0,hybrid9b_keeponly
+cloud,云平台与云计算,sys,17,22,21,0.7727272727272727,0.8095238095238095,0.7906976744186046,hybrid9b_keeponly
+web_security,Web 安全与常见漏洞原理,sec,16,16,20,1.0,0.8,0.888888888888889,hybrid9b_keeponly
+security_research,安全研究与漏洞挖掘,sec,15,15,19,1.0,0.7894736842105263,0.8823529411764706,hybrid9b_keeponly
+routing_switching,路由交换与网络设备配置,net,16,16,18,1.0,0.8888888888888888,0.9411764705882353,hybrid9b_keeponly
+ml_dl,机器学习与深度学习,ai,13,16,18,0.8125,0.7222222222222222,0.7647058823529411,hybrid9b_keeponly
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,10,10,18,1.0,0.5555555555555556,0.7142857142857143,hybrid9b_keeponly
+java,Java,dev,16,16,17,1.0,0.9411764705882353,0.9696969696969697,hybrid9b_keeponly
+hardware_ops,硬件、机房与桌面运维,sys,15,22,17,0.6818181818181818,0.8823529411764706,0.7692307692307693,hybrid9b_keeponly
+middleware,中间件与消息队列,sys,16,17,16,0.9411764705882353,1.0,0.9696969696969697,hybrid9b_keeponly
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,14,14,16,1.0,0.875,0.9333333333333333,hybrid9b_keeponly
+customer_service,服务意识与售后支持,soft,11,13,16,0.8461538461538461,0.6875,0.7586206896551724,hybrid9b_keeponly
+security_compliance,安全合规、审计与风险管理,sec,14,15,15,0.9333333333333333,0.9333333333333333,0.9333333333333333,hybrid9b_keeponly
+ai_security,AI 与大模型安全,sec,14,15,15,0.9333333333333333,0.9333333333333333,0.9333333333333333,hybrid9b_keeponly
+pentest,渗透测试与攻防工具,sec,13,17,15,0.7647058823529411,0.8666666666666667,0.8125,hybrid9b_keeponly
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,11,11,14,1.0,0.7857142857142857,0.88,hybrid9b_keeponly
+business_security,业务安全与风控反作弊,sec,9,11,14,0.8181818181818182,0.6428571428571429,0.7200000000000001,hybrid9b_keeponly
+data_security,数据安全与隐私保护,sec,13,13,13,1.0,1.0,1.0,hybrid9b_keeponly
+scripting,脚本编写（泛指）,dev,13,14,13,0.9285714285714286,1.0,0.962962962962963,hybrid9b_keeponly
+iam,身份认证、权限管理与零信任,sec,7,7,13,1.0,0.5384615384615384,0.7000000000000001,hybrid9b_keeponly
+network_arch,网络规划设计、组网与实施,net,10,10,12,1.0,0.8333333333333334,0.9090909090909091,hybrid9b_keeponly
+security_mgmt,安全体系建设与安全管理,sec,10,12,12,0.8333333333333334,0.8333333333333334,0.8333333333333334,hybrid9b_keeponly
+endpoint_security,终端/主机安全（EDR 等）,sec,5,5,12,1.0,0.4166666666666667,0.5882352941176471,hybrid9b_keeponly
+network_programming,网络编程与高性能网络,dev,11,11,11,1.0,1.0,1.0,hybrid9b_keeponly
+sec_ops,安全运营与安全监控,sec,9,11,11,0.8181818181818182,0.8181818181818182,0.8181818181818182,hybrid9b_keeponly
+firewall,防火墙与访问控制策略,sec,11,17,11,0.6470588235294118,1.0,0.7857142857142858,hybrid9b_keeponly
+red_blue,红蓝对抗与攻防演练,sec,7,7,11,1.0,0.6363636363636364,0.7777777777777778,hybrid9b_keeponly
+incident_response,应急响应与安全事件处置,sec,7,16,11,0.4375,0.6363636363636364,0.5185185185185185,hybrid9b_keeponly
+windows_ad,Windows Server 与域环境,sys,7,7,10,1.0,0.7,0.8235294117647058,hybrid9b_keeponly
+presales_solution,售前、解决方案与客户交流,soft,10,16,10,0.625,1.0,0.7692307692307693,hybrid9b_keeponly
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,2,2,10,1.0,0.2,0.33333333333333337,hybrid9b_keeponly
+storage,存储技术,sys,9,9,9,1.0,1.0,1.0,hybrid9b_keeponly
+cryptography,密码学与加密技术,sec,9,9,9,1.0,1.0,1.0,hybrid9b_keeponly
+english,英语能力,soft,3,3,9,1.0,0.3333333333333333,0.5,hybrid9b_keeponly
+virtualization,虚拟化技术,sys,7,7,8,1.0,0.875,0.9333333333333333,hybrid9b_keeponly
+code_audit,代码审计与软件成分分析,sec,7,8,8,0.875,0.875,0.875,hybrid9b_keeponly
+security_products,安全设备与安全厂商产品,sec,6,9,8,0.6666666666666666,0.75,0.7058823529411765,hybrid9b_keeponly
+project_management,项目管理与协调推进,soft,7,12,8,0.5833333333333334,0.875,0.7000000000000001,hybrid9b_keeponly
+security_fundamentals,网络安全基础知识,sec,2,2,8,1.0,0.25,0.4,hybrid9b_keeponly
+cloud_security,云安全与容器安全,sec,7,7,7,1.0,1.0,1.0,hybrid9b_keeponly
+algorithms,数据结构与算法基础,dev,7,13,7,0.5384615384615384,1.0,0.7000000000000001,hybrid9b_keeponly
+packet_analysis,抓包与流量分析,net,6,6,6,1.0,1.0,1.0,hybrid9b_keeponly
+waf,WAF（Web 应用防火墙）,sec,5,5,6,1.0,0.8333333333333334,0.9090909090909091,hybrid9b_keeponly
+web_dev,Web 前后端开发,dev,5,7,6,0.7142857142857143,0.8333333333333334,0.7692307692307692,hybrid9b_keeponly
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,5,5,5,1.0,1.0,1.0,hybrid9b_keeponly
+office_tools,办公软件（Office 等）,sys,5,5,5,1.0,1.0,1.0,hybrid9b_keeponly
+embedded,嵌入式与底层开发,dev,4,4,5,1.0,0.8,0.888888888888889,hybrid9b_keeponly
+version_control,Git/SVN 版本控制,dev,4,4,5,1.0,0.8,0.888888888888889,hybrid9b_keeponly
+ids_ips,IDS/IPS 入侵检测与防御,sec,4,4,5,1.0,0.8,0.888888888888889,hybrid9b_keeponly
+reverse_engineering,逆向工程与二进制安全,sec,5,7,5,0.7142857142857143,1.0,0.8333333333333333,hybrid9b_keeponly
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,2,2,4,1.0,0.5,0.6666666666666666,hybrid9b_keeponly
+classified_protection,网络安全等级保护（等保）,sec,3,3,3,1.0,1.0,1.0,hybrid9b_keeponly
+rust,Rust,dev,3,3,3,1.0,1.0,1.0,hybrid9b_keeponly
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,2,2,3,1.0,0.6666666666666666,0.8,hybrid9b_keeponly
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,1,1,2,1.0,0.5,0.6666666666666666,hybrid9b_keeponly
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,1,1,2,1.0,0.5,0.6666666666666666,hybrid9b_keeponly
+software_testing,软件测试,dev,2,7,2,0.2857142857142857,1.0,0.4444444444444445,hybrid9b_keeponly
+threat_intel,威胁情报,sec,0,0,2,0.0,0.0,0.0,hybrid9b_keeponly
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,1,1,1.0,1.0,1.0,hybrid9b_keeponly
+malware_analysis,恶意样本与病毒分析,sec,1,1,1,1.0,1.0,1.0,hybrid9b_keeponly
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,0,0,1,0.0,0.0,0.0,hybrid9b_keeponly
+cert_h3c,H3C 认证,cert,0,0,1,0.0,0.0,0.0,hybrid9b_keeponly
+communication,沟通表达与团队协作,soft,75,77,76,0.974025974025974,0.9868421052631579,0.9803921568627451,qwen27b_hints
+professionalism,学习能力、责任心与抗压,soft,61,64,70,0.953125,0.8714285714285714,0.9104477611940298,qwen27b_hints
+python,Python,dev,56,57,56,0.9824561403508771,1.0,0.9911504424778761,qwen27b_hints
+linux,Linux 系统,sys,47,51,47,0.9215686274509803,1.0,0.9591836734693878,qwen27b_hints
+tcp_ip,TCP/IP 与网络协议基础,net,29,31,39,0.9354838709677419,0.7435897435897436,0.8285714285714285,qwen27b_hints
+documentation,文档与报告撰写,soft,26,32,33,0.8125,0.7878787878787878,0.8,qwen27b_hints
+monitoring,监控、日志与可观测性,sys,19,19,33,1.0,0.5757575757575758,0.7307692307692308,qwen27b_hints
+golang,Go,dev,31,31,31,1.0,1.0,1.0,qwen27b_hints
+database,数据库与 SQL,sys,26,27,31,0.9629629629629629,0.8387096774193549,0.896551724137931,qwen27b_hints
+shell_scripting,Shell/PowerShell 脚本,sys,28,28,28,1.0,1.0,1.0,qwen27b_hints
+automation_ops,自动化运维、CI/CD 与 IaC,sys,20,20,27,1.0,0.7407407407407407,0.851063829787234,qwen27b_hints
+data_analysis,数据分析与大数据,dev,16,16,24,1.0,0.6666666666666666,0.8,qwen27b_hints
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,18,18,23,1.0,0.782608695652174,0.878048780487805,qwen27b_hints
+ha_performance,高可用、容灾与性能优化,sys,6,6,23,1.0,0.2608695652173913,0.41379310344827586,qwen27b_hints
+c_cpp,C/C++,dev,22,22,22,1.0,1.0,1.0,qwen27b_hints
+containers,容器与 Kubernetes,sys,20,20,21,1.0,0.9523809523809523,0.975609756097561,qwen27b_hints
+cloud,云平台与云计算,sys,18,18,21,1.0,0.8571428571428571,0.923076923076923,qwen27b_hints
+web_security,Web 安全与常见漏洞原理,sec,20,20,20,1.0,1.0,1.0,qwen27b_hints
+security_research,安全研究与漏洞挖掘,sec,18,18,19,1.0,0.9473684210526315,0.972972972972973,qwen27b_hints
+routing_switching,路由交换与网络设备配置,net,16,16,18,1.0,0.8888888888888888,0.9411764705882353,qwen27b_hints
+ml_dl,机器学习与深度学习,ai,15,15,18,1.0,0.8333333333333334,0.9090909090909091,qwen27b_hints
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,6,6,18,1.0,0.3333333333333333,0.5,qwen27b_hints
+java,Java,dev,17,17,17,1.0,1.0,1.0,qwen27b_hints
+hardware_ops,硬件、机房与桌面运维,sys,12,13,17,0.9230769230769231,0.7058823529411765,0.8000000000000002,qwen27b_hints
+middleware,中间件与消息队列,sys,13,13,16,1.0,0.8125,0.896551724137931,qwen27b_hints
+customer_service,服务意识与售后支持,soft,11,11,16,1.0,0.6875,0.8148148148148148,qwen27b_hints
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,7,7,16,1.0,0.4375,0.6086956521739131,qwen27b_hints
+pentest,渗透测试与攻防工具,sec,15,16,15,0.9375,1.0,0.967741935483871,qwen27b_hints
+ai_security,AI 与大模型安全,sec,14,17,15,0.8235294117647058,0.9333333333333333,0.8749999999999999,qwen27b_hints
+security_compliance,安全合规、审计与风险管理,sec,7,7,15,1.0,0.4666666666666667,0.6363636363636364,qwen27b_hints
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,9,11,14,0.8181818181818182,0.6428571428571429,0.7200000000000001,qwen27b_hints
+business_security,业务安全与风控反作弊,sec,6,6,14,1.0,0.42857142857142855,0.6,qwen27b_hints
+iam,身份认证、权限管理与零信任,sec,9,9,13,1.0,0.6923076923076923,0.8181818181818181,qwen27b_hints
+data_security,数据安全与隐私保护,sec,10,12,13,0.8333333333333334,0.7692307692307693,0.8,qwen27b_hints
+scripting,脚本编写（泛指）,dev,7,8,13,0.875,0.5384615384615384,0.6666666666666667,qwen27b_hints
+endpoint_security,终端/主机安全（EDR 等）,sec,9,9,12,1.0,0.75,0.8571428571428571,qwen27b_hints
+network_arch,网络规划设计、组网与实施,net,11,15,12,0.7333333333333333,0.9166666666666666,0.8148148148148148,qwen27b_hints
+security_mgmt,安全体系建设与安全管理,sec,4,5,12,0.8,0.3333333333333333,0.47058823529411764,qwen27b_hints
+red_blue,红蓝对抗与攻防演练,sec,10,10,11,1.0,0.9090909090909091,0.9523809523809523,qwen27b_hints
+network_programming,网络编程与高性能网络,dev,9,10,11,0.9,0.8181818181818182,0.8571428571428572,qwen27b_hints
+incident_response,应急响应与安全事件处置,sec,8,11,11,0.7272727272727273,0.7272727272727273,0.7272727272727273,qwen27b_hints
+sec_ops,安全运营与安全监控,sec,5,6,11,0.8333333333333334,0.45454545454545453,0.5882352941176471,qwen27b_hints
+firewall,防火墙与访问控制策略,sec,4,4,11,1.0,0.36363636363636365,0.5333333333333333,qwen27b_hints
+windows_ad,Windows Server 与域环境,sys,9,9,10,1.0,0.9,0.9473684210526316,qwen27b_hints
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,6,6,10,1.0,0.6,0.7499999999999999,qwen27b_hints
+presales_solution,售前、解决方案与客户交流,soft,3,3,10,1.0,0.3,0.4615384615384615,qwen27b_hints
+cryptography,密码学与加密技术,sec,9,9,9,1.0,1.0,1.0,qwen27b_hints
+english,英语能力,soft,9,9,9,1.0,1.0,1.0,qwen27b_hints
+storage,存储技术,sys,7,7,9,1.0,0.7777777777777778,0.8750000000000001,qwen27b_hints
+code_audit,代码审计与软件成分分析,sec,8,8,8,1.0,1.0,1.0,qwen27b_hints
+virtualization,虚拟化技术,sys,7,7,8,1.0,0.875,0.9333333333333333,qwen27b_hints
+security_fundamentals,网络安全基础知识,sec,8,10,8,0.8,1.0,0.888888888888889,qwen27b_hints
+project_management,项目管理与协调推进,soft,6,7,8,0.8571428571428571,0.75,0.7999999999999999,qwen27b_hints
+security_products,安全设备与安全厂商产品,sec,5,6,8,0.8333333333333334,0.625,0.7142857142857143,qwen27b_hints
+cloud_security,云安全与容器安全,sec,6,6,7,1.0,0.8571428571428571,0.923076923076923,qwen27b_hints
+algorithms,数据结构与算法基础,dev,6,8,7,0.75,0.8571428571428571,0.7999999999999999,qwen27b_hints
+waf,WAF（Web 应用防火墙）,sec,5,5,6,1.0,0.8333333333333334,0.9090909090909091,qwen27b_hints
+packet_analysis,抓包与流量分析,net,6,8,6,0.75,1.0,0.8571428571428571,qwen27b_hints
+web_dev,Web 前后端开发,dev,3,3,6,1.0,0.5,0.6666666666666666,qwen27b_hints
+version_control,Git/SVN 版本控制,dev,5,5,5,1.0,1.0,1.0,qwen27b_hints
+ids_ips,IDS/IPS 入侵检测与防御,sec,4,4,5,1.0,0.8,0.888888888888889,qwen27b_hints
+office_tools,办公软件（Office 等）,sys,4,5,5,0.8,0.8,0.8000000000000002,qwen27b_hints
+reverse_engineering,逆向工程与二进制安全,sec,3,3,5,1.0,0.6,0.7499999999999999,qwen27b_hints
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,2,2,5,1.0,0.4,0.5714285714285715,qwen27b_hints
+embedded,嵌入式与底层开发,dev,0,0,5,0.0,0.0,0.0,qwen27b_hints
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,4,4,4,1.0,1.0,1.0,qwen27b_hints
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,3,3,3,1.0,1.0,1.0,qwen27b_hints
+rust,Rust,dev,3,3,3,1.0,1.0,1.0,qwen27b_hints
+classified_protection,网络安全等级保护（等保）,sec,2,2,3,1.0,0.6666666666666666,0.8,qwen27b_hints
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,2,2,2,1.0,1.0,1.0,qwen27b_hints
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,2,3,2,0.6666666666666666,1.0,0.8,qwen27b_hints
+software_testing,软件测试,dev,1,1,2,1.0,0.5,0.6666666666666666,qwen27b_hints
+threat_intel,威胁情报,sec,0,0,2,0.0,0.0,0.0,qwen27b_hints
+cert_h3c,H3C 认证,cert,1,1,1,1.0,1.0,1.0,qwen27b_hints
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,1,2,1,0.5,1.0,0.6666666666666666,qwen27b_hints
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,2,1,0.5,1.0,0.6666666666666666,qwen27b_hints
+malware_analysis,恶意样本与病毒分析,sec,0,1,1,0.0,0.0,0.0,qwen27b_hints
+cert_oscp,OSCP/OSWE/OSEP 等 OffSec 认证,cert,0,1,0,0.0,0.0,0.0,qwen27b_hints
+cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,0,3,0,0.0,0.0,0.0,qwen27b_hints
+cert_ceh,CEH/Security+ 等安全认证,cert,0,1,0,0.0,0.0,0.0,qwen27b_hints
+communication,沟通表达与团队协作,soft,73,76,76,0.9605263157894737,0.9605263157894737,0.9605263157894737,qwen27b_nohints
+professionalism,学习能力、责任心与抗压,soft,61,68,70,0.8970588235294118,0.8714285714285714,0.8840579710144928,qwen27b_nohints
+python,Python,dev,56,59,56,0.9491525423728814,1.0,0.9739130434782608,qwen27b_nohints
+linux,Linux 系统,sys,47,55,47,0.8545454545454545,1.0,0.9215686274509803,qwen27b_nohints
+tcp_ip,TCP/IP 与网络协议基础,net,23,25,39,0.92,0.5897435897435898,0.71875,qwen27b_nohints
+documentation,文档与报告撰写,soft,25,28,33,0.8928571428571429,0.7575757575757576,0.819672131147541,qwen27b_nohints
+monitoring,监控、日志与可观测性,sys,27,35,33,0.7714285714285715,0.8181818181818182,0.7941176470588236,qwen27b_nohints
+golang,Go,dev,31,32,31,0.96875,1.0,0.9841269841269841,qwen27b_nohints
+database,数据库与 SQL,sys,27,27,31,1.0,0.8709677419354839,0.9310344827586207,qwen27b_nohints
+shell_scripting,Shell/PowerShell 脚本,sys,27,27,28,1.0,0.9642857142857143,0.9818181818181818,qwen27b_nohints
+automation_ops,自动化运维、CI/CD 与 IaC,sys,22,24,27,0.9166666666666666,0.8148148148148148,0.8627450980392156,qwen27b_nohints
+data_analysis,数据分析与大数据,dev,19,19,24,1.0,0.7916666666666666,0.8837209302325582,qwen27b_nohints
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,19,19,23,1.0,0.8260869565217391,0.9047619047619047,qwen27b_nohints
+ha_performance,高可用、容灾与性能优化,sys,10,10,23,1.0,0.43478260869565216,0.6060606060606061,qwen27b_nohints
+c_cpp,C/C++,dev,22,23,22,0.9565217391304348,1.0,0.9777777777777777,qwen27b_nohints
+containers,容器与 Kubernetes,sys,21,23,21,0.9130434782608695,1.0,0.9545454545454545,qwen27b_nohints
+cloud,云平台与云计算,sys,20,25,21,0.8,0.9523809523809523,0.8695652173913043,qwen27b_nohints
+web_security,Web 安全与常见漏洞原理,sec,20,20,20,1.0,1.0,1.0,qwen27b_nohints
+security_research,安全研究与漏洞挖掘,sec,17,17,19,1.0,0.8947368421052632,0.9444444444444444,qwen27b_nohints
+routing_switching,路由交换与网络设备配置,net,14,14,18,1.0,0.7777777777777778,0.8750000000000001,qwen27b_nohints
+ml_dl,机器学习与深度学习,ai,14,14,18,1.0,0.7777777777777778,0.8750000000000001,qwen27b_nohints
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,7,7,18,1.0,0.3888888888888889,0.56,qwen27b_nohints
+java,Java,dev,17,18,17,0.9444444444444444,1.0,0.9714285714285714,qwen27b_nohints
+hardware_ops,硬件、机房与桌面运维,sys,14,15,17,0.9333333333333333,0.8235294117647058,0.8749999999999999,qwen27b_nohints
+middleware,中间件与消息队列,sys,12,12,16,1.0,0.75,0.8571428571428571,qwen27b_nohints
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,10,12,16,0.8333333333333334,0.625,0.7142857142857143,qwen27b_nohints
+customer_service,服务意识与售后支持,soft,8,10,16,0.8,0.5,0.6153846153846154,qwen27b_nohints
+pentest,渗透测试与攻防工具,sec,15,16,15,0.9375,1.0,0.967741935483871,qwen27b_nohints
+ai_security,AI 与大模型安全,sec,15,22,15,0.6818181818181818,1.0,0.8108108108108109,qwen27b_nohints
+security_compliance,安全合规、审计与风险管理,sec,10,10,15,1.0,0.6666666666666666,0.8,qwen27b_nohints
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,12,17,14,0.7058823529411765,0.8571428571428571,0.7741935483870968,qwen27b_nohints
+business_security,业务安全与风控反作弊,sec,6,7,14,0.8571428571428571,0.42857142857142855,0.5714285714285714,qwen27b_nohints
+iam,身份认证、权限管理与零信任,sec,10,10,13,1.0,0.7692307692307693,0.8695652173913044,qwen27b_nohints
+data_security,数据安全与隐私保护,sec,11,13,13,0.8461538461538461,0.8461538461538461,0.8461538461538461,qwen27b_nohints
+scripting,脚本编写（泛指）,dev,5,10,13,0.5,0.38461538461538464,0.4347826086956522,qwen27b_nohints
+endpoint_security,终端/主机安全（EDR 等）,sec,11,11,12,1.0,0.9166666666666666,0.9565217391304348,qwen27b_nohints
+network_arch,网络规划设计、组网与实施,net,11,15,12,0.7333333333333333,0.9166666666666666,0.8148148148148148,qwen27b_nohints
+security_mgmt,安全体系建设与安全管理,sec,5,5,12,1.0,0.4166666666666667,0.5882352941176471,qwen27b_nohints
+red_blue,红蓝对抗与攻防演练,sec,10,10,11,1.0,0.9090909090909091,0.9523809523809523,qwen27b_nohints
+firewall,防火墙与访问控制策略,sec,10,10,11,1.0,0.9090909090909091,0.9523809523809523,qwen27b_nohints
+sec_ops,安全运营与安全监控,sec,8,9,11,0.8888888888888888,0.7272727272727273,0.7999999999999999,qwen27b_nohints
+incident_response,应急响应与安全事件处置,sec,10,15,11,0.6666666666666666,0.9090909090909091,0.7692307692307692,qwen27b_nohints
+network_programming,网络编程与高性能网络,dev,8,10,11,0.8,0.7272727272727273,0.761904761904762,qwen27b_nohints
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,9,9,10,1.0,0.9,0.9473684210526316,qwen27b_nohints
+windows_ad,Windows Server 与域环境,sys,8,9,10,0.8888888888888888,0.8,0.8421052631578948,qwen27b_nohints
+presales_solution,售前、解决方案与客户交流,soft,3,3,10,1.0,0.3,0.4615384615384615,qwen27b_nohints
+cryptography,密码学与加密技术,sec,9,9,9,1.0,1.0,1.0,qwen27b_nohints
+english,英语能力,soft,9,10,9,0.9,1.0,0.9473684210526316,qwen27b_nohints
+storage,存储技术,sys,8,8,9,1.0,0.8888888888888888,0.9411764705882353,qwen27b_nohints
+code_audit,代码审计与软件成分分析,sec,8,8,8,1.0,1.0,1.0,qwen27b_nohints
+virtualization,虚拟化技术,sys,7,8,8,0.875,0.875,0.875,qwen27b_nohints
+project_management,项目管理与协调推进,soft,6,8,8,0.75,0.75,0.75,qwen27b_nohints
+security_fundamentals,网络安全基础知识,sec,7,17,8,0.4117647058823529,0.875,0.56,qwen27b_nohints
+security_products,安全设备与安全厂商产品,sec,3,3,8,1.0,0.375,0.5454545454545454,qwen27b_nohints
+cloud_security,云安全与容器安全,sec,5,5,7,1.0,0.7142857142857143,0.8333333333333333,qwen27b_nohints
+algorithms,数据结构与算法基础,dev,6,10,7,0.6,0.8571428571428571,0.7058823529411764,qwen27b_nohints
+web_dev,Web 前后端开发,dev,4,4,6,1.0,0.6666666666666666,0.8,qwen27b_nohints
+packet_analysis,抓包与流量分析,net,5,8,6,0.625,0.8333333333333334,0.7142857142857143,qwen27b_nohints
+waf,WAF（Web 应用防火墙）,sec,3,3,6,1.0,0.5,0.6666666666666666,qwen27b_nohints
+version_control,Git/SVN 版本控制,dev,5,6,5,0.8333333333333334,1.0,0.9090909090909091,qwen27b_nohints
+reverse_engineering,逆向工程与二进制安全,sec,3,3,5,1.0,0.6,0.7499999999999999,qwen27b_nohints
+ids_ips,IDS/IPS 入侵检测与防御,sec,3,3,5,1.0,0.6,0.7499999999999999,qwen27b_nohints
+office_tools,办公软件（Office 等）,sys,3,4,5,0.75,0.6,0.6666666666666665,qwen27b_nohints
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,2,2,5,1.0,0.4,0.5714285714285715,qwen27b_nohints
+embedded,嵌入式与底层开发,dev,2,2,5,1.0,0.4,0.5714285714285715,qwen27b_nohints
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,4,4,4,1.0,1.0,1.0,qwen27b_nohints
+classified_protection,网络安全等级保护（等保）,sec,3,3,3,1.0,1.0,1.0,qwen27b_nohints
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,3,4,3,0.75,1.0,0.8571428571428571,qwen27b_nohints
+rust,Rust,dev,3,4,3,0.75,1.0,0.8571428571428571,qwen27b_nohints
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,2,2,2,1.0,1.0,1.0,qwen27b_nohints
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,2,3,2,0.6666666666666666,1.0,0.8,qwen27b_nohints
+software_testing,软件测试,dev,1,1,2,1.0,0.5,0.6666666666666666,qwen27b_nohints
+threat_intel,威胁情报,sec,0,1,2,0.0,0.0,0.0,qwen27b_nohints
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,2,1,0.5,1.0,0.6666666666666666,qwen27b_nohints
+cert_h3c,H3C 认证,cert,1,2,1,0.5,1.0,0.6666666666666666,qwen27b_nohints
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,1,3,1,0.3333333333333333,1.0,0.5,qwen27b_nohints
+malware_analysis,恶意样本与病毒分析,sec,0,1,1,0.0,0.0,0.0,qwen27b_nohints
+cert_pmp,PMP/项目管理认证,cert,0,1,0,0.0,0.0,0.0,qwen27b_nohints
+cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,0,2,0,0.0,0.0,0.0,qwen27b_nohints
+cert_ceh,CEH/Security+ 等安全认证,cert,0,1,0,0.0,0.0,0.0,qwen27b_nohints
+cert_dengbao,等保测评师,cert,0,1,0,0.0,0.0,0.0,qwen27b_nohints
+csharp_dotnet,C#/.NET,dev,0,1,0,0.0,0.0,0.0,qwen27b_nohints
+communication,沟通表达与团队协作,soft,76,95,76,0.8,1.0,0.888888888888889,qwen27b_recall
+professionalism,学习能力、责任心与抗压,soft,68,91,70,0.7472527472527473,0.9714285714285714,0.8447204968944099,qwen27b_recall
+python,Python,dev,56,59,56,0.9491525423728814,1.0,0.9739130434782608,qwen27b_recall
+linux,Linux 系统,sys,47,52,47,0.9038461538461539,1.0,0.9494949494949495,qwen27b_recall
+tcp_ip,TCP/IP 与网络协议基础,net,25,26,39,0.9615384615384616,0.6410256410256411,0.7692307692307693,qwen27b_recall
+documentation,文档与报告撰写,soft,29,42,33,0.6904761904761905,0.8787878787878788,0.7733333333333333,qwen27b_recall
+monitoring,监控、日志与可观测性,sys,20,22,33,0.9090909090909091,0.6060606060606061,0.7272727272727273,qwen27b_recall
+golang,Go,dev,30,32,31,0.9375,0.967741935483871,0.9523809523809523,qwen27b_recall
+database,数据库与 SQL,sys,27,30,31,0.9,0.8709677419354839,0.8852459016393444,qwen27b_recall
+shell_scripting,Shell/PowerShell 脚本,sys,27,29,28,0.9310344827586207,0.9642857142857143,0.9473684210526316,qwen27b_recall
+automation_ops,自动化运维、CI/CD 与 IaC,sys,21,24,27,0.875,0.7777777777777778,0.823529411764706,qwen27b_recall
+data_analysis,数据分析与大数据,dev,16,17,24,0.9411764705882353,0.6666666666666666,0.7804878048780487,qwen27b_recall
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,16,17,23,0.9411764705882353,0.6956521739130435,0.7999999999999999,qwen27b_recall
+ha_performance,高可用、容灾与性能优化,sys,6,8,23,0.75,0.2608695652173913,0.3870967741935483,qwen27b_recall
+c_cpp,C/C++,dev,22,24,22,0.9166666666666666,1.0,0.9565217391304348,qwen27b_recall
+containers,容器与 Kubernetes,sys,20,23,21,0.8695652173913043,0.9523809523809523,0.909090909090909,qwen27b_recall
+cloud,云平台与云计算,sys,18,20,21,0.9,0.8571428571428571,0.8780487804878048,qwen27b_recall
+web_security,Web 安全与常见漏洞原理,sec,20,20,20,1.0,1.0,1.0,qwen27b_recall
+security_research,安全研究与漏洞挖掘,sec,16,16,19,1.0,0.8421052631578947,0.9142857142857143,qwen27b_recall
+routing_switching,路由交换与网络设备配置,net,14,14,18,1.0,0.7777777777777778,0.8750000000000001,qwen27b_recall
+ml_dl,机器学习与深度学习,ai,13,15,18,0.8666666666666667,0.7222222222222222,0.7878787878787877,qwen27b_recall
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,8,8,18,1.0,0.4444444444444444,0.6153846153846153,qwen27b_recall
+java,Java,dev,17,19,17,0.8947368421052632,1.0,0.9444444444444444,qwen27b_recall
+hardware_ops,硬件、机房与桌面运维,sys,10,12,17,0.8333333333333334,0.5882352941176471,0.6896551724137931,qwen27b_recall
+middleware,中间件与消息队列,sys,12,15,16,0.8,0.75,0.7741935483870969,qwen27b_recall
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,8,8,16,1.0,0.5,0.6666666666666666,qwen27b_recall
+customer_service,服务意识与售后支持,soft,9,13,16,0.6923076923076923,0.5625,0.6206896551724138,qwen27b_recall
+pentest,渗透测试与攻防工具,sec,15,17,15,0.8823529411764706,1.0,0.9375,qwen27b_recall
+ai_security,AI 与大模型安全,sec,14,15,15,0.9333333333333333,0.9333333333333333,0.9333333333333333,qwen27b_recall
+security_compliance,安全合规、审计与风险管理,sec,9,9,15,1.0,0.6,0.7499999999999999,qwen27b_recall
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,9,15,14,0.6,0.6428571428571429,0.6206896551724138,qwen27b_recall
+business_security,业务安全与风控反作弊,sec,6,6,14,1.0,0.42857142857142855,0.6,qwen27b_recall
+iam,身份认证、权限管理与零信任,sec,10,10,13,1.0,0.7692307692307693,0.8695652173913044,qwen27b_recall
+data_security,数据安全与隐私保护,sec,10,11,13,0.9090909090909091,0.7692307692307693,0.8333333333333333,qwen27b_recall
+scripting,脚本编写（泛指）,dev,8,13,13,0.6153846153846154,0.6153846153846154,0.6153846153846154,qwen27b_recall
+endpoint_security,终端/主机安全（EDR 等）,sec,9,9,12,1.0,0.75,0.8571428571428571,qwen27b_recall
+network_arch,网络规划设计、组网与实施,net,11,18,12,0.6111111111111112,0.9166666666666666,0.7333333333333334,qwen27b_recall
+security_mgmt,安全体系建设与安全管理,sec,6,8,12,0.75,0.5,0.6,qwen27b_recall
+red_blue,红蓝对抗与攻防演练,sec,10,10,11,1.0,0.9090909090909091,0.9523809523809523,qwen27b_recall
+firewall,防火墙与访问控制策略,sec,8,8,11,1.0,0.7272727272727273,0.8421052631578948,qwen27b_recall
+network_programming,网络编程与高性能网络,dev,9,11,11,0.8181818181818182,0.8181818181818182,0.8181818181818182,qwen27b_recall
+incident_response,应急响应与安全事件处置,sec,9,13,11,0.6923076923076923,0.8181818181818182,0.7500000000000001,qwen27b_recall
+sec_ops,安全运营与安全监控,sec,7,8,11,0.875,0.6363636363636364,0.7368421052631579,qwen27b_recall
+windows_ad,Windows Server 与域环境,sys,8,10,10,0.8,0.8,0.8000000000000002,qwen27b_recall
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,6,6,10,1.0,0.6,0.7499999999999999,qwen27b_recall
+presales_solution,售前、解决方案与客户交流,soft,2,3,10,0.6666666666666666,0.2,0.30769230769230765,qwen27b_recall
+cryptography,密码学与加密技术,sec,9,9,9,1.0,1.0,1.0,qwen27b_recall
+english,英语能力,soft,9,12,9,0.75,1.0,0.8571428571428571,qwen27b_recall
+storage,存储技术,sys,6,9,9,0.6666666666666666,0.6666666666666666,0.6666666666666666,qwen27b_recall
+code_audit,代码审计与软件成分分析,sec,8,8,8,1.0,1.0,1.0,qwen27b_recall
+virtualization,虚拟化技术,sys,7,9,8,0.7777777777777778,0.875,0.823529411764706,qwen27b_recall
+security_fundamentals,网络安全基础知识,sec,7,12,8,0.5833333333333334,0.875,0.7000000000000001,qwen27b_recall
+project_management,项目管理与协调推进,soft,6,12,8,0.5,0.75,0.6,qwen27b_recall
+security_products,安全设备与安全厂商产品,sec,4,6,8,0.6666666666666666,0.5,0.5714285714285715,qwen27b_recall
+cloud_security,云安全与容器安全,sec,6,6,7,1.0,0.8571428571428571,0.923076923076923,qwen27b_recall
+algorithms,数据结构与算法基础,dev,6,10,7,0.6,0.8571428571428571,0.7058823529411764,qwen27b_recall
+waf,WAF（Web 应用防火墙）,sec,3,3,6,1.0,0.5,0.6666666666666666,qwen27b_recall
+web_dev,Web 前后端开发,dev,3,4,6,0.75,0.5,0.6,qwen27b_recall
+packet_analysis,抓包与流量分析,net,6,15,6,0.4,1.0,0.5714285714285715,qwen27b_recall
+reverse_engineering,逆向工程与二进制安全,sec,4,4,5,1.0,0.8,0.888888888888889,qwen27b_recall
+office_tools,办公软件（Office 等）,sys,5,7,5,0.7142857142857143,1.0,0.8333333333333333,qwen27b_recall
+version_control,Git/SVN 版本控制,dev,5,7,5,0.7142857142857143,1.0,0.8333333333333333,qwen27b_recall
+ids_ips,IDS/IPS 入侵检测与防御,sec,3,3,5,1.0,0.6,0.7499999999999999,qwen27b_recall
+embedded,嵌入式与底层开发,dev,2,3,5,0.6666666666666666,0.4,0.5,qwen27b_recall
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,2,4,5,0.5,0.4,0.4444444444444445,qwen27b_recall
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,4,5,4,0.8,1.0,0.888888888888889,qwen27b_recall
+classified_protection,网络安全等级保护（等保）,sec,3,3,3,1.0,1.0,1.0,qwen27b_recall
+rust,Rust,dev,3,5,3,0.6,1.0,0.7499999999999999,qwen27b_recall
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,2,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,qwen27b_recall
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,2,3,2,0.6666666666666666,1.0,0.8,qwen27b_recall
+software_testing,软件测试,dev,1,1,2,1.0,0.5,0.6666666666666666,qwen27b_recall
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,1,2,2,0.5,0.5,0.5,qwen27b_recall
+threat_intel,威胁情报,sec,0,0,2,0.0,0.0,0.0,qwen27b_recall
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,2,1,0.5,1.0,0.6666666666666666,qwen27b_recall
+cert_h3c,H3C 认证,cert,1,2,1,0.5,1.0,0.6666666666666666,qwen27b_recall
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,0,1,1,0.0,0.0,0.0,qwen27b_recall
+malware_analysis,恶意样本与病毒分析,sec,0,1,1,0.0,0.0,0.0,qwen27b_recall
+cert_ceh,CEH/Security+ 等安全认证,cert,0,1,0,0.0,0.0,0.0,qwen27b_recall
+cert_dengbao,等保测评师,cert,0,1,0,0.0,0.0,0.0,qwen27b_recall
+cert_oscp,OSCP/OSWE/OSEP 等 OffSec 认证,cert,0,1,0,0.0,0.0,0.0,qwen27b_recall
+csharp_dotnet,C#/.NET,dev,0,2,0,0.0,0.0,0.0,qwen27b_recall
+cert_pmp,PMP/项目管理认证,cert,0,1,0,0.0,0.0,0.0,qwen27b_recall
+cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,0,1,0,0.0,0.0,0.0,qwen27b_recall
+cert_english,英语等级证书（CET-4/6）,cert,0,1,0,0.0,0.0,0.0,qwen27b_recall
+communication,沟通表达与团队协作,soft,75,81,76,0.9259259259259259,0.9868421052631579,0.9554140127388535,qwen27b_structured
+professionalism,学习能力、责任心与抗压,soft,62,72,70,0.8611111111111112,0.8857142857142857,0.8732394366197184,qwen27b_structured
+python,Python,dev,56,59,56,0.9491525423728814,1.0,0.9739130434782608,qwen27b_structured
+linux,Linux 系统,sys,47,54,47,0.8703703703703703,1.0,0.9306930693069307,qwen27b_structured
+tcp_ip,TCP/IP 与网络协议基础,net,25,27,39,0.9259259259259259,0.6410256410256411,0.7575757575757577,qwen27b_structured
+documentation,文档与报告撰写,soft,28,34,33,0.8235294117647058,0.8484848484848485,0.8358208955223881,qwen27b_structured
+monitoring,监控、日志与可观测性,sys,21,22,33,0.9545454545454546,0.6363636363636364,0.7636363636363637,qwen27b_structured
+golang,Go,dev,31,32,31,0.96875,1.0,0.9841269841269841,qwen27b_structured
+database,数据库与 SQL,sys,24,24,31,1.0,0.7741935483870968,0.8727272727272727,qwen27b_structured
+shell_scripting,Shell/PowerShell 脚本,sys,28,29,28,0.9655172413793104,1.0,0.9824561403508771,qwen27b_structured
+automation_ops,自动化运维、CI/CD 与 IaC,sys,21,21,27,1.0,0.7777777777777778,0.8750000000000001,qwen27b_structured
+data_analysis,数据分析与大数据,dev,14,14,24,1.0,0.5833333333333334,0.7368421052631579,qwen27b_structured
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,17,17,23,1.0,0.7391304347826086,0.85,qwen27b_structured
+ha_performance,高可用、容灾与性能优化,sys,6,6,23,1.0,0.2608695652173913,0.41379310344827586,qwen27b_structured
+c_cpp,C/C++,dev,22,23,22,0.9565217391304348,1.0,0.9777777777777777,qwen27b_structured
+containers,容器与 Kubernetes,sys,20,20,21,1.0,0.9523809523809523,0.975609756097561,qwen27b_structured
+cloud,云平台与云计算,sys,18,19,21,0.9473684210526315,0.8571428571428571,0.9,qwen27b_structured
+web_security,Web 安全与常见漏洞原理,sec,20,20,20,1.0,1.0,1.0,qwen27b_structured
+security_research,安全研究与漏洞挖掘,sec,18,18,19,1.0,0.9473684210526315,0.972972972972973,qwen27b_structured
+routing_switching,路由交换与网络设备配置,net,16,16,18,1.0,0.8888888888888888,0.9411764705882353,qwen27b_structured
+ml_dl,机器学习与深度学习,ai,15,15,18,1.0,0.8333333333333334,0.9090909090909091,qwen27b_structured
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,5,5,18,1.0,0.2777777777777778,0.4347826086956522,qwen27b_structured
+java,Java,dev,17,18,17,0.9444444444444444,1.0,0.9714285714285714,qwen27b_structured
+hardware_ops,硬件、机房与桌面运维,sys,10,11,17,0.9090909090909091,0.5882352941176471,0.7142857142857143,qwen27b_structured
+middleware,中间件与消息队列,sys,11,11,16,1.0,0.6875,0.8148148148148148,qwen27b_structured
+customer_service,服务意识与售后支持,soft,10,11,16,0.9090909090909091,0.625,0.7407407407407406,qwen27b_structured
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,8,8,16,1.0,0.5,0.6666666666666666,qwen27b_structured
+pentest,渗透测试与攻防工具,sec,15,17,15,0.8823529411764706,1.0,0.9375,qwen27b_structured
+ai_security,AI 与大模型安全,sec,14,18,15,0.7777777777777778,0.9333333333333333,0.8484848484848485,qwen27b_structured
+security_compliance,安全合规、审计与风险管理,sec,8,8,15,1.0,0.5333333333333333,0.6956521739130436,qwen27b_structured
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,8,12,14,0.6666666666666666,0.5714285714285714,0.6153846153846153,qwen27b_structured
+business_security,业务安全与风控反作弊,sec,5,5,14,1.0,0.35714285714285715,0.5263157894736842,qwen27b_structured
+data_security,数据安全与隐私保护,sec,10,10,13,1.0,0.7692307692307693,0.8695652173913044,qwen27b_structured
+iam,身份认证、权限管理与零信任,sec,10,10,13,1.0,0.7692307692307693,0.8695652173913044,qwen27b_structured
+scripting,脚本编写（泛指）,dev,5,5,13,1.0,0.38461538461538464,0.5555555555555556,qwen27b_structured
+endpoint_security,终端/主机安全（EDR 等）,sec,10,10,12,1.0,0.8333333333333334,0.9090909090909091,qwen27b_structured
+network_arch,网络规划设计、组网与实施,net,10,14,12,0.7142857142857143,0.8333333333333334,0.7692307692307692,qwen27b_structured
+security_mgmt,安全体系建设与安全管理,sec,6,9,12,0.6666666666666666,0.5,0.5714285714285715,qwen27b_structured
+red_blue,红蓝对抗与攻防演练,sec,10,10,11,1.0,0.9090909090909091,0.9523809523809523,qwen27b_structured
+network_programming,网络编程与高性能网络,dev,10,11,11,0.9090909090909091,0.9090909090909091,0.9090909090909091,qwen27b_structured
+incident_response,应急响应与安全事件处置,sec,10,13,11,0.7692307692307693,0.9090909090909091,0.8333333333333333,qwen27b_structured
+firewall,防火墙与访问控制策略,sec,7,7,11,1.0,0.6363636363636364,0.7777777777777778,qwen27b_structured
+sec_ops,安全运营与安全监控,sec,5,6,11,0.8333333333333334,0.45454545454545453,0.5882352941176471,qwen27b_structured
+windows_ad,Windows Server 与域环境,sys,8,8,10,1.0,0.8,0.888888888888889,qwen27b_structured
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,5,5,10,1.0,0.5,0.6666666666666666,qwen27b_structured
+presales_solution,售前、解决方案与客户交流,soft,2,2,10,1.0,0.2,0.33333333333333337,qwen27b_structured
+cryptography,密码学与加密技术,sec,9,9,9,1.0,1.0,1.0,qwen27b_structured
+english,英语能力,soft,9,10,9,0.9,1.0,0.9473684210526316,qwen27b_structured
+storage,存储技术,sys,5,5,9,1.0,0.5555555555555556,0.7142857142857143,qwen27b_structured
+code_audit,代码审计与软件成分分析,sec,8,8,8,1.0,1.0,1.0,qwen27b_structured
+virtualization,虚拟化技术,sys,8,8,8,1.0,1.0,1.0,qwen27b_structured
+project_management,项目管理与协调推进,soft,6,12,8,0.5,0.75,0.6,qwen27b_structured
+security_products,安全设备与安全厂商产品,sec,3,3,8,1.0,0.375,0.5454545454545454,qwen27b_structured
+security_fundamentals,网络安全基础知识,sec,6,14,8,0.42857142857142855,0.75,0.5454545454545454,qwen27b_structured
+cloud_security,云安全与容器安全,sec,6,6,7,1.0,0.8571428571428571,0.923076923076923,qwen27b_structured
+algorithms,数据结构与算法基础,dev,6,10,7,0.6,0.8571428571428571,0.7058823529411764,qwen27b_structured
+waf,WAF（Web 应用防火墙）,sec,5,5,6,1.0,0.8333333333333334,0.9090909090909091,qwen27b_structured
+packet_analysis,抓包与流量分析,net,6,8,6,0.75,1.0,0.8571428571428571,qwen27b_structured
+web_dev,Web 前后端开发,dev,2,3,6,0.6666666666666666,0.3333333333333333,0.4444444444444444,qwen27b_structured
+ids_ips,IDS/IPS 入侵检测与防御,sec,4,4,5,1.0,0.8,0.888888888888889,qwen27b_structured
+version_control,Git/SVN 版本控制,dev,4,5,5,0.8,0.8,0.8000000000000002,qwen27b_structured
+office_tools,办公软件（Office 等）,sys,3,4,5,0.75,0.6,0.6666666666666665,qwen27b_structured
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,2,2,5,1.0,0.4,0.5714285714285715,qwen27b_structured
+reverse_engineering,逆向工程与二进制安全,sec,1,1,5,1.0,0.2,0.33333333333333337,qwen27b_structured
+embedded,嵌入式与底层开发,dev,0,0,5,0.0,0.0,0.0,qwen27b_structured
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,4,4,4,1.0,1.0,1.0,qwen27b_structured
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,3,3,3,1.0,1.0,1.0,qwen27b_structured
+classified_protection,网络安全等级保护（等保）,sec,3,3,3,1.0,1.0,1.0,qwen27b_structured
+rust,Rust,dev,3,4,3,0.75,1.0,0.8571428571428571,qwen27b_structured
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,2,2,2,1.0,1.0,1.0,qwen27b_structured
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,1,1,2,1.0,0.5,0.6666666666666666,qwen27b_structured
+software_testing,软件测试,dev,1,1,2,1.0,0.5,0.6666666666666666,qwen27b_structured
+threat_intel,威胁情报,sec,0,0,2,0.0,0.0,0.0,qwen27b_structured
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,1,1,1,1.0,1.0,1.0,qwen27b_structured
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,1,1,1.0,1.0,1.0,qwen27b_structured
+cert_h3c,H3C 认证,cert,1,2,1,0.5,1.0,0.6666666666666666,qwen27b_structured
+malware_analysis,恶意样本与病毒分析,sec,0,0,1,0.0,0.0,0.0,qwen27b_structured
+cert_dengbao,等保测评师,cert,0,1,0,0.0,0.0,0.0,qwen27b_structured
+cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,0,1,0,0.0,0.0,0.0,qwen27b_structured
+csharp_dotnet,C#/.NET,dev,0,1,0,0.0,0.0,0.0,qwen27b_structured
+communication,沟通表达与团队协作,soft,56,63,76,0.8888888888888888,0.7368421052631579,0.8057553956834532,qwen9b_hints
+professionalism,学习能力、责任心与抗压,soft,27,30,70,0.9,0.38571428571428573,0.5399999999999999,qwen9b_hints
+python,Python,dev,50,55,56,0.9090909090909091,0.8928571428571429,0.9009009009009009,qwen9b_hints
+linux,Linux 系统,sys,46,61,47,0.7540983606557377,0.9787234042553191,0.8518518518518519,qwen9b_hints
+tcp_ip,TCP/IP 与网络协议基础,net,8,8,39,1.0,0.20512820512820512,0.3404255319148936,qwen9b_hints
+monitoring,监控、日志与可观测性,sys,19,21,33,0.9047619047619048,0.5757575757575758,0.7037037037037038,qwen9b_hints
+documentation,文档与报告撰写,soft,16,17,33,0.9411764705882353,0.48484848484848486,0.64,qwen9b_hints
+golang,Go,dev,27,28,31,0.9642857142857143,0.8709677419354839,0.9152542372881356,qwen9b_hints
+database,数据库与 SQL,sys,22,26,31,0.8461538461538461,0.7096774193548387,0.7719298245614036,qwen9b_hints
+shell_scripting,Shell/PowerShell 脚本,sys,27,41,28,0.6585365853658537,0.9642857142857143,0.782608695652174,qwen9b_hints
+automation_ops,自动化运维、CI/CD 与 IaC,sys,16,17,27,0.9411764705882353,0.5925925925925926,0.7272727272727272,qwen9b_hints
+data_analysis,数据分析与大数据,dev,7,7,24,1.0,0.2916666666666667,0.45161290322580644,qwen9b_hints
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,13,13,23,1.0,0.5652173913043478,0.7222222222222222,qwen9b_hints
+ha_performance,高可用、容灾与性能优化,sys,1,1,23,1.0,0.043478260869565216,0.08333333333333333,qwen9b_hints
+c_cpp,C/C++,dev,18,18,22,1.0,0.8181818181818182,0.9,qwen9b_hints
+containers,容器与 Kubernetes,sys,20,22,21,0.9090909090909091,0.9523809523809523,0.9302325581395349,qwen9b_hints
+cloud,云平台与云计算,sys,15,19,21,0.7894736842105263,0.7142857142857143,0.7500000000000001,qwen9b_hints
+web_security,Web 安全与常见漏洞原理,sec,16,16,20,1.0,0.8,0.888888888888889,qwen9b_hints
+security_research,安全研究与漏洞挖掘,sec,13,15,19,0.8666666666666667,0.6842105263157895,0.7647058823529413,qwen9b_hints
+ml_dl,机器学习与深度学习,ai,14,16,18,0.875,0.7777777777777778,0.823529411764706,qwen9b_hints
+routing_switching,路由交换与网络设备配置,net,10,10,18,1.0,0.5555555555555556,0.7142857142857143,qwen9b_hints
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,1,1,18,1.0,0.05555555555555555,0.10526315789473684,qwen9b_hints
+java,Java,dev,14,14,17,1.0,0.8235294117647058,0.9032258064516129,qwen9b_hints
+hardware_ops,硬件、机房与桌面运维,sys,7,11,17,0.6363636363636364,0.4117647058823529,0.5,qwen9b_hints
+middleware,中间件与消息队列,sys,7,8,16,0.875,0.4375,0.5833333333333334,qwen9b_hints
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,2,2,16,1.0,0.125,0.2222222222222222,qwen9b_hints
+customer_service,服务意识与售后支持,soft,0,0,16,0.0,0.0,0.0,qwen9b_hints
+pentest,渗透测试与攻防工具,sec,14,15,15,0.9333333333333333,0.9333333333333333,0.9333333333333333,qwen9b_hints
+ai_security,AI 与大模型安全,sec,13,18,15,0.7222222222222222,0.8666666666666667,0.7878787878787877,qwen9b_hints
+security_compliance,安全合规、审计与风险管理,sec,8,12,15,0.6666666666666666,0.5333333333333333,0.5925925925925926,qwen9b_hints
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,6,15,14,0.4,0.42857142857142855,0.4137931034482759,qwen9b_hints
+business_security,业务安全与风控反作弊,sec,3,4,14,0.75,0.21428571428571427,0.3333333333333333,qwen9b_hints
+data_security,数据安全与隐私保护,sec,8,8,13,1.0,0.6153846153846154,0.761904761904762,qwen9b_hints
+iam,身份认证、权限管理与零信任,sec,6,6,13,1.0,0.46153846153846156,0.631578947368421,qwen9b_hints
+scripting,脚本编写（泛指）,dev,3,5,13,0.6,0.23076923076923078,0.33333333333333337,qwen9b_hints
+endpoint_security,终端/主机安全（EDR 等）,sec,11,13,12,0.8461538461538461,0.9166666666666666,0.8799999999999999,qwen9b_hints
+network_arch,网络规划设计、组网与实施,net,11,14,12,0.7857142857142857,0.9166666666666666,0.8461538461538461,qwen9b_hints
+security_mgmt,安全体系建设与安全管理,sec,4,5,12,0.8,0.3333333333333333,0.47058823529411764,qwen9b_hints
+red_blue,红蓝对抗与攻防演练,sec,8,8,11,1.0,0.7272727272727273,0.8421052631578948,qwen9b_hints
+incident_response,应急响应与安全事件处置,sec,8,10,11,0.8,0.7272727272727273,0.761904761904762,qwen9b_hints
+network_programming,网络编程与高性能网络,dev,7,12,11,0.5833333333333334,0.6363636363636364,0.6086956521739131,qwen9b_hints
+firewall,防火墙与访问控制策略,sec,3,3,11,1.0,0.2727272727272727,0.42857142857142855,qwen9b_hints
+sec_ops,安全运营与安全监控,sec,3,4,11,0.75,0.2727272727272727,0.39999999999999997,qwen9b_hints
+windows_ad,Windows Server 与域环境,sys,7,9,10,0.7777777777777778,0.7,0.7368421052631577,qwen9b_hints
+presales_solution,售前、解决方案与客户交流,soft,1,2,10,0.5,0.1,0.16666666666666669,qwen9b_hints
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,0,0,10,0.0,0.0,0.0,qwen9b_hints
+cryptography,密码学与加密技术,sec,7,7,9,1.0,0.7777777777777778,0.8750000000000001,qwen9b_hints
+english,英语能力,soft,7,10,9,0.7,0.7777777777777778,0.7368421052631577,qwen9b_hints
+storage,存储技术,sys,4,5,9,0.8,0.4444444444444444,0.5714285714285714,qwen9b_hints
+code_audit,代码审计与软件成分分析,sec,8,8,8,1.0,1.0,1.0,qwen9b_hints
+virtualization,虚拟化技术,sys,6,8,8,0.75,0.75,0.75,qwen9b_hints
+security_products,安全设备与安全厂商产品,sec,6,16,8,0.375,0.75,0.5,qwen9b_hints
+security_fundamentals,网络安全基础知识,sec,5,15,8,0.3333333333333333,0.625,0.43478260869565216,qwen9b_hints
+project_management,项目管理与协调推进,soft,2,3,8,0.6666666666666666,0.25,0.36363636363636365,qwen9b_hints
+cloud_security,云安全与容器安全,sec,4,4,7,1.0,0.5714285714285714,0.7272727272727273,qwen9b_hints
+algorithms,数据结构与算法基础,dev,5,8,7,0.625,0.7142857142857143,0.6666666666666666,qwen9b_hints
+packet_analysis,抓包与流量分析,net,4,4,6,1.0,0.6666666666666666,0.8,qwen9b_hints
+waf,WAF（Web 应用防火墙）,sec,2,2,6,1.0,0.3333333333333333,0.5,qwen9b_hints
+web_dev,Web 前后端开发,dev,0,0,6,0.0,0.0,0.0,qwen9b_hints
+office_tools,办公软件（Office 等）,sys,2,2,5,1.0,0.4,0.5714285714285715,qwen9b_hints
+reverse_engineering,逆向工程与二进制安全,sec,2,3,5,0.6666666666666666,0.4,0.5,qwen9b_hints
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,1,1,5,1.0,0.2,0.33333333333333337,qwen9b_hints
+embedded,嵌入式与底层开发,dev,1,1,5,1.0,0.2,0.33333333333333337,qwen9b_hints
+ids_ips,IDS/IPS 入侵检测与防御,sec,1,1,5,1.0,0.2,0.33333333333333337,qwen9b_hints
+version_control,Git/SVN 版本控制,dev,2,9,5,0.2222222222222222,0.4,0.2857142857142857,qwen9b_hints
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,1,1,4,1.0,0.25,0.4,qwen9b_hints
+rust,Rust,dev,1,1,3,1.0,0.3333333333333333,0.5,qwen9b_hints
+classified_protection,网络安全等级保护（等保）,sec,1,2,3,0.5,0.3333333333333333,0.4,qwen9b_hints
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,0,0,3,0.0,0.0,0.0,qwen9b_hints
+threat_intel,威胁情报,sec,0,0,2,0.0,0.0,0.0,qwen9b_hints
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,0,0,2,0.0,0.0,0.0,qwen9b_hints
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,0,0,2,0.0,0.0,0.0,qwen9b_hints
+software_testing,软件测试,dev,0,0,2,0.0,0.0,0.0,qwen9b_hints
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,1,1,1.0,1.0,1.0,qwen9b_hints
+cert_h3c,H3C 认证,cert,1,1,1,1.0,1.0,1.0,qwen9b_hints
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,0,0,1,0.0,0.0,0.0,qwen9b_hints
+malware_analysis,恶意样本与病毒分析,sec,0,0,1,0.0,0.0,0.0,qwen9b_hints
+communication,沟通表达与团队协作,soft,76,79,76,0.9620253164556962,1.0,0.9806451612903226,hybrid_union
+professionalism,学习能力、责任心与抗压,soft,70,75,70,0.9333333333333333,1.0,0.9655172413793104,hybrid_union
+python,Python,dev,56,57,56,0.9824561403508771,1.0,0.9911504424778761,hybrid_union
+linux,Linux 系统,sys,47,51,47,0.9215686274509803,1.0,0.9591836734693878,hybrid_union
+tcp_ip,TCP/IP 与网络协议基础,net,36,38,39,0.9473684210526315,0.9230769230769231,0.935064935064935,hybrid_union
+monitoring,监控、日志与可观测性,sys,33,35,33,0.9428571428571428,1.0,0.9705882352941176,hybrid_union
+documentation,文档与报告撰写,soft,26,32,33,0.8125,0.7878787878787878,0.8,hybrid_union
+golang,Go,dev,31,31,31,1.0,1.0,1.0,hybrid_union
+database,数据库与 SQL,sys,31,35,31,0.8857142857142857,1.0,0.9393939393939393,hybrid_union
+shell_scripting,Shell/PowerShell 脚本,sys,28,28,28,1.0,1.0,1.0,hybrid_union
+automation_ops,自动化运维、CI/CD 与 IaC,sys,25,28,27,0.8928571428571429,0.9259259259259259,0.9090909090909091,hybrid_union
+data_analysis,数据分析与大数据,dev,24,24,24,1.0,1.0,1.0,hybrid_union
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,22,26,23,0.8461538461538461,0.9565217391304348,0.8979591836734695,hybrid_union
+ha_performance,高可用、容灾与性能优化,sys,23,47,23,0.48936170212765956,1.0,0.6571428571428571,hybrid_union
+c_cpp,C/C++,dev,22,22,22,1.0,1.0,1.0,hybrid_union
+containers,容器与 Kubernetes,sys,21,21,21,1.0,1.0,1.0,hybrid_union
+cloud,云平台与云计算,sys,21,27,21,0.7777777777777778,1.0,0.8750000000000001,hybrid_union
+web_security,Web 安全与常见漏洞原理,sec,20,20,20,1.0,1.0,1.0,hybrid_union
+security_research,安全研究与漏洞挖掘,sec,18,20,19,0.9,0.9473684210526315,0.9230769230769231,hybrid_union
+routing_switching,路由交换与网络设备配置,net,18,20,18,0.9,1.0,0.9473684210526316,hybrid_union
+ml_dl,机器学习与深度学习,ai,16,19,18,0.8421052631578947,0.8888888888888888,0.8648648648648649,hybrid_union
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,13,19,18,0.6842105263157895,0.7222222222222222,0.7027027027027027,hybrid_union
+java,Java,dev,17,17,17,1.0,1.0,1.0,hybrid_union
+hardware_ops,硬件、机房与桌面运维,sys,17,33,17,0.5151515151515151,1.0,0.6799999999999999,hybrid_union
+middleware,中间件与消息队列,sys,16,17,16,0.9411764705882353,1.0,0.9696969696969697,hybrid_union
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,15,16,16,0.9375,0.9375,0.9375,hybrid_union
+customer_service,服务意识与售后支持,soft,15,17,16,0.8823529411764706,0.9375,0.9090909090909091,hybrid_union
+security_compliance,安全合规、审计与风险管理,sec,14,17,15,0.8235294117647058,0.9333333333333333,0.8749999999999999,hybrid_union
+pentest,渗透测试与攻防工具,sec,15,20,15,0.75,1.0,0.8571428571428571,hybrid_union
+ai_security,AI 与大模型安全,sec,15,23,15,0.6521739130434783,1.0,0.7894736842105263,hybrid_union
+business_security,业务安全与风控反作弊,sec,14,16,14,0.875,1.0,0.9333333333333333,hybrid_union
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,12,14,14,0.8571428571428571,0.8571428571428571,0.8571428571428571,hybrid_union
+iam,身份认证、权限管理与零信任,sec,12,12,13,1.0,0.9230769230769231,0.9600000000000001,hybrid_union
+data_security,数据安全与隐私保护,sec,13,15,13,0.8666666666666667,1.0,0.9285714285714286,hybrid_union
+scripting,脚本编写（泛指）,dev,13,15,13,0.8666666666666667,1.0,0.9285714285714286,hybrid_union
+endpoint_security,终端/主机安全（EDR 等）,sec,10,10,12,1.0,0.8333333333333334,0.9090909090909091,hybrid_union
+network_arch,网络规划设计、组网与实施,net,12,17,12,0.7058823529411765,1.0,0.8275862068965517,hybrid_union
+security_mgmt,安全体系建设与安全管理,sec,10,14,12,0.7142857142857143,0.8333333333333334,0.7692307692307692,hybrid_union
+red_blue,红蓝对抗与攻防演练,sec,11,11,11,1.0,1.0,1.0,hybrid_union
+network_programming,网络编程与高性能网络,dev,11,14,11,0.7857142857142857,1.0,0.88,hybrid_union
+sec_ops,安全运营与安全监控,sec,10,15,11,0.6666666666666666,0.9090909090909091,0.7692307692307692,hybrid_union
+firewall,防火墙与访问控制策略,sec,11,20,11,0.55,1.0,0.7096774193548387,hybrid_union
+incident_response,应急响应与安全事件处置,sec,10,22,11,0.45454545454545453,0.9090909090909091,0.6060606060606061,hybrid_union
+windows_ad,Windows Server 与域环境,sys,10,10,10,1.0,1.0,1.0,hybrid_union
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,7,7,10,1.0,0.7,0.8235294117647058,hybrid_union
+presales_solution,售前、解决方案与客户交流,soft,10,29,10,0.3448275862068966,1.0,0.5128205128205129,hybrid_union
+storage,存储技术,sys,9,9,9,1.0,1.0,1.0,hybrid_union
+cryptography,密码学与加密技术,sec,9,9,9,1.0,1.0,1.0,hybrid_union
+english,英语能力,soft,9,9,9,1.0,1.0,1.0,hybrid_union
+virtualization,虚拟化技术,sys,8,9,8,0.8888888888888888,1.0,0.9411764705882353,hybrid_union
+code_audit,代码审计与软件成分分析,sec,8,10,8,0.8,1.0,0.888888888888889,hybrid_union
+security_fundamentals,网络安全基础知识,sec,8,10,8,0.8,1.0,0.888888888888889,hybrid_union
+security_products,安全设备与安全厂商产品,sec,8,13,8,0.6153846153846154,1.0,0.761904761904762,hybrid_union
+project_management,项目管理与协调推进,soft,7,17,8,0.4117647058823529,0.875,0.56,hybrid_union
+cloud_security,云安全与容器安全,sec,7,7,7,1.0,1.0,1.0,hybrid_union
+algorithms,数据结构与算法基础,dev,7,19,7,0.3684210526315789,1.0,0.5384615384615384,hybrid_union
+waf,WAF（Web 应用防火墙）,sec,6,6,6,1.0,1.0,1.0,hybrid_union
+packet_analysis,抓包与流量分析,net,6,8,6,0.75,1.0,0.8571428571428571,hybrid_union
+web_dev,Web 前后端开发,dev,6,13,6,0.46153846153846156,1.0,0.631578947368421,hybrid_union
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,5,5,5,1.0,1.0,1.0,hybrid_union
+version_control,Git/SVN 版本控制,dev,5,5,5,1.0,1.0,1.0,hybrid_union
+ids_ips,IDS/IPS 入侵检测与防御,sec,5,5,5,1.0,1.0,1.0,hybrid_union
+office_tools,办公软件（Office 等）,sys,5,6,5,0.8333333333333334,1.0,0.9090909090909091,hybrid_union
+reverse_engineering,逆向工程与二进制安全,sec,5,7,5,0.7142857142857143,1.0,0.8333333333333333,hybrid_union
+embedded,嵌入式与底层开发,dev,4,5,5,0.8,0.8,0.8000000000000002,hybrid_union
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,4,4,4,1.0,1.0,1.0,hybrid_union
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,3,3,3,1.0,1.0,1.0,hybrid_union
+classified_protection,网络安全等级保护（等保）,sec,3,3,3,1.0,1.0,1.0,hybrid_union
+rust,Rust,dev,3,3,3,1.0,1.0,1.0,hybrid_union
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,2,2,2,1.0,1.0,1.0,hybrid_union
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,2,3,2,0.6666666666666666,1.0,0.8,hybrid_union
+software_testing,软件测试,dev,2,11,2,0.18181818181818182,1.0,0.3076923076923077,hybrid_union
+threat_intel,威胁情报,sec,0,0,2,0.0,0.0,0.0,hybrid_union
+cert_h3c,H3C 认证,cert,1,1,1,1.0,1.0,1.0,hybrid_union
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,1,2,1,0.5,1.0,0.6666666666666666,hybrid_union
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,2,1,0.5,1.0,0.6666666666666666,hybrid_union
+malware_analysis,恶意样本与病毒分析,sec,1,2,1,0.5,1.0,0.6666666666666666,hybrid_union
+cert_oscp,OSCP/OSWE/OSEP 等 OffSec 认证,cert,0,1,0,0.0,0.0,0.0,hybrid_union
+cert_ceh,CEH/Security+ 等安全认证,cert,0,1,0,0.0,0.0,0.0,hybrid_union
+cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,0,3,0,0.0,0.0,0.0,hybrid_union
+cyber_recon,网络空间测绘与信息收集,sec,0,2,0,0.0,0.0,0.0,hybrid_union
+communication,沟通表达与团队协作,soft,74,74,76,1.0,0.9736842105263158,0.9866666666666666,hybrid_intersect
+professionalism,学习能力、责任心与抗压,soft,60,61,70,0.9836065573770492,0.8571428571428571,0.916030534351145,hybrid_intersect
+python,Python,dev,55,55,56,1.0,0.9821428571428571,0.9909909909909909,hybrid_intersect
+linux,Linux 系统,sys,46,46,47,1.0,0.9787234042553191,0.989247311827957,hybrid_intersect
+tcp_ip,TCP/IP 与网络协议基础,net,23,23,39,1.0,0.5897435897435898,0.7419354838709677,hybrid_intersect
+monitoring,监控、日志与可观测性,sys,19,19,33,1.0,0.5757575757575758,0.7307692307692308,hybrid_intersect
+documentation,文档与报告撰写,soft,12,12,33,1.0,0.36363636363636365,0.5333333333333333,hybrid_intersect
+database,数据库与 SQL,sys,26,26,31,1.0,0.8387096774193549,0.9122807017543859,hybrid_intersect
+golang,Go,dev,21,21,31,1.0,0.6774193548387096,0.8076923076923077,hybrid_intersect
+shell_scripting,Shell/PowerShell 脚本,sys,27,27,28,1.0,0.9642857142857143,0.9818181818181818,hybrid_intersect
+automation_ops,自动化运维、CI/CD 与 IaC,sys,19,19,27,1.0,0.7037037037037037,0.8260869565217391,hybrid_intersect
+data_analysis,数据分析与大数据,dev,16,16,24,1.0,0.6666666666666666,0.8,hybrid_intersect
+llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,18,18,23,1.0,0.782608695652174,0.878048780487805,hybrid_intersect
+ha_performance,高可用、容灾与性能优化,sys,6,6,23,1.0,0.2608695652173913,0.41379310344827586,hybrid_intersect
+c_cpp,C/C++,dev,22,22,22,1.0,1.0,1.0,hybrid_intersect
+containers,容器与 Kubernetes,sys,20,20,21,1.0,0.9523809523809523,0.975609756097561,hybrid_intersect
+cloud,云平台与云计算,sys,18,18,21,1.0,0.8571428571428571,0.923076923076923,hybrid_intersect
+web_security,Web 安全与常见漏洞原理,sec,17,17,20,1.0,0.85,0.9189189189189189,hybrid_intersect
+security_research,安全研究与漏洞挖掘,sec,18,18,19,1.0,0.9473684210526315,0.972972972972973,hybrid_intersect
+routing_switching,路由交换与网络设备配置,net,15,15,18,1.0,0.8333333333333334,0.9090909090909091,hybrid_intersect
+ml_dl,机器学习与深度学习,ai,14,14,18,1.0,0.7777777777777778,0.8750000000000001,hybrid_intersect
+secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,5,5,18,1.0,0.2777777777777778,0.4347826086956522,hybrid_intersect
+java,Java,dev,17,17,17,1.0,1.0,1.0,hybrid_intersect
+hardware_ops,硬件、机房与桌面运维,sys,11,11,17,1.0,0.6470588235294118,0.7857142857142858,hybrid_intersect
+middleware,中间件与消息队列,sys,13,13,16,1.0,0.8125,0.896551724137931,hybrid_intersect
+vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,7,7,16,1.0,0.4375,0.6086956521739131,hybrid_intersect
+customer_service,服务意识与售后支持,soft,7,7,16,1.0,0.4375,0.6086956521739131,hybrid_intersect
+pentest,渗透测试与攻防工具,sec,15,15,15,1.0,1.0,1.0,hybrid_intersect
+ai_security,AI 与大模型安全,sec,13,13,15,1.0,0.8666666666666667,0.9285714285714286,hybrid_intersect
+security_compliance,安全合规、审计与风险管理,sec,7,7,15,1.0,0.4666666666666667,0.6363636363636364,hybrid_intersect
+network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,9,9,14,1.0,0.6428571428571429,0.782608695652174,hybrid_intersect
+business_security,业务安全与风控反作弊,sec,6,6,14,1.0,0.42857142857142855,0.6,hybrid_intersect
+data_security,数据安全与隐私保护,sec,10,10,13,1.0,0.7692307692307693,0.8695652173913044,hybrid_intersect
+iam,身份认证、权限管理与零信任,sec,7,7,13,1.0,0.5384615384615384,0.7000000000000001,hybrid_intersect
+scripting,脚本编写（泛指）,dev,7,7,13,1.0,0.5384615384615384,0.7000000000000001,hybrid_intersect
+network_arch,网络规划设计、组网与实施,net,10,10,12,1.0,0.8333333333333334,0.9090909090909091,hybrid_intersect
+endpoint_security,终端/主机安全（EDR 等）,sec,8,8,12,1.0,0.6666666666666666,0.8,hybrid_intersect
+security_mgmt,安全体系建设与安全管理,sec,4,5,12,0.8,0.3333333333333333,0.47058823529411764,hybrid_intersect
+network_programming,网络编程与高性能网络,dev,9,9,11,1.0,0.8181818181818182,0.9,hybrid_intersect
+red_blue,红蓝对抗与攻防演练,sec,6,6,11,1.0,0.5454545454545454,0.7058823529411764,hybrid_intersect
+incident_response,应急响应与安全事件处置,sec,7,9,11,0.7777777777777778,0.6363636363636364,0.7000000000000001,hybrid_intersect
+sec_ops,安全运营与安全监控,sec,4,4,11,1.0,0.36363636363636365,0.5333333333333333,hybrid_intersect
+firewall,防火墙与访问控制策略,sec,4,4,11,1.0,0.36363636363636365,0.5333333333333333,hybrid_intersect
+windows_ad,Windows Server 与域环境,sys,9,9,10,1.0,0.9,0.9473684210526316,hybrid_intersect
+ot_iot_security,工控/物联网/车联网/移动端安全,sec,5,5,10,1.0,0.5,0.6666666666666666,hybrid_intersect
+presales_solution,售前、解决方案与客户交流,soft,3,3,10,1.0,0.3,0.4615384615384615,hybrid_intersect
+cryptography,密码学与加密技术,sec,9,9,9,1.0,1.0,1.0,hybrid_intersect
+storage,存储技术,sys,7,7,9,1.0,0.7777777777777778,0.8750000000000001,hybrid_intersect
+english,英语能力,soft,3,3,9,1.0,0.3333333333333333,0.5,hybrid_intersect
+code_audit,代码审计与软件成分分析,sec,8,8,8,1.0,1.0,1.0,hybrid_intersect
+virtualization,虚拟化技术,sys,7,7,8,1.0,0.875,0.9333333333333333,hybrid_intersect
+project_management,项目管理与协调推进,soft,6,6,8,1.0,0.75,0.8571428571428571,hybrid_intersect
+security_products,安全设备与安全厂商产品,sec,4,4,8,1.0,0.5,0.6666666666666666,hybrid_intersect
+security_fundamentals,网络安全基础知识,sec,2,2,8,1.0,0.25,0.4,hybrid_intersect
+algorithms,数据结构与算法基础,dev,6,6,7,1.0,0.8571428571428571,0.923076923076923,hybrid_intersect
+cloud_security,云安全与容器安全,sec,6,6,7,1.0,0.8571428571428571,0.923076923076923,hybrid_intersect
+packet_analysis,抓包与流量分析,net,6,6,6,1.0,1.0,1.0,hybrid_intersect
+waf,WAF（Web 应用防火墙）,sec,5,5,6,1.0,0.8333333333333334,0.9090909090909091,hybrid_intersect
+web_dev,Web 前后端开发,dev,2,2,6,1.0,0.3333333333333333,0.5,hybrid_intersect
+office_tools,办公软件（Office 等）,sys,4,4,5,1.0,0.8,0.888888888888889,hybrid_intersect
+version_control,Git/SVN 版本控制,dev,4,4,5,1.0,0.8,0.888888888888889,hybrid_intersect
+ids_ips,IDS/IPS 入侵检测与防御,sec,4,4,5,1.0,0.8,0.888888888888889,hybrid_intersect
+reverse_engineering,逆向工程与二进制安全,sec,3,3,5,1.0,0.6,0.7499999999999999,hybrid_intersect
+itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,2,2,5,1.0,0.4,0.5714285714285715,hybrid_intersect
+embedded,嵌入式与底层开发,dev,0,0,5,0.0,0.0,0.0,hybrid_intersect
+cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,4,4,4,1.0,1.0,1.0,hybrid_intersect
+rust,Rust,dev,3,3,3,1.0,1.0,1.0,hybrid_intersect
+cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,2,2,3,1.0,0.6666666666666666,0.8,hybrid_intersect
+classified_protection,网络安全等级保护（等保）,sec,2,2,3,1.0,0.6666666666666666,0.8,hybrid_intersect
+cert_softexam,软考（网络工程师/信息安全工程师等）,cert,2,2,2,1.0,1.0,1.0,hybrid_intersect
+cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,2,2,2,1.0,1.0,1.0,hybrid_intersect
+software_testing,软件测试,dev,1,1,2,1.0,0.5,0.6666666666666666,hybrid_intersect
+threat_intel,威胁情报,sec,0,0,2,0.0,0.0,0.0,hybrid_intersect
+cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,1,1,1,1.0,1.0,1.0,hybrid_intersect
+cert_h3c,H3C 认证,cert,1,1,1,1.0,1.0,1.0,hybrid_intersect
+cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,0,0,1,0.0,0.0,0.0,hybrid_intersect
+malware_analysis,恶意样本与病毒分析,sec,0,0,1,0.0,0.0,0.0,hybrid_intersect

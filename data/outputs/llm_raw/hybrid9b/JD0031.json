@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0031",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.59,
+ "prompt_chars": 7408,
+ "candidates": [
+  "pentest",
+  "web_security",
+  "secure_dev",
+  "security_research",
+  "reverse_engineering",
+  "malware_analysis",
+  "endpoint_security",
+  "cryptography",
+  "ot_iot_security",
+  "security_mgmt",
+  "ha_performance",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,4,5,8,10,12,13\n排除: 3(职责描述为制定流程而非要求求职者具备开发技能); 6(职责描述为防御病毒而非要求求职者具备分析技能); 7(职责描述为主机安全而非要求求职者具备终端安全技能); 9(职责描述为移动安全而非要求求职者具备工控/物联网安全技能); 11(职责描述为高可用系统开发而非要求求职者具备高可用运维技能)\n补充: pentest,red_blue,security_research,reverse_engineering,endpoint_security,cryptography,ot_iot_security,security_mgmt,ha_performance,communication,professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3771,
+  "completion_tokens": 145,
+  "total_tokens": 3916,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3771
+ },
+ "ok": true
+}

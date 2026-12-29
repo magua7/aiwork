@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0035",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 13.04,
+ "prompt_chars": 7360,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_services",
+  "linux",
+  "windows_ad",
+  "cloud",
+  "monitoring",
+  "storage",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "cert_cisco",
+  "communication",
+  "presales_solution"
+ ],
+ "content": "保留: 1,4,5,7,8,9,10,11,12,13,14\n排除: 2(路由交换未提及); 3(DNS/VPN 已归入网络服务); 6(阿里云运维已归入云平台); 12(思科认证已归入加分项)\n补充: cert_cisco, cert_cloud_vendor",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3787,
+  "completion_tokens": 86,
+  "total_tokens": 3873,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3787
+ },
+ "ok": true
+}

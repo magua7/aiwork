@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0075",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.52,
+ "prompt_chars": 7812,
+ "candidates": [
+  "tcp_ip",
+  "ids_ips",
+  "waf",
+  "sec_ops",
+  "pentest",
+  "web_security",
+  "code_audit",
+  "secure_dev",
+  "security_research",
+  "iam",
+  "business_security",
+  "ot_iot_security",
+  "security_compliance",
+  "shell_scripting",
+  "python",
+  "java",
+  "algorithms",
+  "software_testing",
+  "data_analysis"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19\n排除: 1(网络基础原理非具体协议技能); 2(系统列举非技能要求); 3(系统列举非技能要求); 4(社区活跃非技能); 5(工具列举非技能); 6(兴趣非技能); 7(职责描述非技能); 8(职责描述非技能); 9(系统列举非技能); 10(系统列举非技能); 11(职责描述非技能); 12(兴趣非技能); 13(职责描述非技能); 14(语言列举非脚本技能); 15(语言列举非技能); 16(语言列举非技能); 17(基础原理非算法技能); 18(工具列举非技能); 19(系统列举非技能)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4003,
+  "completion_tokens": 225,
+  "total_tokens": 4228,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4003
+ },
+ "ok": true
+}

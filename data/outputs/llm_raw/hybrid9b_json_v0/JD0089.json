@@ -1,0 +1,44 @@
+{
+ "jd_id": "JD0089",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 19.62,
+ "prompt_chars": 9593,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "communication",
+  "containers",
+  "golang",
+  "ha_performance",
+  "hardware_ops",
+  "incident_response",
+  "linux",
+  "llm_app",
+  "ml_dl",
+  "monitoring",
+  "network_services",
+  "professionalism",
+  "python",
+  "security_compliance",
+  "software_testing",
+  "storage"
+ ],
+ "content": "{\n\"保留\": [\"linux\", \"containers\", \"monitoring\", \"automation_ops\", \"golang\", \"python\", \"communication\", \"professionalism\", \"hardware_ops\", \"software_testing\", \"ml_dl\", \"llm_app\"],\n\"排除\": {\"network_services\": \"JD 原文仅提及 DNS/CNI 作为故障排查场景，未要求求职者具备 DNS/DHCP/VPN/负载均衡等网络服务的配置或管理经验，属于职责描述而非技能要求。\", \"incident_response\": \"JD 原文提及‘应急’和‘应急预案’，但将其作为‘常见方法’的熟悉程度要求，未明确列出‘应急响应’或‘安全事件处置’作为独立技能项，且上下文更偏向运维故障恢复而非安全事件响应。\", \"security_compliance\": \"JD 原文提及‘审计记录’和‘权限控制’，属于运维工具设计中的功能需求，未要求求职者具备安全合规、审计与风险管理的专业技能或经验。\", \"storage\": \"JD 原文提及‘存储挂载’和‘存储’健康监测，属于运维排查范围，未明确要求求职者具备存储技术（如 Ceph、SAN/NAS 等）的专业技能。\", \"ha_performance\": \"JD 原文提及‘性能基准测试’、‘容量评估’、‘性能基线’，这些内容已分别被‘hardware_ops’（硬件选型、压测）和‘monitoring’（容量管理、SLI/SLO）覆盖，未单独强调高可用架构或容灾设计技能。\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5003,
+  "completion_tokens": 325,
+  "total_tokens": 5328,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5003
+ },
+ "ok": true
+}

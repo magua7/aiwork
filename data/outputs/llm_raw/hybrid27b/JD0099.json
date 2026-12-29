@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0099",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 7.31,
+ "prompt_chars": 7657,
+ "candidates": [
+  "sec_ops",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "itil_itsm",
+  "python",
+  "java",
+  "golang",
+  "web_dev",
+  "network_programming",
+  "algorithms",
+  "llm_app"
+ ],
+ "content": "保留：2,3,4,5,7,8,9,10,11,12,13\n排除：1(仅描述业务目标，非明确要求技能);6(仅提及流程标准化，未明确要求 ITIL 知识)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3903,
+  "completion_tokens": 59,
+  "total_tokens": 3962,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3903
+ },
+ "ok": true
+}

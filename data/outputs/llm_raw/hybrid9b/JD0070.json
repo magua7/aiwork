@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0070",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.76,
+ "prompt_chars": 8258,
+ "candidates": [
+  "firewall",
+  "red_blue",
+  "business_security",
+  "ai_security",
+  "security_compliance",
+  "ha_performance",
+  "python",
+  "ml_dl",
+  "llm_app"
+ ],
+ "content": "保留: 4,7,8,9\n排除: 1(论文发表经历非技能要求); 2(红队测试属于职责描述，非任职要求中的技能点); 3(业务安全与风控反作弊在 JD 中未明确提及); 5(安全合规在 JD 中未明确提及); 6(高可用在 JD 中仅作为系统特性描述，非求职者技能要求)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4244,
+  "completion_tokens": 94,
+  "total_tokens": 4338,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4244
+ },
+ "ok": true
+}

@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0083",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 36.28,
+ "prompt_chars": 4091,
+ "content": "{\"岗位类别\": \"安全攻防研究\", \"学历要求\": \"硕士\", \"经验要求\": \"应届/在校\", \"技能\": [\"ai_security\", \"security_research\", \"vulnerability_mgmt\", \"code_audit\", \"packet_analysis\", \"incident_response\", \"red_blue\", \"python\", \"golang\", \"c_cpp\", \"llm_app\", \"ml_dl\", \"professionalism\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 2084,
+  "completion_tokens": 82,
+  "total_tokens": 2166,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2084
+ },
+ "ok": true
+}

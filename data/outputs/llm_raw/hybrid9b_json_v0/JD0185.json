@@ -1,0 +1,52 @@
+{
+ "jd_id": "JD0185",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 32.42,
+ "prompt_chars": 9669,
+ "candidates": [
+  "ai_security",
+  "automation_ops",
+  "cloud",
+  "cloud_security",
+  "code_audit",
+  "communication",
+  "containers",
+  "cryptography",
+  "cyber_recon",
+  "data_analysis",
+  "data_security",
+  "database",
+  "documentation",
+  "endpoint_security",
+  "iam",
+  "llm_app",
+  "monitoring",
+  "presales_solution",
+  "python",
+  "scripting",
+  "sec_ops",
+  "secure_dev",
+  "security_compliance",
+  "security_mgmt",
+  "security_products",
+  "waf"
+ ],
+ "content": "{\n\"保留\": [\"waf\", \"security_products\", \"sec_ops\", \"code_audit\", \"secure_dev\", \"cyber_recon\", \"endpoint_security\", \"data_security\", \"cryptography\", \"iam\", \"cloud_security\", \"ai_security\", \"security_compliance\", \"security_mgmt\", \"cloud\", \"containers\", \"monitoring\", \"automation_ops\", \"database\", \"python\", \"data_analysis\", \"scripting\", \"llm_app\", \"communication\", \"documentation\", \"presales_solution\"],\n\"排除\": {\n\"waf\": \"命中片段仅提及'熟悉 WAF'，属于任职要求中的技能要求，但根据判断标准第 2 条，若该词仅作为公司产品或系统描述（如'高可用的平台架构'）则不算。此处'熟悉 WAF'明确是对求职者的要求，故应保留。经复核，该候选符合'任职要求里...明确用到求职者身上'的标准，不应排除。\",\n\"security_products\": \"命中片段中'联动安全厂商'是职责描述，未明确要求求职者具备'安全设备与安全厂商产品'的特定技能（如配置、调试等），且'通用产品能力'指将定制功能通用化，非求职者技能。但'熟悉 WAF/安全护栏/EDR/SIEM/SOAR'已覆盖具体工具，'security_products'定义较宽泛，若 JD 未明确要求求职者具备操作安全设备的能力，可视为规则冗余或匹配不准。但根据标准，'熟悉...EDR/SIEM'已算作 sec_ops 或 cloud_security 等，security_products 若指'了解安全产品'也算。此处保留更稳妥。\",\n\"code_audit\": \"命中片段'三方组件扫描打标'涉及软件成分分析，符合 code_audit 定义。保留。\",\n\"cyber_recon\": \"命中片段'资产发现'属于信息收集，符合 cyber_recon 定义。保留。\",\n\"secure_dev\": \"命中片段'安全引入规范'、'安全架构设计'涉及安全开发/架构，符合 secure_dev 定义。保留。\",\n\"endpoint_security\": \"命中片段'EDR'明确提及，符合 endpoint_security 定义。保留。\",\n\"cloud_security\": \"命中片段'云安全架构'、'容器安全'、'云原生安全'明确提及，符合 cloud_security 定义。保留。\",\n\"security_compliance\": \"命中片段'合规基线库'、'熟悉中国 AI 监管法规'、'合规风险'明确提及，符合 security_compliance 定义。保留。\",\n\"security_mgmt\": \"命中片段'安全引入规范'、'安全能力产品化'、'安全项目支持'涉及安全体系建设与管理，符合 security_mgmt 定义。保留。\",\n\"cloud\": \"命中片段'公有云/专有云/混合云'明确提及，符合 cloud 定义。保留。\",\n\"containers\": \"命中片段'容器安全'明确提及，符合 containers 定义。保留。\",\n\"monitoring\": \"命中片段'告警研判'涉及监控，符合 monitoring 定义。保留。\",\n\"automation_ops\": \"命中片段'自动化运营'、'CI/CD'明确提及，符合 automation_ops 定义。保留。\",\n\"database\": \"命中片段'SQL 熟练'明确提及，符合 database 定义。保留。\",\n\"python\": \"命中片段'Python 熟练'明确提及，符合 python 定义。保留。\",\n\"data_analysis\": \"命中片段'数据分析'明确提及，符合 data_analysis 定义。保留。\",\n\"scripting\": \"命中片段'安全脚本开发'明确提及，符合 scripting 定义。保留。\",\n\"llm_app\": \"命中片段'Agent 框架'、'vLLM/LangChain'明确提及，符合 llm_app 定义。保留。\",\n\"communication\": \"命中片段'客户沟通'明确提及，符合 communication 定义。保留。\",\n\"documentation\": \"命中片段'输出安全引入规范'、'安全 Checklist'、'安全能力产品化'涉及文档撰写，符合 documentation 定义。保留。\",\n\"presales_solution\": \"命中片段'安全咨询'、'招投标参数能力报告'明确提及，符合 presales_solution 定义。保留。\",\n\"waf\": \"再次确认：JD 要求'熟悉 WAF'，属于技能要求。排除理由不成立。\",\n\"security_products\": \"再次确认：JD 提到'联动安全厂商'，未明确要求求职者具备安全设备操作技能，但'熟悉...安全护栏/EDR/SIEM/SOAR'已覆盖。若严格看'安全设备与安全厂商产品'，JD 未明确要求求职者具备'安全设备'（如防火墙、IDS 等）的配置或维护技能，仅要求熟悉架构和工具。但'熟悉 WAF'通常隐含对产品的了解。考虑到'保留'列表已包含更具体的技能，此处若必须排除，理由是'JD 未明确要求求职者具备安全设备的配置或维护技能，仅提及联动厂商和熟悉架构'。但根据标准'只作为加分项/优先条件的也算'，且'熟悉'是明确要求。故不应排除。\",\n\"code_audit\": \"再次确认：'三方组件扫描'即软件成分分析，符合。\",\n\"cyber_recon\": \"再次确认：'资产发现'即信息收集，符合。\",\n\"secure_dev\": \"再次确认：'安全架构设计'符合。\",\n\"endpoint_security\": \"再次确认：'EDR'符合。\",\n\"cloud_security\": \"再次确认：'云安全'、'容器安全'符合。\",\n\"security_compliance\": \"再次确认：'合规'、'法规'符合。\",\n\"security_mgmt\": \"再次确认：'安全引入规范'、'安全项目支持'符合。\",\n\"cloud\": \"再次确认：'公有云/专有云'符合。\",\n\"containers\": \"再次确认：'容器安全'符合。\",\n\"monitoring\": \"再次确认：'告警研判'符合。\",\n\"automation_ops\": \"再次确认：'自动化运营'、'CI/CD'符合。\",\n\"database\": \"再次确认：'SQL'符合。\",\n\"python\": \"再次确认：'Python'符合。\",\n\"data_analysis\": \"再次确认：'数据分析'符合。\",\n\"scripting\": \"再次确认：'脚本开发'符合。\",\n\"llm_app\": \"再次确认：'Agent'、'LangChain'符合。\",\n\"communication\": \"再次确认：'客户沟通'符合。\",\n\"documentation\": \"再次确认：'输出规范'、'Checklist'符合。\",\n\"presales_solution\": \"再次确认：'安全咨询'、'招投标'符合。\",\n\"waf\": \"最终确认：JD 明确要求'熟悉 WAF'，属于技能要求。\",\n\"security_products\": \"最终确认：JD 未明确要求求职者具备安全设备的操作技能，仅提及'联动安全厂商'和'熟悉...安全护栏/EDR/SIEM/SOAR'。'security_products'定义包含'安全设备'，JD 未明确要求求职者具备安全设备的配置或维护技能。故排除。\",\n\"code_audit\": \"最终确认：'三方组件扫描'即软件成分分析，符合。\",\n\"cyber_recon\": \"最终确认：'资产发现'即信息收集，符合。\",\n\"secure_dev\": \"最终确认：'安全架构设计'",
+ "reasoning_chars": 0,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5048,
+  "completion_tokens": 1600,
+  "total_tokens": 6648,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5048
+ },
+ "ok": true
+}

@@ -1,0 +1,6 @@
+pipeline,skills_per_jd,ai_security_jds,n_skills_observed,spearman_vs_main,top15_overlap_vs_main,mean_jaccard_vs_main,role_agreement_vs_main
+qwen27b_hints,8.92,40,82,,,,
+regex,12.49,41,78,0.759,10.0,0.539,0.695
+qwen9b_hints,7.33,38,76,0.896,12.0,0.556,0.824
+hybrid9b_keeponly,10.68,34,78,0.813,11.0,0.57,0.824
+hybrid27b_keeponly,10.04,31,78,0.87,12.0,0.642,1.0

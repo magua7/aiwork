@@ -1,0 +1,139 @@
+\section{技能统计与聚类分析}\label{sec:stats}
+本节的统计基于主实验在全量 \CorpusN{} 条 JD 上的抽取结果。第~\ref{sec:eval} 节已经说明模型抽取偏“精”而不“全”，
+所以下面给出的比例适合做\textbf{岗位之间、技能之间的相对比较}，不宜当作绝对出现率。各表、图均由 \texttt{src/analyze.py} 和 \texttt{src/visualize.py} 生成。
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{不同抽取方案在全量语料上与主实验（27B 单次抽取）的一致程度：技能出现次数排序的 Spearman 秩相关、前 15 项技术技能的重合数、逐条 JD 技能集合的 Jaccard、岗位类别一致率}\label{tab:pipeline}
+\input{tables/pipeline}
+\end{table}
+
+抽取方案会不会改变统计结论？第~\ref{sec:hybrid} 节的判定式方案在测试集上更准，但为了让统计部分不依赖于评估阶段的选择，
+下面的统计统一使用事先确定的主实验结果，并在表~\ref{tab:pipeline} 里比较不同抽取方案在全量语料上的一致性。
+四种方案与主实验的技能出现次数排序的秩相关都在 0.75 以上，出现最多的 15 项技术技能重合 10$\sim$12 项，
+说明“哪些技能最常见”这类总体结论是稳健的；但逐条 JD 的技能集合只有中等一致性（Jaccard 0.54$\sim$0.64），
+细分到某个岗位类别的比例会随抽取方案变化——例如含“AI 与大模型安全”技能的 JD 数在 31$\sim$41 条之间，第~\ref{sec:role} 节按主实验的 \TargetN{} 条来讨论。
+
+\subsection{岗位类别分布}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.82\textwidth]{../figures/fig_roles.pdf}
+\caption{岗位类别与招聘类型}\label{fig:roles}
+\end{figure}
+模型把语料分为：运维/技术支持 82 条（39\%）、安全研发 49 条（23\%）、网络工程 27 条（13\%）、安全攻防研究 24 条（11\%）、
+安全运营服务 20 条（10\%）、安全管理合规 5 条、其他 3 条（图~\ref{fig:roles}）。
+有三点值得注意：一是运维/技术支持类最多，云平台运维、AI 平台运维、IT 支持都被归到这一类，且实习和校招岗位也集中在这一类，它是本科生最容易切入的方向；
+二是“安全研发”是安全类里最大的一类，其中相当一部分是安全部门里的后端开发或算法岗位；三是网络工程类里包含了高性能网络、RDMA、智算中心网络等支撑大模型训练的新方向。
+
+\subsection{技能频率}
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{出现频率最高的技能（全语料 $n=\CorpusN$）}\label{tab:top_skills}
+\input{tables/top_skills}
+\end{table}
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{各岗位类别中出现频率最高的技术技能（括号内为占该类 JD 的比例）}\label{tab:role_skills}
+\input{tables/role_skills}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.8\textwidth]{../figures/fig_top_skills.pdf}
+\caption{出现频率最高的 24 项技术技能}\label{fig:top}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.86\textwidth]{../figures/fig_skill_role_heatmap.pdf}
+\caption{技能与岗位类别的对应关系（单元格为该类 JD 中提到该技能的百分比）}\label{fig:heat}
+\end{figure}
+
+表~\ref{tab:top_skills}、表~\ref{tab:role_skills} 和图~\ref{fig:top}、图~\ref{fig:heat} 给出技能频率的总体图景：
+\begin{itemize}
+  \item \textbf{Python 和 Linux 是跨岗位的通用底座}，分别出现在 51.0\% 和 45.2\% 的 JD 里；其次是 TCP/IP（27.1\%）、Go（26.7\%）、Shell（26.2\%）、数据库（23.3\%）、容器（21.9\%）。
+        对任何网工 / 网安方向的学生来说，这三样（一门脚本语言、Linux、网络基础）都是必学项。
+  \item \textbf{通用素养被写得多}：沟通与团队协作出现在 67.6\% 的 JD 里，学习能力 / 责任心 / 抗压 56.2\%，文档撰写 29.0\%。
+        但如第~\ref{sec:errors} 节所述，模型会漏掉一部分这类词（测试集上通用素养类的召回率约 \LlmRecallSoft\%），所以这些比例是偏保守的下限；
+        它们在简历里不应该只写成形容词，而要用项目经历来证明。
+  \item \textbf{证书很少被写成硬性要求}：明确提到思科认证的只有 5.2\%，华为认证 4.3\%，CISP 1.9\%，RHCE/CKA 1.4\%。证书是加分项而不是门槛。
+  \item \textbf{各岗位的技能画像差异明显}（图~\ref{fig:heat}）：网络工程类以网络规划（67\%）、TCP/IP（63\%）、路由交换（59\%）为核心；
+        运维/支持类是 Linux（76\%）、Python（62\%）、Shell（52\%）、数据库与容器（各 41\%）；
+        安全攻防研究类是漏洞挖掘（71\%）、渗透测试（54\%）、Web 安全（46\%）；安全运营服务类是应急响应（55\%）、漏洞扫描与安全监控（各 45\%）；
+        安全研发类则是 Python（55\%）、C/C++（43\%）、AI 与大模型安全（43\%）、大模型应用开发（41\%）、机器学习（39\%）——这是唯一一个 AI 相关技能进入前五的岗位类别。
+\end{itemize}
+
+\subsection{技能共现网络与社区发现}
+把至少出现 8 次、且至少与另一技能共同出现 4 次并且提升度大于 1.2 的技术技能连成网络，得到 \NetNodes{} 个节点、\NetEdges{} 条边的共现网络，
+用 Louvain 算法\cite{blondel2008}做社区发现，得到 \Communities{} 个社区，模块度为 \Modularity（图~\ref{fig:network}、表~\ref{tab:communities}）。
+四个社区与“运维平台工程”“安全攻防”“网络工程”“算法与业务安全”四种技能组合一一对应，说明技能确实是以“套餐”的形式被要求的。
+其中监控、数据库、Linux、Python、Go 位于网络的中心，同时与多个社区相连。
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.9\textwidth]{../figures/fig_network.pdf}
+\caption{技能共现网络与 Louvain 社区}\label{fig:network}
+\end{figure}
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{技能共现社区的构成}\label{tab:communities}
+\input{tables/communities}
+\end{table}
+
+关联规则分析给出了同样性质的结论。在至少 5 条 JD 里共同出现的技能对中，提升度最高的几对依次是：
+安全管理与安全合规（15.6）、防火墙与 IDS/IPS（11.7）、WAF 与 IDS/IPS（11.5）、
+云安全与零信任（8.8）、安全开发与代码审计（8.8）。
+也就是说，JD 一旦要求其中一项，另一项出现的概率是平均水平的 9$\sim$16 倍。学习时按“套餐”来组织，比零散地学更贴近岗位的需要。
+
+\subsection{JD 聚类与岗位类别的对照}
+在“JD $\times$ 技能”的二值矩阵上做 K-Means 聚类（只保留至少出现 3 次的技术技能），$k$ 从 3 到 10 中轮廓系数在 $k=3$ 时最大（0.106），
+绝对值不高说明技能向量本身没有很强的簇结构。三个簇的轮廓是清楚的（表~\ref{tab:kmeans}、图~\ref{fig:kmeans}）：
+一个是以 Linux、Python、Shell、容器为主的\textbf{运维平台型}（69 条，83\% 属于运维/技术支持类），
+一个是以渗透测试、Web 安全、漏洞挖掘为主的\textbf{安全攻防型}（37 条，与安全攻防研究、安全运营服务类对应），
+还有一个以 Python、机器学习、数据分析、大模型应用为主的\textbf{研发与算法型}（104 条，混合了安全研发、运维和网络工程三类）。
+聚类结果与模型给出的岗位类别之间的调整兰德指数（ARI）只有 \ARI，说明“岗位名称”和“技能组合”并不是一一对应的：
+同样的 Python / Linux / 机器学习技能组合，既出现在安全研发岗，也出现在 AI 平台运维岗和网络研发岗里。这对学生意味着技能组合比岗位名称更稳定，掌握一套技能可以投递多类岗位。
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{K-Means 聚类结果（$k=3$）}\label{tab:kmeans}
+\input{tables/kmeans_profile}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{../figures/fig_kmeans.pdf}
+\caption{左：JD 在技能矩阵上的 K-Means 聚类（PCA 投影）；右：各簇内岗位类别的构成}\label{fig:kmeans}
+\end{figure}
+
+\subsection{学历、经验与薪资}
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{../figures/fig_edu_exp.pdf}
+\caption{各岗位类别的学历要求与经验要求}\label{fig:edu}
+\end{figure}
+学历方面，\CorpusN{} 条 JD 里要求本科的有 \EduBachelor{} 条（63\%），硕士 \EduMaster{} 条，大专 \EduJunior{} 条，另有 \EduNA{} 条没有写。
+硕士要求主要集中在安全攻防研究类和安全研发类里的研究型岗位（如大模型安全评测、对齐研究）。经验方面，\ExpFresh{} 条（51\%）面向应届生 / 在校生或没有年限要求，
+\ExpMid{} 条要求 3--5 年，\ExpSenior{} 条要求 5 年以上；校招和实习岗基本没有年限要求，攻防研究类也有 17/24 面向应届生。
+薪资只有 \SalaryWithN{} 条 JD 给出了数字：实习折算后月薪中位数约 \SalaryIntern{} 千元，校招约 \SalaryCampus{} 千元，社招约 \SalarySocial{} 千元；
+按岗位看，样本较多的只有运维/支持类（18 条，中位数 12.5 千元），其余各类只有 2$\sim$5 条，不足以做比较。地域上北京（61 条）、深圳（42 条）、上海（33 条）、广州（22 条）合计占 75\%。
+
+\subsection{AI / 大模型相关表述}
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{JD 中 AI / 大模型相关表述的出现比例}\label{tab:ai}
+\input{tables/ai_mentions}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{../figures/fig_ai.pdf}
+\caption{AI / 大模型相关表述的出现频率（总体及按岗位类别）}\label{fig:ai}
+\end{figure}
+
+为了单独观察大模型带来的变化，用正则在 JD 原文中检索 AI 相关表述，并按含义分成几类（表~\ref{tab:ai}、图~\ref{fig:ai}）。
+判定时做了两处消歧：安全、运维类 JD 里的“Agent”多指监控或终端客户端程序，“mcp”也可能是微软的旧认证，所以这两个词只有在同一句里出现大模型类线索词时才计数；
+“红队”只有与“模型”连用时才算 AI 安全。结果是：\AiAny\% 的 JD 至少提到一类 AI 相关表述，其中“大模型 / LLM”占 \AiLlm\%，
+“提示工程 / Agent / RAG”占 \AiAgent\%，“机器学习 / 深度学习”占 \AiMl\%，“AI 安全 / 治理”占 \AiSec\%，“数据 / 算力 / MLOps”占 \AiOps\%。
+社招（54.5\%）明显高于校招（46.2\%）和实习（38.6\%）；按岗位类别看，安全研发类有 73.5\% 提到 AI，安全攻防研究类 45.8\%，
+而网络工程类和运维/支持类里没有一条提到“AI 安全”。由于语料来源不均衡，这里按来源分开学：腾讯的 JD 中 72.7\% 提到 AI，牛客为 39.4\%。
+
+通读这 \AiSentences{} 句相关表述，可以把它们归为四种角色，对后面的岗位选择很重要：
+\begin{enumerate}
+  \item \textbf{把大模型用于安全业务（AI for Security）}：风控、内容安全、告警研判、漏洞挖掘智能体。
+        例如“将大模型能力嵌入威胁检测、异常识别、漏洞挖掘与自动响应场景”“研发风控 Agent，将大模型能力嵌入风险研判、策略生成与自动化处置全链路”。这类岗位最多，多在安全研发类，要求机器学习和后端开发能力。
+  \item \textbf{保护大模型系统（Security for AI）}：提示注入、越狱、Agent 工具调用越权、MaaS 平台安全。
+        例如“负责大模型安全攻防技术研究，如越狱、提示注入等”“重点防范 Prompt 注入与越权调用、工具链攻击与沙箱逃逸、上下文敏感数据泄露”。
+        这类 JD 直接对应 OWASP LLM Top 10\cite{owasp_llm2025} 的风险条目，有的还明确要求“熟悉 OWASP Top 10 for LLM 风险分类”。
+  \item \textbf{支撑大模型的基础设施}：GPU 集群运维、RDMA / 高性能网络、推理服务部署、MaaS 平台研发。这类岗位属于运维和网络工程类，技能组合是 Linux、容器、监控、高性能网络。
+  \item \textbf{把 AI 工具当作基本技能}：运维和研发类 JD 开始写“熟练使用 Claude Code / Copilot 等 AI 工具”“熟悉 Agent 平台、MCP Server、AI 辅助编程、提示词工程者加分”。
+\end{enumerate}

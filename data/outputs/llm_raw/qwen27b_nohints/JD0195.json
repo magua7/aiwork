@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0195",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 5.51,
+ "prompt_chars": 3896,
+ "content": "{\"岗位类别\": \"安全运营服务\", \"学历要求\": \"本科\", \"经验要求\": \"1-3 年\", \"技能\": [\"web_security\", \"waf\", \"sec_ops\", \"incident_response\", \"packet_analysis\", \"network_services\", \"security_fundamentals\", \"communication\", \"customer_service\", \"documentation\", \"english\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 1964,
+  "completion_tokens": 72,
+  "total_tokens": 2036,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1964
+ },
+ "ok": true
+}

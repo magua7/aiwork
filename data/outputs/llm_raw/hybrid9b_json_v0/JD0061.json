@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0061",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.94,
+ "prompt_chars": 8818,
+ "candidates": [
+  "automation_ops",
+  "containers",
+  "golang",
+  "ha_performance",
+  "linux",
+  "llm_app",
+  "monitoring",
+  "pentest",
+  "professionalism",
+  "python",
+  "software_testing",
+  "version_control",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"linux\", \"containers\", \"monitoring\", \"automation_ops\", \"golang\", \"python\", \"web_dev\", \"software_testing\", \"llm_app\", \"professionalism\"],\n\"排除\": {\"pentest\": \"JD 仅提及大模型 API 接入与质量监测，未涉及渗透测试、攻防演练或安全漏洞挖掘等安全技能。\", \"version_control\": \"JD 原文仅列举 AI 辅助编程工具（Cursor 等），未提及 Git/SVN 等版本控制工具的使用要求。\"},\n\"补充\": [\"network_programming\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4529,
+  "completion_tokens": 126,
+  "total_tokens": 4655,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4529
+ },
+ "ok": true
+}

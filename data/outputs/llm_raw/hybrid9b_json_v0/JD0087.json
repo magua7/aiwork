@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0087",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.0,
+ "prompt_chars": 7378,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "communication",
+  "data_analysis",
+  "hardware_ops",
+  "linux",
+  "monitoring",
+  "professionalism",
+  "project_management",
+  "python",
+  "sec_ops",
+  "security_products",
+  "storage",
+  "virtualization"
+ ],
+ "content": "{\"保留\": [\"linux\", \"virtualization\", \"cloud\", \"monitoring\", \"automation_ops\", \"storage\", \"python\", \"communication\", \"professionalism\", \"project_management\"], \"排除\": {\"security_products\": \"命中片段中提到的堡垒机、CMDB、Zabbix 属于运维工具，未提及安全设备或厂商产品，且 JD 无相关安全职责要求。\", \"sec_ops\": \"命中片段中提到的‘系统修复和优化’、‘云平台运营管理’属于常规运维工作，未涉及安全运营、监控或事件处置。\", \"data_analysis\": \"命中片段中提到的'ES 大数据运维’指 Elasticsearch 系统的运维操作，而非数据分析或挖掘技能。\"}, \"补充\": []}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3671,
+  "completion_tokens": 150,
+  "total_tokens": 3821,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3671
+ },
+ "ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0156",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.14,
+ "prompt_chars": 7627,
+ "candidates": [
+  "business_security",
+  "ai_security",
+  "monitoring",
+  "ha_performance",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10\n排除: 1(“信息安全”为专业背景要求，非具体技能点); 10(“技术方案”为职责描述，非求职者技能)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3897,
+  "completion_tokens": 62,
+  "total_tokens": 3959,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3897
+ },
+ "ok": true
+}

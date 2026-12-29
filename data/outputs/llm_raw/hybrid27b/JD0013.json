@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0013",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.26,
+ "prompt_chars": 7791,
+ "candidates": [
+  "vulnerability_mgmt",
+  "pentest",
+  "code_audit",
+  "secure_dev",
+  "security_research",
+  "reverse_engineering",
+  "data_security",
+  "cryptography",
+  "security_mgmt",
+  "linux",
+  "cloud",
+  "database",
+  "middleware",
+  "python",
+  "java",
+  "c_cpp",
+  "golang",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,10,12,13,14,15,16,17,18\n排除: 9(安全解决方案是优先特长非体系建设);11(云服务是业务对象非技能要求);19(安全解决方案是优先特长非售前)\n补充: web_dev, shell_scripting, communication",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3935,
+  "completion_tokens": 89,
+  "total_tokens": 4024,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3935
+ },
+ "ok": true
+}

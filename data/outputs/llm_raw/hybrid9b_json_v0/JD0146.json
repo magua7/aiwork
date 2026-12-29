@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0146",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 14.27,
+ "prompt_chars": 7581,
+ "candidates": [
+  "algorithms",
+  "c_cpp",
+  "cloud_security",
+  "containers",
+  "database",
+  "endpoint_security",
+  "firewall",
+  "golang",
+  "ha_performance",
+  "java",
+  "llm_app",
+  "middleware",
+  "monitoring",
+  "sec_ops",
+  "secure_dev"
+ ],
+ "content": "{\n\"保留\": [\"1\", \"2\", \"3\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\", \"12\", \"13\", \"14\", \"15\"],\n\"排除\": {\n\"1\": \"JD 原文仅提及'Web 应用防火墙'作为产品功能，未要求求职者具备防火墙配置或策略制定能力，且'计量账单'属于业务功能而非安全技能。\",\n\"4\": \"JD 原文仅提及'主机安全与容器安全'作为产品功能，未要求求职者具备终端安全或 EDR 等具体技术能力。\",\n\"5\": \"JD 原文仅提及'云防火墙'等作为产品功能，未要求求职者具备云安全架构或容器安全的具体实施能力。\",\n\"6\": \"JD 原文仅提及'容器化部署'，未明确要求 Kubernetes 集群管理或编排能力，且'REST 或 gRPC'属于通信协议而非容器技能。\",\n\"7\": \"JD 原文仅提及'可观测性生态'及'ELK、Prometheus'，未明确要求监控告警系统的配置或运维能力。\",\n\"8\": \"JD 原文仅提及'数据库'作为分布式系统基础组件之一，未明确要求数据库管理或 SQL 编写能力。\",\n\"9\": \"JD 原文仅提及'消息队列（Kafka 等）'作为分布式系统基础，未明确要求中间件运维或消息队列管理能力。\",\n\"10\": \"JD 原文提及'性能与稳定性优化'，但'高可用、容灾'在 JD 中未明确作为技能要求出现（仅作为产品功能提及）。\",\n\"15\": \"JD 原文提及'大模型防火墙'和'Agent 安全网关'作为产品名称，未明确要求求职者具备大模型应用开发（RAG/Agent 提示工程等）的具体技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3878,
+  "completion_tokens": 420,
+  "total_tokens": 4298,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3878
+ },
+ "ok": true
+}

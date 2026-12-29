@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0153",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.9,
+ "prompt_chars": 7505,
+ "candidates": [
+  "c_cpp",
+  "communication",
+  "containers",
+  "embedded",
+  "ha_performance",
+  "hardware_ops",
+  "linux",
+  "network_programming",
+  "professionalism",
+  "rust",
+  "virtualization"
+ ],
+ "content": "{\n\"保留\": [\"1\", \"2\", \"3\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\"],\n\"排除\": {},\n\"补充\": [\"network_programming\", \"linux\", \"containers\", \"virtualization\", \"embedded\", \"c_cpp\", \"rust\", \"communication\", \"professionalism\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3845,
+  "completion_tokens": 83,
+  "total_tokens": 3928,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3845
+ },
+ "ok": true
+}

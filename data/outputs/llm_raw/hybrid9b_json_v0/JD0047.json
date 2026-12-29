@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0047",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.06,
+ "prompt_chars": 7294,
+ "candidates": [
+  "business_security",
+  "cert_cisco",
+  "communication",
+  "embedded",
+  "hardware_ops",
+  "incident_response",
+  "monitoring",
+  "network_arch",
+  "network_programming",
+  "professionalism",
+  "routing_switching",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"network_arch\", \"incident_response\", \"business_security\", \"monitoring\", \"hardware_ops\", \"cert_cisco\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"network_programming\": \"JD 原文仅提到‘网络系统技术档案’和‘网络需求’，未提及‘网络编程’、‘socket’或‘高性能网络’等具体编程技能要求。\",\n\"embedded\": \"JD 原文仅提到‘风控系统软件’的升级调优，未提及‘嵌入式’、‘单片机’或‘驱动开发’等底层开发技能。\"\n},\n\"补充\": [\"linux\", \"shell_scripting\", \"network_services\", \"security_products\", \"security_compliance\", \"documentation\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3634,
+  "completion_tokens": 169,
+  "total_tokens": 3803,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3634
+ },
+ "ok": true
+}

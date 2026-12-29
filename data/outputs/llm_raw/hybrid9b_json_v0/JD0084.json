@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0084",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.41,
+ "prompt_chars": 7716,
+ "candidates": [
+  "c_cpp",
+  "cert_cisco",
+  "cert_huawei",
+  "embedded",
+  "hardware_ops",
+  "linux",
+  "llm_app",
+  "network_arch",
+  "network_programming",
+  "python",
+  "routing_switching",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"network_arch\", \"linux\", \"c_cpp\", \"python\", \"network_programming\", \"cert_cisco\", \"cert_huawei\"],\n\"排除\": {\n\"hardware_ops\": \"JD 原文仅提及'芯片选型'、'网卡硬件 offload 引擎'等研发设计内容，未要求求职者具备硬件运维、机房或桌面运维经验。\",\n\"embedded\": \"JD 原文提及'主机侧驱动'和'网卡硬件'，属于网络协议栈与硬件接口层面的研发，未明确要求嵌入式系统或单片机开发经验。\",\n\"llm_app\": \"JD 原文仅提及'面向 AI 应用'，指 AI 业务场景，未要求求职者具备大模型应用开发（如 RAG、Agent 等）的具体技能。\"\n},\n\"补充\": [\"network_services\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3891,
+  "completion_tokens": 190,
+  "total_tokens": 4081,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3891
+ },
+ "ok": true
+}

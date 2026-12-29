@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0204",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.36,
+ "prompt_chars": 7388,
+ "candidates": [
+  "firewall",
+  "ai_security",
+  "security_compliance",
+  "windows_ad",
+  "virtualization",
+  "ha_performance",
+  "c_cpp",
+  "data_analysis",
+  "embedded",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 7,9\n排除: 1(防火墙策略是业务功能非求职技能); 2(原文未提及 AI 安全要求); 3(风险评估是业务动作非求职技能); 4(Windows 版本覆盖是业务场景非求职技能); 5(虚拟化是业务场景非求职技能); 6(性能稳定性是业务目标非求职技能); 8(数据分析能力是通用素质非特定技能); 10(跨团队对齐是通用素质非特定技能); 11(学习能力是通用素质非特定技能)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3775,
+  "completion_tokens": 123,
+  "total_tokens": 3898,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3775
+ },
+ "ok": true
+}

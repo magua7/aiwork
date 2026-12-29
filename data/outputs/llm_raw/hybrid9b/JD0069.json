@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0069",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.82,
+ "prompt_chars": 7494,
+ "candidates": [
+  "shell_scripting",
+  "cloud",
+  "containers",
+  "automation_ops",
+  "database",
+  "middleware",
+  "ha_performance",
+  "golang",
+  "version_control",
+  "scripting"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10\n排除: 无\n补充: containers,linux,shell_scripting,version_control",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3814,
+  "completion_tokens": 41,
+  "total_tokens": 3855,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3814
+ },
+ "ok": true
+}

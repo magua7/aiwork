@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0119",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.44,
+ "prompt_chars": 7799,
+ "candidates": [
+  "tcp_ip",
+  "linux",
+  "cloud",
+  "containers",
+  "automation_ops",
+  "database",
+  "ha_performance",
+  "python",
+  "golang",
+  "web_dev",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,6,8,9,10,11,12,13\n排除: 5(职位名称与职责描述混淆，非技能要求);7(“系统稳定性”是目标而非技能);14(原文未提及项目管理相关技能);15(原文未提及售前相关技能)\n补充: database,containers,linux,python,golang,web_dev,communication,professionalism,project_management,documentation,english,security_compliance,security_mgmt,cloud_security,monitoring,automation_ops,scripting,algorithms,version_control,software_testing,data_analysis,embedded,ml_dl,linux_k8s,security_fundamentals,security_products,security_research,reverse_engineering,threat_intel,endpoint_security,data_security,cryptography,iam,business_security,ot_iot_security,ai_security,classified_protection,security_compliance,security_mgmt,linux,shell_scripting,windows_ad,virtualization,storage,ha_performance,itil_itsm,hardware_ops,office_tools,communication,documentation,professionalism,english,project_management,presales_solution,customer_service",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3869,
+  "completion_tokens": 240,
+  "total_tokens": 4109,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3869
+ },
+ "ok": true
+}

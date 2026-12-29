@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0039",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.04,
+ "prompt_chars": 7033,
+ "candidates": [
+  "linux",
+  "cloud",
+  "automation_ops",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,4,6,7,8,9\n排除: 3(仅提及了解DevOPS，未明确自动化运维技能); 5(仅提及游戏产品管理，未提及IT服务管理流程)\n补充: network_services, security_fundamentals, linux, cloud, communication, professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3577,
+  "completion_tokens": 68,
+  "total_tokens": 3645,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3577
+ },
+ "ok": true
+}

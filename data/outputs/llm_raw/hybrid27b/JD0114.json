@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0114",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 5.23,
+ "prompt_chars": 8567,
+ "candidates": [
+  "firewall",
+  "security_compliance",
+  "shell_scripting",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "ha_performance",
+  "itil_itsm",
+  "python",
+  "scripting",
+  "llm_app",
+  "cert_linux_k8s",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留：3,4,5,6,7,8,9,10,11,12,13,14,15,16,17\n排除：1(“安全策略审查”是工作内容，非要求掌握防火墙技能)；2(“合规风险”是注意事项，非要求掌握安全合规体系)\n补充：linux,version_control,cloud_security",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4418,
+  "completion_tokens": 85,
+  "total_tokens": 4503,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4418
+ },
+ "ok": true
+}

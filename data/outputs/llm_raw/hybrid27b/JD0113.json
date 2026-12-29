@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0113",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 11.18,
+ "prompt_chars": 7915,
+ "candidates": [
+  "firewall",
+  "pentest",
+  "security_research",
+  "data_security",
+  "cryptography",
+  "security_compliance",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "web_dev",
+  "data_analysis",
+  "llm_app",
+  "presales_solution"
+ ],
+ "content": "保留：4,5,6,7,8,10,12,14\n排除：1(仅提及策略制定，非防火墙设备技能);2(未提及渗透测试);3(未提及安全研究);9(未提及自动化运维工具);11(未提及中间件);13(未提及数据分析);15(未提及售前)\n补充：llm_app",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4035,
+  "completion_tokens": 85,
+  "total_tokens": 4120,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4035
+ },
+ "ok": true
+}

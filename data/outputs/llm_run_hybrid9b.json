@@ -1,0 +1,30 @@
+{
+  "run_tag": "hybrid9b",
+  "model": "Qwen/Qwen3.5-9B",
+  "base_url": "https://api.siliconflow.cn/v1",
+  "ran_at_utc": "2026-12-29T17:06:50Z",
+  "params": {
+    "strategy": "regex_candidates_judge",
+    "temperature": 0.0,
+    "thinking": false,
+    "with_hints": true,
+    "max_tokens": 1600,
+    "concurrency": 4,
+    "class_from": "qwen9b_hints",
+    "test_set_only": false
+  },
+  "jds": 210,
+  "api_ok": 210,
+  "parse_ok": 210,
+  "jds_with_invalid_skills": 8,
+  "jds_with_uncovered_candidates": 4,
+  "candidates_per_jd_mean": 12.49,
+  "kept_per_jd_mean": 10.68,
+  "dropped_per_jd_mean": 1.76,
+  "added_per_jd_mean": 3.76,
+  "skills_per_jd_mean": 14.44,
+  "prompt_tokens_total": 818260,
+  "completion_tokens_total": 28235,
+  "reasoning_tokens_total": 0,
+  "latency_s_mean": 4.88
+}

@@ -1,0 +1,5 @@
+# 统一用 LF 换行，避免 Windows 下检出时把数据和源码改成 CRLF
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.jpg binary

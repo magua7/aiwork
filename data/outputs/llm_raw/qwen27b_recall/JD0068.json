@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0068",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 11.99,
+ "prompt_chars": 6325,
+ "content": "{\"岗位类别\": \"安全研发\", \"学历要求\": \"本科\", \"经验要求\": \"3-5 年\", \"技能\": [\"ai_security\", \"security_mgmt\", \"security_research\", \"threat_intel\", \"incident_response\", \"communication\", \"professionalism\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3176,
+  "completion_tokens": 57,
+  "total_tokens": 3233,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3176
+ },
+ "ok": true
+}

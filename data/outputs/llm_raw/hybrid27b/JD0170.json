@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0170",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.52,
+ "prompt_chars": 7904,
+ "candidates": [
+  "firewall",
+  "ids_ips",
+  "security_products",
+  "sec_ops",
+  "incident_response",
+  "pentest",
+  "web_security",
+  "security_research",
+  "cloud_security",
+  "ai_security",
+  "cloud",
+  "database",
+  "python",
+  "data_analysis",
+  "ml_dl",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留：1,2,3,4,5,6,7,9,10,11,12,13,14,15,16,17\n排除：8(仅提及防御策略，未明确要求漏洞挖掘技能)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4005,
+  "completion_tokens": 61,
+  "total_tokens": 4066,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4005
+ },
+ "ok": true
+}

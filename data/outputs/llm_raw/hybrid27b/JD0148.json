@@ -1,0 +1,48 @@
+{
+ "jd_id": "JD0148",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 155.17,
+ "prompt_chars": 9821,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_services",
+  "incident_response",
+  "linux",
+  "shell_scripting",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "network_programming",
+  "data_analysis",
+  "scripting",
+  "ml_dl",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留：1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 18, 19, 20, 21\n排除：2(仅提及 VLAN 等基础概念，未要求路由交换配置); 12(高可用未作为技能要求，仅出现在岗位名称); 17(输出报表属职责，未要求数据分析技能); 22(处理咨询工单属职责，非售前解决方案)\n补充：gpu_ops, nccl_mpi, kubeflow_mlflow, ansible_terraform",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 5009,
+  "completion_tokens": 147,
+  "total_tokens": 5156,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5009
+ },
+ "ok": true
+}

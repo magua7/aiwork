@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0170",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.82,
+ "prompt_chars": 7900,
+ "candidates": [
+  "ai_security",
+  "cloud",
+  "cloud_security",
+  "communication",
+  "data_analysis",
+  "database",
+  "firewall",
+  "ids_ips",
+  "incident_response",
+  "ml_dl",
+  "pentest",
+  "professionalism",
+  "python",
+  "sec_ops",
+  "security_products",
+  "security_research",
+  "web_security"
+ ],
+ "content": "{\"保留\": [\"firewall\", \"ids_ips\", \"incident_response\", \"pentest\", \"web_security\", \"security_research\", \"cloud_security\", \"ai_security\", \"database\", \"python\", \"data_analysis\", \"ml_dl\", \"communication\", \"professionalism\"], \"排除\": {\"security_products\": \"JD 原文仅提及‘有安全产品规则开发’的优先条件，未明确列出‘安全设备’或‘安全厂商产品’等具体产品名词，且该词在技能表中通常指硬件设备或商业软件产品，与‘规则开发’这一技能点不完全对应，属于过度匹配。\", \"sec_ops\": \"JD 原文提及‘反入侵策略的建设与运营’和‘安全分析’，但‘安全运营’（sec_ops）在技能表中通常指 SOC 监控、告警处置等日常运维工作，而 JD 更侧重于策略研发和数据分析，‘运营’一词在此处指策略的持续迭代而非日常监控运营，故不匹配。\"}, \"补充\": []}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3969,
+  "completion_tokens": 215,
+  "total_tokens": 4184,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3969
+ },
+ "ok": true
+}

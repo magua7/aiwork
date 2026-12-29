@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0029",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.8,
+ "prompt_chars": 7511,
+ "candidates": [
+  "linux",
+  "virtualization",
+  "cloud",
+  "automation_ops",
+  "database",
+  "python",
+  "java",
+  "c_cpp",
+  "data_analysis",
+  "ml_dl",
+  "professionalism",
+  "english"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12\n排除: 无\n补充: network_services,security_fundamentals,security_compliance,security_mgmt,cloud_security,endpoint_security,data_security,linux,shell_scripting,monitoring,automation_ops,version_control,communication,documentation,professionalism,english,project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3787,
+  "completion_tokens": 86,
+  "total_tokens": 3873,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3787
+ },
+ "ok": true
+}

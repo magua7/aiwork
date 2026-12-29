@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0124",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.26,
+ "prompt_chars": 6815,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "communication",
+  "containers",
+  "documentation",
+  "linux",
+  "professionalism",
+  "python",
+  "software_testing"
+ ],
+ "content": "{\"保留\": [\"linux\", \"cloud\", \"containers\", \"python\", \"software_testing\", \"communication\", \"documentation\", \"professionalism\"], \"排除\": {\"automation_ops\": \"JD 原文仅提及'运维开发实习经验'作为优先条件，未明确列出'自动化运维、CI/CD 与 IaC'等具体技能关键词，不符合字面匹配规则。\"}, \"补充\": []}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3350,
+  "completion_tokens": 84,
+  "total_tokens": 3434,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3350
+ },
+ "ok": true
+}

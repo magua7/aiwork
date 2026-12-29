@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0147",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.38,
+ "prompt_chars": 7874,
+ "candidates": [
+  "communication",
+  "firewall",
+  "hardware_ops",
+  "ids_ips",
+  "incident_response",
+  "llm_app",
+  "professionalism",
+  "project_management",
+  "routing_switching",
+  "sec_ops",
+  "secure_dev",
+  "security_compliance",
+  "security_mgmt",
+  "security_products",
+  "vulnerability_mgmt",
+  "waf",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"routing_switching\", \"firewall\", \"ids_ips\", \"waf\", \"security_products\", \"sec_ops\", \"incident_response\", \"vulnerability_mgmt\", \"web_security\", \"security_compliance\", \"communication\", \"professionalism\", \"project_management\"],\n\"排除\": {\n\"secure_dev\": \"JD 仅提及参与安全服务项目实施和漏洞扫描，未明确要求安全开发、SDL 或 DevSecOps 能力。\",\n\"hardware_ops\": \"JD 仅提及网络设备配置，未涉及服务器硬件、机房或桌面运维工作。\",\n\"llm_app\": \"JD 仅提及参与 AI 产品功能优化，未明确要求大模型应用开发、RAG 或提示工程等具体技能。\"\n},\n\"补充\": [\"network_services\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4014,
+  "completion_tokens": 170,
+  "total_tokens": 4184,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4014
+ },
+ "ok": true
+}

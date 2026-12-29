@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0053",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.93,
+ "prompt_chars": 6417,
+ "content": "{\n\"岗位类别\": \"其他\",\n\"学历要求\": \"本科\",\n\"经验要求\": \"应届/在校\",\n\"技能\": [\n\"security_research\",\n\"threat_intel\",\n\"python\",\n\"golang\",\n\"shell_scripting\",\n\"security_fundamentals\",\n\"packet_analysis\"\n]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3216,
+  "completion_tokens": 73,
+  "total_tokens": 3289,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3216
+ },
+ "ok": true
+}

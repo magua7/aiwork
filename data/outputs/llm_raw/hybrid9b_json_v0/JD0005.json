@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0005",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.92,
+ "prompt_chars": 7327,
+ "candidates": [
+  "classified_protection",
+  "communication",
+  "pentest",
+  "red_blue",
+  "secure_dev",
+  "security_compliance",
+  "security_mgmt",
+  "software_testing",
+  "vulnerability_mgmt"
+ ],
+ "content": "{\n\"保留\": [\"vulnerability_mgmt\", \"pentest\", \"red_blue\", \"classified_protection\", \"security_compliance\", \"security_mgmt\", \"software_testing\", \"communication\"],\n\"排除\": {\n\"secure_dev\": \"JD 原文仅提及职位名称包含‘安全工程师’，未出现‘安全开发’、‘SDL’、‘DevSecOps’、‘安全架构’等明确指向开发或架构能力的词汇，且职责描述侧重于测试、漏洞修复、合规与沟通，不符合‘只作为加分项也算’中关于技能本身的定义（职位名称不等于技能要求）。\",\n\"security_research\": \"JD 原文中‘对安全技术或安全合规有深厚的兴趣’、‘进行过相关研究’属于主观意愿和兴趣描述，未明确要求求职者具备‘安全研究’、‘漏洞挖掘’、'0day'等具体的研究技能或产出能力。\"\n},\n\"补充\": [\"security_fundamentals\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3657,
+  "completion_tokens": 201,
+  "total_tokens": 3858,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3657
+ },
+ "ok": true
+}

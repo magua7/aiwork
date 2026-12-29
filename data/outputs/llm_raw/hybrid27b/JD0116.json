@@ -1,0 +1,29 @@
+{
+ "jd_id": "JD0116",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.46,
+ "prompt_chars": 6154,
+ "candidates": [
+  "security_research",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留：1,2\n排除：3(“解决方案”指技术成果而非售前工作)\n补充：security_fundamentals,reverse_engineering,secure_dev",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3066,
+  "completion_tokens": 34,
+  "total_tokens": 3100,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3066
+ },
+ "ok": true
+}

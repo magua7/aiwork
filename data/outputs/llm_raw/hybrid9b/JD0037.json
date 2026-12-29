@@ -1,0 +1,30 @@
+{
+ "jd_id": "JD0037",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.48,
+ "prompt_chars": 6411,
+ "candidates": [
+  "routing_switching",
+  "ha_performance",
+  "hardware_ops",
+  "network_programming"
+ ],
+ "content": "保留: 1,2,3\n排除: 4(职位名称含网络编程但职责仅提设备维护与调试，无编程要求)\n补充: routing_switching,hardware_ops,security_fundamentals,incident_response\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3211,
+  "completion_tokens": 53,
+  "total_tokens": 3264,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3211
+ },
+ "ok": true
+}

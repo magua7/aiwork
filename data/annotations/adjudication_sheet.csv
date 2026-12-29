@@ -1,0 +1,983 @@
+pair_id,jd_id,title,recruit_type,skill,name,category,evidence,kind
+JD0001:communication,JD0001,系统运维工程师,社招,communication,沟通表达与团队协作,soft,[表达能力]…和管理方法。 j) 具有较强的归纳总结能力和书面表达能力，能将项目过程中的实施经验转化成专业的文档。 任…,disputed
+JD0001:data_analysis,JD0001,系统运维工程师,社招,data_analysis,数据分析与大数据,dev,[spark]…dis、hbase、hdfs、hive、pig、spark、storm等相关工具。 m) 熟悉操作系统、存… ‖ [hive]…、kafka、redis、hbase、hdfs、hive、pig、spark、storm等相关工具。 m…,disputed
+JD0001:documentation,JD0001,系统运维工程师,社招,documentation,文档与报告撰写,soft,,disputed
+JD0001:ha_performance,JD0001,系统运维工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[容灾]…能力。 g) 熟悉持续集成、快速发布、安全监控、容灾、分析等devops相关运维自动化技术。 h) …,disputed
+JD0001:monitoring,JD0001,系统运维工程师,社招,monitoring,监控、日志与可观测性,sys,[监控]…维开发能力。 g) 熟悉持续集成、快速发布、安全监控、容灾、分析等devops相关运维自动化技术。 …,disputed
+JD0001:sec_ops,JD0001,系统运维工程师,社招,sec_ops,安全运营与安全监控,sec,[安全监控]…的运维开发能力。 g) 熟悉持续集成、快速发布、安全监控、容灾、分析等devops相关运维自动化技术。 …,disputed
+JD0001:storage,JD0001,系统运维工程师,社招,storage,存储技术,sys,[存储]…k、storm等相关工具。 m) 熟悉操作系统、存储、中间件以及网络相关理论知识。 i) 熟悉相关硬… ‖ [存储]…知识。 i) 熟悉相关硬件理论知识，以及服务器、存储等资源的分配和管理方法。 j) 具有较强的归纳总…,audit
+JD0001:tcp_ip,JD0001,系统运维工程师,社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0002:documentation,JD0002,安全服务经理,社招,documentation,文档与报告撰写,soft,,disputed
+JD0002:presales_solution,JD0002,安全服务经理,社招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…服项目过程中的客户沟通反馈、进度控制、风险管理及解决方案输出 2、 负责安服团队工作分配，规范部门项目管… ‖ [客户沟通]…服务经理 岗位职责： 1、 负责安服项目过程中的客户沟通反馈、进度控制、风险管理及解决方案输出 2、 负…,disputed
+JD0002:project_management,JD0002,安全服务经理,社招,project_management,项目管理与协调推进,soft,[项目管理]…决方案输出 2、 负责安服团队工作分配，规范部门项目管理流程 3、 把控团队服务质量，实现项目高质量交付… ‖ [项目经验]…业务管理经验者优先 2、具有3年以上乙方安全服务项目经验，1年以上团队管理工作经验。…,audit
+JD0002:security_compliance,JD0002,安全服务经理,社招,security_compliance,安全合规、审计与风险管理,sec,[风险评估]…能力 9、熟悉安全服务业务（漏洞扫描、渗透测试、风险评估、安全评估、安全培训、代码审计、应急响应、网络安… ‖ [安全评估]…熟悉安全服务业务（漏洞扫描、渗透测试、风险评估、安全评估、安全培训、代码审计、应急响应、网络安保等）服务…,disputed
+JD0002:security_mgmt,JD0002,安全服务经理,社招,security_mgmt,安全体系建设与安全管理,sec,[安全服务]…职位名称：安全服务经理 岗位职责： 1、 负责安服项目过程中的客户… ‖ [安全服务]…但不限于技术培训，技术考核，技术分享 5、 参与安全服务体系的创新工作。 6、熟悉owasp top 1…,disputed
+JD0002:security_products,JD0002,安全服务经理,社招,security_products,安全设备与安全厂商产品,sec,[安全厂商]…保等）服务内容及流程。 任职要求： 1、具有乙方安全厂商安全服务业务管理经验者优先 2、具有3年以上乙方…,disputed
+JD0003:cert_linux_k8s,JD0003,运维交付工程师（校招）（实习）,实习,cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,,disputed
+JD0003:hardware_ops,JD0003,运维交付工程师（校招）（实习）,实习,hardware_ops,硬件、机房与桌面运维,sys,[巡检]…4.负责产品的稳定运行，面向客户定期开展关键时刻巡检工作 任职要求： 岗位要求： 1.2023届本科…,disputed
+JD0003:presales_solution,JD0003,运维交付工程师（校招）（实习）,实习,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…习） 岗位职责： 岗位职责： 1.负责公司产品或解决方案的交付工作 2.负责基于客户业务和安全需求，设计… ‖ [技术方案]…和安全需求，设计和制定项目技术实施方案 3.负责技术方案的顺利交付，解决项目交付中的技术问题 4.负责产…,disputed
+JD0003:professionalism,JD0003,运维交付工程师（校招）（实习）,实习,professionalism,学习能力、责任心与抗压,soft,[学习能力]…相关知识，比如路由交换协议、sql等 4.沟通和学习能力较好，有一定的抗压能力 5.有计算机相关证书者优… ‖ [抗压]…协议、sql等 4.沟通和学习能力较好，有一定的抗压能力 5.有计算机相关证书者优先，比如redha…,audit
+JD0003:project_management,JD0003,运维交付工程师（校招）（实习）,实习,project_management,项目管理与协调推进,soft,[项目交付]…目技术实施方案 3.负责技术方案的顺利交付，解决项目交付中的技术问题 4.负责产品的稳定运行，面向客户定…,disputed
+JD0003:secure_dev,JD0003,运维交付工程师（校招）（实习）,实习,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全需求]…产品或解决方案的交付工作 2.负责基于客户业务和安全需求，设计和制定项目技术实施方案 3.负责技术方案的…,disputed
+JD0005:red_blue,JD0005,安全工程师（J13839),实习,red_blue,红蓝对抗与攻防演练,sec,[攻防比赛]…burpsuit等测试工具使用经验者优先 有安全攻防比赛经验、在补天等漏洞平台提交过漏洞、有hw相关经验…,disputed
+JD0005:secure_dev,JD0005,安全工程师（J13839),实习,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全工程]…职位名称：安全工程师（j13839) 岗位职责： 负责公司产品及服…,disputed
+JD0005:security_research,JD0005,安全工程师（J13839),实习,security_research,安全研究与漏洞挖掘,sec,,disputed
+JD0005:software_testing,JD0005,安全工程师（J13839),实习,software_testing,软件测试,dev,[测试工具]…，愿意从事安全相关的工作 使用过常用的自动化安全测试工具，至少熟悉hp webinspect nmap … ‖ [测试工具]…的一种，或者有webgoat、burpsuit等测试工具使用经验者优先 有安全攻防比赛经验、在补天等漏洞…,disputed
+JD0005:vulnerability_mgmt,JD0005,安全工程师（J13839),实习,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,[漏洞修复]…负责公司产品及服务的安全测试和渗透测试 负责安全漏洞修复的推进和考核 负责跟客户进行安全漏洞的技术沟通与… ‖ [安全基线]…持 负责安全相关规章制度与流程的制定与优化 负责安全基线的制定与落实 负责安全意识培训与法律宣贯 负责与…,audit
+JD0006:monitoring,JD0006,技术支持、现场技术,校招,monitoring,监控、日志与可观测性,sys,[监控]…职位名称：技术支持、现场技术 岗位职责： 监控报警现场技术、综合布线系统、机房建设、弱电项目施…,disputed
+JD0006:network_arch,JD0006,技术支持、现场技术,校招,network_arch,网络规划设计、组网与实施,net,,disputed
+JD0006:professionalism,JD0006,技术支持、现场技术,校招,professionalism,学习能力、责任心与抗压,soft,[吃苦耐劳]…、服务器安装调试 任职要求： 不恐高、服从安排、吃苦耐劳…,disputed
+JD0007:cloud,JD0007,火爆-高级/资深IT网络工程师,社招,cloud,云平台与云计算,sys,[vpc]…3.精通tcp/ip，stp，ospf，bgp，vpc、mlag、sslvpn等协议 4.熟悉主流网络…,disputed
+JD0007:firewall,JD0007,火爆-高级/资深IT网络工程师,社招,firewall,防火墙与访问控制策略,sec,[防火墙]…等协议 4.熟悉主流网络产品： 路由器、交换机、防火墙、负载均衡等设备 5.具有idc机房网络的规划、…,disputed
+JD0007:ha_performance,JD0007,火爆-高级/资深IT网络工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[性能优化]…rf频谱规划、实施、排障 3.负责网络与专线架构性能优化和成本分析成本优化，idc流量调度策略 4.负责… ‖ [排障]… 2.负责无线wlan网络的rf频谱规划、实施、排障 3.负责网络与专线架构性能优化和成本分析成本优…,disputed
+JD0007:monitoring,JD0007,火爆-高级/资深IT网络工程师,社招,monitoring,监控、日志与可观测性,sys,[监控]…dc流量调度策略 4.负责处理网络运维日常工作：监控、事件处理、问题处理、网络变更等。 任职要求： …,disputed
+JD0007:office_tools,JD0007,火爆-高级/资深IT网络工程师,社招,office_tools,办公软件（Office 等）,sys,[ppt]…维的优先： 7.善于团队合作，有良好的沟通能力和ppt展现能力。…,audit
+JD0007:sec_ops,JD0007,火爆-高级/资深IT网络工程师,社招,sec_ops,安全运营与安全监控,sec,,disputed
+JD0007:security_products,JD0007,火爆-高级/资深IT网络工程师,社招,security_products,安全设备与安全厂商产品,sec,,disputed
+JD0008:customer_service,JD0008,实施运维工程师,实习,customer_service,服务意识与售后支持,soft,,disputed
+JD0008:documentation,JD0008,实施运维工程师,实习,documentation,文档与报告撰写,soft,,disputed
+JD0008:firewall,JD0008,实施运维工程师,实习,firewall,防火墙与访问控制策略,sec,"[firewall]…, postfix, bind, proxy, firewall, apache/iis, ad archite…",disputed
+JD0008:hardware_ops,JD0008,实施运维工程师,实习,hardware_ops,硬件、机房与桌面运维,sys,"[上架]…、调试、维护等实施工作。 2、配合客户对产品进行上架安装，达到可以使用。 3、整理相关文档，并交付给… ‖ [桌面支持]…s, ad architecture），愿意承担桌面支持工作 2、了解sqlserver、oracle等…",disputed
+JD0008:middleware,JD0008,实施运维工程师,实习,middleware,中间件与消息队列,sys,"[iis]…proxy, firewall, apache/iis, ad architecture），愿意承担桌…",disputed
+JD0008:network_services,JD0008,实施运维工程师,实习,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,,disputed
+JD0008:tcp_ip,JD0008,实施运维工程师,实习,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0009:documentation,JD0009,实施运维工程师,实习,documentation,文档与报告撰写,soft,,disputed
+JD0009:firewall,JD0009,实施运维工程师,实习,firewall,防火墙与访问控制策略,sec,"[firewall]…, postfix, bind, proxy, firewall, apache/iis, ad archite…",disputed
+JD0009:hardware_ops,JD0009,实施运维工程师,实习,hardware_ops,硬件、机房与桌面运维,sys,"[上架]…、调试、维护等实施工作。 2、配合客户对产品进行上架安装，达到可以使用。 3、整理相关文档，并交付给… ‖ [桌面支持]…s, ad architecture），愿意承担桌面支持工作 2、了解sqlserver、oracle等…",disputed
+JD0009:middleware,JD0009,实施运维工程师,实习,middleware,中间件与消息队列,sys,"[iis]…proxy, firewall, apache/iis, ad architecture），愿意承担桌…",disputed
+JD0009:network_services,JD0009,实施运维工程师,实习,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,,disputed
+JD0009:tcp_ip,JD0009,实施运维工程师,实习,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0011:cloud,JD0011,运维工程师(J10099),社招,cloud,云平台与云计算,sys,[openstack]…称：运维工程师(j10099) 岗位职责： 1、openstack、kvm等虚拟化系统建设与维护及日常运维。 2、… ‖ [云上]…、具有3年及以上系统实施和运维相关经验，3年以上云上运维经验 4、熟练掌握c++/python/go…,disputed
+JD0011:golang,JD0011,运维工程师(J10099),社招,golang,Go,dev,,disputed
+JD0011:shell_scripting,JD0011,运维工程师(J10099),社招,shell_scripting,Shell/PowerShell 脚本,sys,[shell]…、熟练掌握c++/python/go/perl/shell至少一门语言，python/sell经验优先 5…,audit
+JD0012:embedded,JD0012,Rust for Linux内核网络模块开发,实习,embedded,嵌入式与底层开发,dev,[驱动开发]…作包括但不限于： 1、高性能网络硬件的linux驱动开发 2、网络调试、监控、仿真相关系统开发与测试。 … ‖ [linux内核]…职位名称：rust for linux内核网络模块开发 岗位职责： 岗位职责 参与研发li…,disputed
+JD0012:hardware_ops,JD0012,Rust for Linux内核网络模块开发,实习,hardware_ops,硬件、机房与桌面运维,sys,[硬件]…统开发，涉及的工作包括但不限于： 1、高性能网络硬件的linux驱动开发 2、网络调试、监控、仿真相…,disputed
+JD0012:monitoring,JD0012,Rust for Linux内核网络模块开发,实习,monitoring,监控、日志与可观测性,sys,[监控]…性能网络硬件的linux驱动开发 2、网络调试、监控、仿真相关系统开发与测试。 任职要求： 基本要求…,disputed
+JD0013:cloud,JD0013,安全工程师,社招,cloud,云平台与云计算,sys,[云服务]…职位名称：安全工程师 岗位职责： 1.负责云服务系统安全能力设计，安全工具平台研发，安全测试技术…,disputed
+JD0013:iam,JD0013,安全工程师,社招,iam,身份认证、权限管理与零信任,sec,,disputed
+JD0013:presales_solution,JD0013,安全工程师,社招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…韧性测试、漏洞挖掘、安全隐私、安全质量评估、安全解决方案等 4.对安全原理（认证 鉴权 加密 攻防保护）…,disputed
+JD0013:python,JD0013,安全工程师,社招,python,Python,dev,[python]…求： 1.全日制本科及以上学历，熟悉c/c++/python/java/golang/js语言的一种或多种，…,audit
+JD0013:red_blue,JD0013,安全工程师,社招,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0013:reverse_engineering,JD0013,安全工程师,社招,reverse_engineering,逆向工程与二进制安全,sec,[二进制漏洞]…技术体系建设 2.持续研究业界代码安全检查技术、二进制漏洞扫描、安全攻防等安全技术发展趋势，输出安全设计与…,disputed
+JD0013:security_compliance,JD0013,安全工程师,社招,security_compliance,安全合规、审计与风险管理,sec,,disputed
+JD0013:security_mgmt,JD0013,安全工程师,社招,security_mgmt,安全体系建设与安全管理,sec,[安全解决方案]…试、韧性测试、漏洞挖掘、安全隐私、安全质量评估、安全解决方案等 4.对安全原理（认证 鉴权 加密 攻防保护）…,disputed
+JD0013:vulnerability_mgmt,JD0013,安全工程师,社招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,[漏洞扫描]…系建设 2.持续研究业界代码安全检查技术、二进制漏洞扫描、安全攻防等安全技术发展趋势，输出安全设计与测试… ‖ [安全检查]…研发，安全测试技术体系建设 2.持续研究业界代码安全检查技术、二进制漏洞扫描、安全攻防等安全技术发展趋势…,disputed
+JD0013:web_dev,JD0013,安全工程师,社招,web_dev,Web 前后端开发,dev,,disputed
+JD0014:ha_performance,JD0014,【上海】运维工程实习生,实习,ha_performance,高可用、容灾与性能优化,sys,[集群]…业务运维项目。 岗位职责 ●学习分布式linux集群环境运维知识 ●学习自动化运维相关工具并实操 ●… ‖ [性能调优]…运维相关工具并实操 ●学习并实操linux服务器性能调优 ●学习并实操高性能网络系统调优 任职要求： ●…,disputed
+JD0014:professionalism,JD0014,【上海】运维工程实习生,实习,professionalism,学习能力、责任心与抗压,soft,[认真负责]…格阳光乐观，有优秀的沟通能力和良好的社交习惯 ●认真负责，积极主动，有强烈的主人翁意识… ‖ [主动]…优秀的沟通能力和良好的社交习惯 ●认真负责，积极主动，有强烈的主人翁意识…,disputed
+JD0018:communication,JD0018,初/中/高安全测试工程师-环境好-双休,社招,communication,沟通表达与团队协作,soft,"[沟通]…习能力强，有强烈上进心，愿意接受挑战。具有良好的沟通能力及协调能力,极富责任心，团队合作精神。… ‖ [团队合作]…挑战。具有良好的沟通能力及协调能力,极富责任心，团队合作精神。…",audit
+JD0018:data_security,JD0018,初/中/高安全测试工程师-环境好-双休,社招,data_security,数据安全与隐私保护,sec,[隐私合规]…移 任职要求： 【岗位要求】 1、有2年以上安全隐私合规、渗透测试经验，有黑盒、白盒测试经验，熟悉常见的… ‖ [隐私]…岗位职责： 【岗位职责】 1、负责商城产品的安全隐私测试、漏洞扫描等工作，保障产品安全质量，支持现网…,disputed
+JD0018:ot_iot_security,JD0018,初/中/高安全测试工程师-环境好-双休,社招,ot_iot_security,工控/物联网/车联网/移动端安全,sec,,disputed
+JD0018:presales_solution,JD0018,初/中/高安全测试工程师-环境好-双休,社招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]… 3、跟踪和分析业界电商最新安全漏洞、发展趋势和解决方案，引入业界安全测试最佳实践 4、对研发人员、测试…,disputed
+JD0018:red_blue,JD0018,初/中/高安全测试工程师-环境好-双休,社招,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0018:sec_ops,JD0018,初/中/高安全测试工程师-环境好-双休,社招,sec_ops,安全运营与安全监控,sec,,disputed
+JD0018:secure_dev,JD0018,初/中/高安全测试工程师-环境好-双休,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,,disputed
+JD0018:security_compliance,JD0018,初/中/高安全测试工程师-环境好-双休,社招,security_compliance,安全合规、审计与风险管理,sec,[合规]…任职要求： 【岗位要求】 1、有2年以上安全隐私合规、渗透测试经验，有黑盒、白盒测试经验，熟悉常见的…,disputed
+JD0018:security_mgmt,JD0018,初/中/高安全测试工程师-环境好-双休,社招,security_mgmt,安全体系建设与安全管理,sec,,disputed
+JD0018:security_research,JD0018,初/中/高安全测试工程师-环境好-双休,社招,security_research,安全研究与漏洞挖掘,sec,,disputed
+JD0018:software_testing,JD0018,初/中/高安全测试工程师-环境好-双休,社招,software_testing,软件测试,dev,[白盒测试]…、有2年以上安全隐私合规、渗透测试经验，有黑盒、白盒测试经验，熟悉常见的代码审计或白盒测试工具 2、熟悉… ‖ [白盒测试]…经验，有黑盒、白盒测试经验，熟悉常见的代码审计或白盒测试工具 2、熟悉服务器侧常见安全攻防技术和安全漏洞…,disputed
+JD0018:web_dev,JD0018,初/中/高安全测试工程师-环境好-双休,社招,web_dev,Web 前后端开发,dev,[前端]…方法 4、有java、安卓、鸿蒙、ios、web前端开发基础知识的优先 5、学习能力强，有强烈上进心… ‖ [android]…使用常用安全和渗透测试工具 3、熟悉手机客户端（android、ios）软件的安全测试流程和方法 4、有jav…,disputed
+JD0018:web_security,JD0018,初/中/高安全测试工程师-环境好-双休,社招,web_security,Web 安全与常见漏洞原理,sec,,disputed
+JD0019:automation_ops,JD0019,运维工程师(J21037),社招,automation_ops,自动化运维、CI/CD 与 IaC,sys,[ansible]…网常用的一些freeipa、saltstack/ansible、docker等应用有较深入的研究 6.熟悉云服… ‖ [saltstack]…经验 5.对大型互联网常用的一些freeipa、saltstack/ansible、docker等应用有较深入的研…,audit
+JD0019:communication,JD0019,运维工程师(J21037),社招,communication,沟通表达与团队协作,soft,,disputed
+JD0019:data_analysis,JD0019,运维工程师(J21037),社招,data_analysis,数据分析与大数据,dev,[数据分析]…关软件的安装和优化) 3.熟悉常用的监控、日志、数据分析的开源软件 4.熟练掌握php/python/p…,disputed
+JD0019:documentation,JD0019,运维工程师(J21037),社招,documentation,文档与报告撰写,soft,,disputed
+JD0019:ha_performance,JD0019,运维工程师(J21037),社招,ha_performance,高可用、容灾与性能优化,sys,[集群]…应用运维团队的管理工作 2.负责互联网应用服务器集群的部署、升级、维护、调优及故障应急响应和排除 3…,disputed
+JD0019:incident_response,JD0019,运维工程师(J21037),社招,incident_response,应急响应与安全事件处置,sec,[应急响应]…联网应用服务器集群的部署、升级、维护、调优及故障应急响应和排除 3.负责部门内部应用的运营、管理和优化 …,disputed
+JD0019:network_services,JD0019,运维工程师(J21037),社招,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,[lvs]…验。 2.熟悉常用的中间件并有优化和排错的能力(lvs、keepalived、nginx、tomcat… ‖ [haproxy]…keepalived、nginx、tomcat、haproxy等相关软件的安装和优化) 3.熟悉常用的监控、日…,disputed
+JD0019:professionalism,JD0019,运维工程师(J21037),社招,professionalism,学习能力、责任心与抗压,soft,,disputed
+JD0019:shell_scripting,JD0019,运维工程师(J21037),社招,shell_scripting,Shell/PowerShell 脚本,sys,,disputed
+JD0019:web_dev,JD0019,运维工程师(J21037),社招,web_dev,Web 前后端开发,dev,[php]…用的监控、日志、数据分析的开源软件 4.熟练掌握php/python/perl/ruby 任一到两门编…,disputed
+JD0020:communication,JD0020,IT 系统工程师,社招,communication,沟通表达与团队协作,soft,[沟通]…冲刺，风度翩翩，职业风范。 有效的英语书面和口头沟通能力。 preferred ： aws 支持经验… ‖ [团队合作]… 为cadence外部客户提供支持：与ae/售前团队合作，对客户环境中的eda工具进行故障排除。 检查诊…,audit
+JD0020:customer_service,JD0020,IT 系统工程师,社招,customer_service,服务意识与售后支持,soft,,disputed
+JD0020:english,JD0020,IT 系统工程师,社招,english,英语能力,soft,,disputed
+JD0020:itil_itsm,JD0020,IT 系统工程师,社招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,,disputed
+JD0020:network_arch,JD0020,IT 系统工程师,社招,network_arch,网络规划设计、组网与实施,net,,disputed
+JD0020:presales_solution,JD0020,IT 系统工程师,社招,presales_solution,售前、解决方案与客户交流,soft,[售前]…持。 为cadence外部客户提供支持：与ae/售前团队合作，对客户环境中的eda工具进行故障排除。…,disputed
+JD0020:storage,JD0020,IT 系统工程师,社招,storage,存储技术,sys,[存储]…，确保所有 it 服务（即站点 lan/wan、存储、服务器等）的正常运行时间。 unix 和 vm…,disputed
+JD0020:tcp_ip,JD0020,IT 系统工程师,社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0021:automation_ops,JD0021,技术支持工程师,实习,automation_ops,自动化运维、CI/CD 与 IaC,sys,,disputed
+JD0021:containers,JD0021,技术支持工程师,实习,containers,容器与 Kubernetes,sys,[docker]…hon 3、熟悉云服务/混合云相关技术（k8s/docker等） 4、熟悉计算/操作系统/虚拟化/存储/网络… ‖ [k8s]…/python 3、熟悉云服务/混合云相关技术（k8s/docker等） 4、熟悉计算/操作系统/虚拟…,audit
+JD0021:golang,JD0021,技术支持工程师,实习,golang,Go,dev,,disputed
+JD0021:ha_performance,JD0021,技术支持工程师,实习,ha_performance,高可用、容灾与性能优化,sys,[故障处理]…满意 2、负责云上系统的运维，主导业务系统监控和故障处理，通过自动诊断等手段，确保云服务的稳定运行，并持…,disputed
+JD0021:monitoring,JD0021,技术支持工程师,实习,monitoring,监控、日志与可观测性,sys,[监控]…及客户满意 2、负责云上系统的运维，主导业务系统监控和故障处理，通过自动诊断等手段，确保云服务的稳定…,disputed
+JD0021:presales_solution,JD0021,技术支持工程师,实习,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…支持工程师 岗位职责： 1、负责云计算领域端到端解决方案的设计和交付，主导系统集成、工程问题的处理与闭环… ‖ [解决方案]…续提升用户体验和产品能力 3、基于客户业务场景的解决方案设计，通过工具化等手段快速对云上客户问题进行分析…,disputed
+JD0021:security_fundamentals,JD0021,技术支持工程师,实习,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0021:tcp_ip,JD0021,技术支持工程师,实习,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0022:iam,JD0022,数据安全工程师,实习,iam,身份认证、权限管理与零信任,sec,,disputed
+JD0022:monitoring,JD0022,数据安全工程师,实习,monitoring,监控、日志与可观测性,sys,[监控体系]…海量行为中挖掘异常行为和风险，建设安全风险感知及监控体系。 任职要求： 职位要求： 1、熟悉常见安全产品…,disputed
+JD0022:sec_ops,JD0022,数据安全工程师,实习,sec_ops,安全运营与安全监控,sec,,disputed
+JD0022:secure_dev,JD0022,数据安全工程师,实习,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全工程]…职位名称：数据安全工程师 岗位职责： 职位描述： 1、负责公司内部数据…,disputed
+JD0022:security_mgmt,JD0022,数据安全工程师,实习,security_mgmt,安全体系建设与安全管理,sec,[信息安全管理]…对数据风险有丰富的实践，有数据敏感度，有大型企业信息安全管理及落地实施的工作经验 3、熟悉数据安全领域的相关… ‖ [安全管理]…、数据权限安全治理、数据访问异常审计、外包服务商安全管理等） 4、利用数据挖掘、模型等从海量行为中挖掘异…,audit
+JD0023:algorithms,JD0023,安全开发工程师,实习,algorithms,数据结构与算法基础,dev,[程序设计竞赛]…型；有国家级数学建模竞赛 或 信息安全竞赛 或 程序设计竞赛 经验者 优先 4、具备良好的逻辑思维能力和学习…,disputed
+JD0023:database,JD0023,安全开发工程师,实习,database,数据库与 SQL,sys,[sql]…少一种专业分析工具，如python，r，sas，sql等 3、常用异常检测算法并能熟练应用，可训练复杂…,disputed
+JD0023:ha_performance,JD0023,安全开发工程师,实习,ha_performance,高可用、容灾与性能优化,sys,[排查]…据安全风险预警及处置机制，参与数据安全异常事件的排查及处置工作，并在指导下提出改进措施。 任职要求：…,disputed
+JD0023:incident_response,JD0023,安全开发工程师,实习,incident_response,应急响应与安全事件处置,sec,,disputed
+JD0023:monitoring,JD0023,安全开发工程师,实习,monitoring,监控、日志与可观测性,sys,[监控]…立并优化数据安全监测体系，对数据安全风险行为进行监控与识别 3、根据不同的数据资产形态，设计、选择合…,disputed
+JD0023:professionalism,JD0023,安全开发工程师,实习,professionalism,学习能力、责任心与抗压,soft,[学习能力]…竞赛 经验者 优先 4、具备良好的逻辑思维能力和学习能力、风险敏锐度，能够快速理解新业务特性发现风险问题… ‖ [逻辑思维]… 或 程序设计竞赛 经验者 优先 4、具备良好的逻辑思维能力和学习能力、风险敏锐度，能够快速理解新业务特…,disputed
+JD0023:red_blue,JD0023,安全开发工程师,实习,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0023:sec_ops,JD0023,安全开发工程师,实习,sec_ops,安全运营与安全监控,sec,[安全监测]…测和审计 2、根据内外部管理要求，建立并优化数据安全监测体系，对数据安全风险行为进行监控与识别 3、根据…,disputed
+JD0023:secure_dev,JD0023,安全开发工程师,实习,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全开发]…职位名称：安全开发工程师 岗位职责： 职位描述 1、利用数据安全技…,disputed
+JD0023:security_compliance,JD0023,安全开发工程师,实习,security_compliance,安全合规、审计与风险管理,sec,[(?<!代码)(?<!日志)(?<!数据库)(?<!流量)(?<!安全)审计]…要数据资产，对数据安全保护措施的有效性进行检测和审计 2、根据内外部管理要求，建立并优化数据安全监测…,disputed
+JD0024:golang,JD0024,运维开发工程师,社招,golang,Go,dev,,disputed
+JD0024:ha_performance,JD0024,运维开发工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[集群]… 3.熟练使用docker、k8s，有生产k8s集群的构建、运维、优化、排错经验 4.掌握shell…,disputed
+JD0024:monitoring,JD0024,运维开发工程师,社招,monitoring,监控、日志与可观测性,sys,[监控]…具的开发 2.设计并开发持续交付、资产管理、系统监控等自动化运维平台 3.提高自动化运维水平、故障响…,disputed
+JD0024:web_dev,JD0024,运维开发工程师,社招,web_dev,Web 前后端开发,dev,[nodejs]…错经验 4.掌握shell/python/go/nodejs/java其中的至少一种编程语言 5.熟悉分布式…,audit
+JD0026:cert_ceh,JD0026,网络安全工程师（初级）,校招,cert_ceh,CEH/Security+ 等安全认证,cert,,disputed
+JD0026:cert_cisco,JD0026,网络安全工程师（初级）,校招,cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,,disputed
+JD0026:cert_cisp,JD0026,网络安全工程师（初级）,校招,cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,,disputed
+JD0026:cert_cloud_vendor,JD0026,网络安全工程师（初级）,校招,cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,,disputed
+JD0026:cert_h3c,JD0026,网络安全工程师（初级）,校招,cert_h3c,H3C 认证,cert,,disputed
+JD0026:cert_huawei,JD0026,网络安全工程师（初级）,校招,cert_huawei,华为认证（HCIA/HCIP/HCIE）,cert,,disputed
+JD0026:cert_intl_security,JD0026,网络安全工程师（初级）,校招,cert_intl_security,CISSP/CISM/CISA 等国际安全认证,cert,,disputed
+JD0026:cert_oscp,JD0026,网络安全工程师（初级）,校招,cert_oscp,OSCP/OSWE/OSEP 等 OffSec 认证,cert,,disputed
+JD0026:cert_softexam,JD0026,网络安全工程师（初级）,校招,cert_softexam,软考（网络工程师/信息安全工程师等）,cert,,disputed
+JD0026:ha_performance,JD0026,网络安全工程师（初级）,校招,ha_performance,高可用、容灾与性能优化,sys,[troubleshooting]…负责公司数据中心，局域网、广域网的日常运维管理和troubleshooting 2、负责公司网络安全管理工作（监控、漏洞扫描和…,disputed
+JD0026:hardware_ops,JD0026,网络安全工程师（初级）,校招,hardware_ops,硬件、机房与桌面运维,sys,[数据中心(?!网络)]…网络安全工程师（初级） 岗位职责： 1、负责公司数据中心、办公局域网的规划、优化 2、负责公司数据中心，… ‖ [数据中心(?!网络)]…司数据中心、办公局域网的规划、优化 2、负责公司数据中心，局域网、广域网的日常运维管理和troubles…,disputed
+JD0026:monitoring,JD0026,网络安全工程师（初级）,校招,monitoring,监控、日志与可观测性,sys,[监控]…shooting 2、负责公司网络安全管理工作（监控、漏洞扫描和加固） 3、负责公司网络、安全方面的…,disputed
+JD0026:professionalism,JD0026,网络安全工程师（初级）,校招,professionalism,学习能力、责任心与抗压,soft,,disputed
+JD0026:sec_ops,JD0026,网络安全工程师（初级）,校招,sec_ops,安全运营与安全监控,sec,,disputed
+JD0026:secure_dev,JD0026,网络安全工程师（初级）,校招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全工程]…职位名称：网络安全工程师（初级） 岗位职责： 1、负责公司数据中心、办…,disputed
+JD0026:security_mgmt,JD0026,网络安全工程师（初级）,校招,security_mgmt,安全体系建设与安全管理,sec,[安全管理]…troubleshooting 2、负责公司网络安全管理工作（监控、漏洞扫描和加固） 3、负责公司网络、…,disputed
+JD0026:security_products,JD0026,网络安全工程师（初级）,校招,security_products,安全设备与安全厂商产品,sec,,disputed
+JD0027:documentation,JD0027,IT硬件运维工程师,实习,documentation,文档与报告撰写,soft,,disputed
+JD0027:ha_performance,JD0027,IT硬件运维工程师,实习,ha_performance,高可用、容灾与性能优化,sys,[可靠性]…新和升级提供建议和技术支持，提高硬件系统的性能和可靠性。 任职要求： 1.学历背景：本科及以上学历，计… ‖ [故障处理]…通和协调；能够准确记录和汇报硬件设备的运行情况和故障处理过程。 4.学习能力：具备较强的学习能力和自我驱…,disputed
+JD0027:incident_response,JD0027,IT硬件运维工程师,实习,incident_response,应急响应与安全事件处置,sec,[应急响应]…兼容性故障，为员工提供技术支持和操作指导。 4.应急响应：制定并执行硬件设备的应急预案，在出现重大硬件故… ‖ [应急]…和操作指导。 4.应急响应：制定并执行硬件设备的应急预案，在出现重大硬件故障或系统宕机时，能够迅速响…,disputed
+JD0027:network_programming,JD0027,IT硬件运维工程师,实习,network_programming,网络编程与高性能网络,dev,,disputed
+JD0027:presales_solution,JD0027,IT硬件运维工程师,实习,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…研：关注硬件技术发展动态，调研新的硬件设备和技术解决方案，为公司的硬件设备更新和升级提供建议和技术支持，…,disputed
+JD0027:tcp_ip,JD0027,IT硬件运维工程师,实习,tcp_ip,TCP/IP 与网络协议基础,net,[网络基础]…；熟练使用各类硬件检测工具和维修工具；具备一定的网络基础知识，能够进行简单的网络故障排查和网络设备配置。…,disputed
+JD0029:automation_ops,JD0029,AWS 亚马逊云科技中国区技术支持工程师（实习）,实习,automation_ops,自动化运维、CI/CD 与 IaC,sys,"[运维开发]…这个全球领先的公有云平台上，我们有linux, 运维开发，网络，大数据，数据库等多个技术领域可供你学习进…",disputed
+JD0029:c_cpp,JD0029,AWS 亚马逊云科技中国区技术支持工程师（实习）,实习,c_cpp,C/C++,dev,[c++]… 熟练掌握一门编程语言（java/python/c++等） 4) 熟悉关系型数据库的架构，管理和调优 …,audit
+JD0029:customer_service,JD0029,AWS 亚马逊云科技中国区技术支持工程师（实习）,实习,customer_service,服务意识与售后支持,soft,,disputed
+JD0029:ml_dl,JD0029,AWS 亚马逊云科技中国区技术支持工程师（实习）,实习,ml_dl,机器学习与深度学习,ai,[深度学习]…气蓬勃的行业，并有机会继续探究物联网、人工智能、深度学习等热门it技术。 任职要求： 基本要求： 1) …,disputed
+JD0029:network_programming,JD0029,AWS 亚马逊云科技中国区技术支持工程师（实习）,实习,network_programming,网络编程与高性能网络,dev,,disputed
+JD0029:tcp_ip,JD0029,AWS 亚马逊云科技中国区技术支持工程师（实习）,实习,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0030:code_audit,JD0030,基础设施运维实习生-算力基础设施,实习,code_audit,代码审计与软件成分分析,sec,[供应链]…与预警、操作系统与内核、虚拟化技术、编译工具链、供应链管理等众多基础设施相关方向。 1、负责跟进数据中…,disputed
+JD0030:incident_response,JD0030,基础设施运维实习生-算力基础设施,实习,incident_response,应急响应与安全事件处置,sec,[应急]…行管理工作，分析基础设施运行情况，响应日常需求和应急故障 4、负责管理机房数据中心日常运维操作，修订…,disputed
+JD0030:itil_itsm,JD0030,基础设施运维实习生-算力基础设施,实习,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,,disputed
+JD0030:monitoring,JD0030,基础设施运维实习生-算力基础设施,实习,monitoring,监控、日志与可观测性,sys,[监控]…研发、idc资源智能交付与运维、硬件基础设施智能监控与预警、操作系统与内核、虚拟化技术、编译工具链、…,disputed
+JD0030:network_arch,JD0030,基础设施运维实习生-算力基础设施,实习,network_arch,网络规划设计、组网与实施,net,[数据中心网络]…供应链管理等众多基础设施相关方向。 1、负责跟进数据中心网络建设及服务器部署进度，进行项目管理，协调各团队供… ‖ [网络建设]…理等众多基础设施相关方向。 1、负责跟进数据中心网络建设及服务器部署进度，进行项目管理，协调各团队供应商…,disputed
+JD0030:virtualization,JD0030,基础设施运维实习生-算力基础设施,实习,virtualization,虚拟化技术,sys,[虚拟化]…维、硬件基础设施智能监控与预警、操作系统与内核、虚拟化技术、编译工具链、供应链管理等众多基础设施相关方…,disputed
+JD0031:ha_performance,JD0031,安全工程师（实习）,实习,ha_performance,高可用、容灾与性能优化,sys,[高可用]…实提升公司应用系统安全能力 2.设计并开发大规模高可用的安全应用、组件和系统，防止公司内主机遭受病毒、…,disputed
+JD0031:malware_analysis,JD0031,安全工程师（实习）,实习,malware_analysis,恶意样本与病毒分析,sec,[木马]…的安全应用、组件和系统，防止公司内主机遭受病毒、木马等攻击，避免通过网络攻击公司应用系统等 3.制定…,disputed
+JD0031:ot_iot_security,JD0031,安全工程师（实习）,实习,ot_iot_security,工控/物联网/车联网/移动端安全,sec,[移动安全]…有丰富实操经验 3.熟悉web安全、主机安全或者移动安全，深入理解相关框架和系统 4.熟悉安全原理和相关…,audit
+JD0031:red_blue,JD0031,安全工程师（实习）,实习,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0031:reverse_engineering,JD0031,安全工程师（实习）,实习,reverse_engineering,逆向工程与二进制安全,sec,[二进制]…研究相关工作，包括但不限于：密码学研究，web、二进制、移动系统的相关安全技术研究。 任职要求： 1.…,disputed
+JD0031:secure_dev,JD0031,安全工程师（实习）,实习,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全开发]…击，避免通过网络攻击公司应用系统等 3.制定公司安全开发流程，并落地实施。按需针对内部架构实施安全评审，… ‖ [安全评审]…司安全开发流程，并落地实施。按需针对内部架构实施安全评审，指导架构的安全优化 4.针对公司内部系统实施周…,disputed
+JD0031:security_fundamentals,JD0031,安全工程师（实习）,实习,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0031:security_mgmt,JD0031,安全工程师（实习）,实习,security_mgmt,安全体系建设与安全管理,sec,[安全体系]…安全工程师（实习） 岗位职责： 1.持续推进公司安全体系建设，切实提升公司应用系统安全能力 2.设计并开…,disputed
+JD0031:threat_intel,JD0031,安全工程师（实习）,实习,threat_intel,威胁情报,sec,,disputed
+JD0033:documentation,JD0033,软件测试,社招,documentation,文档与报告撰写,soft,,disputed
+JD0033:ha_performance,JD0033,软件测试,社招,ha_performance,高可用、容灾与性能优化,sys,[故障处理]…熟悉常见的网络设备品牌和产品，具备一定的网络设备故障处理经验 3、具备一定的系统集成和网络调试技能，能够…,disputed
+JD0033:network_arch,JD0033,软件测试,社招,network_arch,网络规划设计、组网与实施,net,,disputed
+JD0033:packet_analysis,JD0033,软件测试,社招,packet_analysis,抓包与流量分析,net,,disputed
+JD0033:presales_solution,JD0033,软件测试,社招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…编写网络测试报告 2、日常网格问题点的分析，提出解决方案及实施 3、网络故障告警监控，性能指标分析，提供…,disputed
+JD0033:software_testing,JD0033,软件测试,社招,software_testing,软件测试,dev,[软件测试]…职位名称：软件测试 岗位职责： 岗位职责： 1、完成网络测试及分析…,disputed
+JD0033:tcp_ip,JD0033,软件测试,社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0034:documentation,JD0034,网络运维工程师工程师助理,社招,documentation,文档与报告撰写,soft,,disputed
+JD0034:ha_performance,JD0034,网络运维工程师工程师助理,社招,ha_performance,高可用、容灾与性能优化,sys,[稳定性]…常维护及提供相应的技术支持，确保系统网络的性能、稳定性和安全，并进行网络调整。 4、服从领导安排和调动… ‖ [故障处理]…熟悉常见的网络设备品牌和产品，具备一定的网络设备故障处理经验 3、具备一定的系统集成和网络调试技能，能够…,disputed
+JD0034:hardware_ops,JD0034,网络运维工程师工程师助理,社招,hardware_ops,硬件、机房与桌面运维,sys,,disputed
+JD0034:network_arch,JD0034,网络运维工程师工程师助理,社招,network_arch,网络规划设计、组网与实施,net,,disputed
+JD0034:professionalism,JD0034,网络运维工程师工程师助理,社招,professionalism,学习能力、责任心与抗压,soft,[解决问题]…排查处理，编制汇总故障、问题，定期提交汇总报告，解决问题 2、对技术故障进行分析，并提出解决问题的建议或… ‖ [解决问题]…总报告，解决问题 2、对技术故障进行分析，并提出解决问题的建议或办法 3、对系统进行日常维护及提供相应的…,disputed
+JD0034:routing_switching,JD0034,网络运维工程师工程师助理,社招,routing_switching,路由交换与网络设备配置,net,[网络设备]…应届毕业生，有相关经验工作者优先 2、熟悉常见的网络设备品牌和产品，具备一定的网络设备故障处理经验 3、… ‖ [网络设备]…先 2、熟悉常见的网络设备品牌和产品，具备一定的网络设备故障处理经验 3、具备一定的系统集成和网络调试技…,disputed
+JD0041:cloud,JD0041,技术支持-27届校招/实习转正(J14916),实习,cloud,云平台与云计算,sys,[云计算]… 【公司亮点】 1、业务定位：专注tob业务，以云计算saas模式，提供电商erp、wms等一体化智能…,disputed
+JD0041:documentation,JD0041,技术支持-27届校招/实习转正(J14916),实习,documentation,文档与报告撰写,soft,,disputed
+JD0041:presales_solution,JD0041,技术支持-27届校招/实习转正(J14916),实习,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…as模式，提供电商erp、wms等一体化智能零售解决方案，助力零售企业数字化升级、提升运营效率。 2、规… ‖ [解决方案]…高效推进客户问题闭环解决。 4.灵活复用过往问题解决方案，优化处理流程，提升客户问题处理效率与体验。 任…,disputed
+JD0044:hardware_ops,JD0044,2026校招-基础网络,社招,hardware_ops,硬件、机房与桌面运维,sys,[机房]…统的建设、扩容、割接与日常维护工作 2、协助完成机房托管云接入、公有云接入相关系统的设计与实施 3、… ‖ [数据中心(?!网络)]…基础网络 岗位职责： 1、参与全球环网、城域网、数据中心等网络系统的建设、扩容、割接与日常维护工作 2、…,disputed
+JD0044:itil_itsm,JD0044,2026校招-基础网络,社招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[运维流程]…风险或异常，协助提出解决方案并推动落地 5、参与运维流程的梳理与优化，编写和维护技术文档，提升团队协作效…,disputed
+JD0044:monitoring,JD0044,2026校招-基础网络,社招,monitoring,监控、日志与可观测性,sys,[监控]…，参与基础网络架构的优化与技术支持 4、在指导下监控网络运行状态，识别潜在风险或异常，协助提出解决方…,disputed
+JD0044:network_programming,JD0044,2026校招-基础网络,社招,network_programming,网络编程与高性能网络,dev,[网络系统]…岗位职责： 1、参与全球环网、城域网、数据中心等网络系统的建设、扩容、割接与日常维护工作 2、协助完成机…,disputed
+JD0044:pentest,JD0044,2026校招-基础网络,社招,pentest,渗透测试与攻防工具,sec,[实战经验]…速成长 深度参与大型全球网络项目的机会，积累一线实战经验 开放、协作的技术氛围，鼓励创新与自主思考…,disputed
+JD0044:presales_solution,JD0044,2026校招-基础网络,社招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…下监控网络运行状态，识别潜在风险或异常，协助提出解决方案并推动落地 5、参与运维流程的梳理与优化，编写和…,disputed
+JD0044:routing_switching,JD0044,2026校招-基础网络,社招,routing_switching,路由交换与网络设备配置,net,[路由协议]…础知识 2、掌握ospf、isis、bgp等主流路由协议原理，了解交换与路由技术 3、具备ccnp或cc… ‖ [ospf]…相关专业，具备扎实的计算机网络基础知识 2、掌握ospf、isis、bgp等主流路由协议原理，了解交换与…,audit
+JD0045:automation_ops,JD0045,高性能网络研发实习生,实习,automation_ops,自动化运维、CI/CD 与 IaC,sys,[运维效率]…与平台系统的深度融合机制，提升系统整体可观测性与运维效率 6.探索并推动高速网络技术的创新，持续降低通信…,disputed
+JD0045:embedded,JD0045,高性能网络研发实习生,实习,embedded,嵌入式与底层开发,dev,,disputed
+JD0045:golang,JD0045,高性能网络研发实习生,实习,golang,Go,dev,,disputed
+JD0045:ha_performance,JD0045,高性能网络研发实习生,实习,ha_performance,高可用、容灾与性能优化,sys,[性能调优]…要职责 1.重点参与大规模作业下的网络故障诊断与性能调优，快速定位分布式环境中的节点与通信问题 2.参与… ‖ [稳定性]…高性能网络系统，提升多节点分布式任务的通信效率与稳定性 3.负责用户态网络协议栈、零拷贝通信、网络io…,disputed
+JD0045:hardware_ops,JD0045,高性能网络研发实习生,实习,hardware_ops,硬件、机房与桌面运维,sys,[硬件]…与调优，深入底层进行性能挖掘 4.跟踪并整合先进硬件能力（如智能网卡、rdma等），对接驱动与固件层… ‖ [硬件]…了解网络与系统领域的前沿技术趋势，对高性能通信、硬件加速等方向有强烈兴趣 具备以下经验者优先： 1.…,disputed
+JD0045:monitoring,JD0045,高性能网络研发实习生,实习,monitoring,监控、日志与可观测性,sys,[可观测]…高性能网络与平台系统的深度融合机制，提升系统整体可观测性与运维效率 6.探索并推动高速网络技术的创新，…,disputed
+JD0045:network_arch,JD0045,高性能网络研发实习生,实习,network_arch,网络规划设计、组网与实施,net,[数据中心网络]…加速等方向有强烈兴趣 具备以下经验者优先： 1.数据中心网络、rdma、用户态协议栈、高性能通信框架开发 2…,disputed
+JD0045:routing_switching,JD0045,高性能网络研发实习生,实习,routing_switching,路由交换与网络设备配置,net,[网络故障]…术的演进。 主要职责 1.重点参与大规模作业下的网络故障诊断与性能调优，快速定位分布式环境中的节点与通信… ‖ [网络故障]…性能通信框架开发 2.分布式系统开发与调优 3.网络故障诊断、性能 profiling 或系统级调优 我…,disputed
+JD0049:communication,JD0049,信息技术专员（实习）,实习,communication,沟通表达与团队协作,soft,[沟通]…，如java、python、c语言等 4、良好的沟通表达和团队协作能力，学习能力强。 福利待遇： 五… ‖ [团队协作]…a、python、c语言等 4、良好的沟通表达和团队协作能力，学习能力强。 福利待遇： 五险一金，周末双…,audit
+JD0049:network_arch,JD0049,信息技术专员（实习）,实习,network_arch,网络规划设计、组网与实施,net,,disputed
+JD0051:documentation,JD0051,安全服务实习生,实习,documentation,文档与报告撰写,soft,,disputed
+JD0051:endpoint_security,JD0051,安全服务实习生,实习,endpoint_security,终端/主机安全（EDR 等）,sec,,disputed
+JD0051:incident_response,JD0051,安全服务实习生,实习,incident_response,应急响应与安全事件处置,sec,,disputed
+JD0051:monitoring,JD0051,安全服务实习生,实习,monitoring,监控、日志与可观测性,sys,"[告警]…职责： 岗位职责： 1.负责流量、终端类安全设备告警分析,编写安全分析报告。 任职要求： 岗位要求 …",disputed
+JD0051:ot_iot_security,JD0051,安全服务实习生,实习,ot_iot_security,工控/物联网/车联网/移动端安全,sec,,disputed
+JD0051:pentest,JD0051,安全服务实习生,实习,pentest,渗透测试与攻防工具,sec,,disputed
+JD0051:sec_ops,JD0051,安全服务实习生,实习,sec_ops,安全运营与安全监控,sec,"[安全分析]…责： 1.负责流量、终端类安全设备告警分析,编写安全分析报告。 任职要求： 岗位要求 1.熟悉常见的we… ‖ [告警分析]…职责： 岗位职责： 1.负责流量、终端类安全设备告警分析,编写安全分析报告。 任职要求： 岗位要求 1.…",disputed
+JD0051:security_mgmt,JD0051,安全服务实习生,实习,security_mgmt,安全体系建设与安全管理,sec,[安全服务]…职位名称：安全服务实习生 岗位职责： 岗位职责： 1.负责流量、终…,disputed
+JD0051:security_products,JD0051,安全服务实习生,实习,security_products,安全设备与安全厂商产品,sec,"[安全设备]…生 岗位职责： 岗位职责： 1.负责流量、终端类安全设备告警分析,编写安全分析报告。 任职要求： 岗位要…",disputed
+JD0051:web_security,JD0051,安全服务实习生,实习,web_security,Web 安全与常见漏洞原理,sec,,disputed
+JD0054:pentest,JD0054,安全实习生-漏洞研究,实习,pentest,渗透测试与攻防工具,sec,,disputed
+JD0054:presales_solution,JD0054,安全实习生-漏洞研究,实习,presales_solution,售前、解决方案与客户交流,soft,[poc]…职责 跟进最新漏洞，搭建环境并复现 独立编写漏洞poc/exp 任职要求： 任职要求 熟悉常见web漏…,disputed
+JD0054:vulnerability_mgmt,JD0054,安全实习生-漏洞研究,实习,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,,disputed
+JD0055:ha_performance,JD0055,安全实习生,实习,ha_performance,高可用、容灾与性能优化,sys,[高可用]…实提升公司应用系统安全能力 2.设计并开发大规模高可用的安全应用、组件和系统，防止公司内主机遭受病毒、…,disputed
+JD0055:malware_analysis,JD0055,安全实习生,实习,malware_analysis,恶意样本与病毒分析,sec,[木马]…的安全应用、组件和系统，防止公司内主机遭受病毒、木马等攻击，避免通过网络攻击公司应用系统等 3.制定…,disputed
+JD0055:red_blue,JD0055,安全实习生,实习,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0055:secure_dev,JD0055,安全实习生,实习,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全开发]…击，避免通过网络攻击公司应用系统等 3.制定公司安全开发流程，并落地实施。按需针对内部架构实施安全评审，… ‖ [安全评审]…司安全开发流程，并落地实施。按需针对内部架构实施安全评审，指导架构的安全优化 4.针对公司内部系统实施周…,audit
+JD0055:security_fundamentals,JD0055,安全实习生,实习,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0055:security_mgmt,JD0055,安全实习生,实习,security_mgmt,安全体系建设与安全管理,sec,[安全体系]…早投递，早安排~） 岗位职责： 1.持续推进公司安全体系建设，切实提升公司应用系统安全能力 2.设计并开…,disputed
+JD0055:threat_intel,JD0055,安全实习生,实习,threat_intel,威胁情报,sec,,disputed
+JD0057:algorithms,JD0057,【27届留用实习生】-AI for 网络安全-安全可控任务部,实习,algorithms,数据结构与算法基础,dev,[acm]…统相关成果发表于顶级网安会议/期刊者优先 3、在acm/icpc、noi/iol、kaggle等比赛获…,disputed
+JD0057:containers,JD0057,【27届留用实习生】-AI for 网络安全-安全可控任务部,实习,containers,容器与 Kubernetes,sys,[容器]…合成管线的设计与搭建，包括漏洞数据挖掘和漏洞环境容器的构建。 3.参与学术讨论和技术交流，撰写研究报…,disputed
+JD0057:data_analysis,JD0057,【27届留用实习生】-AI for 网络安全-安全可控任务部,实习,data_analysis,数据分析与大数据,dev,[数据挖掘]…2.参与后训练数据合成管线的设计与搭建，包括漏洞数据挖掘和漏洞环境容器的构建。 3.参与学术讨论和技术交…,disputed
+JD0057:database,JD0057,【27届留用实习生】-AI for 网络安全-安全可控任务部,实习,database,数据库与 SQL,sys,[数据库]…l、cvebench、vulhub等漏洞数据集/数据库者优先 3.对开发漏洞挖掘、利用、修复的智能体工…,disputed
+JD0057:ml_dl,JD0057,【27届留用实习生】-AI for 网络安全-安全可控任务部,实习,ml_dl,机器学习与深度学习,ai,,disputed
+JD0057:presales_solution,JD0057,【27届留用实习生】-AI for 网络安全-安全可控任务部,实习,presales_solution,售前、解决方案与客户交流,soft,[技术交流]…据挖掘和漏洞环境容器的构建。 3.参与学术讨论和技术交流，撰写研究报告、技术文档或论文，鼓励在国际顶级期…,disputed
+JD0057:project_management,JD0057,【27届留用实习生】-AI for 网络安全-安全可控任务部,实习,project_management,项目管理与协调推进,soft,[项目经验]…挖掘、利用、修复的智能体工作流有一定了解，有相关项目经验者优先 4.具有良好的沟通协作能力，能够与团队融…,disputed
+JD0057:red_blue,JD0057,【27届留用实习生】-AI for 网络安全-安全可控任务部,实习,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0057:vulnerability_mgmt,JD0057,【27届留用实习生】-AI for 网络安全-安全可控任务部,实习,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,,disputed
+JD0058:communication,JD0058,【实习】IT实习工程师,实习,communication,沟通表达与团队协作,soft,[沟通]…计划制定，数据汇总和项目执行能力 7.具有较强的沟通和协调安排能力，良好的主动性，自我驱动及学习能力…,audit
+JD0058:customer_service,JD0058,【实习】IT实习工程师,实习,customer_service,服务意识与售后支持,soft,,disputed
+JD0058:ha_performance,JD0058,【实习】IT实习工程师,实习,ha_performance,高可用、容灾与性能优化,sys,[问题排查]…ell脚本能力。 3.了解主流eda工具的部署与问题排查方法。 4.对ad域控有一定的了解和应用。对数据… ‖ [排查]…l脚本能力。 3.了解主流eda工具的部署与问题排查方法。 4.对ad域控有一定的了解和应用。对数据…,disputed
+JD0058:hardware_ops,JD0058,【实习】IT实习工程师,实习,hardware_ops,硬件、机房与桌面运维,sys,[硬件]…务器以及网络设备的相关运维经验。 2.对计算机软硬件有深入了解，对windows和linuxs系统有…,disputed
+JD0058:linux,JD0058,【实习】IT实习工程师,实习,linux,Linux 系统,sys,,disputed
+JD0058:project_management,JD0058,【实习】IT实习工程师,实习,project_management,项目管理与协调推进,soft,,disputed
+JD0058:routing_switching,JD0058,【实习】IT实习工程师,实习,routing_switching,路由交换与网络设备配置,net,[网络设备]…习工程师 岗位职责： 职位描述 1.负责服务器、网络设备的日常运维。 2.eda软件的管理支持：辅助ca… ‖ [网络设备]…整记录。 任职要求： 职位要求 1.有服务器以及网络设备的相关运维经验。 2.对计算机软硬件有深入了解，…,disputed
+JD0058:scripting,JD0058,【实习】IT实习工程师,实习,scripting,脚本编写（泛指）,dev,[脚本能力]…s和linuxs系统有深入了解。有一定shell脚本能力。 3.了解主流eda工具的部署与问题排查方法。…,disputed
+JD0058:sec_ops,JD0058,【实习】IT实习工程师,实习,sec_ops,安全运营与安全监控,sec,"[soc]… 2.eda软件的管理支持：辅助cad工程师支持soc涉及相关eda工具（如synopsys,cade…",disputed
+JD0058:software_testing,JD0058,【实习】IT实习工程师,实习,software_testing,软件测试,dev,[功能测试]…关服务请求。 8.完成交给的其他任务，例如系统新功能测试、项目跟踪、设备检查等。 9.解决终端用户it问…,disputed
+JD0058:version_control,JD0058,【实习】IT实习工程师,实习,version_control,Git/SVN 版本控制,dev,,disputed
+JD0059:llm_app,JD0059,多模态大模型安全评测和训练,实习,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[gpt]…型，如qwen、deepseek、intern、gpt、gemini等。 4.在cvpr、iccv、e… ‖ [大模型]…职位名称：多模态大模型安全评测和训练 岗位职责： 1.参与主流多模态大…,disputed
+JD0062:ha_performance,JD0062,安全工程师,实习,ha_performance,高可用、容灾与性能优化,sys,[高可用]…实提升公司应用系统安全能力 2、设计并开发大规模高可用的安全应用、组件和系统，防止公司内主机遭受病毒、…,disputed
+JD0062:malware_analysis,JD0062,安全工程师,实习,malware_analysis,恶意样本与病毒分析,sec,[木马]…的安全应用、组件和系统，防止公司内主机遭受病毒、木马等攻击，避免通过网络攻击公司应用系统等 3、制定…,disputed
+JD0062:ot_iot_security,JD0062,安全工程师,实习,ot_iot_security,工控/物联网/车联网/移动端安全,sec,[移动安全]…有丰富实操经验 3、熟悉web安全、主机安全或者移动安全，深入理解相关框架和系统 4、熟悉安全原理和相关…,audit
+JD0062:red_blue,JD0062,安全工程师,实习,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0062:reverse_engineering,JD0062,安全工程师,实习,reverse_engineering,逆向工程与二进制安全,sec,"[二进制]…研究相关工作,包括但不限于：密码学研究，web、二进制、移动系统的相关安全技术研究。 任职要求： 1、…",disputed
+JD0062:secure_dev,JD0062,安全工程师,实习,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全开发]…击，避免通过网络攻击公司应用系统等 3、制定公司安全开发流程，并落地实施。按需针对内部架构实施安全评审，… ‖ [安全评审]…司安全开发流程，并落地实施。按需针对内部架构实施安全评审，指导架构的安全优化 4、针对公司内部系统实施周…,disputed
+JD0062:security_fundamentals,JD0062,安全工程师,实习,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0062:security_mgmt,JD0062,安全工程师,实习,security_mgmt,安全体系建设与安全管理,sec,[安全体系]…位名称：安全工程师 岗位职责： 1、持续推进公司安全体系建设，切实提升公司应用系统安全能力 2、设计并开…,disputed
+JD0062:threat_intel,JD0062,安全工程师,实习,threat_intel,威胁情报,sec,,disputed
+JD0063:ha_performance,JD0063,【薪资待遇好】安全工程师-27提前批-超高留用率,校招,ha_performance,高可用、容灾与性能优化,sys,[高可用]…实提升公司应用系统安全能力 2、设计并开发大规模高可用的安全应用、组件和系统，防止公司内主机遭受病毒、…,disputed
+JD0063:malware_analysis,JD0063,【薪资待遇好】安全工程师-27提前批-超高留用率,校招,malware_analysis,恶意样本与病毒分析,sec,[木马]…的安全应用、组件和系统，防止公司内主机遭受病毒、木马等攻击，避免通过网络攻击公司应用系统等 3、制定…,disputed
+JD0063:red_blue,JD0063,【薪资待遇好】安全工程师-27提前批-超高留用率,校招,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0063:secure_dev,JD0063,【薪资待遇好】安全工程师-27提前批-超高留用率,校招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全开发]…击，避免通过网络攻击公司应用系统等 3、制定公司安全开发流程，并落地实施。按需针对内部架构实施安全评审，… ‖ [安全评审]…司安全开发流程，并落地实施。按需针对内部架构实施安全评审，指导架构的安全优化 4、针对公司内部系统实施周…,disputed
+JD0063:security_fundamentals,JD0063,【薪资待遇好】安全工程师-27提前批-超高留用率,校招,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0063:security_mgmt,JD0063,【薪资待遇好】安全工程师-27提前批-超高留用率,校招,security_mgmt,安全体系建设与安全管理,sec,[安全体系]…提前批-超高留用率 岗位职责： 1、持续推进公司安全体系建设，切实提升公司应用系统安全能力 2、设计并开…,disputed
+JD0063:security_research,JD0063,【薪资待遇好】安全工程师-27提前批-超高留用率,校招,security_research,安全研究与漏洞挖掘,sec,"[安全研究]…，及时预警当前体系的各种问题并推动整改 6、其他安全研究相关工作,包括但不限于：密码学研究，web、二进… ‖ [cve]…热情，责任心强，自我驱动能力强。 【加分项】 有cve、ctf比赛奖项、src致谢。…",audit
+JD0063:threat_intel,JD0063,【薪资待遇好】安全工程师-27提前批-超高留用率,校招,threat_intel,威胁情报,sec,,disputed
+JD0065:algorithms,JD0065,AI算法安全研究员（北京）（实习）,实习,algorithms,数据结构与算法基础,dev,[计算机基础]…学习算法框架，熟悉大模型服务架构 3.具备良好的计算机基础，熟悉大模型、ai安全相关知识 4.有良好的英文…,disputed
+JD0065:code_audit,JD0065,AI算法安全研究员（北京）（实习）,实习,code_audit,代码审计与软件成分分析,sec,,disputed
+JD0065:communication,JD0065,AI算法安全研究员（北京）（实习）,实习,communication,沟通表达与团队协作,soft,[沟通]…，熟悉大模型、ai安全相关知识 4.有良好的英文沟通和写作能力 5.有漏洞挖掘工具研发经历者优先考虑…,disputed
+JD0065:english,JD0065,AI算法安全研究员（北京）（实习）,实习,english,英语能力,soft,,disputed
+JD0065:llm_app,JD0065,AI算法安全研究员（北京）（实习）,实习,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[智能体]…等 2.负责大模型软件生态系统安全风险的研究，如智能体安全等 3.负责大模型辅助静态分析、模糊测试等安… ‖ [大模型]…安全研究员（北京）（实习） 岗位职责： 1.负责大模型安全攻防技术研究，如越狱、提示注入等 2.负责大…,disputed
+JD0065:reverse_engineering,JD0065,AI算法安全研究员（北京）（实习）,实习,reverse_engineering,逆向工程与二进制安全,sec,[模糊测试]…究，如智能体安全等 3.负责大模型辅助静态分析、模糊测试等安全检测技术研究 4.跟踪国内外最新安全动态，…,disputed
+JD0065:secure_dev,JD0065,AI算法安全研究员（北京）（实习）,实习,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全产品研发]…了解最新的攻击技术，完成分析报告。 5.参与ai安全产品研发 6.参与国家、省部级科研项目的实施 7.发表相…,disputed
+JD0065:security_products,JD0065,AI算法安全研究员（北京）（实习）,实习,security_products,安全设备与安全厂商产品,sec,[安全产品]…了解最新的攻击技术，完成分析报告。 5.参与ai安全产品研发 6.参与国家、省部级科研项目的实施 7.发…,disputed
+JD0065:threat_intel,JD0065,AI算法安全研究员（北京）（实习）,实习,threat_intel,威胁情报,sec,,disputed
+JD0067:cloud,JD0067,【2027届秋招】运维开发工程师,社招,cloud,云平台与云计算,sys,[云原生]…了解，有开发或项目经验者更佳 5、对运维自动化、云原生、k8s、ci/cd等方向有学习热情或初步实践经…,disputed
+JD0067:documentation,JD0067,【2027届秋招】运维开发工程师,社招,documentation,文档与报告撰写,soft,,disputed
+JD0067:ha_performance,JD0067,【2027届秋招】运维开发工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[高可用]…程能力，有脚本编写经验者优先 4、对web架构和高可用性有一定了解，有开发或项目经验者更佳 5、对运维… ‖ [可靠性]…平台服务架构的辅助性工作和文档整理，学习提升服务可靠性及安全性 6、与开发团队协作，参与持续集成和持续…,audit
+JD0067:itil_itsm,JD0067,【2027届秋招】运维开发工程师,社招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[运维流程]…本发布、故障响应与基础问题排查 3、在指导下参与运维流程的优化与自动化脚本/工具的初步开发 4、协助维护…,disputed
+JD0067:project_management,JD0067,【2027届秋招】运维开发工程师,社招,project_management,项目管理与协调推进,soft,[项目经验]… 4、对web架构和高可用性有一定了解，有开发或项目经验者更佳 5、对运维自动化、云原生、k8s、ci/…,disputed
+JD0067:storage,JD0067,【2027届秋招】运维开发工程师,社招,storage,存储技术,sys,[存储]…解linux/unix系统基础操作，对网络、文件存储有基本认识，愿意深入学习web相关技术（如dns…,disputed
+JD0067:tcp_ip,JD0067,【2027届秋招】运维开发工程师,社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0067:web_dev,JD0067,【2027届秋招】运维开发工程师,社招,web_dev,Web 前后端开发,dev,,disputed
+JD0071:algorithms,JD0071,高性能网络研发工程师,校招,algorithms,数据结构与算法基础,dev,,disputed
+JD0071:embedded,JD0071,高性能网络研发工程师,校招,embedded,嵌入式与底层开发,dev,[驱动开发]…1、熟悉linux网络驱动，特别是硬件和rdma驱动开发 2、熟悉rdma原理和编程 3、熟悉常用通信库… ‖ [linux内核]… 2、熟悉 c++/python、操作系统原理和linux内核原理 3、熟悉网络基本原理。 加分项： 1、熟悉…,disputed
+JD0071:ha_performance,JD0071,高性能网络研发工程师,校招,ha_performance,高可用、容灾与性能优化,sys,[排查]…信库的开发、优化和维护；推训任务的相关问题定位和排查等。 任职要求： 1、硕士及以上学历，计算机、软…,disputed
+JD0071:hardware_ops,JD0071,高性能网络研发工程师,校招,hardware_ops,硬件、机房与桌面运维,sys,[硬件]…。 加分项： 1、熟悉linux网络驱动，特别是硬件和rdma驱动开发 2、熟悉rdma原理和编程 …,disputed
+JD0071:linux,JD0071,高性能网络研发工程师,校招,linux,Linux 系统,sys,[linux]… 2、熟悉 c++/python、操作系统原理和linux内核原理 3、熟悉网络基本原理。 加分项： 1、… ‖ [linux]…原理 3、熟悉网络基本原理。 加分项： 1、熟悉linux网络驱动，特别是硬件和rdma驱动开发 2、熟悉…,disputed
+JD0071:llm_app,JD0071,高性能网络研发工程师,校招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[大模型]…米ai平台高性能网络研发、通信库开发和优化，支撑大模型训练和推理 2、包括但不限于推训高性能网络的设计…,disputed
+JD0071:ml_dl,JD0071,高性能网络研发工程师,校招,ml_dl,机器学习与深度学习,ai,[模型训练]…ai平台高性能网络研发、通信库开发和优化，支撑大模型训练和推理 2、包括但不限于推训高性能网络的设计、选… ‖ [大模型训练]…米ai平台高性能网络研发、通信库开发和优化，支撑大模型训练和推理 2、包括但不限于推训高性能网络的设计、选…,disputed
+JD0071:network_services,JD0071,高性能网络研发工程师,校招,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,[负载均衡]…l、deepep等 4、熟悉网络原理，如交换机侧负载均衡、拥塞控制等 5、熟悉cuda编程。…,disputed
+JD0071:routing_switching,JD0071,高性能网络研发工程师,校招,routing_switching,路由交换与网络设备配置,net,[交换机]…如nccl、deepep等 4、熟悉网络原理，如交换机侧负载均衡、拥塞控制等 5、熟悉cuda编程。…,disputed
+JD0071:tcp_ip,JD0071,高性能网络研发工程师,校招,tcp_ip,TCP/IP 与网络协议基础,net,[网络原理]…通信库原理，如nccl、deepep等 4、熟悉网络原理，如交换机侧负载均衡、拥塞控制等 5、熟悉cud…,disputed
+JD0072:golang,JD0072,AI 运维工程师,校招,golang,Go,dev,,disputed
+JD0072:ha_performance,JD0072,AI 运维工程师,校招,ha_performance,高可用、容灾与性能优化,sys,[集群]…与devs共同设计产品后端架构，实现分布式、全球集群化运维管理，制定并实施相关运维技术方案，确保服务… ‖ [灾备]…i平台业务的相关运维工作 2、工作涵盖容量管理、灾备管理、活动重保、日常oncall、trouble…,disputed
+JD0072:hardware_ops,JD0072,AI 运维工程师,校招,hardware_ops,硬件、机房与桌面运维,sys,[巡检]…ncall、troubleshooting、业务巡检、故障预案、架构优化、技术运营等，做到7*24小…,disputed
+JD0072:itil_itsm,JD0072,AI 运维工程师,校招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[服务管理]…技术手段进行成本控制及优化，通过工具化及流程提升服务管理效率。 任职要求： 1、本科及以上学历，理解操作…,disputed
+JD0072:linux,JD0072,AI 运维工程师,校招,linux,Linux 系统,sys,[linux]…具备较好的计算机网络和体系结构基础 2、熟练使用linux系统，熟悉python/go/shell等至少一…,audit
+JD0072:presales_solution,JD0072,AI 运维工程师,校招,presales_solution,售前、解决方案与客户交流,soft,[技术方案]…现分布式、全球集群化运维管理，制定并实施相关运维技术方案，确保服务高效、稳定的运行 4、研发设计自动化运…,disputed
+JD0072:tcp_ip,JD0072,AI 运维工程师,校招,tcp_ip,TCP/IP 与网络协议基础,net,[计算机网络]…本科及以上学历，理解操作系统基本原理，具备较好的计算机网络和体系结构基础 2、熟练使用linux系统，熟悉…,disputed
+JD0072:web_dev,JD0072,AI 运维工程师,校招,web_dev,Web 前后端开发,dev,[后端]…7*24小时快速响应 3、与devs共同设计产品后端架构，实现分布式、全球集群化运维管理，制定并实施…,disputed
+JD0073:communication,JD0073,【27秋招】AI安全与隐私工程师（实习）,实习,communication,沟通表达与团队协作,soft,[协作]…线 2、多智能体对抗博弈： 探索多 agent 协作环境下的安全风险，研究智能体之间是否存在潜在的“…,disputed
+JD0073:data_security,JD0073,【27秋招】AI安全与隐私工程师（实习）,实习,data_security,数据安全与隐私保护,sec,[隐私]…职位名称：【27秋招】ai安全与隐私工程师（实习） 岗位职责： 1、agent 决策… ‖ [隐私]…糊的语言指令转化为可数学证明的逻辑约束 4、动态隐私追踪技术： 研究在 agent 频繁调用外部工具…,disputed
+JD0073:firewall,JD0073,【27秋招】AI安全与隐私工程师（实习）,实习,firewall,防火墙与访问控制策略,sec,"[acl]… 教育背景：计算机科学、人工智能或相关方向，在 acl, emnlp, neurips, iclr 等…",disputed
+JD0073:llm_app,JD0073,【27秋招】AI安全与隐私工程师（实习）,实习,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[agent]…】ai安全与隐私工程师（实习） 岗位职责： 1、agent 决策一致性与对齐研究： 研究如何通过强化学习（… ‖ [agent]…习（rlhf/dpo）或构造新型损失函数，确保 agent 在执行复杂长链路任务时，其行为逻辑始终符合人类…,disputed
+JD0073:ml_dl,JD0073,【27秋招】AI安全与隐私工程师（实习）,实习,ml_dl,机器学习与深度学习,ai,,disputed
+JD0073:security_compliance,JD0073,【27秋招】AI安全与隐私工程师（实习）,实习,security_compliance,安全合规、审计与风险管理,sec,[安全审计]…存在潜在的“共谋”绕过安全机制，并设计去中心化的安全审计机制 3、形式化验证与逻辑安全： 尝试利用形式化…,disputed
+JD0073:vulnerability_mgmt,JD0073,【27秋招】AI安全与隐私工程师（实习）,实习,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,[安全基线]…杂长链路任务时，其行为逻辑始终符合人类伦理与预设安全基线 2、多智能体对抗博弈： 探索多 agent 协…,disputed
+JD0075:algorithms,JD0075,安全工程师,校招,algorithms,数据结构与算法基础,dev,[计算机基础]…设。 任职要求： 1、本科及以上学历 2、良好的计算机基础，熟悉操作系统，网络基础原理 3、良好的编码能力…,disputed
+JD0075:business_security,JD0075,安全工程师,校招,business_security,业务安全与风控反作弊,sec,[业务风险]…试，安全评估，以及代码安全审计 2、对网络入侵，业务风险事件进行响应处理 3、跟踪安全动态，研究前沿安全…,disputed
+JD0075:data_analysis,JD0075,安全工程师,校招,data_analysis,数据分析与大数据,dev,[数据分析]…器、waf、4a系统、入侵检测、漏洞挖掘、安全大数据分析平台开发、建设。 任职要求： 1、本科及以上学历… ‖ [大数据]…描器、waf、4a系统、入侵检测、漏洞挖掘、安全大数据分析平台开发、建设。 任职要求： 1、本科及以上…,disputed
+JD0075:database,JD0075,安全工程师,校招,database,数据库与 SQL,sys,,disputed
+JD0075:iam,JD0075,安全工程师,校招,iam,身份认证、权限管理与零信任,sec,[4a]…快手安全相关系统如企业安全网关、扫描器、waf、4a系统、入侵检测、漏洞挖掘、安全大数据分析平台开发…,disputed
+JD0075:incident_response,JD0075,安全工程师,校招,incident_response,应急响应与安全事件处置,sec,,disputed
+JD0075:java,JD0075,安全工程师,校招,java,Java,dev,[java]…础原理 3、良好的编码能力，熟练使用一种语言，如java、python、shell、lua 4、对安全技…,audit
+JD0075:linux,JD0075,安全工程师,校招,linux,Linux 系统,sys,,disputed
+JD0075:scripting,JD0075,安全工程师,校招,scripting,脚本编写（泛指）,dev,,disputed
+JD0075:sec_ops,JD0075,安全工程师,校招,sec_ops,安全运营与安全监控,sec,[安全分析]…2、在安全社区比较活跃，提交过高质量安全漏洞或者安全分析文章 3、开发社区活跃，有开源过安全相关代码 4…,disputed
+JD0075:secure_dev,JD0075,安全工程师,校招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全工程]…职位名称：安全工程师 岗位职责： 1、产品安全测试，安全评估，以及…,disputed
+JD0075:security_compliance,JD0075,安全工程师,校招,security_compliance,安全合规、审计与风险管理,sec,[安全审计]…岗位职责： 1、产品安全测试，安全评估，以及代码安全审计 2、对网络入侵，业务风险事件进行响应处理 3、… ‖ [安全评估]…名称：安全工程师 岗位职责： 1、产品安全测试，安全评估，以及代码安全审计 2、对网络入侵，业务风险事件…,disputed
+JD0075:security_fundamentals,JD0075,安全工程师,校招,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0075:security_products,JD0075,安全工程师,校招,security_products,安全设备与安全厂商产品,sec,,disputed
+JD0075:software_testing,JD0075,安全工程师,校招,software_testing,软件测试,dev,[测试工具]…rp suite、metasploit等常见安全测试工具，了解原理，熟悉代码并且对其进行过二次开发 2、…,disputed
+JD0075:tcp_ip,JD0075,安全工程师,校招,tcp_ip,TCP/IP 与网络协议基础,net,[网络基础]…及以上学历 2、良好的计算机基础，熟悉操作系统，网络基础原理 3、良好的编码能力，熟练使用一种语言，如j…,disputed
+JD0075:threat_intel,JD0075,安全工程师,校招,threat_intel,威胁情报,sec,,disputed
+JD0075:vulnerability_mgmt,JD0075,安全工程师,校招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,,disputed
+JD0076:algorithms,JD0076,系统运维工程师,校招,algorithms,数据结构与算法基础,dev,[计算机基础]…统招本科及以上学历，计算机相关专业 2、有扎实的计算机基础知识，熟悉linux、windows系统及应用，…,disputed
+JD0076:scripting,JD0076,系统运维工程师,校招,scripting,脚本编写（泛指）,dev,[(?<!shell)(?<!python)(?<!bat)(?<!powershell)脚本(?!语言)]…ll、python、go、powershell等脚本编程语言的一种 4、有ad域控、exchange…,disputed
+JD0076:shell_scripting,JD0076,系统运维工程师,校招,shell_scripting,Shell/PowerShell 脚本,sys,[shell]…ows系统及应用，熟悉网络基础知识 3、熟练使用shell、python、go、powershell等脚本… ‖ [powershell]…识 3、熟练使用shell、python、go、powershell等脚本编程语言的一种 4、有ad域控、excha…,audit
+JD0076:tcp_ip,JD0076,系统运维工程师,校招,tcp_ip,TCP/IP 与网络协议基础,net,[网络基础]…，熟悉linux、windows系统及应用，熟悉网络基础知识 3、熟练使用shell、python、go…,disputed
+JD0078:automation_ops,JD0078,网络研发工程师,校招,automation_ops,自动化运维、CI/CD 与 IaC,sys,,disputed
+JD0078:communication,JD0078,网络研发工程师,校招,communication,沟通表达与团队协作,soft,[沟通]…java等至少一种编程语言 4、良好的团队协作和沟通能力，强烈的自驱意识 5、有网络系统领域的相关项… ‖ [团队协作]…lang/java等至少一种编程语言 4、良好的团队协作和沟通能力，强烈的自驱意识 5、有网络系统领域的…,audit
+JD0078:containers,JD0078,网络研发工程师,校招,containers,容器与 Kubernetes,sys,[容器]…n网关、流量调度网关、安全网关等 3、负责虚拟（容器）网络系统研发 4、负责高性能网络（rdma/高…,disputed
+JD0078:data_analysis,JD0078,网络研发工程师,校招,data_analysis,数据分析与大数据,dev,[可视化]…、遥测（telemetry/int）、故障诊断、可视化、网络大数据平台研发 6、负责网络sdn控制器、… ‖ [大数据]…lemetry/int）、故障诊断、可视化、网络大数据平台研发 6、负责网络sdn控制器、自动化及ib…,disputed
+JD0078:ha_performance,JD0078,网络研发工程师,校招,ha_performance,高可用、容灾与性能优化,sys,,disputed
+JD0078:linux,JD0078,网络研发工程师,校招,linux,Linux 系统,sys,,disputed
+JD0078:monitoring,JD0078,网络研发工程师,校招,monitoring,监控、日志与可观测性,sys,[监控]…ma/高性能用户态协议栈）系统研发 5、负责网络监控、遥测（telemetry/int）、故障诊断、…,disputed
+JD0078:network_arch,JD0078,网络研发工程师,校招,network_arch,网络规划设计、组网与实施,net,,disputed
+JD0078:virtualization,JD0078,网络研发工程师,校招,virtualization,虚拟化技术,sys,,disputed
+JD0079:ai_security,JD0079,大模型应用算法工程师-安全方向,校招,ai_security,AI 与大模型安全,sec,,disputed
+JD0079:data_analysis,JD0079,大模型应用算法工程师-安全方向,校招,data_analysis,数据分析与大数据,dev,,disputed
+JD0079:project_management,JD0079,大模型应用算法工程师-安全方向,校招,project_management,项目管理与协调推进,soft,[项目经验]…扎实的机器学习和深度学习背景 3、有大模型训练等项目经验，或内容安全领域实习经验者优先 4、有探索精神，…,disputed
+JD0080:automation_ops,JD0080,服务器运维工程师,校招,automation_ops,自动化运维、CI/CD 与 IaC,sys,[运维工具]…监控、数据分析及故障预测能力建设，自动化、智能化运维工具建设 5、关注液冷、ai算力硬件等前沿技术，支持…,disputed
+JD0080:data_analysis,JD0080,服务器运维工程师,校招,data_analysis,数据分析与大数据,dev,[数据分析]…算力基础设施的稳定可靠运行 4、参与服务器监控、数据分析及故障预测能力建设，自动化、智能化运维工具建设 …,disputed
+JD0080:ha_performance,JD0080,服务器运维工程师,校招,ha_performance,高可用、容灾与性能优化,sys,,disputed
+JD0080:hardware_ops,JD0080,服务器运维工程师,校招,hardware_ops,硬件、机房与桌面运维,sys,[服务器硬件]… 1、本科及以上学历，计算机科学相关专业 2、对服务器硬件结构、各类部件的基本功能原理机制和性能指标有基本… ‖ [硬件]…动化、智能化运维工具建设 5、关注液冷、ai算力硬件等前沿技术，支持新硬件和技术在大规模环境中的验证…,disputed
+JD0080:monitoring,JD0080,服务器运维工程师,校招,monitoring,监控、日志与可观测性,sys,[监控]…，支持算力基础设施的稳定可靠运行 4、参与服务器监控、数据分析及故障预测能力建设，自动化、智能化运维…,disputed
+JD0080:shell_scripting,JD0080,服务器运维工程师,校招,shell_scripting,Shell/PowerShell 脚本,sys,[shell]… 4、熟练掌握至少一种编程语言（如python、shell、go等） 5、具备良好的独立思考能力和洞察力，…,audit
+JD0081:data_analysis,JD0081,网络工程师,校招,data_analysis,数据分析与大数据,dev,,disputed
+JD0081:documentation,JD0081,网络工程师,校招,documentation,文档与报告撰写,soft,,disputed
+JD0081:ha_performance,JD0081,网络工程师,校招,ha_performance,高可用、容灾与性能优化,sys,,disputed
+JD0081:network_arch,JD0081,网络工程师,校招,network_arch,网络规划设计、组网与实施,net,,disputed
+JD0081:network_programming,JD0081,网络工程师,校招,network_programming,网络编程与高性能网络,dev,[网络系统]…案 2、参与办公网络项目的规划、建设和交付，确保网络系统的稳定运行 3、对网络数据进行深度分析，发现并解…,disputed
+JD0081:packet_analysis,JD0081,网络工程师,校招,packet_analysis,抓包与流量分析,net,,disputed
+JD0082:customer_service,JD0082,ITBP-IT支持工程师,校招,customer_service,服务意识与售后支持,soft,[客户满意]…提供it整体解决方案，为业务创造价值、提升it的客户满意度 2、需求统筹，流程优化：在充分理解业务需求的…,disputed
+JD0082:hardware_ops,JD0082,ITBP-IT支持工程师,校招,hardware_ops,硬件、机房与桌面运维,sys,[it支持]…职位名称：itbp-it支持工程师 岗位职责： 1、业务协同，提高服务效率及…,disputed
+JD0082:itil_itsm,JD0082,ITBP-IT支持工程师,校招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[it服务]…、升级等全项目周期管理，确保高质量交付 4、搭建it服务套餐：深入了解企业it运作模式，根据对it自身能… ‖ [it服务]…面了解，与mentor一起尝试搭建面向内部客户的it服务标准和服务套餐。 任职要求： 1、大学本科及以上…,disputed
+JD0082:presales_solution,JD0082,ITBP-IT支持工程师,校招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…与痛点，并协同it中后台团队，向业务提供it整体解决方案，为业务创造价值、提升it的客户满意度 2、需求…,disputed
+JD0082:project_management,JD0082,ITBP-IT支持工程师,校招,project_management,项目管理与协调推进,soft,,disputed
+JD0088:data_analysis,JD0088,B09.技术支持工程师 （北京）,社招,data_analysis,数据分析与大数据,dev,[hadoop]…，有实际使用/运维经验；熟悉主流大数据计算引擎（hadoop、spark等），理解内部机制和原理；熟悉hdf… ‖ [spark]…运维经验；熟悉主流大数据计算引擎（hadoop、spark等），理解内部机制和原理；熟悉hdfs、hive…,disputed
+JD0088:ha_performance,JD0088,B09.技术支持工程师 （北京）,社招,ha_performance,高可用、容灾与性能优化,sys,[故障处理]…lasticsearch、kafka，具有部署和故障处理经验；熟悉主流关系型数据库oceanbase、p…,disputed
+JD0088:linux,JD0088,B09.技术支持工程师 （北京）,社招,linux,Linux 系统,sys,[linux]…学历，计算机等相关专业。 2.专业技能：深入理解linux系统、运维体系结构；熟悉阿里云平台及大数据产品，…,audit
+JD0088:presales_solution,JD0088,B09.技术支持工程师 （北京）,社招,presales_solution,售前、解决方案与客户交流,soft,[需求调研]…1.负责上交所监管云平台、监管大数据平台北京站点需求调研、建设规划和方案制定。 2.负责日常问题解决、沟…,disputed
+JD0088:python,JD0088,B09.技术支持工程师 （北京）,社招,python,Python,dev,,disputed
+JD0088:security_compliance,JD0088,B09.技术支持工程师 （北京）,社招,security_compliance,安全合规、审计与风险管理,sec,[监管]…支持工程师 （北京） 岗位职责： 1.负责上交所监管云平台、监管大数据平台北京站点需求调研、建设规划… ‖ [监管]…（北京） 岗位职责： 1.负责上交所监管云平台、监管大数据平台北京站点需求调研、建设规划和方案制定。…,disputed
+JD0090:code_audit,JD0090,应用安全工程师,校招,code_audit,代码审计与软件成分分析,sec,,disputed
+JD0090:documentation,JD0090,应用安全工程师,校招,documentation,文档与报告撰写,soft,,disputed
+JD0090:golang,JD0090,应用安全工程师,校招,golang,Go,dev,,disputed
+JD0090:ot_iot_security,JD0090,应用安全工程师,校招,ot_iot_security,工控/物联网/车联网/移动端安全,sec,,disputed
+JD0090:professionalism,JD0090,应用安全工程师,校招,professionalism,学习能力、责任心与抗压,soft,[自驱]… ctf 竞赛经验或公开漏洞提交记录者优先 7.自驱、好奇心强，善于主动学习新领域知识。… ‖ [主动]…公开漏洞提交记录者优先 7.自驱、好奇心强，善于主动学习新领域知识。…,audit
+JD0090:red_blue,JD0090,应用安全工程师,校招,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0090:security_compliance,JD0090,应用安全工程师,校招,security_compliance,安全合规、审计与风险管理,sec,[安全评估]… 岗位职责： 岗位职责： 1.参与公司业务系统的安全评估，包括安全设计评审、威胁建模、第三方组件风险分析…,disputed
+JD0090:security_research,JD0090,应用安全工程师,校招,security_research,安全研究与漏洞挖掘,sec,,disputed
+JD0090:vulnerability_mgmt,JD0090,应用安全工程师,校招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,[漏洞修复]…移动端应用进行渗透测试与安全测试，输出报告并推动漏洞修复闭环 3.参与 src 漏洞审核工作，对外部提交…,disputed
+JD0092:data_analysis,JD0092,大数据运维工程师,校招,data_analysis,数据分析与大数据,dev,[hadoop]…上进心，自我驱动，学习适应能力强 6、了解和掌握hadoop生态相关技能者优先。… ‖ [大数据]…职位名称：大数据运维工程师 岗位职责： 1、我们为小米的站点稳定…,disputed
+JD0092:documentation,JD0092,大数据运维工程师,校招,documentation,文档与报告撰写,soft,,disputed
+JD0092:ha_performance,JD0092,大数据运维工程师,校招,ha_performance,高可用、容灾与性能优化,sys,[稳定性]…数据运维工程师 岗位职责： 1、我们为小米的站点稳定性提供系统和工具，是稳定性工程专家 2、实践dev… ‖ [稳定性]…： 1、我们为小米的站点稳定性提供系统和工具，是稳定性工程专家 2、实践devops和googlesr…,disputed
+JD0092:software_testing,JD0092,大数据运维工程师,校招,software_testing,软件测试,dev,,disputed
+JD0094:code_audit,JD0094,安全研发工程师,校招,code_audit,代码审计与软件成分分析,sec,[代码检测]…发过或者深入了解过 waf、零信任、扫描器、静态代码检测、kms、rasp、nids、hids、soc等…,disputed
+JD0094:cryptography,JD0094,安全研发工程师,校招,cryptography,密码学与加密技术,sec,,disputed
+JD0094:endpoint_security,JD0094,安全研发工程师,校招,endpoint_security,终端/主机安全（EDR 等）,sec,[hids]…描器、静态代码检测、kms、rasp、nids、hids、soc等至少一类安全项目 5.能够发掘和分析小…,disputed
+JD0094:ot_iot_security,JD0094,安全研发工程师,校招,ot_iot_security,工控/物联网/车联网/移动端安全,sec,,disputed
+JD0094:python,JD0094,安全研发工程师,校招,python,Python,dev,[python]… 平台的基本开发技能，掌握至少一种脚本开发语言（python，shell等） 4.开发过或者深入了解过 wa…,audit
+JD0094:scripting,JD0094,安全研发工程师,校招,scripting,脚本编写（泛指）,dev,[脚本开发]…悉 linux 平台的基本开发技能，掌握至少一种脚本开发语言（python，shell等） 4.开发过或…,disputed
+JD0094:secure_dev,JD0094,安全研发工程师,校招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全需求]…soc等至少一类安全项目 5.能够发掘和分析小米安全需求，完成系统设计、产品研发、落地方案 6.至少熟悉… ‖ [安全研发]…职位名称：安全研发工程师 岗位职责： 1.参与安全部门安全类项目设…,disputed
+JD0094:security_mgmt,JD0094,安全研发工程师,校招,security_mgmt,安全体系建设与安全管理,sec,[安全项目]…、rasp、nids、hids、soc等至少一类安全项目 5.能够发掘和分析小米安全需求，完成系统设计、…,disputed
+JD0094:security_research,JD0094,安全研发工程师,校招,security_research,安全研究与漏洞挖掘,sec,,disputed
+JD0094:tcp_ip,JD0094,安全研发工程师,校招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0094:vulnerability_mgmt,JD0094,安全研发工程师,校招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,,disputed
+JD0094:web_security,JD0094,安全研发工程师,校招,web_security,Web 安全与常见漏洞原理,sec,,disputed
+JD0098:algorithms,JD0098,SRE工程师（2027届秋招）,校招,algorithms,数据结构与算法基础,dev,[计算机基础]…，具备良好的编程能力和代码实现习惯 3.有扎实的计算机基础，熟悉linux操作系统原理、网络（tcp/ip…,disputed
+JD0098:documentation,JD0098,SRE工程师（2027届秋招）,校招,documentation,文档与报告撰写,soft,,disputed
+JD0098:ha_performance,JD0098,SRE工程师（2027届秋招）,校招,ha_performance,高可用、容灾与性能优化,sys,[高可用]…会负责： 1.负责大规模互联网服务及混合云环境的高可用架构设计、实施与持续优化，提升云计算、中间件、基… ‖ [高可用]…急响应及常态化故障演练工作 2.建设面向混合云的高可用管理平台，包括但不限于演练平台、快速恢复工具、容…,disputed
+JD0098:incident_response,JD0098,SRE工程师（2027届秋招）,校招,incident_response,应急响应与安全事件处置,sec,[应急响应]…核心服务的韧性、可扩展性与稳定性，并深度参与故障应急响应及常态化故障演练工作 2.建设面向混合云的高可用…,disputed
+JD0098:java,JD0098,SRE工程师（2027届秋招）,校招,java,Java,dev,[java]…机或相关专业优先 2.熟悉一种或多种编程语言，如java、python、golang等，具备良好的编程能…,audit
+JD0098:llm_app,JD0098,SRE工程师（2027届秋招）,校招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[ai技术]…及行业发展趋势，积极探索aiops等前沿实践，将ai技术系统性地运用于高可用管理的全生命周期，打造行业领…,disputed
+JD0098:middleware,JD0098,SRE工程师（2027届秋招）,校招,middleware,中间件与消息队列,sys,[中间件]…境的高可用架构设计、实施与持续优化，提升云计算、中间件、基础设施等核心服务的韧性、可扩展性与稳定性，并…,disputed
+JD0098:presales_solution,JD0098,SRE工程师（2027届秋招）,校招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…高可用管理的全生命周期，打造行业领先的可靠性工程解决方案 5.推动高可用管理体系向自动化、平台化、智能化…,disputed
+JD0098:storage,JD0098,SRE工程师（2027届秋招）,校招,storage,存储技术,sys,[存储]…x操作系统原理、网络（tcp/ip、http）、存储及i/o机制 4.了解容器化（如docker）、…,disputed
+JD0099:automation_ops,JD0099,(2027届秋招)SRE开发工程师-SRE平台方向,实习,automation_ops,自动化运维、CI/CD 与 IaC,sys,[运维平台]…方向 岗位职责： 岗位职责： 1、建设 sre 运维平台，落地运维流程标准化与自动化能力，提升业务研发与… ‖ [运维效率]…排、故障自愈等智能化能力，持续提升平台技术水位与运维效率。 任职要求： 1、2027届本科及以上学历，计…,disputed
+JD0099:ha_performance,JD0099,(2027届秋招)SRE开发工程师-SRE平台方向,实习,ha_performance,高可用、容灾与性能优化,sys,,disputed
+JD0099:itil_itsm,JD0099,(2027届秋招)SRE开发工程师-SRE平台方向,实习,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[运维流程]…： 岗位职责： 1、建设 sre 运维平台，落地运维流程标准化与自动化能力，提升业务研发与运维管理效率 …,disputed
+JD0099:middleware,JD0099,(2027届秋招)SRE开发工程师-SRE平台方向,实习,middleware,中间件与消息队列,sys,[kafka]…基础知识 4、掌握 mysql、redis，有 kafka、时序数据库（tsdb）使用经验的优先 5、有 …,audit
+JD0099:sec_ops,JD0099,(2027届秋招)SRE开发工程师-SRE平台方向,实习,sec_ops,安全运营与安全监控,sec,[告警降噪]…t 等人工智能技术在运维场景的落地应用，打造智能告警降噪、根因分析、运维助手、自动化编排、故障自愈等智能…,disputed
+JD0100:cert_linux_k8s,JD0100,运维开发工程师（北京）-2027校招,校招,cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,,disputed
+JD0100:ha_performance,JD0100,运维开发工程师（北京）-2027校招,校招,ha_performance,高可用、容灾与性能优化,sys,[性能优化]…mongodb、redis 等中间件使用、监控或性能优化经验。 有开源项目、技术博客、竞赛、实验室项目或… ‖ [容量规划]…稳定性、可用性和性能。 参与运维流程、资源管理、容量规划和成本优化等工作，逐步建立系统化的运维意识。 学…,disputed
+JD0100:hardware_ops,JD0100,运维开发工程师（北京）-2027校招,校招,hardware_ops,硬件、机房与桌面运维,sys,[巡检]…27校招 岗位职责： 参与平台服务的部署、监控、巡检和日常运维，协助保障系统的稳定性、可用性和性能。… ‖ [巡检]… 开发运维工具、自动化脚本和效率平台，提升发布、巡检、监控及故障响应效率。 与研发、测试等团队协作，…,disputed
+JD0100:itil_itsm,JD0100,运维开发工程师（北京）-2027校招,校招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[运维流程]…运维，协助保障系统的稳定性、可用性和性能。 参与运维流程、资源管理、容量规划和成本优化等工作，逐步建立系… ‖ [值班]…沟通协作能力，能够适应技术学习、项目实践及必要的值班安排。 加分项： 有 kubernetes、do…,disputed
+JD0100:llm_app,JD0100,运维开发工程师（北京）-2027校招,校招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[agent]…客、竞赛、实验室项目或相关实习经历。 有 ai agent、智能运维、日志分析、自动化故障处理等项目经验。… ‖ [ai agent]…技术博客、竞赛、实验室项目或相关实习经历。 有 ai agent、智能运维、日志分析、自动化故障处理等项目经验。…,disputed
+JD0100:middleware,JD0100,运维开发工程师（北京）-2027校招,校招,middleware,中间件与消息队列,sys,[中间件]…故障定位。 参与 mongodb、redis 等中间件的日常管理、性能分析和故障排查，协助解决慢查询、… ‖ [中间件]…ongodb、redis、mysql 等数据库或中间件的基本原理，具备基础的数据存储、查询和故障排查能…,audit
+JD0100:project_management,JD0100,运维开发工程师（北京）-2027校招,校招,project_management,项目管理与协调推进,soft,[项目经验]…或 devops 技术，有课程设计、实验室或个人项目经验者优先。 了解 mongodb、redis、my… ‖ [项目经验]…agent、智能运维、日志分析、自动化故障处理等项目经验。 了解 go 语言或具备云原生相关认证。…,disputed
+JD0100:storage,JD0100,运维开发工程师（北京）-2027校招,校招,storage,存储技术,sys,[存储]…ql 等数据库或中间件的基本原理，具备基础的数据存储、查询和故障排查能力。 掌握 python、go…,disputed
+JD0100:tcp_ip,JD0100,运维开发工程师（北京）-2027校招,校招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0102:automation_ops,JD0102,系统运维开发工程师,校招,automation_ops,自动化运维、CI/CD 与 IaC,sys,[运维开发]…职位名称：系统运维开发工程师 岗位职责： 1、负责投资交易、估值、 t…,disputed
+JD0102:ha_performance,JD0102,系统运维开发工程师,校招,ha_performance,高可用、容灾与性能优化,sys,[故障处理]…操项目经验。 3、具备问题排查意识，有系统部署、故障处理、监控运维相关项目/实习经历优先。 4、学习能力… ‖ [问题排查]…ysql/oracle）实操项目经验。 3、具备问题排查意识，有系统部署、故障处理、监控运维相关项目/实…,disputed
+JD0102:incident_response,JD0102,系统运维开发工程师,校招,incident_response,应急响应与安全事件处置,sec,[应急响应]…统上线、版本变更评审，落实上线交付标准；负责生产应急响应，执行应急预案，跟进生产缺陷闭环。 5、输出运维… ‖ [应急处置]…应急预案，跟进生产缺陷闭环。 5、输出运维操作、应急处置相关技术文档。 任职要求： 1、硕士及以上学历，…,disputed
+JD0102:itil_itsm,JD0102,系统运维开发工程师,校招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,,disputed
+JD0102:presales_solution,JD0102,系统运维开发工程师,校招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…建议。 2、对接开发团队与供应商，定位故障、输出解决方案，完成事件处理、问题复盘，主动开展风险预防与系统…,disputed
+JD0102:professionalism,JD0102,系统运维开发工程师,校招,professionalism,学习能力、责任心与抗压,soft,[学习能力]…故障处理、监控运维相关项目/实习经历优先。 4、学习能力强，责任心强，抗压，具备良好团队协作与沟通能力。… ‖ [责任心]…控运维相关项目/实习经历优先。 4、学习能力强，责任心强，抗压，具备良好团队协作与沟通能力。…,audit
+JD0102:project_management,JD0102,系统运维开发工程师,校招,project_management,项目管理与协调推进,soft,[项目经验]…；具备主流数据库（mysql/oracle）实操项目经验。 3、具备问题排查意识，有系统部署、故障处理、…,disputed
+JD0106:cloud,JD0106,Agent安全能力建设实习生,实习,cloud,云平台与云计算,sys,,disputed
+JD0106:iam,JD0106,Agent安全能力建设实习生,实习,iam,身份认证、权限管理与零信任,sec,,disputed
+JD0106:incident_response,JD0106,Agent安全能力建设实习生,实习,incident_response,应急响应与安全事件处置,sec,[溯源]…于安全场景（如自动化威胁检测、智能告警研判、攻击溯源等）的实践经验更佳 5.对应用层漏洞原理、代码审… ‖ [攻击溯源]…应用于安全场景（如自动化威胁检测、智能告警研判、攻击溯源等）的实践经验更佳 5.对应用层漏洞原理、代码审…,disputed
+JD0106:middleware,JD0106,Agent安全能力建设实习生,实习,middleware,中间件与消息队列,sys,[中间件]…经验，参与过开源项目者优先 3.熟悉云场景和相关中间件者优先 4.有 llm 应用开发、agent/m…,disputed
+JD0106:monitoring,JD0106,Agent安全能力建设实习生,实习,monitoring,监控、日志与可观测性,sys,[告警]…nt 技术应用于安全场景（如自动化威胁检测、智能告警研判、攻击溯源等）的实践经验更佳 5.对应用层漏…,disputed
+JD0106:pentest,JD0106,Agent安全能力建设实习生,实习,pentest,渗透测试与攻防工具,sec,,disputed
+JD0106:professionalism,JD0106,Agent安全能力建设实习生,实习,professionalism,学习能力、责任心与抗压,soft,[学习能力]…调用、规划、记忆、多 agent 协作等） 5.学习能力强，对新事物抱有好奇心，有良好的沟通能力和团队协… ‖ [好奇心]…gent 协作等） 5.学习能力强，对新事物抱有好奇心，有良好的沟通能力和团队协同能力，善于独立思考和…,disputed
+JD0106:reverse_engineering,JD0106,Agent安全能力建设实习生,实习,reverse_engineering,逆向工程与二进制安全,sec,[漏洞利用]…的实践经验更佳 5.对应用层漏洞原理、代码审计、漏洞利用与防御方式有扎实基础，或在 ai 安全方向（如大…,disputed
+JD0106:sec_ops,JD0106,Agent安全能力建设实习生,实习,sec_ops,安全运营与安全监控,sec,[安全运营]…将大模型和 agent 能力应用于安全场景，重塑安全运营与防护流程。 ● security for ai… ‖ [安全运营]…gent 安全扫描、行为审计等能力平台建设，提升安全运营与 devsecops 体系的智能化和自动化水平…,disputed
+JD0106:security_compliance,JD0106,Agent安全能力建设实习生,实习,security_compliance,安全合规、审计与风险管理,sec,[(?<!代码)(?<!日志)(?<!数据库)(?<!流量)(?<!安全)审计]…覆盖需求定义、开发测试、部署运行、推理调用、行为审计等阶段的安全防护体系；重点防范 prompt 注… ‖ [(?<!代码)(?<!日志)(?<!数据库)(?<!流量)(?<!安全)审计]…，参与数据访问控制、敏感信息脱敏、跨系统数据流转审计等机制建设，防范企业核心数据通过 agent 交…,disputed
+JD0106:security_fundamentals,JD0106,Agent安全能力建设实习生,实习,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0106:security_products,JD0106,Agent安全能力建设实习生,实习,security_products,安全设备与安全厂商产品,sec,[沙箱]…防范 prompt 注入与越权调用、工具链攻击与沙箱逃逸、上下文敏感数据泄露、agent 行为失控与… ‖ [沙箱]…i 安全方向（如大模型红队测试、agent 安全沙箱、对抗攻防）有研究或实践经验 6.发现过真实场景…,disputed
+JD0106:security_research,JD0106,Agent安全能力建设实习生,实习,security_research,安全研究与漏洞挖掘,sec,[漏洞挖掘]…防体系升级：将大模型能力嵌入威胁检测、异常识别、漏洞挖掘与自动响应场景，打造具备自学习、自适应能力的智能… ‖ [漏洞分析]…防实践：关注 ai 安全前沿发展，参与攻防演练、漏洞分析、原型验证与开源共建，推动 agent 安全能力…,audit
+JD0106:web_security,JD0106,Agent安全能力建设实习生,实习,web_security,Web 安全与常见漏洞原理,sec,[越权]…段的安全防护体系；重点防范 prompt 注入与越权调用、工具链攻击与沙箱逃逸、上下文敏感数据泄露、… ‖ [漏洞原理]…警研判、攻击溯源等）的实践经验更佳 5.对应用层漏洞原理、代码审计、漏洞利用与防御方式有扎实基础，或在 …,audit
+JD0108:business_security,JD0108,运维工程师,社招,business_security,业务安全与风控反作弊,sec,[反作弊]…音识别、语音合成、音频分析、视频理解、人脸检测、反作弊和其他音视频模型的部署与稳定运行-负责音视频模型…,disputed
+JD0108:cloud_security,JD0108,运维工程师,社招,cloud_security,云安全与容器安全,sec,,disputed
+JD0108:cryptography,JD0108,运维工程师,社招,cryptography,密码学与加密技术,sec,[密钥]…备份恢复、灾备演练和问题复盘-、vpn、iam、密钥、证书、镜像安全、网络访问和生产变更权限-与 a…,disputed
+JD0108:database,JD0108,运维工程师,社招,database,数据库与 SQL,sys,[mysql]… ci/cd 体系-熟悉 postgresql/mysql、redis、消息队列和服务容量治理-有 pro… ‖ [postgresql]…tions 中至少一种 ci/cd 体系-熟悉 postgresql/mysql、redis、消息队列和服务容量治理…,disputed
+JD0108:golang,JD0108,运维工程师,社招,golang,Go,dev,[(?<![a-z0-9/.])go(?![a-z])]…测性经验-能够使用 bash、python 或 go 编写自动化工具-有生产事故处理、备份恢复、安全…,audit
+JD0108:iam,JD0108,运维工程师,社招,iam,身份认证、权限管理与零信任,sec,[iam]…能优化、备份恢复、灾备演练和问题复盘-、vpn、iam、密钥、证书、镜像安全、网络访问和生产变更权限-…,disputed
+JD0108:incident_response,JD0108,运维工程师,社招,incident_response,应急响应与安全事件处置,sec,[应急]…程的日志、指标、链路追踪及告警体系-负责生产故障应急、容量规划、性能优化、备份恢复、灾备演练和问题复…,disputed
+JD0108:llm_app,JD0108,运维工程师,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[agent]…简历解析、智能面试、在线测评、音视频分析、企业 agent 等系统稳定运行-作为未来 ai infra/d… ‖ [vllm]…和消息系统-有大模型或多模态模型部署经验，熟悉 vllm、triton 或同类推理服务-理解 gpu、c…,disputed
+JD0108:middleware,JD0108,运维工程师,社招,middleware,中间件与消息队列,sys,[消息队列]…自动化交付-建设面向 api、模型服务、gpu、消息队列、异步任务、回调和核心业务流程的日志、指标、链路… ‖ [消息队列]… postgresql/mysql、redis、消息队列和服务容量治理-有 prometheus/gra…,audit
+JD0108:ml_dl,JD0108,运维工程师,社招,ml_dl,机器学习与深度学习,ai,[多模态]…责大语言模型、embedding、rerank、多模态模型的部署、服务化、版本管理、灰度发布和性能优化… ‖ [多模态]…jetstream 等配置和消息系统-有大模型或多模态模型部署经验，熟悉 vllm、triton 或同…,disputed
+JD0108:network_programming,JD0108,运维工程师,社招,network_programming,网络编程与高性能网络,dev,,disputed
+JD0108:professionalism,JD0108,运维工程师,社招,professionalism,学习能力、责任心与抗压,soft,,disputed
+JD0108:project_management,JD0108,运维工程师,社招,project_management,项目管理与协调推进,soft,,disputed
+JD0108:security_compliance,JD0108,运维工程师,社招,security_compliance,安全合规、审计与风险管理,sec,[安全治理]…go 编写自动化工具-有生产事故处理、备份恢复、安全治理和技术文档建设经验…,disputed
+JD0108:security_mgmt,JD0108,运维工程师,社招,security_mgmt,安全体系建设与安全管理,sec,,disputed
+JD0108:software_testing,JD0108,运维工程师,社招,software_testing,软件测试,dev,[灰度]…erank、多模态模型的部署、服务化、版本管理、灰度发布和性能优化-负责模型推理环境，包括 gpu、…,disputed
+JD0108:tcp_ip,JD0108,运维工程师,社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0108:web_dev,JD0108,运维工程师,社招,web_dev,Web 前后端开发,dev,[前端]…像安全、网络访问和生产变更权限-与 ai、后端、前端和产品团队协作，保障简历解析、智能面试、在线测评… ‖ [后端]…书、镜像安全、网络访问和生产变更权限-与 ai、后端、前端和产品团队协作，保障简历解析、智能面试、在…,disputed
+JD0110:ha_performance,JD0110,2027校招-SRE,校招,ha_performance,高可用、容灾与性能优化,sys,[稳定性]…化需求 3.提出合理的建议，对存储产品质量和业务稳定性进行评估，并进行自动化实现的思考，并根据指导落实… ‖ [故障处理]….负责ucloud后台大型分布式存储系统的运维和故障处理，根据sop应对处理从而修复系统中的异常情况 2…,audit
+JD0110:itil_itsm,JD0110,2027校招-SRE,校招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[值班]…式存储系统的维护与优化有兴趣，可胜任oncall值班: 3.了解kubernetes，docker，…,disputed
+JD0110:scripting,JD0110,2027校招-SRE,校招,scripting,脚本编写（泛指）,dev,,disputed
+JD0110:virtualization,JD0110,2027校招-SRE,校招,virtualization,虚拟化技术,sys,[虚拟化]…源软件优先。 存储方向期待您拥有: 1.了解存储虚拟化相关技术或组件，如ceph、glusterfs等…,disputed
+JD0111:algorithms,JD0111,SRE运维开发工程师开发工程师,社招,algorithms,数据结构与算法基础,dev,,disputed
+JD0111:database,JD0111,SRE运维开发工程师开发工程师,社招,database,数据库与 SQL,sys,[redis]… 2-熟悉容器化k8s、servicemesh、redis、算法框架等技术方向优先 3-热爱计算机软/硬件…,disputed
+JD0111:golang,JD0111,SRE运维开发工程师开发工程师,社招,golang,Go,dev,[golang]…： 1-编程能力：熟悉 java、python、golang、shell 等脚本语言 2-熟悉容器化k8s、…,audit
+JD0111:hardware_ops,JD0111,SRE运维开发工程师开发工程师,社招,hardware_ops,硬件、机房与桌面运维,sys,[硬件]…is、算法框架等技术方向优先 3-热爱计算机软/硬件、网络技术、unix/linux操作系统等，具备…,disputed
+JD0111:incident_response,JD0111,SRE运维开发工程师开发工程师,社招,incident_response,应急响应与安全事件处置,sec,[应急]…案/监控完善等；实施混沌演练，检验高可用。 故障应急 建设业务监控、建设应急预案、用系统性的应急方案… ‖ [应急]…演练，检验高可用。 故障应急 建设业务监控、建设应急预案、用系统性的应急方案，快速响应和解决生产环境…,disputed
+JD0111:itil_itsm,JD0111,SRE运维开发工程师开发工程师,社招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,,disputed
+JD0111:software_testing,JD0111,SRE运维开发工程师开发工程师,社招,software_testing,软件测试,dev,[灰度]…案自动执行 制定统一变更规范，践行变更三板斧（可灰度，可监控，可回滚），执行0级关键系统变更操作。 …,disputed
+JD0111:tcp_ip,JD0111,SRE运维开发工程师开发工程师,社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0112:documentation,JD0112,网络运维工程师-北京-27届校招（10k-20k）(J10798),校招,documentation,文档与报告撰写,soft,,disputed
+JD0112:presales_solution,JD0112,网络运维工程师-北京-27届校招（10k-20k）(J10798),校招,presales_solution,售前、解决方案与客户交流,soft,[技术交流]…等奖金激励 »兴趣社团：篮球/足球/瑜伽/游泳/技术交流等俱乐部，定期组织活动比赛和户外拓展、团建活动 … ‖ [客户需求]…调试、技术支持、项目实施和培训工作 3、深入了解客户需求，撰写实施和割接方案，总结并形成相关知识库案例归…,disputed
+JD0112:professionalism,JD0112,网络运维工程师-北京-27届校招（10k-20k）(J10798),校招,professionalism,学习能力、责任心与抗压,soft,[踏实]…悉wireshark网络抓包分析 6、诚实守信，踏实进取，严谨，有担当，有较强的沟通能力，自学能力强… ‖ [严谨]…shark网络抓包分析 6、诚实守信，踏实进取，严谨，有担当，有较强的沟通能力，自学能力强，自制力强…,audit
+JD0112:project_management,JD0112,网络运维工程师-北京-27届校招（10k-20k）(J10798),校招,project_management,项目管理与协调推进,soft,[项目实施]…、售后技术支持 2、独立完成产品调试、技术支持、项目实施和培训工作 3、深入了解客户需求，撰写实施和割接… ‖ [项目实施]…cie/网络软考/ccna/ccip/ccie和项目实施经验优先 9、政治素质好，遵守纪律，品行端正，爱…,disputed
+JD0112:routing_switching,JD0112,网络运维工程师-北京-27届校招（10k-20k）(J10798),校招,routing_switching,路由交换与网络设备配置,net,,disputed
+JD0112:security_mgmt,JD0112,网络运维工程师-北京-27届校招（10k-20k）(J10798),校招,security_mgmt,安全体系建设与安全管理,sec,,disputed
+JD0114:cert_cloud_vendor,JD0114,资深运维工程师-容器平台 (MJ001870),社招,cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,,disputed
+JD0114:cert_linux_k8s,JD0114,资深运维工程师-容器平台 (MJ001870),社招,cert_linux_k8s,RHCE/CKA/CKS 等 Linux 与云原生认证,cert,[cka]…stio/linkerd或cilium生产实践；cka/cks或aws专业认证、开源贡献。… ‖ [cks]…/linkerd或cilium生产实践；cka/cks或aws专业认证、开源贡献。…,audit
+JD0114:data_security,JD0114,资深运维工程师-容器平台 (MJ001870),社招,data_security,数据安全与隐私保护,sec,,disputed
+JD0114:firewall,JD0114,资深运维工程师-容器平台 (MJ001870),社招,firewall,防火墙与访问控制策略,sec,[安全策略]…脚本和文档；能用于日志分析、故障定位、变更评审、安全策略审查；具备prompt能力，注意敏感信息和合规风…,disputed
+JD0114:golang,JD0114,资深运维工程师-容器平台 (MJ001870),社招,golang,Go,dev,,disputed
+JD0114:itil_itsm,JD0114,资深运维工程师-容器平台 (MJ001870),社招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[运维流程]…突发事件，跟踪并解决疑难问题，沉淀运维经验，推动运维流程规范建设。 3.参与运维体系建设，实现分布式与高…,disputed
+JD0114:linux,JD0114,资深运维工程师-容器平台 (MJ001870),社招,linux,Linux 系统,sys,,disputed
+JD0114:llm_app,JD0114,资深运维工程师-容器平台 (MJ001870),社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[agent]…容器平台运维中的应用，参与 aiops、mcp/agent 等智能运维能力建设，提升自动化与运维效率。 任… ‖ [agent]…/跨境电商/出海互联网背景；aiops或mcp/agent实践；多集群、多云或混合云管理经验；istio/…,disputed
+JD0114:monitoring,JD0114,资深运维工程师-容器平台 (MJ001870),社招,monitoring,监控、日志与可观测性,sys,[日志分析]…ilot等ai工具产出iac、脚本和文档；能用于日志分析、故障定位、变更评审、安全策略审查；具备prom…,disputed
+JD0114:presales_solution,JD0114,资深运维工程师-容器平台 (MJ001870),社招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…方案，确保业务高效稳定运行。 4.负责云原生技术解决方案的制定、验证及落地，开展重要特性及核心功能的创新… ‖ [技术方案]…设，实现分布式与高可用集群运维，制定业务相关运维技术方案，确保业务高效稳定运行。 4.负责云原生技术解决…,disputed
+JD0114:scripting,JD0114,资深运维工程师-容器平台 (MJ001870),社招,scripting,脚本编写（泛指）,dev,[脚本开发]…shell/python/go至少一门，具备底层脚本开发能力。 7.沟通协作良好，责任心强，抗压能力好。… ‖ [(?<!shell)(?<!python)(?<!bat)(?<!powershell)脚本(?!语言)]… code/copilot等ai工具产出iac、脚本和文档；能用于日志分析、故障定位、变更评审、安全…,disputed
+JD0114:security_compliance,JD0114,资深运维工程师-容器平台 (MJ001870),社招,security_compliance,安全合规、审计与风险管理,sec,[合规]…全策略审查；具备prompt能力，注意敏感信息和合规风险。 6.掌握shell/python/go至…,disputed
+JD0114:tcp_ip,JD0114,资深运维工程师-容器平台 (MJ001870),社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0116:ai_security,JD0116,【理想+】操作系统安全研究员-杭州,校招,ai_security,AI 与大模型安全,sec,,disputed
+JD0116:cryptography,JD0116,【理想+】操作系统安全研究员-杭州,校招,cryptography,密码学与加密技术,sec,,disputed
+JD0116:data_security,JD0116,【理想+】操作系统安全研究员-杭州,校招,data_security,数据安全与隐私保护,sec,,disputed
+JD0116:endpoint_security,JD0116,【理想+】操作系统安全研究员-杭州,校招,endpoint_security,终端/主机安全（EDR 等）,sec,,disputed
+JD0116:iam,JD0116,【理想+】操作系统安全研究员-杭州,校招,iam,身份认证、权限管理与零信任,sec,,disputed
+JD0116:malware_analysis,JD0116,【理想+】操作系统安全研究员-杭州,校招,malware_analysis,恶意样本与病毒分析,sec,,disputed
+JD0116:presales_solution,JD0116,【理想+】操作系统安全研究员-杭州,校招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]….具有较强的学习能力和研究能力，能够提出创新性的解决方案，并能够快速验证和迭代。…,disputed
+JD0116:red_blue,JD0116,【理想+】操作系统安全研究员-杭州,校招,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0116:reverse_engineering,JD0116,【理想+】操作系统安全研究员-杭州,校招,reverse_engineering,逆向工程与二进制安全,sec,,disputed
+JD0116:secure_dev,JD0116,【理想+】操作系统安全研究员-杭州,校招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,,disputed
+JD0116:security_fundamentals,JD0116,【理想+】操作系统安全研究员-杭州,校招,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0116:vulnerability_mgmt,JD0116,【理想+】操作系统安全研究员-杭州,校招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,,disputed
+JD0118:algorithms,JD0118,运维工程师,校招,algorithms,数据结构与算法基础,dev,[计算机基础]…做事有始有终，出了错敢认、能补 任职要求： 1.计算机基础扎实，熟悉 linux，会一门脚本语言（pyth…,disputed
+JD0118:automation_ops,JD0118,运维工程师,校招,automation_ops,自动化运维、CI/CD 与 IaC,sys,,disputed
+JD0118:golang,JD0118,运维工程师,校招,golang,Go,dev,,disputed
+JD0118:ha_performance,JD0118,运维工程师,校招,ha_performance,高可用、容灾与性能优化,sys,,disputed
+JD0118:professionalism,JD0118,运维工程师,校招,professionalism,学习能力、责任心与抗压,soft,[责任心]…验沉淀成规则和工具，让同一个坑不踩第二次 4.有责任心：自己负责的系统心里有数，做事有始有终，出了错敢…,disputed
+JD0118:red_blue,JD0118,运维工程师,校招,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0118:shell_scripting,JD0118,运维工程师,校招,shell_scripting,Shell/PowerShell 脚本,sys,[shell]…熟悉 linux，会一门脚本语言（python/shell/go） 2.用 ai 工具真正解决过问题，不只…,audit
+JD0119:automation_ops,JD0119,运维开发工程师开发工程师,社招,automation_ops,自动化运维、CI/CD 与 IaC,sys,[运维自动化]…据库管理平台或 cmdb 相关系统开发经验。 有运维自动化、智能化（如异常检测、根因分析）落地经验。… ‖ [运维开发]…职位名称：运维开发工程师开发工程师 岗位职责： 职位描述 负责公司…,disputed
+JD0119:cloud,JD0119,运维开发工程师开发工程师,社招,cloud,云平台与云计算,sys,[云原生]…。 了解 docker、kubernetes 及云原生技术栈者优先。 具备良好的业务理解能力、自驱力和…,disputed
+JD0119:ha_performance,JD0119,运维开发工程师开发工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[稳定性]…的自动化与智能化能力建设，持续提升运维效率与系统稳定性。 岗位职责 参与 finops、数据库管理平台… ‖ [问题排查]…。 熟悉 linux 系统、网络基础，具备良好的问题排查能力。 熟悉 mysql/postgresql …,disputed
+JD0119:llm_app,JD0119,运维开发工程师开发工程师,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[cursor]…i coding 辅助开发工具（如 codex、cursor 等），并能有效应用于日常开发。 熟悉 linu…,disputed
+JD0119:presales_solution,JD0119,运维开发工程师开发工程师,社招,presales_solution,售前、解决方案与客户交流,soft,[需求分析]…nops、数据库管理平台、cmdb 等运维系统的需求分析、架构设计与核心功能开发。 结合 ai codi…,disputed
+JD0119:professionalism,JD0119,运维开发工程师开发工程师,社招,professionalism,学习能力、责任心与抗压,soft,[自驱]…及云原生技术栈者优先。 具备良好的业务理解能力、自驱力和团队协作精神。 加分项 有 finops、数…,audit
+JD0119:project_management,JD0119,运维开发工程师开发工程师,社招,project_management,项目管理与协调推进,soft,[项目经验]…流 web 框架；熟练使用 golang，有实际项目经验。 熟悉 ai coding 辅助开发工具（如 …,disputed
+JD0121:cert_cisp,JD0121,技术支持工程师,社招,cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,,disputed
+JD0121:classified_protection,JD0121,技术支持工程师,社招,classified_protection,网络安全等级保护（等保）,sec,[等级保护]…熟悉网络设备安全管理和加固 6、熟悉信息系统安全等级保护、iso27001等安全法规和标准，有相关工作经… ‖ [级保]…悉网络设备安全管理和加固 6、熟悉信息系统安全等级保护、iso27001等安全法规和标准，有相关工作…,disputed
+JD0121:communication,JD0121,技术支持工程师,社招,communication,沟通表达与团队协作,soft,,disputed
+JD0121:customer_service,JD0121,技术支持工程师,社招,customer_service,服务意识与售后支持,soft,[客户满意]…性问题 4、和销售以及售前工程师紧密配合，始终把客户满意度放在首位，推动项目顺利交付 5、和厂商工程师紧…,audit
+JD0121:network_arch,JD0121,技术支持工程师,社招,network_arch,网络规划设计、组网与实施,net,,disputed
+JD0121:project_management,JD0121,技术支持工程师,社招,project_management,项目管理与协调推进,soft,[项目实施]…3年以上网络安全集成实施经验 3、丰富的网络安全项目实施经验，有独自完成100万以上项目交付经验 4、熟… ‖ [项目交付]…富的网络安全项目实施经验，有独自完成100万以上项目交付经验 4、熟悉防火墙、ips、vpn、waf等网…,disputed
+JD0121:routing_switching,JD0121,技术支持工程师,社招,routing_switching,路由交换与网络设备配置,net,[网络设备]…、linux等操作系统的系统安全管理和加固；熟悉网络设备安全管理和加固 6、熟悉信息系统安全等级保护、i…,disputed
+JD0121:security_fundamentals,JD0121,技术支持工程师,社招,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0121:security_mgmt,JD0121,技术支持工程师,社招,security_mgmt,安全体系建设与安全管理,sec,[安全管理]…ndows、unix、linux等操作系统的系统安全管理和加固；熟悉网络设备安全管理和加固 6、熟悉信息… ‖ [安全管理]…ux等操作系统的系统安全管理和加固；熟悉网络设备安全管理和加固 6、熟悉信息系统安全等级保护、iso27…,disputed
+JD0121:vulnerability_mgmt,JD0121,技术支持工程师,社招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,[加固]…、unix、linux等操作系统的系统安全管理和加固；熟悉网络设备安全管理和加固 6、熟悉信息系统安… ‖ [加固]…系统的系统安全管理和加固；熟悉网络设备安全管理和加固 6、熟悉信息系统安全等级保护、iso27001…,disputed
+JD0122:ai_security,JD0122,游戏运维实习生,实习,ai_security,AI 与大模型安全,sec,,disputed
+JD0122:automation_ops,JD0122,游戏运维实习生,实习,automation_ops,自动化运维、CI/CD 与 IaC,sys,,disputed
+JD0122:cloud,JD0122,游戏运维实习生,实习,cloud,云平台与云计算,sys,[云计算]…要求： 1、计算机及相关专业在校生，欢迎对运维、云计算和自动化感兴趣的同学；有课程实验或个人实践经历即… ‖ [云资源]…和游戏体验。 2、协助维护 linux 服务器、云资源及数据库、缓存等基础服务，逐步了解线上系统的运行…,audit
+JD0122:english,JD0122,游戏运维实习生,实习,english,英语能力,soft,,disputed
+JD0122:ha_performance,JD0122,游戏运维实习生,实习,ha_performance,高可用、容灾与性能优化,sys,[排查]…服务器及相关服务的日常巡检、版本发布、监控和日志排查，协助发现、记录并跟进异常，保障玩家的登录和游戏… ‖ [排查]…对“一次请求如何到达服务器”有基本认识，愿意动手排查连接问题。 4、接触过 python 或 she…,disputed
+JD0122:hardware_ops,JD0122,游戏运维实习生,实习,hardware_ops,硬件、机房与桌面运维,sys,[巡检]…1、在团队指导下，参与游戏服务器及相关服务的日常巡检、版本发布、监控和日志排查，协助发现、记录并跟进…,disputed
+JD0122:llm_app,JD0122,游戏运维实习生,实习,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,,disputed
+JD0122:middleware,JD0122,游戏运维实习生,实习,middleware,中间件与消息队列,sys,[缓存]…、协助维护 linux 服务器、云资源及数据库、缓存等基础服务，逐步了解线上系统的运行方式。 3、使…,disputed
+JD0122:scripting,JD0122,游戏运维实习生,实习,scripting,脚本编写（泛指）,dev,[编写脚本]…维场景中的应用探索，例如辅助理解日志、整理告警、编写脚本和完善知识库，并验证输出结果。 5、整理操作文档… ‖ [写脚本]…场景中的应用探索，例如辅助理解日志、整理告警、编写脚本和完善知识库，并验证输出结果。 5、整理操作文档…,disputed
+JD0126:algorithms,JD0126,【2027】渗透测试工程师,校招,algorithms,数据结构与算法基础,dev,[计算机基础]…全专业方向，有相关实践经验或证书者优先 2、掌握计算机基础知识，熟悉c++/java等编程语言，熟悉信息安…,disputed
+JD0126:cert_cisp,JD0126,【2027】渗透测试工程师,校招,cert_cisp,CISP/NISP/CISAW 等国内安全认证,cert,,disputed
+JD0126:database,JD0126,【2027】渗透测试工程师,校招,database,数据库与 SQL,sys,[sql]…悉软件工程管理和测试流程。掌握web渗透手法（如sql注入、xss、文件上传、文件包含、命令执行等） …,disputed
+JD0126:documentation,JD0126,【2027】渗透测试工程师,校招,documentation,文档与报告撰写,soft,,disputed
+JD0126:endpoint_security,JD0126,【2027】渗透测试工程师,校招,endpoint_security,终端/主机安全（EDR 等）,sec,,disputed
+JD0126:ids_ips,JD0126,【2027】渗透测试工程师,校招,ids_ips,IDS/IPS 入侵检测与防御,sec,,disputed
+JD0126:java,JD0126,【2027】渗透测试工程师,校招,java,Java,dev,[java]…证书者优先 2、掌握计算机基础知识，熟悉c++/java等编程语言，熟悉信息安全等级保护知识，掌握loa…,audit
+JD0126:ot_iot_security,JD0126,【2027】渗透测试工程师,校招,ot_iot_security,工控/物联网/车联网/移动端安全,sec,[app安全]…alt strike等）；在web应用安全、移动app安全、数据安全、主机系统安全、网络安全、密码技术、攻…,disputed
+JD0126:red_blue,JD0126,【2027】渗透测试工程师,校招,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0126:security_compliance,JD0126,【2027】渗透测试工程师,校招,security_compliance,安全合规、审计与风险管理,sec,[风险评估]…境，对系统、网络、web应用、移动应用等进行安全风险评估、安全测试、渗透性测试、漏洞扫描等，出具网络安全… ‖ [风险评估]…、渗透测试实战经验、可独立完成渗透测试，有等保及风险评估等网络安全领域相关工作经验者或证书者优先。…,disputed
+JD0126:security_fundamentals,JD0126,【2027】渗透测试工程师,校招,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0126:security_research,JD0126,【2027】渗透测试工程师,校招,security_research,安全研究与漏洞挖掘,sec,,disputed
+JD0127:cert_cisco,JD0127,技术支持工程师（海外）(J18829),校招,cert_cisco,思科认证（CCNA/CCNP/CCIE）,cert,[ccie]…伯语、法语）者优先 6、有h3cie/hcie/ccie或等同级别证书者优先…,audit
+JD0127:customer_service,JD0127,技术支持工程师（海外）(J18829),校招,customer_service,服务意识与售后支持,soft,[客户服务]…品使用痛点、功能优化需求，推动产品迭代改进，提升客户服务满意度，维护长期合作关系。 3、面向客户与渠道开… ‖ [服务意识]…神，积极进取，责任心强 4、具备良好的沟通能力和服务意识，能够与不同部门有效协作 5、要求有良好的英语基…,disputed
+JD0127:english,JD0127,技术支持工程师（海外）(J18829),校招,english,英语能力,soft,,disputed
+JD0127:presales_solution,JD0127,技术支持工程师（海外）(J18829),校招,presales_solution,售前、解决方案与客户交流,soft,[售前]…1、负责新华三ict产品项目交付和管理工作，包含售前测试、设备调试、部署实施上线及验收交付，统筹多方…,disputed
+JD0127:project_management,JD0127,技术支持工程师（海外）(J18829),校招,project_management,项目管理与协调推进,soft,[项目落地]…备调试、部署实施上线及验收交付，统筹多方资源保障项目落地。 2、通过远程或现场等方式解决客户使用新华三产… ‖ [项目交付]…8829) 岗位职责： 1、负责新华三ict产品项目交付和管理工作，包含售前测试、设备调试、部署实施上线…,disputed
+JD0127:routing_switching,JD0127,技术支持工程师（海外）(J18829),校招,routing_switching,路由交换与网络设备配置,net,[华三]…（海外）(j18829) 岗位职责： 1、负责新华三ict产品项目交付和管理工作，包含售前测试、设备… ‖ [华三]…目落地。 2、通过远程或现场等方式解决客户使用新华三产品的相关问题，收集客户产品使用痛点、功能优化需…,disputed
+JD0130:automation_ops,JD0130,云计算服务工程师,校招,automation_ops,自动化运维、CI/CD 与 IaC,sys,,disputed
+JD0130:data_analysis,JD0130,云计算服务工程师,校招,data_analysis,数据分析与大数据,dev,[大数据]…、负责云原生场景下的it集成产品（云计算、存储、大数据、应用&ai、灾备、安全等一种或多种）服务端到端…,disputed
+JD0130:ha_performance,JD0130,云计算服务工程师,校招,ha_performance,高可用、容灾与性能优化,sys,[灾备]…it集成产品（云计算、存储、大数据、应用&ai、灾备、安全等一种或多种）服务端到端解决方案的规划设计… ‖ [故障处理]…责华为云上系统的运维保障，主导云上业务系统监控、故障处理、可靠应急等技术规划和实现，确保业务长期稳定、安…,disputed
+JD0130:incident_response,JD0130,云计算服务工程师,校招,incident_response,应急响应与安全事件处置,sec,[应急]…的运维保障，主导云上业务系统监控、故障处理、可靠应急等技术规划和实现，确保业务长期稳定、安全的运行 …,disputed
+JD0130:monitoring,JD0130,云计算服务工程师,校招,monitoring,监控、日志与可观测性,sys,[监控]…2、负责华为云上系统的运维保障，主导云上业务系统监控、故障处理、可靠应急等技术规划和实现，确保业务长…,disputed
+JD0130:network_arch,JD0130,云计算服务工程师,校招,network_arch,网络规划设计、组网与实施,net,,disputed
+JD0130:presales_solution,JD0130,云计算服务工程师,校招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…、应用&ai、灾备、安全等一种或多种）服务端到端解决方案的规划设计和技术保障，主导交付方案的系统集成，工… ‖ [解决方案]… 3、洞察业界云技术和行业的最佳实践，基于产品及解决方案的演进，进行前瞻性的可服务方案设计，实现各种云上…,disputed
+JD0130:professionalism,JD0130,云计算服务工程师,校招,professionalism,学习能力、责任心与抗压,soft,[解决问题]…的沟通理解和人际交往能力 4、具备独立工作能力和解决问题的能力，善于沟通，乐于合作，热衷新技术，善于总结…,disputed
+JD0130:storage,JD0130,云计算服务工程师,校招,storage,存储技术,sys,[存储]…： 1、负责云原生场景下的it集成产品（云计算、存储、大数据、应用&ai、灾备、安全等一种或多种）服…,disputed
+JD0133:ai_security,JD0133,平台运维开发工程师,社招,ai_security,AI 与大模型安全,sec,,disputed
+JD0133:automation_ops,JD0133,平台运维开发工程师,社招,automation_ops,自动化运维、CI/CD 与 IaC,sys,[运维开发]…职位名称：平台运维开发工程师 岗位职责： 1.基础设施运维 linux… ‖ [运维开发]…（docker/podman）或内网安全基线 有运维开发/自动化平台相关实习经历 有 rhce/ccna…,disputed
+JD0133:cert_softexam,JD0133,平台运维开发工程师,社招,cert_softexam,软考（网络工程师/信息安全工程师等）,cert,[软考]…自动化平台相关实习经历 有 rhce/ccna/软考等证书（加分，不卡人） 日常用 ai 工具（大模…,audit
+JD0133:communication,JD0133,平台运维开发工程师,社招,communication,沟通表达与团队协作,soft,,disputed
+JD0133:cyber_recon,JD0133,平台运维开发工程师,社招,cyber_recon,网络空间测绘与信息收集,sec,"[资产盘点]… 支持 员工电脑/服务器的领取、搬运、上架下架与资产盘点 windows/linux 系统安装、常用软件… ‖ [资产盘点]…搬电脑/服务器、装系统装软件、插网线布线与理线、资产盘点等不挑活 加分但非必须：不接受""什么都等别人教""…",disputed
+JD0133:data_analysis,JD0133,平台运维开发工程师,社招,data_analysis,数据分析与大数据,dev,,disputed
+JD0133:documentation,JD0133,平台运维开发工程师,社招,documentation,文档与报告撰写,soft,,disputed
+JD0133:firewall,JD0133,平台运维开发工程师,社招,firewall,防火墙与访问控制策略,sec,[防火墙]…、补丁与配置变更、备份与恢复演练 交换机/网关/防火墙的基础配置与排障，网络与安全事件响应 参与值班（…,disputed
+JD0133:ha_performance,JD0133,平台运维开发工程师,社招,ha_performance,高可用、容灾与性能优化,sys,"[备份]…务器/虚拟机日常巡检、故障排查、补丁与配置变更、备份与恢复演练 交换机/网关/防火墙的基础配置与排障… ‖ [备份]…""的改动。 4.自动化与数据/aiops 部署、备份、巡检、安全基线、批量任务等重复操作脚本化、平台…",disputed
+JD0133:iam,JD0133,平台运维开发工程师,社招,iam,身份认证、权限管理与零信任,sec,,disputed
+JD0133:incident_response,JD0133,平台运维开发工程师,社招,incident_response,应急响应与安全事件处置,sec,[事件响应]…交换机/网关/防火墙的基础配置与排障，网络与安全事件响应 参与值班（[on-call 轮值，频率与补贴面… ‖ [安全事件]…练 交换机/网关/防火墙的基础配置与排障，网络与安全事件响应 参与值班（[on-call 轮值，频率与补…,disputed
+JD0133:itil_itsm,JD0133,平台运维开发工程师,社招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[值班]…防火墙的基础配置与排障，网络与安全事件响应 参与值班（[on-call 轮值，频率与补贴面谈]），处…,disputed
+JD0133:llm_app,JD0133,平台运维开发工程师,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[大模型]…软考等证书（加分，不卡人） 日常用 ai 工具（大模型）提升工作效率，并且知道怎么验证 ai 给出的答…,disputed
+JD0133:middleware,JD0133,平台运维开发工程师,社招,middleware,中间件与消息队列,sys,[中间件]… 2.监控与告警工程 完善监控覆盖（主机、网络、中间件、业务探针），编写/优化告警规则，降低误报与告警…,disputed
+JD0133:network_services,JD0133,平台运维开发工程师,社招,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,"[dns]…、权限 网络基础：理解 tcp/ip、http、dns、路由与交换的基本概念，知道""打不开一个服务""该…",audit
+JD0133:office_tools,JD0133,平台运维开发工程师,社招,office_tools,办公软件（Office 等）,sys,,disputed
+JD0133:red_blue,JD0133,平台运维开发工程师,社招,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0133:scripting,JD0133,平台运维开发工程师,社招,scripting,脚本编写（泛指）,dev,[(?<!shell)(?<!python)(?<!bat)(?<!powershell)脚本(?!语言)]…暴 把重复处置动作沉淀成 runbook 和自愈脚本。 3.内部平台开发 用 python 维护和开… ‖ [(?<!shell)(?<!python)(?<!bat)(?<!powershell)脚本(?!语言)]… 部署、备份、巡检、安全基线、批量任务等重复操作脚本化、平台化 参与指标入湖、数据质量校验、监控统计…,disputed
+JD0133:software_testing,JD0133,平台运维开发工程师,社招,software_testing,软件测试,dev,"[单元测试]…即可，团队现有系统多为自包含 web 平台） 写单元测试、走代码评审与发布流程，拒绝""只在自己机器上能跑…",disputed
+JD0133:virtualization,JD0133,平台运维开发工程师,社招,virtualization,虚拟化技术,sys,,disputed
+JD0133:vulnerability_mgmt,JD0133,平台运维开发工程师,社招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,[安全基线]…4.自动化与数据/aiops 部署、备份、巡检、安全基线、批量任务等重复操作脚本化、平台化 参与指标入湖… ‖ [安全基线]…qtt、容器（docker/podman）或内网安全基线 有运维开发/自动化平台相关实习经历 有 rhc…,disputed
+JD0133:web_dev,JD0133,平台运维开发工程师,社招,web_dev,Web 前后端开发,dev,[后端]…发 用 python 维护和开发内部运维系统（前后端基础即可，团队现有系统多为自包含 web 平台）…,disputed
+JD0133:windows_ad,JD0133,平台运维开发工程师,社招,windows_ad,Windows Server 与域环境,sys,[windows]…工电脑/服务器的领取、搬运、上架下架与资产盘点 windows/linux 系统安装、常用软件安装与配置、员工…,disputed
+JD0134:customer_service,JD0134,运维工程师,社招,customer_service,服务意识与售后支持,soft,[售后]…因分析及预防措施落实；协同 idc 现场、硬件与售后团队，完成交付链路的闭环。 4.负责云平台的日常…,disputed
+JD0134:documentation,JD0134,运维工程师,社招,documentation,文档与报告撰写,soft,,disputed
+JD0134:golang,JD0134,运维工程师,社招,golang,Go,dev,,disputed
+JD0134:ha_performance,JD0134,运维工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[高可用]…、产品研发与 idc 现场交付的关键节点，为业务高可用与架构演进提供可靠的故障与数据支撑。 岗位职责：… ‖ [集群]…、docker、gpu虚拟化、mysql、等不同集群常用中间件维护。 3.负责底层服务器、存储等硬件…,disputed
+JD0134:linux,JD0134,运维工程师,社招,linux,Linux 系统,sys,[linux]…本科及以上学历。 2.1 年以上运维经验，熟悉 linux 操作系统及 web 等常见服务的配置与管理。 …,audit
+JD0134:network_services,JD0134,运维工程师,社招,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,[lvs]…操作系统镜像制作及性能调优。 2.负责mnio、lvs、nginx、docker、gpu虚拟化、mys…,disputed
+JD0134:scripting,JD0134,运维工程师,社招,scripting,脚本编写（泛指）,dev,,disputed
+JD0134:tcp_ip,JD0134,运维工程师,社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0134:web_dev,JD0134,运维工程师,社招,web_dev,Web 前后端开发,dev,,disputed
+JD0135:business_security,JD0135,高级安全工程师,社招,business_security,业务安全与风控反作弊,sec,[风控]…gpu 资源的访问边界，完善租户隔离、配额与计费风控，防范密钥盗用、接口滥刷和资源耗尽。针对实际部署… ‖ [风险控制]…论与处置建议，说明实际案例中的效率提升、准确性及风险控制。能够分析主机、应用、网关和审计日志，具备生产故…,disputed
+JD0135:cloud,JD0135,高级安全工程师,社招,cloud,云平台与云计算,sys,[云平台]…解及风险接受审批。 2.云业务与云原生安全：负责云平台、linux 主机、kubernetes、容器及… ‖ [云平台]…p、dns、http/tls、网络访问控制和常见云平台安全机制；具备 kubernetes、容器及权限…,disputed
+JD0135:communication,JD0135,高级安全工程师,社招,communication,沟通表达与团队协作,soft,[团队协作]…。 你将以动手解决问题为核心，与研发、平台及运维团队协作，从攻击面治理、漏洞修复、入侵排查到日常防护，建… ‖ [跨团队]…优先。能够在中小团队环境中判断风险优先级，并推动跨团队问题闭环。 2.有真实生产环境的安全事件处置或高…,disputed
+JD0135:cryptography,JD0135,高级安全工程师,社招,cryptography,密码学与加密技术,sec,[密钥]…源的访问边界，完善租户隔离、配额与计费风控，防范密钥盗用、接口滥刷和资源耗尽。针对实际部署的模型应用… ‖ [密钥]…复核边界，不向未经批准的外部 ai 服务提交生产密钥或敏感数据；生产变更和自动化处置具备审批、灰度、…,disputed
+JD0135:cyber_recon,JD0135,高级安全工程师,社招,cyber_recon,网络空间测绘与信息收集,sec,,disputed
+JD0135:ha_performance,JD0135,高级安全工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[集群]…证、审计及回滚机制。 加分项-有云计算、gpu 集群、模型推理平台、saas 或开放 api 平台安… ‖ [备份]…及凭据管理风险；推动敏感数据访问控制、日志脱敏和备份恢复验证，支持客户安全评估及必要的合规工作。 8…,disputed
+JD0135:ids_ips,JD0135,高级安全工程师,社招,ids_ips,IDS/IPS 入侵检测与防御,sec,,disputed
+JD0135:malware_analysis,JD0135,高级安全工程师,社招,malware_analysis,恶意样本与病毒分析,sec,[恶意软件]…、网络策略、供应链安全、基础设施即代码经验；具备恶意软件分析、ebpf 或相关安全认证可加分。 协作方式…,disputed
+JD0135:network_services,JD0135,高级安全工程师,社招,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,[dns]…文档能力。 3.熟悉 linux、tcp/ip、dns、http/tls、网络访问控制和常见云平台安全…,disputed
+JD0135:professionalism,JD0135,高级安全工程师,社招,professionalism,学习能力、责任心与抗压,soft,[主动]…版本核查、配置检查、漏洞扫描、代码审查和授权测试主动发现风险；核实适用条件、实际影响与可利用性，推动… ‖ [解决问题]…业务的基础设施、研发环境和办公系统。 你将以动手解决问题为核心，与研发、平台及运维团队协作，从攻击面治理…,disputed
+JD0135:project_management,JD0135,高级安全工程师,社招,project_management,项目管理与协调推进,soft,,disputed
+JD0135:reverse_engineering,JD0135,高级安全工程师,社招,reverse_engineering,逆向工程与二进制安全,sec,[漏洞利用]…、持久化及横向移动；理解 ai 辅助侦察、自动化漏洞利用、钓鱼与深度伪造、批量 api 滥用等攻击方式，…,disputed
+JD0135:scripting,JD0135,高级安全工程师,社招,scripting,脚本编写（泛指）,dev,[脚本编写]…分析、告警研判、代码审查、cve 影响分析和检测脚本编写；对 ai 输出进行证据核验与测试，避免幻觉和误…,disputed
+JD0135:sec_ops,JD0135,高级安全工程师,社招,sec_ops,安全运营与安全监控,sec,[安全监测]…整改；逐步建立可持续的漏洞管理、账号与密钥治理、安全监测和应急响应机制。 欢迎在简历中提供 1–2 个脱… ‖ [siem]…设安全机制、授权攻防演练、漏洞挖掘，或 edr、siem、waf、falco/tetragon 等工具落…,audit
+JD0135:security_compliance,JD0135,高级安全工程师,社招,security_compliance,安全合规、审计与风险管理,sec,[合规]…日志脱敏和备份恢复验证，支持客户安全评估及必要的合规工作。 8.ai 辅助安全与运维协作：熟练运用大… ‖ [风险评估]…初期重点完成公司关键资产与公网入口梳理、主要业务风险评估及高风险问题整改；逐步建立可持续的漏洞管理、账号…,audit
+JD0135:security_fundamentals,JD0135,高级安全工程师,社招,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0135:security_mgmt,JD0135,高级安全工程师,社招,security_mgmt,安全体系建设与安全管理,sec,,disputed
+JD0135:security_products,JD0135,高级安全工程师,社招,security_products,安全设备与安全厂商产品,sec,[沙箱]…具调用越权风险，推动数据访问控制、工具最小权限、沙箱隔离、输出校验和审计落地。 5.漏洞发现与 cv…,disputed
+JD0135:security_research,JD0135,高级安全工程师,社招,security_research,安全研究与漏洞挖掘,sec,[漏洞挖掘]…台安全经验。-有从零建设安全机制、授权攻防演练、漏洞挖掘，或 edr、siem、waf、falco/te… ‖ [cve]…沙箱隔离、输出校验和审计落地。 5.漏洞发现与 cve 治理：持续跟踪安全公告、cve 及已被利用的高…,audit
+JD0135:software_testing,JD0135,高级安全工程师,社招,software_testing,软件测试,dev,[灰度]…产密钥或敏感数据；生产变更和自动化处置具备审批、灰度、审计与回滚机制。在安全工作优先的前提下，协同开… ‖ [灰度]…防护效果并控制误报和误封；生产变更具备人工复核、灰度验证、审计及回滚机制。 加分项-有云计算、gpu…,disputed
+JD0135:tcp_ip,JD0135,高级安全工程师,社招,tcp_ip,TCP/IP 与网络协议基础,net,[tcp/ip]…识和清晰的技术文档能力。 3.熟悉 linux、tcp/ip、dns、http/tls、网络访问控制和常见云…,disputed
+JD0135:waf,JD0135,高级安全工程师,社招,waf,WAF（Web 应用防火墙）,sec,[waf]…、授权攻防演练、漏洞挖掘，或 edr、siem、waf、falco/tetragon 等工具落地经验；…,disputed
+JD0136:automation_ops,JD0136,技术售后工程师,社招,automation_ops,自动化运维、CI/CD 与 IaC,sys,[自动化运维]…/python/perl中至少一种脚本语言，具有自动化运维脚本开发经验 拥有idc、公有云（如aws、阿里…,disputed
+JD0136:cert_cloud_vendor,JD0136,技术售后工程师,社招,cert_cloud_vendor,云厂商认证（阿里云/华为云/AWS 等）,cert,,disputed
+JD0136:customer_service,JD0136,技术售后工程师,社招,customer_service,服务意识与售后支持,soft,[售后]…职位名称：技术售后工程师 岗位职责： 我们正在寻找一位敏锐洞察、以…,disputed
+JD0136:documentation,JD0136,技术售后工程师,社招,documentation,文档与报告撰写,soft,,disputed
+JD0136:embedded,JD0136,技术售后工程师,社招,embedded,嵌入式与底层开发,dev,[系统软件]…业务稳定运行。 2、系统与网络故障处理：独立完成系统软件及网络故障的诊断、排查与处理，包括根因分析及预防…,disputed
+JD0136:ha_performance,JD0136,技术售后工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[高可用]…过深入解析系统运行与服务数据，精准保障客户业务的高可用性与体验流畅，并以可靠的数据洞察为产品优化及运营… ‖ [高可用]…应急响应：能够适应7×24小时轮班工作机制，保障高可用服务响应与应急事件处理。 5、办公终端运维：负责…,disputed
+JD0136:hardware_ops,JD0136,技术售后工程师,社招,hardware_ops,硬件、机房与桌面运维,sys,[台式机]…与应急事件处理。 5、办公终端运维：负责公司内部台式机、笔记本、办公外设（打印机、会议设备等）的日常维… ‖ [笔记本]…件处理。 5、办公终端运维：负责公司内部台式机、笔记本、办公外设（打印机、会议设备等）的日常维护、故障…,disputed
+JD0136:incident_response,JD0136,技术售后工程师,社招,incident_response,应急响应与安全事件处置,sec,[应急响应]…册及知识库更新，推动知识沉淀与共享。 4、轮班与应急响应：能够适应7×24小时轮班工作机制，保障高可用服… ‖ [应急]…应7×24小时轮班工作机制，保障高可用服务响应与应急事件处理。 5、办公终端运维：负责公司内部台式机…,disputed
+JD0136:itil_itsm,JD0136,技术售后工程师,社招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[轮班]…运维手册及知识库更新，推动知识沉淀与共享。 4、轮班与应急响应：能够适应7×24小时轮班工作机制，保… ‖ [轮班]…共享。 4、轮班与应急响应：能够适应7×24小时轮班工作机制，保障高可用服务响应与应急事件处理。 5…,disputed
+JD0136:network_arch,JD0136,技术售后工程师,社招,network_arch,网络规划设计、组网与实施,net,,disputed
+JD0136:packet_analysis,JD0136,技术售后工程师,社招,packet_analysis,抓包与流量分析,net,[wireshark]…网络故障排查与性能优化经验，熟悉tcpdump、wireshark等深度诊断工具 熟练掌握shell/python… ‖ [tcpdump]…项： 具有独立的网络故障排查与性能优化经验，熟悉tcpdump、wireshark等深度诊断工具 熟练掌握sh…,audit
+JD0136:presales_solution,JD0136,技术售后工程师,社招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…持：负责为公司全线产品提供及时、专业的技术支持与解决方案，保障业务稳定运行。 2、系统与网络故障处理：独…,disputed
+JD0136:routing_switching,JD0136,技术售后工程师,社招,routing_switching,路由交换与网络设备配置,net,[网络故障]…术支持与解决方案，保障业务稳定运行。 2、系统与网络故障处理：独立完成系统软件及网络故障的诊断、排查与处… ‖ [网络故障]…行。 2、系统与网络故障处理：独立完成系统软件及网络故障的诊断、排查与处理，包括根因分析及预防措施落实。…,disputed
+JD0136:scripting,JD0136,技术售后工程师,社招,scripting,脚本编写（泛指）,dev,[脚本开发]…on/perl中至少一种脚本语言，具有自动化运维脚本开发经验 拥有idc、公有云（如aws、阿里云、腾讯…,disputed
+JD0138:ha_performance,JD0138,IT运维工程师（实习）,实习,ha_performance,高可用、容灾与性能优化,sys,,disputed
+JD0138:network_services,JD0138,IT运维工程师（实习）,实习,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,[dns]…如：tcp/ip协议、各类路由协议、web服务、dns服务、dhcp服务、http服务等 3、了解pc… ‖ [dhcp]…ip协议、各类路由协议、web服务、dns服务、dhcp服务、http服务等 3、了解pc机硬件维护，具…,audit
+JD0138:web_dev,JD0138,IT运维工程师（实习）,实习,web_dev,Web 前后端开发,dev,,disputed
+JD0139:database,JD0139,运维实习生,实习,database,数据库与 SQL,sys,[数据库]…机基础扎实，理解操作系统、计算机网络、数据结构、数据库等核心知识 3.熟悉linux操作系统（cent…,audit
+JD0139:documentation,JD0139,运维实习生,实习,documentation,文档与报告撰写,soft,,disputed
+JD0139:golang,JD0139,运维实习生,实习,golang,Go,dev,,disputed
+JD0139:ha_performance,JD0139,运维实习生,实习,ha_performance,高可用、容灾与性能优化,sys,[性能调优]…录与跟踪闭环 3.协助完成云平台资源的容量分析、性能调优及成本优化，保障平台sla达成 4.参与系统变更… ‖ [稳定性]…运维实习生 岗位职责： 方向一：云平台日常运维与稳定性保障 1.参与公司云平台（公有云/私有云/混合云…,disputed
+JD0139:hardware_ops,JD0139,运维实习生,实习,hardware_ops,硬件、机房与桌面运维,sys,[巡检]…，包括云主机、容器、负载均衡、对象存储等云资源的巡检、监控与配置管理 2.负责云平台告警的初步响应与…,disputed
+JD0139:itil_itsm,JD0139,运维实习生,实习,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[sla]…平台资源的容量分析、性能调优及成本优化，保障平台sla达成 4.参与系统变更、发布部署等运维操作，确保…,disputed
+JD0139:network_services,JD0139,运维实习生,实习,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,[负载均衡]…有云/混合云）的日常运维工作，包括云主机、容器、负载均衡、对象存储等云资源的巡检、监控与配置管理 2.负…,disputed
+JD0139:scripting,JD0139,运维实习生,实习,scripting,脚本编写（泛指）,dev,[(?<!shell)(?<!python)(?<!bat)(?<!powershell)脚本(?!语言)]…的巡检、监控与配置管理 2.参与运维自动化工具和脚本的开发（python/shell等），逐步替代手… ‖ [(?<!shell)(?<!python)(?<!bat)(?<!powershell)脚本(?!语言)]…python/shell/go），具备编写自动化脚本的基本能力 5.了解docker容器技术的基本概…,disputed
+JD0139:storage,JD0139,运维实习生,实习,storage,存储技术,sys,[存储]…的日常运维工作，包括云主机、容器、负载均衡、对象存储等云资源的巡检、监控与配置管理 2.负责云平台告… ‖ [对象存储]…云）的日常运维工作，包括云主机、容器、负载均衡、对象存储等云资源的巡检、监控与配置管理 2.负责云平台告…,disputed
+JD0140:cloud,JD0140,云平台网络运维工程师-2027校园招聘(J10267),校招,cloud,云平台与云计算,sys,[云平台]…职位名称：云平台网络运维工程师-2027校园招聘(j10267)… ‖ [云平台]…，熟练配置vlan、ospf、acl等策略，熟悉云平台网络架构，熟悉linux操作，熟练掌握pytho…,disputed
+JD0140:documentation,JD0140,云平台网络运维工程师-2027校园招聘(J10267),校招,documentation,文档与报告撰写,soft,,disputed
+JD0140:ha_performance,JD0140,云平台网络运维工程师-2027校园招聘(J10267),校招,ha_performance,高可用、容灾与性能优化,sys,[备份]…机房网络、园区办公网的建设及运维，日常巡检、配置备份、变更管理等，保障网络持续稳定运行。 2、参与私… ‖ [排障]…作，熟练掌握python/shell，具备一定的排障能力 5）相关领域的研究/实习经验优先考虑。…,disputed
+JD0140:hardware_ops,JD0140,云平台网络运维工程师-2027校园招聘(J10267),校招,hardware_ops,硬件、机房与桌面运维,sys,[机房]…招聘(j10267) 岗位职责： 1、负责idc机房网络、园区办公网的建设及运维，日常巡检、配置备份… ‖ [巡检]…负责idc机房网络、园区办公网的建设及运维，日常巡检、配置备份、变更管理等，保障网络持续稳定运行。 …,disputed
+JD0140:itil_itsm,JD0140,云平台网络运维工程师-2027校园招聘(J10267),校招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[变更管理]…络、园区办公网的建设及运维，日常巡检、配置备份、变更管理等，保障网络持续稳定运行。 2、参与私有云、多云… ‖ [值班]…位和修复，减少对业务的影响。 5、完成运维相关的值班、巡检报告、故障记录、变更流程、运维报告等文档工…,disputed
+JD0140:monitoring,JD0140,云平台网络运维工程师-2027校园招聘(J10267),校招,monitoring,监控、日志与可观测性,sys,[监控]…验收。 3、负责网络设备的部署、配置、策略管理、监控及日常维护，包括路由器、交换机、防火墙等，确保网…,disputed
+JD0140:network_arch,JD0140,云平台网络运维工程师-2027校园招聘(J10267),校招,network_arch,网络规划设计、组网与实施,net,[网络架构]…等，保障网络持续稳定运行。 2、参与私有云、多云网络架构的规划、优化、扩容与实施，配合完成网络方案的落地… ‖ [网络架构]…配置vlan、ospf、acl等策略，熟悉云平台网络架构，熟悉linux操作，熟练掌握python/sh…,audit
+JD0141:communication,JD0141,智能运维工程师-2027校园招聘(J10266),校招,communication,沟通表达与团队协作,soft,[沟通]…关专业 3）具有优秀的学习能力和动手能力、良好的沟通能力和优秀的团队协作能力 4）具备扎实的linu… ‖ [团队协作]…优秀的学习能力和动手能力、良好的沟通能力和优秀的团队协作能力 4）具备扎实的linux系统操作能力，对操…,audit
+JD0141:storage,JD0141,智能运维工程师-2027校园招聘(J10266),校招,storage,存储技术,sys,[存储]…及批量运维流水线。 3、管理云基础设施，参与网络存储选型、成本优化、安全加固与容灾演练。 4、利用p…,disputed
+JD0141:virtualization,JD0141,智能运维工程师-2027校园招聘(J10266),校招,virtualization,虚拟化技术,sys,,disputed
+JD0141:vulnerability_mgmt,JD0141,智能运维工程师-2027校园招聘(J10266),校招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,[安全加固]…3、管理云基础设施，参与网络存储选型、成本优化、安全加固与容灾演练。 4、利用prometheus、gr… ‖ [加固]…管理云基础设施，参与网络存储选型、成本优化、安全加固与容灾演练。 4、利用prometheus、gr…,disputed
+JD0142:cloud,JD0142,自动化攻防工程师-2027校园招聘(J10265),校招,cloud,云平台与云计算,sys,[云原生]…安全厂商常用安全产品，理解 web、主机、网络、云原生、代码安全等常见攻击面与攻防方法，具有独立开展渗…,disputed
+JD0142:cloud_security,JD0142,自动化攻防工程师-2027校园招聘(J10265),校招,cloud_security,云安全与容器安全,sec,,disputed
+JD0142:documentation,JD0142,自动化攻防工程师-2027校园招聘(J10265),校招,documentation,文档与报告撰写,soft,,disputed
+JD0142:endpoint_security,JD0142,自动化攻防工程师-2027校园招聘(J10265),校招,endpoint_security,终端/主机安全（EDR 等）,sec,,disputed
+JD0142:ids_ips,JD0142,自动化攻防工程师-2027校园招聘(J10265),校招,ids_ips,IDS/IPS 入侵检测与防御,sec,,disputed
+JD0142:security_fundamentals,JD0142,自动化攻防工程师-2027校园招聘(J10265),校招,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0142:security_research,JD0142,自动化攻防工程师-2027校园招聘(J10265),校招,security_research,安全研究与漏洞挖掘,sec,[漏洞挖掘]…位职责： 1、负责对公司系统、网络及应用进行安全漏洞挖掘与渗透测试，输出详细报告。 2、参与红蓝对抗演练…,audit
+JD0142:tcp_ip,JD0142,自动化攻防工程师-2027校园招聘(J10265),校招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0142:vulnerability_mgmt,JD0142,自动化攻防工程师-2027校园招聘(J10265),校招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,[漏洞闭环]…护策略。 4、配合开发团队完成安全修复验证，推动漏洞闭环管理。 5、编写安全测试文档与操作指南，沉淀测试…,disputed
+JD0142:web_security,JD0142,自动化攻防工程师-2027校园招聘(J10265),校招,web_security,Web 安全与常见漏洞原理,sec,,disputed
+JD0150:automation_ops,JD0150,运维工程师（网络）,校招,automation_ops,自动化运维、CI/CD 与 IaC,sys,[运维工具]…ell 脚本，能独立用 python 、go编写运维工具。 9.掌握 tcpdump/wireshark…,disputed
+JD0150:communication,JD0150,运维工程师（网络）,校招,communication,沟通表达与团队协作,soft,[沟通]…辑严谨、抗压能力强，能适应高强度故障处置与值班；沟通顺畅，具备跨团队协作意识。… ‖ [团队协作]…强，能适应高强度故障处置与值班；沟通顺畅，具备跨团队协作意识。…,audit
+JD0150:data_analysis,JD0150,运维工程师（网络）,校招,data_analysis,数据分析与大数据,dev,"[可视化]…n/重传/路由震荡/链路质量等关键维度完善告警与可视化看板，推动从""被动救火""到""主动发现""。 任职要…",disputed
+JD0150:documentation,JD0150,运维工程师（网络）,校招,documentation,文档与报告撰写,soft,,disputed
+JD0150:firewall,JD0150,运维工程师（网络）,校招,firewall,防火墙与访问控制策略,sec,[防火墙]…y/sdn 组网技术 5.熟悉 acl、nat、防火墙基础策略、802.1x 等安全与接入控制技术。 … ‖ [acl]…等 overlay/sdn 组网技术 5.熟悉 acl、nat、防火墙基础策略、802.1x 等安全与…,disputed
+JD0150:ha_performance,JD0150,运维工程师（网络）,校招,ha_performance,高可用、容灾与性能优化,sys,[高可用]…tp、链路聚合（lacp）、vrrp/堆叠等二层高可用技术，以及 mpls/vxlan/mp-bgp … ‖ [集群]…称：运维工程师（网络） 岗位职责： 1.负责智算集群 rocev2 无损网络环境的部署与调优，深入实…,disputed
+JD0150:hardware_ops,JD0150,运维工程师（网络）,校招,hardware_ops,硬件、机房与桌面运维,sys,[巡检]…优化落地。 5.负责数据中心基础网络的日常监控、巡检与变更，覆盖接入/汇聚/核心各层设备；熟练操作华… ‖ [数据中心(?!网络)]…别带宽/延迟/拥塞瓶颈并推动优化落地。 5.负责数据中心基础网络的日常监控、巡检与变更，覆盖接入/汇聚/…,disputed
+JD0150:iam,JD0150,运维工程师（网络）,校招,iam,身份认证、权限管理与零信任,sec,,disputed
+JD0150:itil_itsm,JD0150,运维工程师（网络）,校招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[值班]…惯；逻辑严谨、抗压能力强，能适应高强度故障处置与值班；沟通顺畅，具备跨团队协作意识。…,disputed
+JD0150:monitoring,JD0150,运维工程师（网络）,校招,monitoring,监控、日志与可观测性,sys,[监控体系]…y 隧道技术的日常运维与故障定位。 7.参与网络监控体系与告警策略建设，围绕 pfc/ecn/重传/路由… ‖ [告警]…术的日常运维与故障定位。 7.参与网络监控体系与告警策略建设，围绕 pfc/ecn/重传/路由震荡/…,disputed
+JD0150:network_programming,JD0150,运维工程师（网络）,校招,network_programming,网络编程与高性能网络,dev,[协议栈]…业，本科及以上学历 2.熟练掌握 tcp/ip 协议栈，深入理解 ethernet/vlan/arp/… ‖ [拥塞控制]…署与调优，深入实践 pfc、ecn、dcqcn 拥塞控制机制，针对 nccl/集合通信模型持续优化吞吐与…,disputed
+JD0150:network_services,JD0150,运维工程师（网络）,校招,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,,disputed
+JD0150:professionalism,JD0150,运维工程师（网络）,校招,professionalism,学习能力、责任心与抗压,soft,[抗压]…致有追求，对协议原理有刨根问底的习惯；逻辑严谨、抗压能力强，能适应高强度故障处置与值班；沟通顺畅，具… ‖ [严谨]…性能极致有追求，对协议原理有刨根问底的习惯；逻辑严谨、抗压能力强，能适应高强度故障处置与值班；沟通顺…,disputed
+JD0150:scripting,JD0150,运维工程师（网络）,校招,scripting,脚本编写（泛指）,dev,[(?<!shell)(?<!python)(?<!bat)(?<!powershell)脚本(?!语言)]….熟练使用 linux 常用命令与 shell 脚本，能独立用 python 、go编写运维工具。 …,disputed
+JD0151:llm_app,JD0151,代码审计工程师,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[智能体]…能够基于证据形成审计结论，并熟练使用 ai 编程智能体辅助工作。 2.专业知识 熟悉注入、xss、ss…,disputed
+JD0151:security_compliance,JD0151,代码审计工程师,社招,security_compliance,安全合规、审计与风险管理,sec,[安全审计]…职位名称：代码审计工程师 岗位职责： 1.源代码安全审计 负责产品及目标项目的源代码安全审计，分析漏洞成… ‖ [安全审计]… 1.源代码安全审计 负责产品及目标项目的源代码安全审计，分析漏洞成因、触发条件及影响范围，形成清晰、可…,disputed
+JD0151:software_testing,JD0151,代码审计工程师,社招,software_testing,软件测试,dev,[白盒测试]…与验证 复核代码安全检测结果，分析误报原因，通过白盒测试、调试等方式验证疑似漏洞及修复效果，推动检测能力… ‖ [白盒测试]…分析基础，能够结合上下文追踪漏洞传播路径。 掌握白盒测试和漏洞验证方法，能够复核检测结果、分析误报原因，…,disputed
+JD0151:vulnerability_mgmt,JD0151,代码审计工程师,社招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,[漏洞验证]…能够结合上下文追踪漏洞传播路径。 掌握白盒测试和漏洞验证方法，能够复核检测结果、分析误报原因，并验证修复…,disputed
+JD0152:customer_service,JD0152,运维工程师,社招,customer_service,服务意识与售后支持,soft,,disputed
+JD0152:documentation,JD0152,运维工程师,社招,documentation,文档与报告撰写,soft,,disputed
+JD0152:ha_performance,JD0152,运维工程师,社招,ha_performance,高可用、容灾与性能优化,sys,,disputed
+JD0152:itil_itsm,JD0152,运维工程师,社招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,,disputed
+JD0152:presales_solution,JD0152,运维工程师,社招,presales_solution,售前、解决方案与客户交流,soft,[咨询]…负责信息安全/云计算类的技术支撑，解决用户的各类咨询、问题解答，配合提供一些运维侧的需求实施。 5、…,disputed
+JD0152:security_fundamentals,JD0152,运维工程师,社招,security_fundamentals,网络安全基础知识,sec,,disputed
+JD0152:windows_ad,JD0152,运维工程师,社招,windows_ad,Windows Server 与域环境,sys,,disputed
+JD0153:c_cpp,JD0153,Rust高性能网络系统开发,实习,c_cpp,C/C++,dev,[c语言]…试。 任职要求： 基本要求： 1.熟悉rust和c语言 2.熟悉多线程、高并发编程 3.熟悉docke…,audit
+JD0153:embedded,JD0153,Rust高性能网络系统开发,实习,embedded,嵌入式与底层开发,dev,[驱动开发]…涉及的工作包括但不限于： 1、网络硬件linux驱动开发 2、网络流量控制算法设计与实现 3、网络仿真系… ‖ [linux内核]…kio或async-std使用经验优先 2.熟悉linux内核io相关功能，有ebpf、xdp相关开发经验优先…,disputed
+JD0153:ha_performance,JD0153,Rust高性能网络系统开发,实习,ha_performance,高可用、容灾与性能优化,sys,[高并发]…求： 1.熟悉rust和c语言 2.熟悉多线程、高并发编程 3.熟悉docker、kvm等容器和虚拟化…,disputed
+JD0153:hardware_ops,JD0153,Rust高性能网络系统开发,实习,hardware_ops,硬件、机房与桌面运维,sys,[硬件]…网络系统开发，涉及的工作包括但不限于： 1、网络硬件linux驱动开发 2、网络流量控制算法设计与实…,disputed
+JD0153:software_testing,JD0153,Rust高性能网络系统开发,实习,software_testing,软件测试,dev,,disputed
+JD0155:data_security,JD0155,隐私计算算法工程师,社招,data_security,数据安全与隐私保护,sec,[隐私计算]…职位名称：隐私计算算法工程师 岗位职责： 1）参与慧点隐私计算平台… ‖ [隐私计算]…称：隐私计算算法工程师 岗位职责： 1）参与慧点隐私计算平台建设，参与隐私计算核心算法协议的设计与开发 …,disputed
+JD0155:ha_performance,JD0155,隐私计算算法工程师,社招,ha_performance,高可用、容灾与性能优化,sys,,disputed
+JD0155:professionalism,JD0155,隐私计算算法工程师,社招,professionalism,学习能力、责任心与抗压,soft,,disputed
+JD0156:ai_security,JD0156,微信安全-多模态大模型算法工程师-电商入驻审核,社招,ai_security,AI 与大模型安全,sec,[对齐]…知识注入基础大模型，通过指令微调（sft）、偏好对齐（rlhf/dpo）、cot推理等技术，训练具备…,disputed
+JD0156:business_security,JD0156,微信安全-多模态大模型算法工程师-电商入驻审核,社招,business_security,业务安全与风控反作弊,sec,[内容安全]…信息安全等相关专业，本科及以上学历 2.3年以上内容安全、内容审核相关工作经验，有商品审核场景经验者优先…,disputed
+JD0156:ha_performance,JD0156,微信安全-多模态大模型算法工程师-电商入驻审核,社招,ha_performance,高可用、容灾与性能优化,sys,[高并发]…核链路的可用性、时效性与吞吐能力，保障审核服务在高并发场景下的稳定运行 5.数据闭环与效果监控：建立模…,disputed
+JD0156:monitoring,JD0156,微信安全-多模态大模型算法工程师-电商入驻审核,社招,monitoring,监控、日志与可观测性,sys,"[监控体系]… 5.数据闭环与效果监控：建立模型评测基准与效果监控体系，构建""模型预测→badcase归因→数据标注→… ‖ [监控]…服务在高并发场景下的稳定运行 5.数据闭环与效果监控：建立模型评测基准与效果监控体系，构建""模型预测…",disputed
+JD0156:presales_solution,JD0156,微信安全-多模态大模型算法工程师-电商入驻审核,社招,presales_solution,售前、解决方案与客户交流,soft,[技术方案]…率与准确率 3.人机协同提效：设计机审辅助人审的技术方案，通过置信度分层、违规线索高亮、审核理由自动生成…,disputed
+JD0157:automation_ops,JD0157,Sr. IT Operation Engineer,社招,automation_ops,自动化运维、CI/CD 与 IaC,sys,,disputed
+JD0157:cloud,JD0157,Sr. IT Operation Engineer,社招,cloud,云平台与云计算,sys,"[aws]…ased it infrastructure (aws, google workspace, etc.…",disputed
+JD0157:customer_service,JD0157,Sr. IT Operation Engineer,社招,customer_service,服务意识与售后支持,soft,,disputed
+JD0157:documentation,JD0157,Sr. IT Operation Engineer,社招,documentation,文档与报告撰写,soft,,disputed
+JD0157:ha_performance,JD0157,Sr. IT Operation Engineer,社招,ha_performance,高可用、容灾与性能优化,sys,[troubleshooting]…strategies.lead complex troubleshooting and root cause analysis…,disputed
+JD0157:hardware_ops,JD0157,Sr. IT Operation Engineer,社招,hardware_ops,硬件、机房与桌面运维,sys,,disputed
+JD0157:iam,JD0157,Sr. IT Operation Engineer,社招,iam,身份认证、权限管理与零信任,sec,,disputed
+JD0157:linux,JD0157,Sr. IT Operation Engineer,社招,linux,Linux 系统,sys,,disputed
+JD0157:network_arch,JD0157,Sr. IT Operation Engineer,社招,network_arch,网络规划设计、组网与实施,net,"[wifi]…ocal it infrastructure: wifi, printers, av equipment…",disputed
+JD0157:network_services,JD0157,Sr. IT Operation Engineer,社招,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,,disputed
+JD0157:office_tools,JD0157,Sr. IT Operation Engineer,社招,office_tools,办公软件（Office 等）,sys,"[office]…bal standards and local office requirements provide da… ‖ [office]…kplace teams to support office expansions, hardware re…",disputed
+JD0157:presales_solution,JD0157,Sr. IT Operation Engineer,社招,presales_solution,售前、解决方案与客户交流,soft,,disputed
+JD0157:professionalism,JD0157,Sr. IT Operation Engineer,社招,professionalism,学习能力、责任心与抗压,soft,,disputed
+JD0157:project_management,JD0157,Sr. IT Operation Engineer,社招,project_management,项目管理与协调推进,soft,,disputed
+JD0157:security_compliance,JD0157,Sr. IT Operation Engineer,社招,security_compliance,安全合规、审计与风险管理,sec,,disputed
+JD0157:tcp_ip,JD0157,Sr. IT Operation Engineer,社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0161:business_security,JD0161,腾讯游戏-供应链安全治理高级工程师-供应链安全,社招,business_security,业务安全与风控反作弊,sec,[风控]…论、例外审批和风险接受机制 5.协同采购、法务、风控、业务、行政、it、安全运营等团队，将安全要求嵌…,disputed
+JD0161:cloud_security,JD0161,腾讯游戏-供应链安全治理高级工程师-供应链安全,社招,cloud_security,云安全与容器安全,sec,[云安全]…端安全、数据保护、日志审计、办公网络、研发环境、云安全、物理安全、ai安全等基础安全能力，并能结合供应…,audit
+JD0161:code_audit,JD0161,腾讯游戏-供应链安全治理高级工程师-供应链安全,社招,code_audit,代码审计与软件成分分析,sec,[供应链安全]…职位名称：腾讯游戏-供应链安全治理高级工程师-供应链安全 岗位职责： 1.作为… ‖ [供应链安全]…要求： 1.5 年及以上信息安全、企业安全治理、供应链安全、第三方风险管理、数据安全或合规治理相关经验，有…,disputed
+JD0161:data_analysis,JD0161,腾讯游戏-供应链安全治理高级工程师-供应链安全,社招,data_analysis,数据分析与大数据,dev,,disputed
+JD0161:documentation,JD0161,腾讯游戏-供应链安全治理高级工程师-供应链安全,社招,documentation,文档与报告撰写,soft,,disputed
+JD0161:incident_response,JD0161,腾讯游戏-供应链安全治理高级工程师-供应链安全,社招,incident_response,应急响应与安全事件处置,sec,[应急处置]…驻场人员、终端、账号、数据、日志审计、整改闭环、应急处置和退出清理的安全管理体系 3.设计并落地供应商分…,disputed
+JD0161:project_management,JD0161,腾讯游戏-供应链安全治理高级工程师-供应链安全,社招,project_management,项目管理与协调推进,soft,[人员管理]…组织经验优先 2.熟悉供应商安全、外包安全、驻场人员管理、合研安全等典型场景，理解供应商准入、风险分级、…,disputed
+JD0161:sec_ops,JD0161,腾讯游戏-供应链安全治理高级工程师-供应链安全,社招,sec_ops,安全运营与安全监控,sec,[安全运营]…制 5.协同采购、法务、风控、业务、行政、it、安全运营等团队，将安全要求嵌入供应商引入、续约、变更、驻… ‖ [日志审计]…保密责任、合研空间、驻场人员、终端、账号、数据、日志审计、整改闭环、应急处置和退出清理的安全管理体系 3…,disputed
+JD0161:security_products,JD0161,腾讯游戏-供应链安全治理高级工程师-供应链安全,社招,security_products,安全设备与安全厂商产品,sec,[准入]…制度建设、流程落地和持续运营 2.建立覆盖供应商准入、风险分级、合同安全条款、审计权、保密责任、合研… ‖ [准入]…维度识别供应商和合研场景风险等级 4.制定供应商准入评估、合研场景安全评估、证据核验、风险评分、整改…,disputed
+JD0161:vulnerability_mgmt,JD0161,腾讯游戏-供应链安全治理高级工程师-供应链安全,社招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,,disputed
+JD0162:ha_performance,JD0162,高性能网络技术方案架构师,社招,ha_performance,高可用、容灾与性能优化,sys,[性能优化]…训练中的集合通信（nccl/deepep）机制及性能优化方法；了解ai大模型训练/推理的端到端运行机制 … ‖ [性能调优]…u平台（nvidia/昇腾/amd等）网络适配或性能调优经验者优先 7.有数据中心网络架构设计、网络产品…,disputed
+JD0162:hardware_ops,JD0162,高性能网络技术方案架构师,社招,hardware_ops,硬件、机房与桌面运维,sys,[硬件]…oce）、智能网卡（smartnic）、dpu等硬件加速方案 3.熟悉ai训练/推理框架（pytor…,disputed
+JD0162:llm_app,JD0162,高性能网络技术方案架构师,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[大模型]…cl/deepep）机制及性能优化方法；了解ai大模型训练/推理的端到端运行机制 4.具备良好的问题分… ‖ [ai大模型]…nccl/deepep）机制及性能优化方法；了解ai大模型训练/推理的端到端运行机制 4.具备良好的问题分…,disputed
+JD0162:presales_solution,JD0162,高性能网络技术方案架构师,社招,presales_solution,售前、解决方案与客户交流,soft,[poc]….技术收益评估：负责关键网络技术的技术方案设计与poc验证落地，与业务深度联合优化，完成业务收益的评估… ‖ [poc]…探索高性能网络新方向，制定网络技术方案，负责前期poc验证、技术可行性和业务收益评估。 任职要求： 1…,disputed
+JD0162:professionalism,JD0162,高性能网络技术方案架构师,社招,professionalism,学习能力、责任心与抗压,soft,[责任心]…5.具备良好的跨团队沟通协调能力和项目管理经验，责任心强 6.有异构gpu平台（nvidia/昇腾/a…,disputed
+JD0162:security_research,JD0162,高性能网络技术方案架构师,社招,security_research,安全研究与漏洞挖掘,sec,[poc]….技术收益评估：负责关键网络技术的技术方案设计与poc验证落地，与业务深度联合优化，完成业务收益的评估… ‖ [poc]…探索高性能网络新方向，制定网络技术方案，负责前期poc验证、技术可行性和业务收益评估。 任职要求： 1…,disputed
+JD0163:data_analysis,JD0163,微信安全-大模型风控算法工程师-支付风控,社招,data_analysis,数据分析与大数据,dev,[flink]…安全等相关领域经验者优先 5.熟悉实时计算框架（flink等）或大数据处理平台者优先 6.具备良好的逻辑分… ‖ [大数据]…验者优先 5.熟悉实时计算框架（flink等）或大数据处理平台者优先 6.具备良好的逻辑分析能力和沟通…,disputed
+JD0163:ha_performance,JD0163,微信安全-大模型风控算法工程师-支付风控,社招,ha_performance,高可用、容灾与性能优化,sys,[高并发]…参与实时风控决策引擎的方案设计与工程落地，确保在高并发场景下的风险识别与拦截 5.智能分析工具构建：参…,disputed
+JD0163:llm_app,JD0163,微信安全-大模型风控算法工程师-支付风控,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[大模型]…职位名称：微信安全-大模型风控算法工程师-支付风控 岗位职责： 1.欺诈手…,disputed
+JD0163:presales_solution,JD0163,微信安全-大模型风控算法工程师-支付风控,社招,presales_solution,售前、解决方案与客户交流,soft,[方案设计]…向 4.实时风控方案落地：参与实时风控决策引擎的方案设计与工程落地，确保在高并发场景下的风险识别与拦截 …,disputed
+JD0163:python,JD0163,微信安全-大模型风控算法工程师-支付风控,社招,python,Python,dev,[python]…、聚类、图算法等 3.熟悉至少一种主流编程语言（python/java/c++），具备良好的工程能力 4.有…,audit
+JD0163:sec_ops,JD0163,微信安全-大模型风控算法工程师-支付风控,社招,sec_ops,安全运营与安全监控,sec,[态势感知]…类智能分析工具的设计与开发（如案例分析平台、风险态势感知、异常检测工具等），赋能风控运营与策略迭代 6.…,disputed
+JD0164:business_security,JD0164,微信安全-大模型安全高级工程师,社招,business_security,业务安全与风控反作弊,sec,[风控]…责： 1.安全体系规划与建设：主导大模型内容安全风控的策略规划，系统性地构建覆盖风险识别、评估、处置… ‖ [风控]…以上学历 2.5年以上互联网内容安全、ai安全或风控策略相关经验，对aigc相关风险（如幻觉、合规、…,disputed
+JD0164:database,JD0164,微信安全-大模型安全高级工程师,社招,database,数据库与 SQL,sys,[数据库]…全架构设计：主导大模型架构安全方案设计，覆盖向量数据库安全、agent应用安全、ai接口与调用链路安全…,disputed
+JD0164:documentation,JD0164,微信安全-大模型安全高级工程师,社招,documentation,文档与报告撰写,soft,,disputed
+JD0164:firewall,JD0164,微信安全-大模型安全高级工程师,社招,firewall,防火墙与访问控制策略,sec,[安全策略]…4.全链路策略优化：通过数据驱动的方法，深度分析安全策略效果，持续优化风险识别精度与效率，主导策略从验证…,disputed
+JD0164:incident_response,JD0164,微信安全-大模型安全高级工程师,社招,incident_response,应急响应与安全事件处置,sec,[溯源]…nt应用安全、ai接口与调用链路安全、模型水印与溯源等关键环节 6.行业洞察与合规：保持对全球大模型…,disputed
+JD0164:ml_dl,JD0164,微信安全-大模型安全高级工程师,社招,ml_dl,机器学习与深度学习,ai,[模型训练]…技术（sft、dpo、rag、agent等），有模型训练或微调实战经验；熟悉大模型安全攻防技术，包括但不…,disputed
+JD0164:pentest,JD0164,微信安全-大模型安全高级工程师,社招,pentest,渗透测试与攻防工具,sec,[实战经验]…dpo、rag、agent等），有模型训练或微调实战经验；熟悉大模型安全攻防技术，包括但不限于提示词注入…,disputed
+JD0164:presales_solution,JD0164,微信安全-大模型安全高级工程师,社招,presales_solution,售前、解决方案与客户交流,soft,[方案设计]…命周期管理 5.安全架构设计：主导大模型架构安全方案设计，覆盖向量数据库安全、agent应用安全、ai接…,disputed
+JD0164:project_management,JD0164,微信安全-大模型安全高级工程师,社招,project_management,项目管理与协调推进,soft,,disputed
+JD0164:red_blue,JD0164,微信安全-大模型安全高级工程师,社招,red_blue,红蓝对抗与攻防演练,sec,[红队]…地的全链路转化 3.安全攻防能力建设：构建自动化红队评测与蓝队防御体系，开发安全评估工具与测试框架，… ‖ [红队]…攻防技术，包括但不限于提示词注入防御、安全对齐、红队测试、对抗样本、模型水印等方向；具备独立开展实验…,audit
+JD0164:secure_dev,JD0164,微信安全-大模型安全高级工程师,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全架构]…主导策略从验证到全量上线的完整生命周期管理 5.安全架构设计：主导大模型架构安全方案设计，覆盖向量数据库…,disputed
+JD0164:security_products,JD0164,微信安全-大模型安全高级工程师,社招,security_products,安全设备与安全厂商产品,sec,[准入]…别、评估、处置与迭代的闭环安全体系，制定模型安全准入规范与基线标准 2.前沿安全技术研究与落地：深入…,disputed
+JD0164:security_research,JD0164,微信安全-大模型安全高级工程师,社招,security_research,安全研究与漏洞挖掘,sec,[安全技术研究]…全体系，制定模型安全准入规范与基线标准 2.前沿安全技术研究与落地：深入研究大模型及智能体的安全机制，攻克提…,disputed
+JD0164:software_testing,JD0164,微信安全-大模型安全高级工程师,社招,software_testing,软件测试,dev,[测试框架]…自动化红队评测与蓝队防御体系，开发安全评估工具与测试框架，建立安全评估基准与持续回归测试机制，实现攻防闭…,disputed
+JD0164:web_security,JD0164,微信安全-大模型安全高级工程师,社招,web_security,Web 安全与常见漏洞原理,sec,[应用安全]…架构安全方案设计，覆盖向量数据库安全、agent应用安全、ai接口与调用链路安全、模型水印与溯源等关键环…,disputed
+JD0166:business_security,JD0166,PUBG Mobile-高级安全运营,社招,business_security,业务安全与风控反作弊,sec,[舆情]….负责安全紧急外网问题的处理和闭环。从技术对抗、舆情管理、产品运营等角度提升游戏安全口碑。 任职要求…,disputed
+JD0166:data_security,JD0166,PUBG Mobile-高级安全运营,社招,data_security,数据安全与隐私保护,sec,,disputed
+JD0166:english,JD0166,PUBG Mobile-高级安全运营,社招,english,英语能力,soft,,disputed
+JD0166:incident_response,JD0166,PUBG Mobile-高级安全运营,社招,incident_response,应急响应与安全事件处置,sec,,disputed
+JD0166:monitoring,JD0166,PUBG Mobile-高级安全运营,社招,monitoring,监控、日志与可观测性,sys,[监控]…及落地 3.制定并跟进安全相关指标变化，负责风险监控和过程跟踪，推动安全各项关键指标的达成 4.负责…,disputed
+JD0166:sec_ops,JD0166,PUBG Mobile-高级安全运营,社招,sec_ops,安全运营与安全监控,sec,[安全运营]…职位名称：pubg mobile-高级安全运营 岗位职责： 1.负责射击类游戏的安全运营工作，… ‖ [安全运营]…-高级安全运营 岗位职责： 1.负责射击类游戏的安全运营工作，对游戏安全环境结果负责 2.对多品类的玩法…,audit
+JD0166:security_compliance,JD0166,PUBG Mobile-高级安全运营,社招,security_compliance,安全合规、审计与风险管理,sec,[风险评估]…游戏安全环境结果负责 2.对多品类的玩法进行安全风险评估，并跟进方案的实现及落地 3.制定并跟进安全相关…,disputed
+JD0167:c_cpp,JD0167,微信安全-大模型风控算法工程师-社交反诈,社招,c_cpp,C/C++,dev,[c++]…径 3.具备扎实的工程能力，熟练 python/c++至少一种，能独立完成从数据分析到策略上线的闭环；…,audit
+JD0167:ml_dl,JD0167,微信安全-大模型风控算法工程师-社交反诈,社招,ml_dl,机器学习与深度学习,ai,,disputed
+JD0167:pentest,JD0167,微信安全-大模型风控算法工程师-社交反诈,社招,pentest,渗透测试与攻防工具,sec,[实战经验]…模型与风控业务的结合有实战判断 2.有黑灰产对抗实战经验，熟悉主流黑产工具、链路与手法，能像攻击者一样推…,disputed
+JD0167:presales_solution,JD0167,微信安全-大模型风控算法工程师-社交反诈,社招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…别社交欺诈与团伙化作案风险。设计并落地风控策略与解决方案，在高精准、低误伤的双重约束下守住用户账号与资金…,disputed
+JD0167:project_management,JD0167,微信安全-大模型风控算法工程师-社交反诈,社招,project_management,项目管理与协调推进,soft,,disputed
+JD0167:security_research,JD0167,微信安全-大模型风控算法工程师-社交反诈,社招,security_research,安全研究与漏洞挖掘,sec,,disputed
+JD0167:software_testing,JD0167,微信安全-大模型风控算法工程师-社交反诈,社招,software_testing,软件测试,dev,,disputed
+JD0169:business_security,JD0169,微信安全-大模型算法工程师-内容风控方向,社招,business_security,业务安全与风控反作弊,sec,[风控]…职位名称：微信安全-大模型算法工程师-内容风控方向 岗位职责： 1.深入研究公众号/小程序/搜… ‖ [风控]…/小程序/搜索业务场景，基于大模型技术搭建智能化风控算法体系，实现对内容风险精准识别与预警 2.持续…,disputed
+JD0169:database,JD0169,微信安全-大模型算法工程师-内容风控方向,社招,database,数据库与 SQL,sys,[sql]…p、spark 等大数据处理平台，能够熟练使用 sql 进行数据处理与分析 5.具有优秀的逻辑思维能力…,disputed
+JD0169:firewall,JD0169,微信安全-大模型算法工程师-内容风控方向,社招,firewall,防火墙与访问控制策略,sec,[安全策略]…紧密协作，结合业务需求和行业动态，制定并完善信息安全策略，为业务健康发展保驾护航 4.建立机审与人审协同…,disputed
+JD0169:incident_response,JD0169,微信安全-大模型算法工程师-内容风控方向,社招,incident_response,应急响应与安全事件处置,sec,[安全事件]…建立机审与人审协同的风控机制，快速响应和处理信息安全事件，降低风险对用户和业务的影响 5.跟踪大模型技术…,disputed
+JD0169:llm_app,JD0169,微信安全-大模型算法工程师-内容风控方向,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[大模型技术]… 1.深入研究公众号/小程序/搜索业务场景，基于大模型技术搭建智能化风控算法体系，实现对内容风险精准识别与… ‖ [大模型技术]…息安全事件，降低风险对用户和业务的影响 5.跟踪大模型技术前沿动态，探索新技术在信息安全风控领域的应用，推…,disputed
+JD0169:professionalism,JD0169,微信安全-大模型算法工程师-内容风控方向,社招,professionalism,学习能力、责任心与抗压,soft,[逻辑思维]…使用 sql 进行数据处理与分析 5.具有优秀的逻辑思维能力、问题解决能力和团队协作能力，能够在压力下高…,audit
+JD0169:security_mgmt,JD0169,微信安全-大模型算法工程师-内容风控方向,社招,security_mgmt,安全体系建设与安全管理,sec,,disputed
+JD0169:web_dev,JD0169,微信安全-大模型算法工程师-内容风控方向,社招,web_dev,Web 前后端开发,dev,[小程序]…-内容风控方向 岗位职责： 1.深入研究公众号/小程序/搜索业务场景，基于大模型技术搭建智能化风控算法…,disputed
+JD0170:ai_security,JD0170,腾讯云-安全策略工程师-反入侵方向,社招,ai_security,AI 与大模型安全,sec,[ai安全]…能力，有一定的开发经验，具有安全分析，业务运营和ai安全应用经验者优先 3.熟悉数据库原理，对数据敏感，…,disputed
+JD0170:cloud,JD0170,腾讯云-安全策略工程师-反入侵方向,社招,cloud,云平台与云计算,sys,[云平台]…侵策略的建设与运营，通过大数据分析和挖掘发现腾讯云平台中出现的各种恶意行为，制定相应的安全策略检出威胁… ‖ [腾讯云]…职位名称：腾讯云-安全策略工程师-反入侵方向 岗位职责： 1.针…,disputed
+JD0170:database,JD0170,腾讯云-安全策略工程师-反入侵方向,社招,database,数据库与 SQL,sys,[数据库]…分析，业务运营和ai安全应用经验者优先 3.熟悉数据库原理，对数据敏感，熟悉数据分析和数据挖掘，熟知机… ‖ [sql]…经验，计算机或网络安全相关专业毕业优先 2.熟悉sql和python，具备数据分析能力，有一定的开发经…,disputed
+JD0170:endpoint_security,JD0170,腾讯云-安全策略工程师-反入侵方向,社招,endpoint_security,终端/主机安全（EDR 等）,sec,,disputed
+JD0170:firewall,JD0170,腾讯云-安全策略工程师-反入侵方向,社招,firewall,防火墙与访问控制策略,sec,[安全策略]…职位名称：腾讯云-安全策略工程师-反入侵方向 岗位职责： 1.针对安全风险… ‖ [安全策略]…掘发现腾讯云平台中出现的各种恶意行为，制定相应的安全策略检出威胁 3.参与入侵检测、应急响应体系设计和实…,disputed
+JD0170:ids_ips,JD0170,腾讯云-安全策略工程师-反入侵方向,社招,ids_ips,IDS/IPS 入侵检测与防御,sec,[入侵检测]…种恶意行为，制定相应的安全策略检出威胁 3.参与入侵检测、应急响应体系设计和实践落地。 任职要求： 1.…,audit
+JD0170:sec_ops,JD0170,腾讯云-安全策略工程师-反入侵方向,社招,sec_ops,安全运营与安全监控,sec,[安全分析]…hon，具备数据分析能力，有一定的开发经验，具有安全分析，业务运营和ai安全应用经验者优先 3.熟悉数据…,disputed
+JD0170:secure_dev,JD0170,腾讯云-安全策略工程师-反入侵方向,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,,disputed
+JD0170:security_products,JD0170,腾讯云-安全策略工程师-反入侵方向,社招,security_products,安全设备与安全厂商产品,sec,[安全产品]…全、系统安全、云安全，渗透测试和应急响应工作，有安全产品规则开发，安全应急经验者优先；有过大型互联网公司…,disputed
+JD0170:security_research,JD0170,腾讯云-安全策略工程师-反入侵方向,社招,security_research,安全研究与漏洞挖掘,sec,[apt]…度学习 4.熟悉主流黑客入侵技术及防御策略，熟悉apt、web安全、系统安全、云安全，渗透测试和应急响…,disputed
+JD0171:algorithms,JD0171,微信开放平台-大模型安全算法工程师,社招,algorithms,数据结构与算法基础,dev,[算法基础]…学、统计等相关专业硕士及以上学历 2.具备扎实的算法基础，熟悉nlp、cv、多模态技术，熟练掌握大模型与… ‖ [算法能力]…行和调用行为，研究风险识别、效果评估与安全约束等算法能力，提升智能体应用的可靠性和可控性 5.跟踪大模型…,disputed
+JD0171:business_security,JD0171,微信开放平台-大模型安全算法工程师,社招,business_security,业务安全与风控反作弊,sec,[风控]… llm、agent 等技术，建设深度融合业务的风控大模型基础能力与应用流程，探索小程序智能体在内容… ‖ [风控]…算框架 6.有内容治理、推荐运营、内容安全、业务风控等相关经验者优先 7.有小程序、智能体安全应用相…,disputed
+JD0171:database,JD0171,微信开放平台-大模型安全算法工程师,社招,database,数据库与 SQL,sys,[sql]…统的基本操作 5.具备较强的数据处理能力，熟悉 sql，熟悉 spark、flink 等大数据计算框架…,disputed
+JD0171:ha_performance,JD0171,微信开放平台-大模型安全算法工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[稳定性]…框架和工具，持续提升模型效果、研发效率以及系统的稳定性和灵活性。 任职要求： 1.计算机、人工智能、数… ‖ [可靠性]…、效果评估与安全约束等算法能力，提升智能体应用的可靠性和可控性 5.跟踪大模型、多模态和智能体领域的前…,disputed
+JD0171:linux,JD0171,微信开放平台-大模型安全算法工程师,社招,linux,Linux 系统,sys,[linux]…rch，以及各种后训练框架，掌握 c++，熟悉 linux 系统的基本操作 5.具备较强的数据处理能力，熟…,audit
+JD0171:project_management,JD0171,微信开放平台-大模型安全算法工程师,社招,project_management,项目管理与协调推进,soft,[项目经验]…先 7.有小程序、智能体安全应用相关的大模型算法项目经验者优先。…,disputed
+JD0171:security_compliance,JD0171,微信开放平台-大模型安全算法工程师,社招,security_compliance,安全合规、审计与风险管理,sec,[风险治理]…探索小程序智能体在内容理解、行为识别、工具调用和风险治理等场景的算法应用 4.围绕小程序agent/智能…,disputed
+JD0171:web_dev,JD0171,微信开放平台-大模型安全算法工程师,社招,web_dev,Web 前后端开发,dev,[小程序]…1.利用前沿大模型算法技术，参与解决微信公众号、小程序及开放平台运营相关问题 2.处理海量文本、图像及… ‖ [小程序]…深度融合业务的风控大模型基础能力与应用流程，探索小程序智能体在内容理解、行为识别、工具调用和风险治理等…,disputed
+JD0173:ai_security,JD0173,Agent安全网关研发工程师（北京）,社招,ai_security,AI 与大模型安全,sec,[agent安全]…职位名称：agent安全网关研发工程师（北京） 岗位职责： 1.支持零信…,disputed
+JD0173:c_cpp,JD0173,Agent安全网关研发工程师（北京）,社招,c_cpp,C/C++,dev,[c++]…科及以上学历，5年以上网关底层开发经验。精通c/c++，熟悉脚本语言python/golang，有良好… ‖ [c/c++]…业本科及以上学历，5年以上网关底层开发经验。精通c/c++，熟悉脚本语言python/golang，有良好…,audit
+JD0173:embedded,JD0173,Agent安全网关研发工程师（北京）,社招,embedded,嵌入式与底层开发,dev,[底层开发]…、网络安全或相关专业本科及以上学历，5年以上网关底层开发经验。精通c/c++，熟悉脚本语言python/…,disputed
+JD0173:firewall,JD0173,Agent安全网关研发工程师（北京）,社招,firewall,防火墙与访问控制策略,sec,[防火墙]…悉ospf、isis、bgp等动态路由协议，熟悉防火墙、负载均衡、vpn等设备的配置和原理 3.理解安…,disputed
+JD0173:ha_performance,JD0173,Agent安全网关研发工程师（北京）,社招,ha_performance,高可用、容灾与性能优化,sys,[稳定性]…管控，动态策略等 3.持续优化系统性能、安全性与稳定性，保障产品在大规模企业环境下的稳定交付 4.跟踪… ‖ [可靠性]…任安全网关的架构和设计，确保系统的安全性和服务的可靠性 2.参与零信任安全网关的核心能力建设，包括隧道…,disputed
+JD0173:llm_app,JD0173,Agent安全网关研发工程师（北京）,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[agent]…职位名称：agent安全网关研发工程师（北京） 岗位职责： 1.支持…,disputed
+JD0173:network_arch,JD0173,Agent安全网关研发工程师（北京）,社招,network_arch,网络规划设计、组网与实施,net,,disputed
+JD0173:professionalism,JD0173,Agent安全网关研发工程师（北京）,社招,professionalism,学习能力、责任心与抗压,soft,[责任心]…分析和解决问题，能够独立承担任务并掌控项目进度，责任心强，拥有良好的沟通能力和团队协作能力。… ‖ [解决问题]…具备良好的系统设计和架构理解能力，能够有效分析和解决问题，能够独立承担任务并掌控项目进度，责任心强，拥有…,disputed
+JD0173:project_management,JD0173,Agent安全网关研发工程师（北京）,社招,project_management,项目管理与协调推进,soft,,disputed
+JD0173:scripting,JD0173,Agent安全网关研发工程师（北京）,社招,scripting,脚本编写（泛指）,dev,[熟悉脚本]…学历，5年以上网关底层开发经验。精通c/c++，熟悉脚本语言python/golang，有良好的代码风格…,disputed
+JD0173:secure_dev,JD0173,Agent安全网关研发工程师（北京）,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,,disputed
+JD0173:security_fundamentals,JD0173,Agent安全网关研发工程师（北京）,社招,security_fundamentals,网络安全基础知识,sec,[安全基础]…pn 等）的发展，主导技术选型与预研，保持零信任安全基础设施的技术先进性。 任职要求： 1.计算机科学、…,disputed
+JD0174:automation_ops,JD0174,海外网络规划架构师,社招,automation_ops,自动化运维、CI/CD 与 IaC,sys,,disputed
+JD0174:english,JD0174,海外网络规划架构师,社招,english,英语能力,soft,,disputed
+JD0174:ha_performance,JD0174,海外网络规划架构师,社招,ha_performance,高可用、容灾与性能优化,sys,[高可用]…施网络性能评估、容量规划、安全评估等，确保网络的高可用性、高性能和安全性 3.负责全球网络设备的配置标… ‖ [性能调优]…gp、anycast路由监控和优化，以及网络覆盖性能调优等 4.负责与业务团队合作，推动技术创新和流程改…,disputed
+JD0174:monitoring,JD0174,海外网络规划架构师,社招,monitoring,监控、日志与可观测性,sys,[监控]…网络设备的配置标准化，bgp、anycast路由监控和优化，以及网络覆盖性能调优等 4.负责与业务团… ‖ [监控]…能够提出有效的网络相关系统设计方案 4.具有网络监控、流量分析、自动化和sdn实践经验者优先考虑 5…,disputed
+JD0174:network_programming,JD0174,海外网络规划架构师,社招,network_programming,网络编程与高性能网络,dev,[sdn]…统设计方案 4.具有网络监控、流量分析、自动化和sdn实践经验者优先考虑 5.精通网络协议和技术，如i… ‖ [sdn]…考虑 5.精通网络协议和技术，如ip/mpls、sdn、nfv等经验优先 6.良好的数据分析和解决问题…,disputed
+JD0174:routing_switching,JD0174,海外网络规划架构师,社招,routing_switching,路由交换与网络设备配置,net,[bgp]…性能和安全性 3.负责全球网络设备的配置标准化，bgp、anycast路由监控和优化，以及网络覆盖性能… ‖ [mpls]…经验者优先考虑 5.精通网络协议和技术，如ip/mpls、sdn、nfv等经验优先 6.良好的数据分析和…,disputed
+JD0174:security_compliance,JD0174,海外网络规划架构师,社招,security_compliance,安全合规、审计与风险管理,sec,[安全评估]…可用性 2.负责基础设施网络性能评估、容量规划、安全评估等，确保网络的高可用性、高性能和安全性 3.负责…,disputed
+JD0174:tcp_ip,JD0174,海外网络规划架构师,社招,tcp_ip,TCP/IP 与网络协议基础,net,[网络基础]…络规划架构师 岗位职责： 1.负责设计和优化全球网络基础设施的网络架构，从网络架构侧提升业务稳定性和可用… ‖ [网络基础]…，英语可作为工作语言者优先 2.具备3年以上大型网络基础设施支撑系统平台架构设计、开发经验 3.熟悉全球…,disputed
+JD0174:virtualization,JD0174,海外网络规划架构师,社招,virtualization,虚拟化技术,sys,[nfv]….精通网络协议和技术，如ip/mpls、sdn、nfv等经验优先 6.良好的数据分析和解决问题能力，责…,disputed
+JD0175:customer_service,JD0175,Agent安全产品解决方案架构师（北京/上海）,社招,customer_service,服务意识与售后支持,soft,,disputed
+JD0175:llm_app,JD0175,Agent安全产品解决方案架构师（北京/上海）,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[agent]…职位名称：agent安全产品解决方案架构师（北京/上海） 岗位职责：… ‖ [agent]…零信任、终端安全、网络安全技术原理；熟悉 ai agent 安全、ai 防护相关技术与落地实践，有 ai …,disputed
+JD0175:presales_solution,JD0175,Agent安全产品解决方案架构师（北京/上海）,社招,presales_solution,售前、解决方案与客户交流,soft,[售前]…： 1.全日制本科及以上学历，5 年以上网络安全售前/解决方案架构师工作经历，能力优秀者可适当放宽 … ‖ [解决方案]…职位名称：agent安全产品解决方案架构师（北京/上海） 岗位职责： 1.对所属区域…,audit
+JD0175:project_management,JD0175,Agent安全产品解决方案架构师（北京/上海）,社招,project_management,项目管理与协调推进,soft,[项目落地]…责零信任产品线在区域的运营推广，支撑重点行业客户项目落地 4.深度挖掘客户需求，输出客户侧需求洞察，反向…,disputed
+JD0175:secure_dev,JD0175,Agent安全产品解决方案架构师（北京/上海）,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,,disputed
+JD0175:security_mgmt,JD0175,Agent安全产品解决方案架构师（北京/上海）,社招,security_mgmt,安全体系建设与安全管理,sec,[安全体系]…经历，能力优秀者可适当放宽 2.精通零信任、终端安全体系架构，熟悉零信任、终端安全、网络安全技术原理；熟… ‖ [安全解决方案]…任产品影响力与业务营收 2.面向政企客户输出完整安全解决方案，覆盖 saas ioa、终端安全、零信任接入、…,disputed
+JD0175:security_products,JD0175,Agent安全产品解决方案架构师（北京/上海）,社招,security_products,安全设备与安全厂商产品,sec,[安全产品]…职位名称：agent安全产品解决方案架构师（北京/上海） 岗位职责： 1.对…,disputed
+JD0175:security_research,JD0175,Agent安全产品解决方案架构师（北京/上海）,社招,security_research,安全研究与漏洞挖掘,sec,[poc]…能力，能够独立完成复杂客户的方案设计、技术交流、poc 支撑 4.强目标导向，具备 to‑win 的项…,disputed
+JD0176:cloud,JD0176,Agent安全专家,社招,cloud,云平台与云计算,sys,[云原生]… 2.在以下至少一个领域具备深厚造诣：应用安全、云原生安全、身份与访问管理（iam）、或攻防安全 3.…,disputed
+JD0176:code_audit,JD0176,Agent安全专家,社招,code_audit,代码审计与软件成分分析,sec,[供应链安全]…调用、行为漂移及凭据泄露 3.构建 mcp/工具供应链安全能力，防范工具投毒、跨源权限提升等同类威胁 4.…,disputed
+JD0176:ha_performance,JD0176,Agent安全专家,社招,ha_performance,高可用、容灾与性能优化,sys,[高并发]…ython/rust/c++中至少两门语言，并有高并发安全组件的实战经验 4.熟悉 llm/agent…,disputed
+JD0176:pentest,JD0176,Agent安全专家,社招,pentest,渗透测试与攻防工具,sec,[实战经验]…st/c++中至少两门语言，并有高并发安全组件的实战经验 4.熟悉 llm/agent 技术栈（rag、…,disputed
+JD0176:red_blue,JD0176,Agent安全专家,社招,red_blue,红蓝对抗与攻防演练,sec,[红队]…限提升等同类威胁 4.搭建自动化的 agent 红队测试体系，在漏洞进入生产环境前提前发现。 任职要…,audit
+JD0176:secure_dev,JD0176,Agent安全专家,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,,disputed
+JD0176:security_products,JD0176,Agent安全专家,社招,security_products,安全设备与安全厂商产品,sec,[安全产品]…安全专家 岗位职责： 1.负责公司 agent 安全产品的整体技术架构设计 2.设计运行时防护（guar… ‖ [沙箱]…计 2.设计运行时防护（guardrails）与沙箱隔离机制：实时拦截提示词注入、未授权的工具调用、…,disputed
+JD0176:software_testing,JD0176,Agent安全专家,社招,software_testing,软件测试,dev,,disputed
+JD0176:web_security,JD0176,Agent安全专家,社招,web_security,Web 安全与常见漏洞原理,sec,[应用安全]…统工程经验 2.在以下至少一个领域具备深厚造诣：应用安全、云原生安全、身份与访问管理（iam）、或攻防安…,disputed
+JD0180:ai_security,JD0180,微信安全-多模态大模型算法工程师-商业化审核,社招,ai_security,AI 与大模型安全,sec,[对齐]…从研发到上线的全链路落地，确保技术方案与业务目标对齐。 任职要求： 1.计算机科学、人工智能、数学、…,disputed
+JD0180:algorithms,JD0180,微信安全-多模态大模型算法工程师-商业化审核,社招,algorithms,数据结构与算法基础,dev,[算法能力]…略运营、工程研发、产品、法务等团队紧密配合，推动算法能力从研发到上线的全链路落地，确保技术方案与业务目标…,disputed
+JD0180:business_security,JD0180,微信安全-多模态大模型算法工程师-商业化审核,社招,business_security,业务安全与风控反作弊,sec,[内容安全]…信息安全等相关专业，本科及以上学历 2.3年以上内容安全、内容审核相关工作经验，有商业化广告审核场景经验…,disputed
+JD0180:monitoring,JD0180,微信安全-多模态大模型算法工程师-商业化审核,社招,monitoring,监控、日志与可观测性,sys,[监控]…闭环：构建审核模型的数据标注体系、评测基准与效果监控系统，建立模型效果→badcase分析→策略调优…,disputed
+JD0180:presales_solution,JD0180,微信安全-多模态大模型算法工程师-商业化审核,社招,presales_solution,售前、解决方案与客户交流,soft,[技术方案]…配合，推动算法能力从研发到上线的全链路落地，确保技术方案与业务目标对齐。 任职要求： 1.计算机科学、人…,disputed
+JD0180:security_compliance,JD0180,微信安全-多模态大模型算法工程师-商业化审核,社招,security_compliance,安全合规、审计与风险管理,sec,[合规]…别算法体系 2.审核策略体系搭建：基于业务场景与合规要求，设计并搭建分场景、分风险等级的审核策略框架…,disputed
+JD0186:ai_security,JD0186,腾讯安全-流量风控高级策略算法工程师,社招,ai_security,AI 与大模型安全,sec,[对齐]…客户投诉与线上突发，与产品、算法、运营、售后高效对齐。…,disputed
+JD0186:customer_service,JD0186,腾讯安全-流量风控高级策略算法工程师,社招,customer_service,服务意识与售后支持,soft,[售后]…，能直面客户投诉与线上突发，与产品、算法、运营、售后高效对齐。…,disputed
+JD0186:database,JD0186,腾讯安全-流量风控高级策略算法工程师,社招,database,数据库与 SQL,sys,[sql]… 画像、号码风险等基础风控数据能力。 3、精通 sql，熟练使用 python 完成数据分析与特征加工…,disputed
+JD0186:llm_app,JD0186,腾讯安全-流量风控高级策略算法工程师,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[agent]…，把一线对抗经验反哺特征与模型建设；探索大模型、agent 在策略生成、风险举证、样本标注上的落地可行性。… ‖ [大模型]…决策链路，把一线对抗经验反哺特征与模型建设；探索大模型、agent 在策略生成、风险举证、样本标注上的…,disputed
+JD0186:ml_dl,JD0186,腾讯安全-流量风控高级策略算法工程师,社招,ml_dl,机器学习与深度学习,ai,[机器学习]…spark/flink 等大数据工具；具备扎实的机器学习基础，能独立完成规则挖掘与模型辅助决策。 4、具…,audit
+JD0186:software_testing,JD0186,腾讯安全-流量风控高级策略算法工程师,社招,software_testing,软件测试,dev,[灰度]…率、误伤率、覆盖率口径，通过 a/b、影子模式、灰度放量验证每一次变更；对漏杀/误杀双向归因，定位效…,disputed
+JD0187:ai_security,JD0187,Agent安全产品客户端研发专家（北京）,社招,ai_security,AI 与大模型安全,sec,[agent安全]…职位名称：agent安全产品客户端研发专家（北京） 岗位职责： 1.负责… ‖ [对齐]…：承担关键底层技术的设计与实现，并保障各平台能力对齐与降级策略 3.技术牵引与能力建设：作为技术专家…,disputed
+JD0187:communication,JD0187,Agent安全产品客户端研发专家（北京）,社招,communication,沟通表达与团队协作,soft,[跨团队]…关键难题攻坚、技术标准沉淀与人才培养，承担跨端与跨团队的技术对齐 4.端云协同落地：与产品、安全策略、…,disputed
+JD0187:embedded,JD0187,Agent安全产品客户端研发专家（北京）,社招,embedded,嵌入式与底层开发,dev,,disputed
+JD0187:endpoint_security,JD0187,Agent安全产品客户端研发专家（北京）,社招,endpoint_security,终端/主机安全（EDR 等）,sec,,disputed
+JD0187:firewall,JD0187,Agent安全产品客户端研发专家（北京）,社招,firewall,防火墙与访问控制策略,sec,[安全策略]…端与跨团队的技术对齐 4.端云协同落地：与产品、安全策略、后端团队协同，将持续信任评估、终端风险感知、策…,disputed
+JD0187:iam,JD0187,Agent安全产品客户端研发专家（北京）,社招,iam,身份认证、权限管理与零信任,sec,[零信任]…产品客户端研发专家（北京） 岗位职责： 1.负责零信任产品终端侧核心能力的架构设计与研发，主导跨平台（…,disputed
+JD0187:llm_app,JD0187,Agent安全产品客户端研发专家（北京）,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[agent]…职位名称：agent安全产品客户端研发专家（北京） 岗位职责： 1.… ‖ [agent]…ndows/macos/linux/信创）统一 agent 架构的设计与演进，抽象出一致的数据采集与管控底…,disputed
+JD0187:sec_ops,JD0187,Agent安全产品客户端研发专家（北京）,社招,sec_ops,安全运营与安全监控,sec,,disputed
+JD0187:secure_dev,JD0187,Agent安全产品客户端研发专家（北京）,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,,disputed
+JD0187:security_products,JD0187,Agent安全产品客户端研发专家（北京）,社招,security_products,安全设备与安全厂商产品,sec,[安全产品]…职位名称：agent安全产品客户端研发专家（北京） 岗位职责： 1.负责零信…,disputed
+JD0187:web_dev,JD0187,Agent安全产品客户端研发专家（北京）,社招,web_dev,Web 前后端开发,dev,[后端]…的技术对齐 4.端云协同落地：与产品、安全策略、后端团队协同，将持续信任评估、终端风险感知、策略下发…,disputed
+JD0188:automation_ops,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,automation_ops,自动化运维、CI/CD 与 IaC,sys,[自动化工具]…n/c++至少一门编程语言，可独立开发安全服务与自动化工具 3.熟悉 api鉴权、权限模型、凭据管理、数据…,disputed
+JD0188:business_security,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,business_security,业务安全与风控反作弊,sec,[风控]…险 4.在身份权限、数据安全、应用安全、云安全、风控任一方向有深度落地经验，可独立完成方案设计、研发… ‖ [风控]…i 网关、安全平台、企业权限系统、数据保护或内容风控系统研发经验者优先；具备 maas、大模型或 a…,audit
+JD0188:cloud,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,cloud,云平台与云计算,sys,[腾讯云]…职位名称：腾讯云-maas安全平台高级研发工程师(安全合规方向)…,disputed
+JD0188:code_audit,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,code_audit,代码审计与软件成分分析,sec,[供应链安全]…权，平衡防护效果、误拦率与推理时延 5.负责模型供应链安全校验，搭建自动化安全检测、事件处置闭环，推动漏洞…,disputed
+JD0188:cryptography,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,cryptography,密码学与加密技术,sec,[加密]…输出、文件及训练数据安全能力，落地敏感识别、脱敏加密、缓存隔离、数据留存与删除机制，管控跨模型转发的… ‖ [密钥]…租户/应用/模型级鉴权与访问控制，搭建 api 密钥全生命周期管理、凭据托管能力，强化多租户隔离，协…,disputed
+JD0188:firewall,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,firewall,防火墙与访问控制策略,sec,[安全策略]…、api 调用及推理、训练、评测全链路，搭建统一安全策略、风险防护与审计能力，沉淀可复用可复用的标准化接… ‖ [安全策略]… 5.了解分布式高并发架构，具备性能意识，能评估安全策略带来的时延、故障影响 6.具有较强的主动性、责任…,disputed
+JD0188:ha_performance,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,ha_performance,高可用、容灾与性能优化,sys,[高并发]…独立完成方案设计、研发与效果验证 5.了解分布式高并发架构，具备性能意识，能评估安全策略带来的时延、故…,disputed
+JD0188:iam,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,iam,身份认证、权限管理与零信任,sec,,disputed
+JD0188:incident_response,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,incident_response,应急响应与安全事件处置,sec,[事件处置]…5.负责模型供应链安全校验，搭建自动化安全检测、事件处置闭环，推动漏洞整改与策略迭代 6.联动安全、法务…,disputed
+JD0188:llm_app,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[aigc]…、法务和业务团队，将合规要求落地为数据地域管控、aigc标识、审计留痕等技术能力，支撑上线评审与持续合规… ‖ [工具调用]…态内容安全、流式增量审核能力，实现提示注入防护、工具调用隔离授权，平衡防护效果、误拦率与推理时延 5.负…,disputed
+JD0188:middleware,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,middleware,中间件与消息队列,sys,[缓存]…文件及训练数据安全能力，落地敏感识别、脱敏加密、缓存隔离、数据留存与删除机制，管控跨模型转发的数据风…,disputed
+JD0188:ml_dl,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,ml_dl,机器学习与深度学习,ai,[多模态]…存与删除机制，管控跨模型转发的数据风险 4.搭建多模态内容安全、流式增量审核能力，实现提示注入防护、工…,disputed
+JD0188:presales_solution,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,presales_solution,售前、解决方案与客户交流,soft,[技术方案]…务边界、识别风险，将安全与合规要求拆解为可验证的技术方案，对交付质量与防护效果负责 7.有api 网关、… ‖ [方案设计]…、云安全、风控任一方向有深度落地经验，可独立完成方案设计、研发与效果验证 5.了解分布式高并发架构，具备…,disputed
+JD0188:secure_dev,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,,disputed
+JD0188:security_mgmt,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,security_mgmt,安全体系建设与安全管理,sec,[安全服务]…python/c++至少一门编程语言，可独立开发安全服务与自动化工具 3.熟悉 api鉴权、权限模型、凭…,disputed
+JD0188:security_products,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,security_products,安全设备与安全厂商产品,sec,[安全平台]…职位名称：腾讯云-maas安全平台高级研发工程师(安全合规方向)(北/杭/深) 岗… ‖ [安全平台]…软件工程、网络安全或相关专业优先 2.扎实后端/安全平台研发能力，熟练掌握golang/java/pyt…,disputed
+JD0188:vulnerability_mgmt,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,,disputed
+JD0188:web_dev,JD0188,腾讯云-MaaS安全平台高级研发工程师(安全合规方向)(北/杭/深),社招,web_dev,Web 前后端开发,dev,[后端]…算机、软件工程、网络安全或相关专业优先 2.扎实后端/安全平台研发能力，熟练掌握golang/jav…,disputed
+JD0190:ai_security,JD0190,微信安全-应用运维安全工程师,社招,ai_security,AI 与大模型安全,sec,,disputed
+JD0190:business_security,JD0190,微信安全-应用运维安全工程师,社招,business_security,业务安全与风控反作弊,sec,[业务安全]…，分析跟踪事件，定位问题并制定解决方案 3.针对业务安全风险，制定可行解决方案并推动安全方案落地。 任职…,disputed
+JD0190:llm_app,JD0190,微信安全-应用运维安全工程师,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,,disputed
+JD0190:presales_solution,JD0190,微信安全-应用运维安全工程师,社招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…责安全事件应急响应，分析跟踪事件，定位问题并制定解决方案 3.针对业务安全风险，制定可行解决方案并推动安… ‖ [解决方案]…题并制定解决方案 3.针对业务安全风险，制定可行解决方案并推动安全方案落地。 任职要求： 1.1~3年安…,disputed
+JD0190:python,JD0190,微信安全-应用运维安全工程师,社招,python,Python,dev,,disputed
+JD0190:secure_dev,JD0190,微信安全-应用运维安全工程师,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全工程]…职位名称：微信安全-应用运维安全工程师 岗位职责： 1.对线上业务进行安全风险评估、…,disputed
+JD0190:security_compliance,JD0190,微信安全-应用运维安全工程师,社招,security_compliance,安全合规、审计与风险管理,sec,[风险评估]…维安全工程师 岗位职责： 1.对线上业务进行安全风险评估、安全测试、漏洞挖掘、渗透测试 2.负责安全事件…,disputed
+JD0190:security_mgmt,JD0190,微信安全-应用运维安全工程师,社招,security_mgmt,安全体系建设与安全管理,sec,,disputed
+JD0190:vulnerability_mgmt,JD0190,微信安全-应用运维安全工程师,社招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,,disputed
+JD0190:web_dev,JD0190,微信安全-应用运维安全工程师,社招,web_dev,Web 前后端开发,dev,,disputed
+JD0192:cyber_recon,JD0192,微信安全-数据安全工程师,社招,cyber_recon,网络空间测绘与信息收集,sec,[资产发现]…信安全-数据安全工程师 岗位职责： 1.建设数据资产发现和风险识别能力，包括但不限于数据分类分级、数据血…,disputed
+JD0192:data_analysis,JD0192,微信安全-数据安全工程师,社招,data_analysis,数据分析与大数据,dev,[数据分析]…测等数据安全技术，有hadoop/spark等大数据分析经验或ai agent应用落地经验优先 4.具备… ‖ [hadoop]…份安全、数据加密、行为异常检测等数据安全技术，有hadoop/spark等大数据分析经验或ai agent应…,disputed
+JD0192:firewall,JD0192,微信安全-数据安全工程师,社招,firewall,防火墙与访问控制策略,sec,[安全策略]…数据平台权限治理 3.参与数据资产数据全生命周期安全策略设计，包括但不限于数据采集、传输、存储、处理、共…,disputed
+JD0192:iam,JD0192,微信安全-数据安全工程师,社招,iam,身份认证、权限管理与零信任,sec,[身份安全]…案，有大型企业数据安全相关技术背景优先 3.熟悉身份安全、数据加密、行为异常检测等数据安全技术，有had…,audit
+JD0192:presales_solution,JD0192,微信安全-数据安全工程师,社招,presales_solution,售前、解决方案与客户交流,soft,[解决方案]…2.熟悉数据全生命周期安全体系与典型数据安全技术解决方案，有大型企业数据安全相关技术背景优先 3.熟悉身…,disputed
+JD0192:professionalism,JD0192,微信安全-数据安全工程师,社招,professionalism,学习能力、责任心与抗压,soft,[执行力]…ent应用落地经验优先 4.具备较好的逻辑思维与执行力，以及沟通、项目协调与整改推动能力。… ‖ [逻辑思维]…ai agent应用落地经验优先 4.具备较好的逻辑思维与执行力，以及沟通、项目协调与整改推动能力。…,disputed
+JD0192:sec_ops,JD0192,微信安全-数据安全工程师,社招,sec_ops,安全运营与安全监控,sec,,disputed
+JD0192:secure_dev,JD0192,微信安全-数据安全工程师,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全工程]…职位名称：微信安全-数据安全工程师 岗位职责： 1.建设数据资产发现和风险识别能…,disputed
+JD0192:security_compliance,JD0192,微信安全-数据安全工程师,社招,security_compliance,安全合规、审计与风险管理,sec,[(?<!代码)(?<!日志)(?<!数据库)(?<!流量)(?<!安全)审计]…、数据血缘跟踪等 2.建设数据资产数据安全管控、审计、治理规划和方案，包括但不限于内外网数据防泄露、…,disputed
+JD0192:security_mgmt,JD0192,微信安全-数据安全工程师,社招,security_mgmt,安全体系建设与安全管理,sec,[安全体系]…历，计算机及相关专业毕业 2.熟悉数据全生命周期安全体系与典型数据安全技术解决方案，有大型企业数据安全相…,disputed
+JD0192:storage,JD0192,微信安全-数据安全工程师,社招,storage,存储技术,sys,[存储]…、治理规划和方案，包括但不限于内外网数据防泄露、存储组件与数据平台权限治理 3.参与数据资产数据全生… ‖ [存储]…命周期安全策略设计，包括但不限于数据采集、传输、存储、处理、共享、删除等 4.对数据资产数据安全保护…,disputed
+JD0193:cloud,JD0193,腾讯云-高性能网络高级后台研发工程师(RDMA方向),社招,cloud,云平台与云计算,sys,[云平台]…云业务需求，对业务上云方案有较丰富经验 3.从事云平台系统开发设计，并有主导或深度参与公有云网络等基础… ‖ [腾讯云]…职位名称：腾讯云-高性能网络高级后台研发工程师(rdma方向) …,disputed
+JD0193:documentation,JD0193,腾讯云-高性能网络高级后台研发工程师(RDMA方向),社招,documentation,文档与报告撰写,soft,[文档撰写]…书面和口头表达能力，能进行熟练英文读写，具备较高文档撰写水平 9.思维缜密，逻辑性强，具有挑战精神和前瞻…,audit
+JD0193:embedded,JD0193,腾讯云-高性能网络高级后台研发工程师(RDMA方向),社招,embedded,嵌入式与底层开发,dev,[底层软件]…集群高性能网络架构设计、rdma/roce协议栈底层软件研发、拥塞控制与流量调度优化 2.负责nccl/…,disputed
+JD0193:ha_performance,JD0193,腾讯云-高性能网络高级后台研发工程师(RDMA方向),社招,ha_performance,高可用、容灾与性能优化,sys,[集群]…工程师(rdma方向) 岗位职责： 1.参与ai集群高性能网络架构设计、rdma/roce协议栈底层… ‖ [集群]…延通信引擎研发与验证 4.定位并解决大规模gpu集群网络性能瓶颈与稳定性问题。 任职要求： 1.本科…,disputed
+JD0193:hardware_ops,JD0193,腾讯云-高性能网络高级后台研发工程师(RDMA方向),社招,hardware_ops,硬件、机房与桌面运维,sys,[硬件]…低大模型分布式训练通信时延 3.开展网卡/dpu硬件卸载、可编程数据面引擎、低时延通信引擎研发与验证… ‖ [硬件]…验 6.熟悉dpdk/rdma/vswitch/硬件加速等高性能网络技术 7.在技术方面具有前瞻性视…,disputed
+JD0193:llm_app,JD0193,腾讯云-高性能网络高级后台研发工程师(RDMA方向),社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[大模型]….负责nccl/ucx等集合通信库性能调优，降低大模型分布式训练通信时延 3.开展网卡/dpu硬件卸载…,disputed
+JD0193:professionalism,JD0193,腾讯云-高性能网络高级后台研发工程师(RDMA方向),社招,professionalism,学习能力、责任心与抗压,soft,,disputed
+JD0193:routing_switching,JD0193,腾讯云-高性能网络高级后台研发工程师(RDMA方向),社招,routing_switching,路由交换与网络设备配置,net,[网络调优]…悉linux tcp/ip协议栈原理，具备丰富的网络调优排障经验 6.熟悉dpdk/rdma/vswit…,disputed
+JD0193:virtualization,JD0193,腾讯云-高性能网络高级后台研发工程师(RDMA方向),社招,virtualization,虚拟化技术,sys,,disputed
+JD0195:business_security,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,business_security,业务安全与风控反作弊,sec,,disputed
+JD0195:cloud,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,cloud,云平台与云计算,sys,[腾讯云]…职位名称：腾讯云-edgeone托管服务工程师-mds&mss …,disputed
+JD0195:cloud_security,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,cloud_security,云安全与容器安全,sec,[云安全]…或面向客户的技术支持经验；有 cdn、边缘加速或云安全产品经验者优先 3.扎实掌握 web 基础设施与…,disputed
+JD0195:cryptography,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,cryptography,密码学与加密技术,sec,,disputed
+JD0195:documentation,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,documentation,文档与报告撰写,soft,,disputed
+JD0195:english,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,english,英语能力,soft,,disputed
+JD0195:firewall,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,firewall,防火墙与访问控制策略,sec,,disputed
+JD0195:ha_performance,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,ha_performance,高可用、容灾与性能优化,sys,[排查]…工程及研发团队协作，推动问题在全服务生命周期内的排查与解决。 任职要求： 1.计算机、网络安全、信息…,disputed
+JD0195:itil_itsm,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[变更管理]…管理；能够通过流量日志分析识别攻击特征 5.熟悉变更管理与事件响应流程（风险分级、回滚、升级预案） 6.… ‖ [值班]…，可与跨地域的客户及内部团队协作 8.接受轮班/值班安排；该岗位为云智编制。…,disputed
+JD0195:middleware,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,middleware,中间件与消息队列,sys,[缓存]…以经过验证的状态进入生产环境 2.开展架构评审、缓存策略评估与源站/路由评估，输出带业务影响分析和里… ‖ [缓存]…：http/https、dns、ssl/tls、缓存、路由 4.具备 web 安全基础：owasp …,disputed
+JD0195:monitoring,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,monitoring,监控、日志与可观测性,sys,[日志分析]… 防护、waf 规则、bot 管理；能够通过流量日志分析识别攻击特征 5.熟悉变更管理与事件响应流程（风… ‖ [告警]…24（轮班制）监控客户安全态势与异常信号，将海量告警提炼为可行动的事件流，按预案完成研判、调查与升级…,disputed
+JD0195:network_services,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,network_services,DNS/DHCP/VPN/负载均衡等网络服务,net,[dns]… web 基础设施与协议：http/https、dns、ssl/tls、缓存、路由 4.具备 web …,disputed
+JD0195:packet_analysis,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,packet_analysis,抓包与流量分析,net,,disputed
+JD0195:routing_switching,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,routing_switching,路由交换与网络设备配置,net,,disputed
+JD0195:security_compliance,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,security_compliance,安全合规、审计与风险管理,sec,[合规]…回滚方案，保障业务稳定 4.围绕客户业务、站点及合规要求定制防护策略，并随业务与风险演进持续调整 5…,disputed
+JD0195:security_fundamentals,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,security_fundamentals,网络安全基础知识,sec,[安全基础]…、ssl/tls、缓存、路由 4.具备 web 安全基础：owasp top 10、ddos 防护、wa…,disputed
+JD0195:software_testing,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,software_testing,软件测试,dev,[灰度]…级、审批授权的流程执行配置变更：预生产环境验证、灰度发布、全程保留回滚方案，保障业务稳定 4.围绕客…,disputed
+JD0195:tcp_ip,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0195:vulnerability_mgmt,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,,disputed
+JD0195:web_dev,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,web_dev,Web 前后端开发,dev,[后端]…报告，以可量化的防护效果体现安全投入价值 8.与后端支持、工程及研发团队协作，推动问题在全服务生命周…,disputed
+JD0195:web_security,JD0195,腾讯云-EdgeOne托管服务工程师-MDS&MSS,社招,web_security,Web 安全与常见漏洞原理,sec,[owasp]…tls、缓存、路由 4.具备 web 安全基础：owasp top 10、ddos 防护、waf 规则、b…,audit
+JD0198:algorithms,JD0198,微信安全-大模型算法工程师-多模态方向,社招,algorithms,数据结构与算法基础,dev,[编程基础]…lm、mllm等技术有深入的理解 2.具备扎实的编程基础，熟练掌握主流深度学习框架（pytorch/te…,disputed
+JD0198:business_security,JD0198,微信安全-大模型算法工程师-多模态方向,社招,business_security,业务安全与风控反作弊,sec,[风控]…lm、mllm 落地的项目经验，在图文理解/安全风控算法领域有经验者优先 4.良好的沟通以及团队协作… ‖ [内容安全]…法工程师-多模态方向 岗位职责： 1.参与多模态内容安全大模型的研发，覆盖图文、视频、aigc 等场景，…,disputed
+JD0198:llm_app,JD0198,微信安全-大模型算法工程师-多模态方向,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,[aigc]…参与多模态内容安全大模型的研发，覆盖图文、视频、aigc 等场景，提升内容安全场景下模型的决策能力、细粒… ‖ [大模型技术]…有经验者优先 4.良好的沟通以及团队协作能力，对大模型技术有强烈的兴趣和热情，愿意不断探索新技术。有出色的…,disputed
+JD0198:professionalism,JD0198,微信安全-大模型算法工程师-多模态方向,社招,professionalism,学习能力、责任心与抗压,soft,,disputed
+JD0198:project_management,JD0198,微信安全-大模型算法工程师-多模态方向,社招,project_management,项目管理与协调推进,soft,[项目经验]…卡分布式训练经验 3.有vlm、mllm 落地的项目经验，在图文理解/安全风控算法领域有经验者优先 4.…,disputed
+JD0200:ai_security,JD0200,微信安全-大模型风控算法工程师,社招,ai_security,AI 与大模型安全,sec,[大模型安全]…构造，提升模型的安全判别与风险归因能力 4.建设大模型安全审核 agent，通过知识库建设、工具调用与多轮… ‖ [模型安全]…造，提升模型的安全判别与风险归因能力 4.建设大模型安全审核 agent，通过知识库建设、工具调用与多轮…,disputed
+JD0200:algorithms,JD0200,微信安全-大模型风控算法工程师,社招,algorithms,数据结构与算法基础,dev,[编程基础]…全、数学等相关专业本科及以上学历，硕士优先 2.编程基础扎实，熟练掌握 python，具备扎实的代码开发…,disputed
+JD0200:business_security,JD0200,微信安全-大模型风控算法工程师,社招,business_security,业务安全与风控反作弊,sec,[风控]…职位名称：微信安全-大模型风控算法工程师 岗位职责： 1.负责微信内的生态安全… ‖ [内容安全]…等算法，熟悉 pytorch 及主流训推框架；有内容安全识别或黑产攻防对抗经验者优先 4.数据分析能力强…,disputed
+JD0200:python,JD0200,微信安全-大模型风控算法工程师,社招,python,Python,dev,[python]…以上学历，硕士优先 2.编程基础扎实，熟练掌握 python，具备扎实的代码开发能力，能独立完成算法实验与工…,audit
+JD0200:red_blue,JD0200,微信安全-大模型风控算法工程师,社招,red_blue,红蓝对抗与攻防演练,sec,[攻防对抗]…torch 及主流训推框架；有内容安全识别或黑产攻防对抗经验者优先 4.数据分析能力强，熟练使用 sql…,disputed
+JD0200:security_compliance,JD0200,微信安全-大模型风控算法工程师,社招,security_compliance,安全合规、审计与风险管理,sec,[安全治理]…风控算法工程师 岗位职责： 1.负责微信内的生态安全治理，综合运用大模型、用户画像等能力，构建风险识别与…,disputed
+JD0200:software_testing,JD0200,微信安全-大模型风控算法工程师,社招,software_testing,软件测试,dev,[灰度]… 5.通过数据分析驱动策略优化，完成从离线实验、灰度到全量上线的闭环，建设机审与人审的协同机制。 任…,disputed
+JD0201:ai_security,JD0201,微信安全-客户端安全研发工程师,社招,ai_security,AI 与大模型安全,sec,,disputed
+JD0201:business_security,JD0201,微信安全-客户端安全研发工程师,社招,business_security,业务安全与风控反作弊,sec,[风控]…责微信客户端安全能力在业务的推进和落地，保证业务风控安全 3.利用llm和agent技术，构建客户端… ‖ [业务风控]….负责微信客户端安全能力在业务的推进和落地，保证业务风控安全 3.利用llm和agent技术，构建客户端…,disputed
+JD0201:data_analysis,JD0201,微信安全-客户端安全研发工程师,社招,data_analysis,数据分析与大数据,dev,[数据分析]…posed/unicorn 等） 4.具备基础的数据分析能力，掌握 sql 等工具的使用 5.了解 ll…,audit
+JD0201:embedded,JD0201,微信安全-客户端安全研发工程师,社招,embedded,嵌入式与底层开发,dev,,disputed
+JD0201:ot_iot_security,JD0201,微信安全-客户端安全研发工程师,社招,ot_iot_security,工控/物联网/车联网/移动端安全,sec,,disputed
+JD0201:scripting,JD0201,微信安全-客户端安全研发工程师,社招,scripting,脚本编写（泛指）,dev,[(?<!shell)(?<!python)(?<!bat)(?<!powershell)脚本(?!语言)]…ent 的运行机制与常见滥用方式（客户端自动化、脚本注入、协议模拟等），具备识别与防御 ai age…,disputed
+JD0201:secure_dev,JD0201,微信安全-客户端安全研发工程师,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全研发]…职位名称：微信安全-客户端安全研发工程师 岗位职责： 1.负责微信客户端安全技术和…,disputed
+JD0201:security_mgmt,JD0201,微信安全-客户端安全研发工程师,社招,security_mgmt,安全体系建设与安全管理,sec,[安全体系]…工程师 岗位职责： 1.负责微信客户端安全技术和安全体系建设的研发工作，保证微信客户端安全 2.负责微信…,disputed
+JD0201:vulnerability_mgmt,JD0201,微信安全-客户端安全研发工程师,社招,vulnerability_mgmt,漏洞扫描、验证与安全加固,sec,[安全加固]…安全 3.利用llm和agent技术，构建客户端安全加固、外挂识别等智能化安全方案，提升安全对抗的自动化… ‖ [加固]… 3.利用llm和agent技术，构建客户端安全加固、外挂识别等智能化安全方案，提升安全对抗的自动化…,disputed
+JD0201:web_dev,JD0201,微信安全-客户端安全研发工程师,社招,web_dev,Web 前后端开发,dev,[typescript]…护体系。 任职要求： 1.具备良好的 c++和 typescript 语言开发基础，熟悉 linux 操作系统原理，… ‖ [android]…作系统原理，2 年及以上相关开发经验 2.熟悉 android/ios 等移动端操作系统运行机制及底层实现原理…,disputed
+JD0202:automation_ops,JD0202,高级公网网络运营工程师,社招,automation_ops,自动化运维、CI/CD 与 IaC,sys,,disputed
+JD0202:data_analysis,JD0202,高级公网网络运营工程师,社招,data_analysis,数据分析与大数据,dev,[数据分析]…s 及路由策略，熟悉主流数通设备配置与排障 4.数据分析能力强，跨部门沟通协作、项目管理与问题解决能力好…,disputed
+JD0202:documentation,JD0202,高级公网网络运营工程师,社招,documentation,文档与报告撰写,soft,,disputed
+JD0202:ha_performance,JD0202,高级公网网络运营工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[容量规划]…，提升业务稳定性与可用性 2.负责网络性能评估、容量规划、安全评估，及设备配置标准化、bgp/anyca… ‖ [稳定性]…责互联网全球网络架构的运营、设计与优化，提升业务稳定性与可用性 2.负责网络性能评估、容量规划、安全评…,disputed
+JD0202:monitoring,JD0202,高级公网网络运营工程师,社招,monitoring,监控、日志与可观测性,sys,[监控]…，及设备配置标准化、bgp/anycast 路由监控优化 3.负责网络设备测试、厂商与运营商沟通合作…,disputed
+JD0202:network_programming,JD0202,高级公网网络运营工程师,社招,network_programming,网络编程与高性能网络,dev,,disputed
+JD0202:packet_analysis,JD0202,高级公网网络运营工程师,社招,packet_analysis,抓包与流量分析,net,,disputed
+JD0202:project_management,JD0202,高级公网网络运营工程师,社招,project_management,项目管理与协调推进,soft,[项目管理]…配置与排障 4.数据分析能力强，跨部门沟通协作、项目管理与问题解决能力好，责任心强、能抗压。…,audit
+JD0202:security_compliance,JD0202,高级公网网络运营工程师,社招,security_compliance,安全合规、审计与风险管理,sec,[安全评估]…稳定性与可用性 2.负责网络性能评估、容量规划、安全评估，及设备配置标准化、bgp/anycast 路由…,disputed
+JD0202:software_testing,JD0202,高级公网网络运营工程师,社招,software_testing,软件测试,dev,,disputed
+JD0203:automation_ops,JD0203,云接入网络运营工程师,社招,automation_ops,自动化运维、CI/CD 与 IaC,sys,,disputed
+JD0203:cloud,JD0203,云接入网络运营工程师,社招,cloud,云平台与云计算,sys,[腾讯云]…入网络运营工程师 岗位职责： 1.负责设计和搭建腾讯云接入网络运营系统，包含业务和设备管理、监控告警、… ‖ [腾讯云]…告警、故障诊断、故障自愈、变更自动化等，持续提升腾讯云接入网络可观测能力 2.参与网络自动化、智能化运…,disputed
+JD0203:customer_service,JD0203,云接入网络运营工程师,社招,customer_service,服务意识与售后支持,soft,[服务意识]…以上ip网络运营维护经验，具备极强的责任心和用户服务意识 2.熟悉bgp、ospf等路由交换协议原理， …,disputed
+JD0203:firewall,JD0203,云接入网络运营工程师,社招,firewall,防火墙与访问控制策略,sec,[acl]….熟悉bgp、ospf等路由交换协议原理， 熟悉acl、nat 访问与地址转换技术，熟悉 ipsec …,disputed
+JD0203:ha_performance,JD0203,云接入网络运营工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[故障处理]…入网络日常运营工作，包括用户报障、应急响应、突发故障处理，保障业务稳定运营。 任职要求： 1.计算机、网… ‖ [故障排查]…方案，熟悉k8s容器编排平台，有较强的逻辑分析和故障排查能力 3.对网络监控运营系统有熟练的应用经验，有…,disputed
+JD0203:incident_response,JD0203,云接入网络运营工程师,社招,incident_response,应急响应与安全事件处置,sec,[应急响应]….负责腾讯云接入网络日常运营工作，包括用户报障、应急响应、突发故障处理，保障业务稳定运营。 任职要求： …,disputed
+JD0203:network_programming,JD0203,云接入网络运营工程师,社招,network_programming,网络编程与高性能网络,dev,,disputed
+JD0203:professionalism,JD0203,云接入网络运营工程师,社招,professionalism,学习能力、责任心与抗压,soft,[责任心]…上学历，3年以上ip网络运营维护经验，具备极强的责任心和用户服务意识 2.熟悉bgp、ospf等路由交… ‖ [责任心]…验，有大型网络告警监控体系的搭建和运营经验 4.责任心和执行力强，以目标和结果交付为工作导向，具备良好…,disputed
+JD0203:sec_ops,JD0203,云接入网络运营工程师,社招,sec_ops,安全运营与安全监控,sec,[日常运营]…运营质量和效率，降低成本 3.负责腾讯云接入网络日常运营工作，包括用户报障、应急响应、突发故障处理，保障…,disputed
+JD0203:tcp_ip,JD0203,云接入网络运营工程师,社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0206:cloud,JD0206,腾讯安全-主机安全客户端开发工程师,社招,cloud,云平台与云计算,sys,[腾讯云]…-主机安全客户端开发工程师 岗位职责： 1.负责腾讯云主机安全和容器安全产品的客户端研发，提升产品入侵… ‖ [云主机]…机安全客户端开发工程师 岗位职责： 1.负责腾讯云主机安全和容器安全产品的客户端研发，提升产品入侵检测…,disputed
+JD0206:containers,JD0206,腾讯安全-主机安全客户端开发工程师,社招,containers,容器与 Kubernetes,sys,[容器]…开发工程师 岗位职责： 1.负责腾讯云主机安全和容器安全产品的客户端研发，提升产品入侵检测/主动防御… ‖ [容器]…、调试与优化 4.具备安全攻防经验，有主机安全/容器安全研发经验优先 5.善于沟通，具备独立开展工作…,disputed
+JD0206:embedded,JD0206,腾讯安全-主机安全客户端开发工程师,社招,embedded,嵌入式与底层开发,dev,[底层开发]…ux或windows平台上的调试、性能分析和系统底层开发技术，能开展内核或系统级程序的开发、调试与优化 …,disputed
+JD0206:ha_performance,JD0206,腾讯安全-主机安全客户端开发工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[性能分析]….熟悉在linux或windows平台上的调试、性能分析和系统底层开发技术，能开展内核或系统级程序的开发…,disputed
+JD0206:ids_ips,JD0206,腾讯安全-主机安全客户端开发工程师,社招,ids_ips,IDS/IPS 入侵检测与防御,sec,[入侵检测]…讯云主机安全和容器安全产品的客户端研发，提升产品入侵检测/主动防御等能力 2.分析产品性能，质量等指标，…,disputed
+JD0206:pentest,JD0206,腾讯安全-主机安全客户端开发工程师,社招,pentest,渗透测试与攻防工具,sec,[攻防经验]…内核或系统级程序的开发、调试与优化 4.具备安全攻防经验，有主机安全/容器安全研发经验优先 5.善于沟通…,disputed
+JD0206:red_blue,JD0206,腾讯安全-主机安全客户端开发工程师,社招,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0206:secure_dev,JD0206,腾讯安全-主机安全客户端开发工程师,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,[安全研发]…试与优化 4.具备安全攻防经验，有主机安全/容器安全研发经验优先 5.善于沟通，具备独立开展工作的能力，…,disputed
+JD0206:security_products,JD0206,腾讯安全-主机安全客户端开发工程师,社招,security_products,安全设备与安全厂商产品,sec,[安全产品]…工程师 岗位职责： 1.负责腾讯云主机安全和容器安全产品的客户端研发，提升产品入侵检测/主动防御等能力 …,disputed
+JD0206:web_dev,JD0206,腾讯安全-主机安全客户端开发工程师,社招,web_dev,Web 前后端开发,dev,[客户端开发]…职位名称：腾讯安全-主机安全客户端开发工程师 岗位职责： 1.负责腾讯云主机安全和容器…,disputed
+JD0206:windows_ad,JD0206,腾讯安全-主机安全客户端开发工程师,社招,windows_ad,Windows Server 与域环境,sys,[windows]…职要求： 1.5年以上工作经验，熟悉linux或windows操作系统，熟悉主流安全机制，如 audit、eb… ‖ [windows]…系统性的软件架构设计能力 3.熟悉在linux或windows平台上的调试、性能分析和系统底层开发技术，能开展…,audit
+JD0207:algorithms,JD0207,腾讯安全-WAF高级后台研发工程师（Agentic WAF 方向）,社招,algorithms,数据结构与算法基础,dev,[计算机基础]…科及以上学历，3 年以上后台开发经验 2、扎实的计算机基础与分布式后台开发能力，至少精通一门主流语言（go…,disputed
+JD0207:firewall,JD0207,腾讯安全-WAF高级后台研发工程师（Agentic WAF 方向）,社招,firewall,防火墙与访问控制策略,sec,[安全策略]…p/https 协议基础，能够快速理解 waf 安全策略与配置生效机制 5、具备良好的系统抽象能力、工程…,disputed
+JD0207:ha_performance,JD0207,腾讯安全-WAF高级后台研发工程师（Agentic WAF 方向）,社招,ha_performance,高可用、容灾与性能优化,sys,[高可用]…ython/c++），有复杂控制面、平台型系统或高可用后台从设计到落地的完整经验 3、具备 ai ag… ‖ [稳定性]…作流引擎中的一项或多项，对提升 agent 执行稳定性、工具调用容错及降低幻觉有实际经验 4、了解常见…,disputed
+JD0207:red_blue,JD0207,腾讯安全-WAF高级后台研发工程师（Agentic WAF 方向）,社招,red_blue,红蓝对抗与攻防演练,sec,,disputed
+JD0207:secure_dev,JD0207,腾讯安全-WAF高级后台研发工程师（Agentic WAF 方向）,社招,secure_dev,安全开发与安全架构（SDL/DevSecOps）,sec,,disputed
+JD0207:security_products,JD0207,腾讯安全-WAF高级后台研发工程师（Agentic WAF 方向）,社招,security_products,安全设备与安全厂商产品,sec,[安全产品]…能力、工程素养与跨团队协作能力，对用 ai 重构安全产品交互与运维范式有强烈热情。…,disputed
+JD0207:tcp_ip,JD0207,腾讯安全-WAF高级后台研发工程师（Agentic WAF 方向）,社招,tcp_ip,TCP/IP 与网络协议基础,net,,disputed
+JD0207:waf,JD0207,腾讯安全-WAF高级后台研发工程师（Agentic WAF 方向）,社招,waf,WAF（Web 应用防火墙）,sec,[waf]…职位名称：腾讯安全-waf高级后台研发工程师（agentic waf 方向… ‖ [waf]…安全-waf高级后台研发工程师（agentic waf 方向） 岗位职责： 1、waf 控制面向 ag…,audit
+JD0207:web_dev,JD0207,腾讯安全-WAF高级后台研发工程师（Agentic WAF 方向）,社招,web_dev,Web 前后端开发,dev,,disputed
+JD0209:cloud,JD0209,AI Infra GPU运维工程师,社招,cloud,云平台与云计算,sys,[云基础设施]…任职要求： 1.本科及以上，5 年以上数据中心或云基础设施运维经验，2 年以上 gpu 平台规模化运维经验…,disputed
+JD0209:embedded,JD0209,AI Infra GPU运维工程师,社招,embedded,嵌入式与底层开发,dev,,disputed
+JD0209:endpoint_security,JD0209,AI Infra GPU运维工程师,社招,endpoint_security,终端/主机安全（EDR 等）,sec,,disputed
+JD0209:ha_performance,JD0209,AI Infra GPU运维工程师,社招,ha_performance,高可用、容灾与性能优化,sys,[稳定性]… 资源池化与实例交付 3.负责软硬件监控、安全与稳定性：搭建 gpu 与宿主机监控告警体系，提升服务器… ‖ [稳定性]…：搭建 gpu 与宿主机监控告警体系，提升服务器稳定性，并且搭建服务器安全保障体系，做好安全防护 4.…,disputed
+JD0209:itil_itsm,JD0209,AI Infra GPU运维工程师,社招,itil_itsm,IT 服务管理（ITIL/工单/流程）,sys,[变更管理]…ma 网络配置与排障 6.具备监控告警体系搭建、变更管理与故障复盘能力，掌握 python/shell … ‖ [sla]…交付：版本灰度、变更窗口与回滚预案、交付验收与 sla 5.支撑上层模型部署验证：k8s gpu 环境…,disputed
+JD0209:llm_app,JD0209,AI Infra GPU运维工程师,社招,llm_app,大模型应用开发（RAG/Agent/提示工程/AI 工具）,ai,,disputed
+JD0209:network_programming,JD0209,AI Infra GPU运维工程师,社招,network_programming,网络编程与高性能网络,dev,[rdma]…u 故障诊断 5.熟悉 ib 或 rocev2 rdma 网络配置与排障 6.具备监控告警体系搭建、变更…,disputed
+JD0209:python,JD0209,AI Infra GPU运维工程师,社招,python,Python,dev,[python]…监控告警体系搭建、变更管理与故障复盘能力，掌握 python/shell 及自动化工具，能接受机房现场与 o…,audit
+JD0209:security_mgmt,JD0209,AI Infra GPU运维工程师,社招,security_mgmt,安全体系建设与安全管理,sec,[安全保障]…机监控告警体系，提升服务器稳定性，并且搭建服务器安全保障体系，做好安全防护 4.负责发布变更与部署交付：…,disputed
+JD0209:software_testing,JD0209,AI Infra GPU运维工程师,社招,software_testing,软件测试,dev,[灰度]…，做好安全防护 4.负责发布变更与部署交付：版本灰度、变更窗口与回滚预案、交付验收与 sla 5.支…,disputed

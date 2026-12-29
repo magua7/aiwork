@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0137",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 17.55,
+ "prompt_chars": 10131,
+ "candidates": [
+  "automation_ops",
+  "cert_cisco",
+  "cert_huawei",
+  "cloud",
+  "communication",
+  "data_analysis",
+  "firewall",
+  "ha_performance",
+  "hardware_ops",
+  "monitoring",
+  "network_arch",
+  "network_services",
+  "professionalism",
+  "python",
+  "routing_switching",
+  "scripting",
+  "sec_ops",
+  "shell_scripting",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"network_arch\", \"network_services\", \"sec_ops\", \"shell_scripting\", \"cloud\", \"monitoring\", \"automation_ops\", \"ha_performance\", \"hardware_ops\", \"python\", \"data_analysis\", \"scripting\", \"cert_huawei\", \"cert_cisco\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"firewall\": \"JD 原文仅提及 ACL 和访问控制概念，未明确出现“防火墙”设备或“防火墙”技能要求，且 ACL 属于路由交换范畴。\",\n\"network_programming\": \"JD 原文未提及 Socket、网络编程等具体开发技能，仅涉及网络运维与协议。\",\n\"version_control\": \"JD 原文未提及 Git、SVN 等版本控制工具。\",\n\"database\": \"JD 原文未提及 MySQL、Oracle 等数据库技能。\",\n\"linux\": \"JD 原文未明确提及 Linux 操作系统（虽隐含在运维中，但根据规则“只依据 JD 原文”，未出现 linux 字样不算）。\",\n\"windows_ad\": \"JD 原文未提及 Windows Server 或 AD 域。\",\n\"containers\": \"JD 原文未提及 Docker、K8s 等容器技术。\",\n\"middleware\": \"JD 原文未提及 Nginx、Tomcat 等中间件。\",\n\"storage\": \"JD 原文未提及存储技术。\",\n\"algorithms\": \"JD 原文未提及算法基础。\",\n\"software_testing\": \"JD 原文未提及软件测试。\",\n\"embedded\": \"JD 原文未提及嵌入式开发。\",\n\"ml_dl\": \"JD 原文未提及机器学习或深度学习。\",\n\"llm_app\": \"JD 原文未提及大模型应用。\",\n\"cert_linux_k8s\": \"JD 原文未提及 RHCE、CKA 等认证。\",\n\"cert_cloud_vendor\": \"JD 原文仅提及“具备阿里云、腾讯云、华为云等公有云网络运维经验”，未明确要求持有相关厂商认证证书。\",\n\"english\": \"JD 原文未提及英语能力要求。\",\n\"documentation\": \"JD 原文未明确提及文档撰写能力（虽隐含在报告中，但无明确词汇）。\",\n\"project_management\": \"JD 原文未明确提及项目管理经验。\",\n\"presales_solution\": \"JD 原文未提及售前或解决方案能力。\",\n\"customer_service\": \"JD 原文未提及客户服务。\"\n},\n\"补充\": [\"network_programming\", \"version_control\", \"linux\", \"database\", \"containers\", \"middleware\", \"storage\", \"algorithms\", \"software_testing\", \"embedded\", \"ml_dl\", \"llm_app\", \"cert_linux_k8s\", \"cert_cloud_vendor\", \"english\", \"documentation\", \"project_management\", \"presales_solution\", \"customer_service\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5278,
+  "completion_tokens": 619,
+  "total_tokens": 5897,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5278
+ },
+ "ok": true
+}

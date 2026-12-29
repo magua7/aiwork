@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0160",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.65,
+ "prompt_chars": 7283,
+ "candidates": [
+  "firewall",
+  "sec_ops",
+  "incident_response",
+  "business_security",
+  "monitoring",
+  "data_analysis",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8\n排除: 9(售前与客户交流非本岗位核心职责); firewall(仅提及联动安全团队，未要求求职者具备防火墙配置技能)\n补充: business_security, data_analysis, monitoring, incident_response, communication, professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3720,
+  "completion_tokens": 66,
+  "total_tokens": 3786,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3720
+ },
+ "ok": true
+}

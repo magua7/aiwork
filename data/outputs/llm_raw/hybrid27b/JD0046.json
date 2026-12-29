@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0046",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 8.94,
+ "prompt_chars": 7771,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "ai_security",
+  "linux",
+  "shell_scripting",
+  "containers",
+  "automation_ops",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "c_cpp",
+  "network_programming",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留：1, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15\n排除：2(仅提及协议与编程，未涉及路由交换设备); 3(仅提及AI技术，未涉及安全); 7(仅提及持续交付，未明确自动化运维工具); 9(仅提及机房建设，非硬件运维); 16(仅提及运维解决方案，非售前)\n补充：golang, database, monitoring, version_control, software_testing, data_analysis, algorithms, scripting, cloud, virtualization, storage, middleware, ha_performance, itil_itsm, office_tools, communication, documentation, professionalism, english, project_management, presales_solution, customer_service, security_fundamentals, firewall, ids_ips, waf, security_products, sec_ops, incident_response, vulnerability_mgmt, pentest, web_security, code_audit, secure_dev, red_blue, security_research, reverse_engineering, malware_analysis, threat_intel, cyber_recon, endpoint_security, data_security, cryptography, iam, business_security, cloud_security, ot_iot_security, ai_security, classified_protection, security_compliance, security_mgmt, cert_huawei, cert_cisco, cert_h3c, cert_cisp, cert_intl_security, cert_softexam, cert_oscp, cert_pmp, cert_ceh, cert_linux_k8s, cert_dengbao, cert_cloud_vendor, cert_english",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3919,
+  "completion_tokens": 319,
+  "total_tokens": 4238,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3919
+ },
+ "ok": true
+}

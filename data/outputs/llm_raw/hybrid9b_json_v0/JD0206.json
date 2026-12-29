@@ -1,0 +1,44 @@
+{
+ "jd_id": "JD0206",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.31,
+ "prompt_chars": 8002,
+ "candidates": [
+  "algorithms",
+  "c_cpp",
+  "cloud",
+  "cloud_security",
+  "communication",
+  "containers",
+  "embedded",
+  "endpoint_security",
+  "golang",
+  "ha_performance",
+  "ids_ips",
+  "linux",
+  "pentest",
+  "professionalism",
+  "secure_dev",
+  "security_products",
+  "web_dev",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"ids_ips\", \"endpoint_security\", \"cloud_security\", \"linux\", \"windows_ad\", \"containers\", \"ha_performance\", \"c_cpp\", \"golang\", \"algorithms\", \"embedded\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"security_products\": \"JD 原文仅提及负责‘产品’的研发，未要求求职者具备安全设备或厂商产品的使用/管理经验，且‘产品’指代的是公司自研的主机安全客户端，非通用安全设备。\",\n\"pentest\": \"JD 原文仅要求‘具备安全攻防经验’，未明确提及‘渗透测试’、'pentest'等具体技能词汇，根据规则不能仅凭行业惯例推测。\",\n\"secure_dev\": \"JD 原文未提及‘安全开发’、'SDL'、'DevSecOps'等具体安全架构或流程要求，仅提及‘安全攻防经验’。\",\n\"web_dev\": \"JD 原文明确为‘主机安全客户端’开发，未提及 Web 前后端开发技能，且‘Web’一词在原文中未作为技能要求出现。\"\n},\n\"补充\": [\"network_programming\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4053,
+  "completion_tokens": 251,
+  "total_tokens": 4304,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4053
+ },
+ "ok": true
+}

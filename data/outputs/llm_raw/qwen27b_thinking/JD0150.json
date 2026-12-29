@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0150",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 345.49,
+ "prompt_chars": 7062,
+ "content": ".\n            *   `version_control`: Not mentioned.\n            *   `scripting`: \"Shell 脚本\", \"Python\", \"go\". Specific languages are better. `scripting` is generic. I will use specific ones.\n            *   `documentation`: Not explicitly mentioned (though \"输出可复用的排错方法论\" implies some, but not \"文档撰写\").\n            *   `english`: Not mentioned.\n\n    *   **Refining Skills List:**\n        *   `tcp_ip`: \"TCP/IP 协议栈\", \"TCP/UDP...报文\".\n        *   `routing_switching`: \"交换机/路由器\", \"OSPF、BGP\", \"VLAN/STP/MSTP\".\n        *   `network_arch`: \"Overlay/SDN 组网技术\", \"数据中心基础网络\".\n        *   `packet_analysis`: \"tcpdump/Wireshark\", \"抓包分析\".\n        *   `firewall`: \"防火墙基础策略\", \"ACL\".\n        *   `linux`: \"Linux 常用命令\".\n        *   `shell_scripting`: \"Shell 脚本\".\n        *   `python`: \"Python\".\n        *   `golang`: \"go\".\n        *   `monitoring`: \"网络监控体系\", \"日常监控\".\n        *   `communication`: \"沟通顺畅\", \"跨团队协作\".\n        *   `professionalism`: \"抗压能力强\".\n\n    *   **Check Constraints:**\n        *   \"只出现在公司介绍、福利、办公环境里的不算\" -> All are in Responsibilities/Requirements.\n        *   \"熟悉\"\"了解\"\"掌握\"\"用过\"都算提到\" -> JD uses \"熟练掌握\", \"熟悉\", \"了解\", \"能熟练操作\". All count.\n        *   \"JD 没有提到的不要选\" -> Ensure no hallucination.\n        *   \"词表里没有对应项的技能不要硬凑\" -> Ensure IDs match the table.\n\n    *   **Final Check on Job Category:**\n        *   JD Title: 运维工程师（网络）.\n        *   Category Options: 安全攻防研究，安全研发，安全运营服务，安全管理合规，网络工程，运维/技术支持，其他.\n        *   \"网络工程\" definition: \"网络工程师、网络规划/建设/运维、数通、无线网络、网络研发\".\n        *   \"运维/技术支持\" definition: \"系统运维、IT 运维、云平台/算力运维、DevOps/SRE、实施与技术支持（非安全产品）\".\n        *   The role is heavily network protocol and device focused (RoCE, BGP, OSPF, Switches, Routers). While it says \"运维\", the specific domain is \"网络\". \"网络工程\" explicitly includes \"网络规划/建设/运维\". \"运维/技术支持\" focuses on System/IT/Cloud/DevOps. Given the heavy network engineering content (Routing, Switching, Protocols), \"网络工程\" is the precise category.\n        *   Wait, is \"运维工程师\" automatically \"运维/技术支持\"? The category \"网络工程\" includes \"网络...运维\". The category \"运维/技术支持\" includes \"系统运维...\". Since the core skill is Network Engineering (Routing, Switching, Protocols), \"网络工程\" is more specific and accurate according to the provided definitions.\n        *   Decision: **网络工程**.\n\n    *   **Final Check on Experience:**\n        *   Header: \"【招聘类型】校招\".\n        *   Rule: \"应届/在校：...或属于校招/实习岗位且没有写年限要求\".\n        *   Decision: **应届/在校**.\n\n    *   **Final Check on Education:**\n        *   Text: \"本科及以上学历\".\n        *   Decision: **本科",
+ "reasoning_chars": 9950,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3627,
+  "completion_tokens": 3872,
+  "total_tokens": 7499,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3073
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3627
+ },
+ "ok": true
+}

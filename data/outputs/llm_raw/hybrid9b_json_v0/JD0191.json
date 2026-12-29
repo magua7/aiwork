@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0191",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.0,
+ "prompt_chars": 6582,
+ "candidates": [
+  "endpoint_security",
+  "monitoring",
+  "presales_solution",
+  "reverse_engineering",
+  "sec_ops",
+  "secure_dev",
+  "security_mgmt",
+  "security_research"
+ ],
+ "content": "{\n\"保留\": [\"security_research\", \"reverse_engineering\", \"endpoint_security\", \"security_mgmt\"],\n\"排除\": {\n\"sec_ops\": \"JD 原文仅提及‘建设客户端侧安全监控感知能力’，属于构建能力或系统建设范畴，未明确要求求职者具备‘安全运营与安全监控’（如 SOC、告警处置、态势感知等）的实操经验或技能。\",\n\"secure_dev\": \"JD 原文未提及‘安全开发’、'SDL'、'DevSecOps'、'安全编码’或‘威胁建模’等关键词，且‘客户端安全工程师’职位侧重漏洞分析与逆向，而非安全架构设计或安全编码。\",\n\"monitoring\": \"JD 原文提及‘建设客户端侧安全监控感知能力’，这是岗位职责（要做什么），而非任职要求（求职者要会什么）。根据规则，只在职责里出现、要求里没写的（且非明确技能要求）不算。\",\n\"presales_solution\": \"JD 原文提及‘形成可落地的客户端安全解决方案’，这是指技术方案的落地实施，而非售前销售、招投标或客户交流等售前业务技能。\"\n},\n\"补充\": [\"security_compliance\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3279,
+  "completion_tokens": 256,
+  "total_tokens": 3535,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3279
+ },
+ "ok": true
+}

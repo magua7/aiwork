@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0150",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.4,
+ "prompt_chars": 9115,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "packet_analysis",
+  "firewall",
+  "linux",
+  "shell_scripting",
+  "monitoring",
+  "automation_ops",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "golang",
+  "network_programming",
+  "data_analysis",
+  "scripting",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19\n排除: 1(专业背景非技能要求); 19(原文为任职要求描述，非具体技能点)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4800,
+  "completion_tokens": 79,
+  "total_tokens": 4879,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4800
+ },
+ "ok": true
+}

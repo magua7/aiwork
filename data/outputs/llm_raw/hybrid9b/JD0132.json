@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0132",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.61,
+ "prompt_chars": 8289,
+ "candidates": [
+  "pentest",
+  "secure_dev",
+  "security_research",
+  "security_mgmt",
+  "linux",
+  "virtualization",
+  "python",
+  "scripting",
+  "llm_app",
+  "communication",
+  "presales_solution"
+ ],
+ "content": "保留: 5,6,7,8,9,10\n排除: 1(仅提及基础知识，未要求技能)；2(仅提及SDL工作流，未要求安全开发技能)；3(仅提及漏洞分析，未要求研究技能)；4(仅提及解决方案验证，未要求体系建设)；11(仅提及解决方案，未要求售前技能)\n补充: security_fundamentals, secure_dev, scripting, llm_app, linux, virtualization, python, communication",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4214,
+  "completion_tokens": 107,
+  "total_tokens": 4321,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4214
+ },
+ "ok": true
+}

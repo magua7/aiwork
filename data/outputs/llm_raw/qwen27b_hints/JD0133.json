@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0133",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.96,
+ "prompt_chars": 7164,
+ "content": "{\n\"岗位类别\": \"运维/技术支持\",\n\"学历要求\": \"本科\",\n\"经验要求\": \"未提及\",\n\"技能\": [\n\"linux\",\n\"shell_scripting\",\n\"tcp_ip\",\n\"routing_switching\",\n\"network_services\",\n\"packet_analysis\",\n\"python\",\n\"version_control\",\n\"monitoring\",\n\"database\",\n\"containers\",\n\"communication\",\n\"documentation\",\n\"professionalism\",\n\"hardware_ops\",\n\"office_tools\",\n\"cert_linux_k8s\",\n\"cert_cisco\",\n\"cert_softexam\",\n\"ai_security\"\n]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3672,
+  "completion_tokens": 137,
+  "total_tokens": 3809,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3672
+ },
+ "ok": true
+}

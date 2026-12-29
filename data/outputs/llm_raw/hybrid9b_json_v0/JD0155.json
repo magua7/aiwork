@@ -1,0 +1,31 @@
+{
+ "jd_id": "JD0155",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.24,
+ "prompt_chars": 6454,
+ "candidates": [
+  "c_cpp",
+  "communication",
+  "cryptography",
+  "data_security",
+  "python"
+ ],
+ "content": "{\n\"保留\": [\"data_security\", \"cryptography\", \"python\", \"c_cpp\", \"communication\"],\n\"排除\": {},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3218,
+  "completion_tokens": 35,
+  "total_tokens": 3253,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3218
+ },
+ "ok": true
+}

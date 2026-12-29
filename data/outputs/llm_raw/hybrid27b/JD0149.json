@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0149",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.85,
+ "prompt_chars": 7508,
+ "candidates": [
+  "linux",
+  "shell_scripting",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "scripting",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,11,12,13,14\n排除: 7(仅描述排查问题场景，非技能要求);8(仅描述排查问题场景，非技能要求);9(仅描述运维流程，非ITIL技能要求);10(仅描述排查问题场景，非硬件运维技能要求)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3784,
+  "completion_tokens": 87,
+  "total_tokens": 3871,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3784
+ },
+ "ok": true
+}

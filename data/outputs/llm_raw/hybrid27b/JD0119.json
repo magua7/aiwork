@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0119",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 11.29,
+ "prompt_chars": 7799,
+ "candidates": [
+  "tcp_ip",
+  "linux",
+  "cloud",
+  "containers",
+  "automation_ops",
+  "database",
+  "ha_performance",
+  "python",
+  "golang",
+  "web_dev",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留：1,2,4,6,8,9,10,11,12,13\n排除：3(云原生是优先条件，非明确云平台要求);5(自动化是目标，未要求特定工具);7(稳定性是目标，非高可用技能要求);14(无项目管理要求);15(无售前要求)\n补充：scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3869,
+  "completion_tokens": 83,
+  "total_tokens": 3952,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3869
+ },
+ "ok": true
+}

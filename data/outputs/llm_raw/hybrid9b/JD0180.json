@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0180",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.24,
+ "prompt_chars": 7770,
+ "candidates": [
+  "business_security",
+  "ai_security",
+  "security_compliance",
+  "monitoring",
+  "algorithms",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11\n排除: 1(专业背景非技能要求); 2(专业背景非技能要求); 3(策略设计非合规技能); 11(专业背景非技能要求)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3954,
+  "completion_tokens": 71,
+  "total_tokens": 4025,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3954
+ },
+ "ok": true
+}

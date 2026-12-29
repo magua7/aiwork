@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0113",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.11,
+ "prompt_chars": 7911,
+ "candidates": [
+  "automation_ops",
+  "containers",
+  "cryptography",
+  "data_analysis",
+  "data_security",
+  "database",
+  "firewall",
+  "llm_app",
+  "middleware",
+  "monitoring",
+  "pentest",
+  "presales_solution",
+  "security_compliance",
+  "security_research",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"containers\", \"monitoring\", \"automation_ops\", \"database\", \"middleware\", \"web_dev\", \"llm_app\"],\n\"排除\": {\n\"firewall\": \"JD 仅提及制定数据安全策略和权限管理，未明确要求防火墙设备或策略配置能力。\",\n\"pentest\": \"JD 强调平台运维、网关管理和安全策略制定，未提及渗透测试或攻防工具实战经验。\",\n\"security_research\": \"JD 要求制定规范和策略，未要求漏洞挖掘或安全研究能力。\",\n\"data_security\": \"JD 仅提及制定数据安全策略，未明确要求数据安全领域的专业技能（如脱敏、分类分级等）。\",\n\"cryptography\": \"JD 仅提及密钥管理，未要求密码学算法或加密技术专业知识。\",\n\"security_compliance\": \"JD 提及审计，但未明确要求合规管理、风险管理或相关体系建设的技能。\",\n\"data_analysis\": \"JD 提及成本可视化，但未要求数据分析或大数据处理能力。\",\n\"presales_solution\": \"JD 提及作为 POC 和赋能者，但未明确要求售前解决方案编写或客户交流技能。\"\n},\n\"补充\": [\"linux\", \"shell_scripting\", \"network_programming\", \"version_control\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3999,
+  "completion_tokens": 265,
+  "total_tokens": 4264,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3999
+ },
+ "ok": true
+}

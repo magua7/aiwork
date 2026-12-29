@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0071",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.82,
+ "prompt_chars": 7205,
+ "candidates": [
+  "c_cpp",
+  "embedded",
+  "ha_performance",
+  "hardware_ops",
+  "linux",
+  "llm_app",
+  "ml_dl",
+  "network_programming",
+  "network_services",
+  "python",
+  "routing_switching",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"network_programming\", \"linux\", \"c_cpp\", \"python\", \"embedded\"],\n\"排除\": {\n\"tcp_ip\": \"JD 仅提及'网络基本原理'和'交换机侧负载均衡'，未明确提及 TCP/IP 协议栈或具体协议细节，且'负载均衡'在职责中属于网络功能而非协议基础要求。\",\n\"routing_switching\": \"JD 仅提及'交换机侧负载均衡'，未要求路由交换设备配置或路由协议知识。\",\n\"network_services\": \"JD 提及'负载均衡'，但未要求 DNS/DHCP/VPN 等具体网络服务配置或管理。\",\n\"ha_performance\": \"JD 提及'优化'和'问题定位'，但未明确要求高可用、容灾或性能调优的通用能力，更多聚焦于通信库本身的性能。\",\n\"hardware_ops\": \"JD 提及'硬件'驱动开发，属于底层开发范畴，而非机房、桌面运维或硬件维护工作。\",\n\"ml_dl\": \"JD 提及'支撑大模型训练'，但岗位核心是网络研发，未要求求职者具备机器学习或深度学习算法开发能力。\",\n\"llm_app\": \"JD 提及'支撑大模型训练'，但岗位核心是网络研发，未要求求职者具备大模型应用开发（如 RAG、Agent）能力。\"\n},\n\"补充\": [\"network_arch\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3640,
+  "completion_tokens": 300,
+  "total_tokens": 3940,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3640
+ },
+ "ok": true
+}

@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0181",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.29,
+ "prompt_chars": 7203,
+ "candidates": [
+  "ai_security",
+  "business_security",
+  "communication",
+  "data_analysis",
+  "llm_app",
+  "ml_dl",
+  "professionalism"
+ ],
+ "content": "{\n\"保留\": [\"ai_security\", \"ml_dl\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"business_security\": \"JD 原文仅提及‘内容安全’、‘违规识别’、‘生态治理’等具体业务场景，未出现‘风控’、‘反作弊’、‘反欺诈’等该技能词表定义的核心关键词，且‘内容安全’在 AI 安全语境下通常归类为 AI 安全而非通用的业务风控。\",\n\"data_analysis\": \"JD 原文中‘数据分析’仅作为‘通过数据分析驱动模型优化’的手段出现，属于通用能力描述，未明确提及‘数据挖掘’、‘数据统计’、‘可视化’或‘大数据’等该技能词表定义的核心关键词，且上下文完全围绕模型训练与优化，非独立的数据分析岗位。\",\n\"network_programming\": \"JD 原文未提及‘网络编程’、'socket'、'epoll'等关键词，且岗位核心为多模态大模型算法，无网络编程相关职责描述。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3633,
+  "completion_tokens": 235,
+  "total_tokens": 3868,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3633
+ },
+ "ok": true
+}

@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0053",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 15.66,
+ "prompt_chars": 7377,
+ "candidates": [
+  "tcp_ip",
+  "packet_analysis",
+  "sec_ops",
+  "threat_intel",
+  "cyber_recon",
+  "shell_scripting",
+  "python",
+  "golang",
+  "network_programming",
+  "data_analysis",
+  "documentation",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,4,5,6,7,8,10,11,12\n排除: 3(仅描述经验背景，非明确技能要求);9(原文未提及网络编程或高性能网络)\n补充: vulnerability_mgmt,security_research",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3709,
+  "completion_tokens": 61,
+  "total_tokens": 3770,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3709
+ },
+ "ok": true
+}

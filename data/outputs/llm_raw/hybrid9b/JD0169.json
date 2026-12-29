@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0169",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.19,
+ "prompt_chars": 7640,
+ "candidates": [
+  "firewall",
+  "incident_response",
+  "business_security",
+  "database",
+  "python",
+  "java",
+  "web_dev",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 5,6,8,9,10,11,12\n排除: 1(制定策略非防火墙配置); 2(响应事件非安全运营监控); 3(业务场景非反作弊); 4(SQL 已覆盖); 7(大模型非 Web 开发)\n补充: ml_dl, llm_app, data_analysis, communication, professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3843,
+  "completion_tokens": 83,
+  "total_tokens": 3926,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3843
+ },
+ "ok": true
+}

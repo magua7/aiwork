@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0143",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.25,
+ "prompt_chars": 7317,
+ "candidates": [
+  "cyber_recon",
+  "windows_ad",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "office_tools",
+  "communication",
+  "professionalism",
+  "customer_service"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9\n排除: 1(办公部署与资产盘点非网络测绘); 3(系统安装与故障排查非高可用); 2(系统安装与故障排查非域环境); 4(值班安排非ITIL流程); 5(外设维护非机房硬件运维); 6(办公软件故障排查非Office工具使用); 7(沟通表达非团队协作); 8(责任心非学习能力); 9(服务意识非售后支持)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3705,
+  "completion_tokens": 118,
+  "total_tokens": 3823,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3705
+ },
+ "ok": true
+}

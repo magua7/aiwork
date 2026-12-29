@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0204",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.8,
+ "prompt_chars": 7388,
+ "candidates": [
+  "firewall",
+  "ai_security",
+  "security_compliance",
+  "windows_ad",
+  "virtualization",
+  "ha_performance",
+  "c_cpp",
+  "data_analysis",
+  "embedded",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 4,5,6,7,8,9,10,11\n排除: 1(仅出现策略一词，非防火墙技能);2(仅出现安全对抗，非 AI 安全);3(仅出现风险评估，非合规审计)\n补充: linux,shell_scripting,security_fundamentals,endpoint_security,code_audit,version_control,software_testing",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3775,
+  "completion_tokens": 82,
+  "total_tokens": 3857,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3775
+ },
+ "ok": true
+}

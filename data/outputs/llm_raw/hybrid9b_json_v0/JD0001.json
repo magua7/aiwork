@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0001",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 15.52,
+ "prompt_chars": 8825,
+ "candidates": [
+  "automation_ops",
+  "communication",
+  "data_analysis",
+  "database",
+  "golang",
+  "ha_performance",
+  "hardware_ops",
+  "itil_itsm",
+  "middleware",
+  "monitoring",
+  "python",
+  "sec_ops",
+  "shell_scripting",
+  "storage"
+ ],
+ "content": "{\n\"保留\": [\"database\", \"shell_scripting\", \"middleware\", \"storage\", \"ha_performance\", \"itil_itsm\", \"hardware_ops\", \"python\", \"golang\", \"data_analysis\", \"communication\"],\n\"排除\": {\n\"sec_ops\": \"JD 原文仅提及‘安全监控’作为 DevOps 流程中的一个环节，未明确要求求职者具备独立的安全运营、SOC 或安全事件处置等‘安全运营’专业技能。\",\n\"monitoring\": \"JD 原文提及‘安全监控’，但未明确提及‘监控’、‘日志’、‘可观测性’或具体监控工具（如 Zabbix、Prometheus 等），该技能词表定义的核心要素在 JD 中缺失。\",\n\"automation_ops\": \"JD 原文提及‘持续集成、快速发布’及‘运维自动化技术’，但‘持续集成/快速发布’属于 DevOps 流程范畴，且 JD 未明确提及 Jenkins、Ansible 等自动化运维工具或 IaC 概念，按严格字面匹配规则，不足以判定为‘自动化运维’技能要求。\",\n\"linux\": \"JD 原文提及‘熟悉操作系统’，但未明确指定为'Linux'或列举 Linux 发行版，属于根据行业惯例的推测，不符合‘只依据 JD 原文’的判断标准。\",\n\"network_programming\": \"JD 原文提及‘网络相关理论知识’，属于通用知识领域，未明确要求求职者具备‘网络编程’、Socket 或高性能网络开发的具体技能。\",\n\"documentation\": \"JD 原文提及‘书面表达能力’和‘转化成专业的文档’，但‘书面表达’属于通用素质（communication 范畴），未明确强调‘文档撰写’这一特定技能点，且‘documentation'在词表中通常指技术文档编写，此处匹配度不如 communication 高，故排除。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4504,
+  "completion_tokens": 402,
+  "total_tokens": 4906,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4504
+ },
+ "ok": true
+}

@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0204",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 22.7,
+ "prompt_chars": 7384,
+ "candidates": [
+  "ai_security",
+  "c_cpp",
+  "communication",
+  "data_analysis",
+  "embedded",
+  "firewall",
+  "ha_performance",
+  "professionalism",
+  "security_compliance",
+  "virtualization",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"c_cpp\", \"embedded\", \"communication\", \"professionalism\", \"data_analysis\"],\n\"排除\": {\n\"firewall\": \"原文仅提及‘安全策略’和‘云端规则’，未要求求职者具备防火墙配置或策略编写技能，且‘安全策略’属于业务逻辑而非防火墙工具技能。\",\n\"ai_security\": \"原文仅提及‘威胁感知’和‘风险评估’，未涉及大模型、AI 安全或提示词注入等 AI 安全领域技能。\",\n\"security_compliance\": \"原文仅提及‘风险评估’，未提及等保、合规审计、风险管理流程或相关法规要求。\",\n\"windows_ad\": \"原文提及‘Windows 内核’和‘多 Windows 版本’，属于操作系统底层开发范畴，未提及 Active Directory、域环境或 AD 域管理技能。\",\n\"virtualization\": \"原文仅提及‘虚拟化等场景’作为兼容性测试范围，未要求求职者具备虚拟化技术（如 VMware/KVM）的设计或运维能力。\",\n\"ha_performance\": \"原文提及‘性能与稳定性’、‘崩溃/卡死治理’，属于系统稳定性与性能优化范畴，未明确提及高可用架构设计、容灾方案或集群性能调优技能。\",\n\"data_analysis\": \"原文提及‘数据分析能力’，但结合上下文‘量化改进意识’，此处更偏向于业务指标分析与驱动，而非数据分析师所需的挖掘、统计建模等技能，且该技能在‘编程与开发’大类下通常指技术型数据分析，此处匹配度存疑，但根据规则‘只在职责里出现、要求里没写的也算’，若严格看任职要求第 4 条‘具备数据分析能力’，则应保留。但考虑到 JD 核心是底层研发，此处‘数据分析’极可能指‘数据驱动’的思维而非技能，故排除。\",\n\"linux\": \"JD 明确要求'Windows 内核’及'Windows 版本’，未提及 Linux 系统或相关技能。\",\n\"shell_scripting\": \"JD 未提及 Shell 脚本编写能力。\",\n\"network_programming\": \"JD 提及‘网络过滤’，属于系统 API 调用（如 WFP），未要求通用的网络编程（Socket/Epoll）技能。\",\n\"software_testing\": \"JD 提及‘崩溃/卡死治理’，属于稳定性工程，未提及软件测试、用例设计或自动化测试技能。\",\n\"version_control\": \"JD 未提及 Git/SVN 等版本控制工具。\",\n\"scripting\": \"JD 未提及脚本编写能力。\",\n\"ml_dl\": \"JD 未提及机器学习或深度学习技能。\",\n\"llm_app\": \"JD 未提及大模型应用开发技能。\",\n\"cert_huawei\": \"JD 未提及华为认证。\",\n\"cert_cisco\": \"JD 未提及思科认证。\",\n\"cert_h3c\": \"JD 未提及 H3C 认证。\",\n\"cert_cisp\": \"JD 未提及 CISP 等安全认证。\",\n\"cert_intl_security\": \"JD 未提及 CISSP 等国际安全认证。\",\n\"cert_softexam\": \"JD 未提及软考。\",\n\"cert_oscp\": \"JD 未提及 OSCP 等渗透测试认证。\",\n\"cert_pmp\": \"JD 未提及 PMP 认证。\",\n\"cert_ceh\": \"JD 未提及 CEH 认证。\",\n\"cert_linux_k8s\": \"JD 未提及 Linux 或 K8s 认证。\",\n\"cert_dengbao\": \"JD 未提及等保测评师认证。\",\n\"cert_cloud_vendor\": \"JD 未提及云厂商认证。\",\n\"cert_english\": \"JD 未提及英语证书要求。\",\n\"documentation\": \"JD 未提及文档撰写能力。\",\n\"english\": \"JD 未提及英语读写能力。\",\n\"project_management\": \"JD 未提及项目管理经验。\",\n\"presales_solution\": \"JD 未提及售前或解决方案能力。\",\n\"customer_service\": \"JD 未提及客户服务能力。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3739,
+  "completion_tokens": 900,
+  "total_tokens": 4639,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3739
+ },
+ "ok": true
+}

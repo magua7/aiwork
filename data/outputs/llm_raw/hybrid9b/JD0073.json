@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0073",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.89,
+ "prompt_chars": 7087,
+ "candidates": [
+  "firewall",
+  "vulnerability_mgmt",
+  "data_security",
+  "ai_security",
+  "security_compliance",
+  "llm_app",
+  "communication"
+ ],
+ "content": "保留: 1,3,4,5,6,7\n排除: 2(原文仅描述任务场景，未要求求职者具备漏洞扫描技能); 无\n补充: ai_security, data_security, security_compliance",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3615,
+  "completion_tokens": 48,
+  "total_tokens": 3663,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3615
+ },
+ "ok": true
+}

@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0075",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 18.73,
+ "prompt_chars": 7808,
+ "candidates": [
+  "algorithms",
+  "business_security",
+  "code_audit",
+  "data_analysis",
+  "iam",
+  "ids_ips",
+  "java",
+  "ot_iot_security",
+  "pentest",
+  "python",
+  "sec_ops",
+  "secure_dev",
+  "security_compliance",
+  "security_research",
+  "shell_scripting",
+  "software_testing",
+  "tcp_ip",
+  "waf",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"ids_ips\", \"waf\", \"sec_ops\", \"pentest\", \"web_security\", \"code_audit\", \"security_research\", \"iam\", \"business_security\", \"shell_scripting\", \"python\", \"java\", \"software_testing\", \"data_analysis\"],\n\"排除\": {\n\"secure_dev\": \"JD 仅提到‘代码安全审计’和‘二次开发’，未明确提及‘安全开发’、'SDL'或'DevSecOps'等 secure_dev 核心概念，且‘二次开发’属于编程能力而非安全架构能力。\",\n\"algorithms\": \"JD 仅要求‘良好的编码能力’，未明确要求‘数据结构与算法’或‘算法基础’。\",\n\"ot_iot_security\": \"JD 仅提及‘移动安全’，未提及‘工控’、‘物联网’或‘车联网’。\",\n\"security_compliance\": \"JD 未提及‘合规’、‘审计’（指合规审计）、‘风险管理’或相关标准（如等保、ISO）。\",\n\"network_programming\": \"JD 未提及‘网络编程’、'socket'或'epoll'。\",\n\"version_control\": \"JD 未提及'Git'、'SVN'或‘版本控制’。\",\n\"documentation\": \"JD 未提及‘文档撰写’或‘报告撰写’。\",\n\"english\": \"JD 未提及‘英语’能力要求。\",\n\"project_management\": \"JD 未提及‘项目管理’。\",\n\"communication\": \"JD 未提及‘沟通’或‘团队协作’。\",\n\"professionalism\": \"JD 未提及‘学习能力’、‘责任心’等通用素质。\",\n\"cert_huawei\": \"JD 未提及华为认证。\",\n\"cert_cisco\": \"JD 未提及思科认证。\",\n\"cert_h3c\": \"JD 未提及 H3C 认证。\",\n\"cert_cisp\": \"JD 未提及 CISP 等国内安全认证。\",\n\"cert_intl_security\": \"JD 未提及 CISSP 等国际安全认证。\",\n\"cert_softexam\": \"JD 未提及软考。\",\n\"cert_oscp\": \"JD 未提及 OSCP 等认证。\",\n\"cert_pmp\": \"JD 未提及 PMP。\",\n\"cert_ceh\": \"JD 未提及 CEH。\",\n\"cert_linux_k8s\": \"JD 未提及 Linux 或 K8s 认证。\",\n\"cert_dengbao\": \"JD 未提及等保测评师。\",\n\"cert_cloud_vendor\": \"JD 未提及云厂商认证。\",\n\"cert_english\": \"JD 未提及英语证书。\",\n\"linux\": \"JD 仅提及‘熟悉操作系统’，未明确指定'Linux'系统。\",\n\"virtualization\": \"JD 未提及‘虚拟化’技术。\",\n\"cloud\": \"JD 未提及‘云平台’或‘云计算’。\",\n\"containers\": \"JD 未提及‘容器’或'Kubernetes'。\",\n\"monitoring\": \"JD 未提及‘监控’或‘日志’。\",\n\"automation_ops\": \"JD 未提及‘自动化运维’或'CI/CD'。\",\n\"database\": \"JD 未提及‘数据库’。\",\n\"middleware\": \"JD 未提及‘中间件’。\",\n\"storage\": \"JD 未提及‘存储’技术。\",\n\"ha_performance\": \"JD 未提及‘高可用’或‘性能优化’。\",\n\"itil_itsm\": \"JD 未提及'ITIL'。\",\n\"hardware_ops\": \"JD 未提及‘硬件’或‘机房’运维。\",\n\"office_tools\": \"JD 未提及‘办公软件’。\",\n\"ml_dl\": \"JD 未提及‘机器学习’或‘深度学习’。\",\n\"llm_app\": \"JD 未提及‘大模型应用’。\",\n\"network_arch\": \"JD 未提及‘网络规划’或‘网络设计’。\",\n\"packet_analysis\": \"JD 未提及‘抓包’或‘流量分析’。\",\n\"network_services\": \"JD 未提及'DNS'、'DHCP'等具体网络服务。\",\n\"routing_switching\": \"JD 未提及‘路由交换’或‘路由器/交换机’配置。\",\n\"firewall\": \"JD 仅提及'WAF'和‘企业安全网关’，未明确提及通用‘防火墙’或'iptables'。\",\n\"reverse_engineering\": \"JD 未提及‘逆向工程’。\",\n\"malware_analysis\": \"JD 未提及‘恶意样本’或‘病毒分析’。\",\n\"threat_intel\": \"JD 未提及‘威胁情报’。\",\n\"cyber_recon\": \"JD 未提及‘网络空间测绘’。\",\n\"endpoint_security\": \"JD 未提及‘终端安全’或'EDR'。\",\n\"cryptography\": \"JD 未提及‘密码学’。\",\n\"scripting\": \"JD 已明确列出 Shell/Python/Java/Lua，scripting 作为泛指脚本能力已被具体语言覆盖，且 JD 未单独强调‘脚本编写能力’这一通用项。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3967,
+  "completion_tokens": 1160,
+  "total_tokens": 5127,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3967
+ },
+ "ok": true
+}

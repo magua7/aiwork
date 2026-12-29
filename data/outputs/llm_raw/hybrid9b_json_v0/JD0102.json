@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0102",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 10.73,
+ "prompt_chars": 7101,
+ "candidates": [
+  "automation_ops",
+  "communication",
+  "database",
+  "documentation",
+  "ha_performance",
+  "incident_response",
+  "linux",
+  "monitoring",
+  "presales_solution",
+  "professionalism",
+  "project_management"
+ ],
+ "content": "{\n\"保留\": [\"incident_response\", \"linux\", \"monitoring\", \"database\", \"communication\", \"documentation\", \"professionalism\"],\n\"排除\": {\n\"automation_ops\": \"JD 原文仅提及“系统部署”，未出现 CI/CD、IaC、Jenkins、Ansible 等自动化运维或持续集成相关关键词。\",\n\"ha_performance\": \"JD 原文提及“系统优化”和“风险预防”，但未出现“高可用”、“容灾”、“集群”、“性能调优”等明确的高可用与性能优化技能关键词。\",\n\"project_management\": \"JD 原文提及“项目/实习经历”，但这是指候选人的经历背景，而非要求候选人具备“项目管理”、“进度管理”或“项目协调”等技能。\",\n\"presales_solution\": \"JD 原文提及“输出优化建议”，这是内部运维的技术建议，并非“售前”、“解决方案销售”或“客户交流”等售前技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3559,
+  "completion_tokens": 216,
+  "total_tokens": 3775,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3559
+ },
+ "ok": true
+}

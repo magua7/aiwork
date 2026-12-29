@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0041",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.75,
+ "prompt_chars": 7354,
+ "candidates": [
+  "cloud",
+  "communication",
+  "customer_service",
+  "database",
+  "presales_solution",
+  "professionalism",
+  "python"
+ ],
+ "content": "{\"保留\": [\"database\", \"python\", \"communication\", \"professionalism\", \"presales_solution\", \"customer_service\"], \"排除\": {\"cloud\": \"命中片段出现在【公司亮点】的业务定位描述中，属于公司背景介绍，非对求职者技能的要求。\"}, \"补充\": []}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3765,
+  "completion_tokens": 61,
+  "total_tokens": 3826,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3765
+ },
+ "ok": true
+}

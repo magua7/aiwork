@@ -1,0 +1,30 @@
+{
+ "jd_id": "JD0037",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.19,
+ "prompt_chars": 6411,
+ "candidates": [
+  "routing_switching",
+  "ha_performance",
+  "hardware_ops",
+  "network_programming"
+ ],
+ "content": "保留：1,2,3\n排除：4(原文指设备维护优化，非网络编程)\n补充：network_services,packet_analysis,security_fundamentals",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3211,
+  "completion_tokens": 35,
+  "total_tokens": 3246,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3211
+ },
+ "ok": true
+}

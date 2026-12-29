@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0190",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.73,
+ "prompt_chars": 6706,
+ "candidates": [
+  "business_security",
+  "incident_response",
+  "pentest",
+  "presales_solution",
+  "secure_dev",
+  "security_compliance",
+  "security_research",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"incident_response\", \"pentest\", \"web_security\", \"security_research\"],\n\"排除\": {\n\"secure_dev\": \"JD 仅要求‘具备一定开发能力’和‘独立开发简单安全工具’，未明确提及‘安全开发’、'SDL'、'DevSecOps'等 secure_dev 核心关键词，且开发能力属于通用编程技能，不足以匹配该特定安全架构技能。\",\n\"business_security\": \"JD 提到的‘业务安全风险’是泛指所有业务层面的安全，未特指‘风控’、‘反作弊’、‘反欺诈’等业务安全领域的具体技能。\",\n\"presales_solution\": \"JD 中‘制定可行解决方案’指技术方案的制定与落地，属于技术实施范畴，未涉及‘售前’、‘客户交流’、‘投标’等售前业务技能。\",\n\"security_compliance\": \"JD 中的‘安全风险评估’是技术层面的风险识别，未提及‘合规’、‘审计’、‘风险管理’等 security_compliance 领域的特定要求。\"\n},\n\"补充\": [\"code_audit\", \"cryptography\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3360,
+  "completion_tokens": 242,
+  "total_tokens": 3602,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3360
+ },
+ "ok": true
+}

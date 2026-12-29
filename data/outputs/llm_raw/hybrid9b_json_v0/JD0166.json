@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0166",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.0,
+ "prompt_chars": 6772,
+ "candidates": [
+  "business_security",
+  "communication",
+  "data_analysis",
+  "database",
+  "monitoring",
+  "professionalism",
+  "python",
+  "sec_ops",
+  "security_compliance"
+ ],
+ "content": "{\n\"保留\": [\"sec_ops\", \"business_security\", \"security_compliance\", \"monitoring\", \"database\", \"python\", \"data_analysis\", \"communication\", \"professionalism\"],\n\"排除\": {},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3354,
+  "completion_tokens": 51,
+  "total_tokens": 3405,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3354
+ },
+ "ok": true
+}

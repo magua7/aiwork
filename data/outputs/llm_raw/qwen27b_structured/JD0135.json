@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0135",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 36.06,
+ "prompt_chars": 8502,
+ "content": "{\n\"学历要求\": \"未提及\",\n\"岗位类别\": \"安全运营服务\",\n\"技能\": [\n\"security_fundamentals\",\n\"firewall\",\n\"sec_ops\",\n\"incident_response\",\n\"vulnerability_mgmt\",\n\"pentest\",\n\"web_security\",\n\"code_audit\",\n\"secure_dev\",\n\"red_blue\",\n\"security_research\",\n\"endpoint_security\",\n\"data_security\",\n\"iam\",\n\"business_security\",\n\"cloud_security\",\n\"ai_security\",\n\"security_compliance\",\n\"security_mgmt\",\n\"linux\",\n\"shell_scripting\",\n\"cloud\",\n\"containers\",\n\"monitoring\",\n\"automation_ops\",\n\"middleware\",\n\"python\",\n\"golang\",\n\"llm_app\",\n\"communication\",\n\"documentation\",\n\"professionalism\",\n\"project_management\"\n],\n\"经验要求\": \"3-5年\"\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4417,
+  "completion_tokens": 204,
+  "total_tokens": 4621,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4417
+ },
+ "ok": true
+}

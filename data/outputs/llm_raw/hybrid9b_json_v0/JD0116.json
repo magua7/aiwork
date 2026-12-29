@@ -1,0 +1,29 @@
+{
+ "jd_id": "JD0116",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.66,
+ "prompt_chars": 6150,
+ "candidates": [
+  "presales_solution",
+  "professionalism",
+  "security_research"
+ ],
+ "content": "{\n  \"保留\": [\"security_research\", \"professionalism\"],\n  \"排除\": {\n    \"presales_solution\": \"JD 原文中‘提出创新性的解决方案’出现在任职要求里，描述的是求职者需具备提出方案的能力（研发/研究能力），而非岗位职责中要求的售前销售、客户交流或投标等售前业务活动，不符合售前技能定义。\"\n  },\n  \"补充\": [\"cryptography\", \"reverse_engineering\", \"security_fundamentals\", \"incident_response\", \"vulnerability_mgmt\", \"security_compliance\", \"security_mgmt\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3030,
+  "completion_tokens": 123,
+  "total_tokens": 3153,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3030
+ },
+ "ok": true
+}

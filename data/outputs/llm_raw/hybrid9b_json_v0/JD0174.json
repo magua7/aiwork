@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0174",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 10.55,
+ "prompt_chars": 7692,
+ "candidates": [
+  "communication",
+  "data_analysis",
+  "ha_performance",
+  "monitoring",
+  "network_arch",
+  "network_programming",
+  "packet_analysis",
+  "professionalism",
+  "routing_switching",
+  "security_compliance",
+  "tcp_ip",
+  "virtualization"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"network_arch\", \"packet_analysis\", \"security_compliance\", \"virtualization\", \"monitoring\", \"ha_performance\", \"network_programming\", \"data_analysis\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"security_compliance\": \"原文仅提及'安全评估'，属于职责动作，未明确要求求职者具备'安全合规、审计与风险管理'的资质或体系知识，且'安全评估'不等于'合规'。\",\n\"virtualization\": \"原文提及'IP/MPLS、SDN、NFV'，NFV涉及虚拟化，但原文未出现'虚拟化'、'vmware'、'kvm'等明确词汇，根据规则'只作为加分项/优先条件'且'词在原文里的意思和技能本身不同'（NFV是架构模式，虚拟化是底层技术，原文未直接要求虚拟化技术能力）应排除。\",\n\"network_programming\": \"原文提及'自动化'和'SDN'，虽涉及编程概念，但未出现'网络编程'、'socket'、'脚本'等明确技能词，且'自动化'在运维语境下通常指工具使用而非底层编程能力，属于推测。\",\n\"monitoring\": \"原文提及'BGP...监控'和'网络监控'，属于具体业务动作，未明确要求求职者具备通用的'监控、日志与可观测性'（如Zabbix/Prometheus）技能体系，且'监控'一词在原文中仅作为动词出现，未体现对监控工具或体系的掌握要求。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3889,
+  "completion_tokens": 344,
+  "total_tokens": 4233,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3889
+ },
+ "ok": true
+}

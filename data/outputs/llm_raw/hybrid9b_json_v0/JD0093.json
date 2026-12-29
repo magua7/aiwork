@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0093",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.02,
+ "prompt_chars": 7079,
+ "candidates": [
+  "firewall",
+  "ha_performance",
+  "incident_response",
+  "java",
+  "linux",
+  "pentest",
+  "python",
+  "security_compliance",
+  "security_mgmt",
+  "security_research",
+  "vulnerability_mgmt",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"firewall\", \"incident_response\", \"vulnerability_mgmt\", \"pentest\", \"security_research\", \"security_compliance\", \"security_mgmt\", \"linux\", \"python\", \"java\", \"web_dev\"],\n\"排除\": {\n\"ha_performance\": \"JD 原文仅提及‘安全基线建设’，未涉及高可用、容灾或性能优化相关内容，且‘基线’在此语境下指安全基线而非系统性能基线。\"\n},\n\"补充\": [\"c_cpp\", \"security_fundamentals\", \"code_audit\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3526,
+  "completion_tokens": 126,
+  "total_tokens": 3652,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3526
+ },
+ "ok": true
+}

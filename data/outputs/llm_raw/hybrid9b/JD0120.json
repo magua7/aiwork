@@ -1,0 +1,53 @@
+{
+ "jd_id": "JD0120",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.19,
+ "prompt_chars": 9473,
+ "candidates": [
+  "tcp_ip",
+  "firewall",
+  "ids_ips",
+  "sec_ops",
+  "incident_response",
+  "pentest",
+  "web_security",
+  "code_audit",
+  "secure_dev",
+  "red_blue",
+  "security_research",
+  "malware_analysis",
+  "cryptography",
+  "business_security",
+  "ai_security",
+  "security_compliance",
+  "linux",
+  "shell_scripting",
+  "database",
+  "python",
+  "java",
+  "c_cpp",
+  "rust",
+  "software_testing",
+  "llm_app",
+  "cert_huawei",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27\n排除: 无\n补充: network_services, security_products, security_research, reverse_engineering, vulnerability_mgmt, cloud_security, data_security, security_compliance, security_mgmt, communication, documentation, professionalism, english, project_management, presales_solution, customer_service",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4905,
+  "completion_tokens": 129,
+  "total_tokens": 5034,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4905
+ },
+ "ok": true
+}

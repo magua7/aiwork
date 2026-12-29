@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0135",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.94,
+ "prompt_chars": 8502,
+ "content": "{\n\"岗位类别\": \"安全攻防研究\",\n\"学历要求\": \"未提及\",\n\"经验要求\": \"3-5 年\",\n\"技能\": [\n\"security_fundamentals\",\n\"security_products\",\n\"sec_ops\",\n\"incident_response\",\n\"vulnerability_mgmt\",\n\"pentest\",\n\"web_security\",\n\"code_audit\",\n\"red_blue\",\n\"security_research\",\n\"reverse_engineering\",\n\"endpoint_security\",\n\"data_security\",\n\"cryptography\",\n\"iam\",\n\"ai_security\",\n\"classified_protection\",\n\"security_compliance\",\n\"security_mgmt\",\n\"linux\",\n\"shell_scripting\",\n\"windows_ad\",\n\"virtualization\",\n\"cloud\",\n\"containers\",\n\"monitoring\",\n\"automation_ops\",\n\"database\",\n\"middleware\",\n\"python\",\n\"golang\",\n\"algorithms\",\n\"version_control\",\n\"communication\",\n\"documentation\",\n\"english\"\n]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4417,
+  "completion_tokens": 216,
+  "total_tokens": 4633,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4417
+ },
+ "ok": true
+}

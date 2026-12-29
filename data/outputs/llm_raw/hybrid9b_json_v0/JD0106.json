@@ -1,0 +1,50 @@
+{
+ "jd_id": "JD0106",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 17.46,
+ "prompt_chars": 10417,
+ "candidates": [
+  "ai_security",
+  "algorithms",
+  "c_cpp",
+  "code_audit",
+  "communication",
+  "data_security",
+  "golang",
+  "incident_response",
+  "java",
+  "llm_app",
+  "middleware",
+  "monitoring",
+  "professionalism",
+  "python",
+  "red_blue",
+  "reverse_engineering",
+  "sec_ops",
+  "secure_dev",
+  "security_compliance",
+  "security_products",
+  "security_research",
+  "tcp_ip",
+  "vulnerability_mgmt",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"13\", \"17\", \"18\", \"19\", \"20\", \"21\", \"22\", \"23\", \"24\"],\n\"排除\": {\"1\": \"原文仅将'网络协议安全'作为传统攻防手法的举例，未明确要求求职者具备 TCP/IP 协议基础技能\", \"2\": \"原文描述的是建设'安全防护体系'，属于职责描述而非对求职者'熟悉安全设备'的要求\", \"3\": \"原文仅提及'重塑安全运营'，未要求求职者具备'安全监控'或'SOC'等具体技能\", \"4\": \"原文仅提及'攻击溯源'作为应用场景，未要求求职者具备'应急响应'或'事件处置'技能\", \"5\": \"原文仅提及'参与漏洞扫描'作为工作内容，未明确要求求职者具备'漏洞扫描'技能\", \"6\": \"原文提及'防范 Prompt 注入'等，属于职责描述，未要求求职者具备'Web 安全'技能\", \"7\": \"原文提及'参与代码审计'，属于职责描述，未明确要求求职者具备'代码审计'技能\", \"8\": \"原文提及'提升 DevSecOps 体系'，属于职责描述，未明确要求求职者具备'安全开发'技能\", \"9\": \"原文提及'参与攻防演练'，属于职责描述，未明确要求求职者具备'红蓝对抗'技能\", \"10\": \"原文提及'漏洞挖掘'作为工作场景，未明确要求求职者具备'安全研究'技能\", \"11\": \"原文提及'漏洞利用'作为防御对象，未要求求职者具备'逆向工程'技能\", \"12\": \"原文提及'数据脱敏'，但属于数据安全职责描述，未明确要求求职者具备'数据安全'技能\", \"14\": \"原文提及'行为审计'，属于职责描述，未明确要求求职者具备'安全合规'技能\", \"15\": \"原文提及'智能告警研判'，属于职责描述，未明确要求求职者具备'监控'技能\", \"16\": \"原文仅作为加分项提及'熟悉中间件'，且未指定具体技能点，按规则不视为明确技能要求\", \"14\": \"原文提及'行为审计'，属于职责描述，未明确要求求职者具备'安全合规'技能\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5364,
+  "completion_tokens": 490,
+  "total_tokens": 5854,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5364
+ },
+ "ok": true
+}

@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0172",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.51,
+ "prompt_chars": 8871,
+ "candidates": [
+  "red_blue",
+  "security_research",
+  "business_security",
+  "ai_security",
+  "security_compliance",
+  "monitoring",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "c_cpp",
+  "algorithms",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,3,4,5,6,9,10,11,12,13,14,15,16,17\n排除: 2(仅描述业务场景与数据，未要求求职者具备安全研究技能); 7(描述系统稳定性与实时性，非求职者个人性能优化技能); 8(描述自动化巡检，非求职者个人硬件运维技能)\n补充: security_research, red_blue, data_security, cloud_security, security_compliance, security_mgmt, communication, professionalism, project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4601,
+  "completion_tokens": 119,
+  "total_tokens": 4720,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4601
+ },
+ "ok": true
+}

@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0057",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 26.47,
+ "prompt_chars": 3615,
+ "content": "{\"岗位类别\": \"安全攻防研究\", \"学历要求\": \"硕士\", \"经验要求\": \"应届/在校\", \"技能\": [\"security_research\", \"vulnerability_mgmt\", \"containers\", \"documentation\", \"communication\", \"professionalism\", \"llm_app\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 1802,
+  "completion_tokens": 56,
+  "total_tokens": 1858,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1802
+ },
+ "ok": true
+}

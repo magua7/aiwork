@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0030",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.33,
+ "prompt_chars": 7365,
+ "candidates": [
+  "code_audit",
+  "communication",
+  "documentation",
+  "hardware_ops",
+  "incident_response",
+  "monitoring",
+  "network_arch",
+  "professionalism",
+  "project_management",
+  "virtualization"
+ ],
+ "content": "{\n\"保留\": [\"communication\", \"documentation\", \"professionalism\", \"project_management\"],\n\"排除\": {\n\"network_arch\": \"原文仅描述部门业务包含'网络工程研发'，未要求求职者具备网络规划设计或组网实施能力。\",\n\"incident_response\": \"原文'响应日常需求和应急故障'指处理运维工单和故障，属于基础运维职责，未明确提及'应急响应'或'安全事件处置'等安全领域技能。\",\n\"code_audit\": \"原文提及'编译工具链'，指软件开发流程中的工具，与'代码审计'（安全技能）含义不同。\",\n\"virtualization\": \"原文'虚拟化技术'出现在部门业务描述中，未作为对实习生的具体技能要求。\",\n\"monitoring\": \"原文'智能监控与预警'描述的是部门业务功能，未要求求职者掌握监控工具或日志分析技能。\",\n\"hardware_ops\": \"原文'硬件基础设施'、'服务器研发'、'机房'等均为部门业务描述，未明确要求求职者具备硬件运维或机房操作技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3659,
+  "completion_tokens": 238,
+  "total_tokens": 3897,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3659
+ },
+ "ok": true
+}

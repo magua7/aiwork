@@ -1,0 +1,32 @@
+{
+ "jd_id": "JD0015",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.53,
+ "prompt_chars": 6294,
+ "candidates": [
+  "sec_ops",
+  "red_blue",
+  "security_research",
+  "scripting",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 2,3,4,5,6\n排除: 1(仅职位名称含“分析”，非安全运营职责)\n补充: vulnerability_mgmt",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3168,
+  "completion_tokens": 34,
+  "total_tokens": 3202,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3168
+ },
+ "ok": true
+}

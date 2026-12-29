@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0095",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.07,
+ "prompt_chars": 6840,
+ "candidates": [
+  "vulnerability_mgmt",
+  "secure_dev",
+  "security_research",
+  "reverse_engineering",
+  "endpoint_security",
+  "ot_iot_security",
+  "security_compliance",
+  "linux",
+  "web_dev",
+  "version_control",
+  "presales_solution"
+ ],
+ "content": "保留: 1,3,4,6,7,8,10,11\n排除: 2(职位名称非技能要求); 5(职责描述非求职者技能要求); 9(原文仅要求了解系统，未要求掌握开发技能)\n补充: security_research,reverse_engineering,endpoint_security,ot_iot_security,security_compliance,linux,version_control,presales_solution",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3451,
+  "completion_tokens": 87,
+  "total_tokens": 3538,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3451
+ },
+ "ok": true
+}

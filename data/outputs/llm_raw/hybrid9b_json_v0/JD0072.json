@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0072",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.9,
+ "prompt_chars": 7239,
+ "candidates": [
+  "automation_ops",
+  "communication",
+  "ha_performance",
+  "hardware_ops",
+  "itil_itsm",
+  "linux",
+  "presales_solution",
+  "professionalism",
+  "python",
+  "shell_scripting",
+  "tcp_ip",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"linux\", \"shell_scripting\", \"automation_ops\", \"ha_performance\", \"itil_itsm\", \"hardware_ops\", \"python\", \"communication\", \"professionalism\"],\n\"排除\": {\"web_dev\": \"JD 原文仅提及'设计产品后端架构'，属于架构设计职责，未明确要求求职者具备 Web 前后端开发技能，且该岗位为运维岗，非开发岗。\", \"presales_solution\": \"JD 原文中'制定并实施相关运维技术方案'指内部运维方案的制定与落地，属于技术实施范畴，并非面向客户的售前解决方案销售或交流。\"},\n\"补充\": [\"golang\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3599,
+  "completion_tokens": 146,
+  "total_tokens": 3745,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3599
+ },
+ "ok": true
+}

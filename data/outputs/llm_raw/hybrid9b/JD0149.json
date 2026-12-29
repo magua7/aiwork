@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0149",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.03,
+ "prompt_chars": 7508,
+ "candidates": [
+  "linux",
+  "shell_scripting",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "scripting",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13,14\n排除: 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3784,
+  "completion_tokens": 45,
+  "total_tokens": 3829,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3784
+ },
+ "ok": true
+}

@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0145",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.8,
+ "prompt_chars": 6366,
+ "content": "{\n\"岗位类别\": \"安全研发\",\n\"学历要求\": \"本科\",\n\"经验要求\": \"3-5 年\",\n\"技能\": [\n\"security_research\",\n\"reverse_engineering\",\n\"cryptography\",\n\"endpoint_security\",\n\"linux\",\n\"python\",\n\"algorithms\",\n\"communication\"\n]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3193,
+  "completion_tokens": 76,
+  "total_tokens": 3269,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3193
+ },
+ "ok": true
+}

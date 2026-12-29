@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0047",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.74,
+ "prompt_chars": 7298,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "incident_response",
+  "business_security",
+  "monitoring",
+  "hardware_ops",
+  "network_programming",
+  "embedded",
+  "cert_cisco",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,6,7,10,11,12\n排除: 4(应急计划非安全事件处置); 5(风控软件非业务安全); 8(网络编程未提及); 9(嵌入式未提及); 13(无此候选); 14(无此候选)\n补充: network_services, security_compliance, linux, shell_scripting, monitoring, documentation, project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3670,
+  "completion_tokens": 96,
+  "total_tokens": 3766,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3670
+ },
+ "ok": true
+}

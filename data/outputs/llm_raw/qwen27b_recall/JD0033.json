@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0033",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 58.24,
+ "prompt_chars": 6259,
+ "content": "{\"岗位类别\": \"网络工程\", \"学历要求\": \"大专\", \"经验要求\": \"应届/在校\", \"技能\": [\"tcp_ip\", \"routing_switching\", \"network_arch\", \"packet_analysis\", \"network_services\", \"linux\", \"shell_scripting\", \"windows_ad\", \"virtualization\", \"cloud\", \"containers\", \"monitoring\", \"automation_ops\", \"database\", \"middleware\", \"storage\", \"ha_performance\", \"itil_itsm\", \"hardware_ops\", \"office_tools\", \"python\", \"java\", \"c_cpp\", \"csharp_dotnet\", \"golang\", \"rust\", \"web_dev\", \"network_programming\", \"algorithms\", \"version_control\", \"software_testing\", \"data_analysis\", \"embedded\", \"scripting\", \"ml_dl\", \"llm_app\", \"cert_huawei\", \"cert_cisco\", \"cert_h3c\", \"cert_cisp\", \"cert_intl_security\", \"cert_softexam\", \"cert_oscp\", \"cert_pmp\", \"cert_ceh\", \"cert_linux_k8s\", \"cert_dengbao\", \"cert_cloud_vendor\", \"cert_english\", \"communication\", \"documentation\", \"professionalism\", \"english\", \"project_management\", \"presales_solution\", \"customer_service\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3142,
+  "completion_tokens": 266,
+  "total_tokens": 3408,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3142
+ },
+ "ok": true
+}

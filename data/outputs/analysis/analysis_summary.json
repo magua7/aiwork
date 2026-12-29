@@ -1,0 +1,161 @@
+{
+  "jds": 210,
+  "skills_in_taxonomy": 85,
+  "skills_observed": 82,
+  "role_distribution": {
+    "运维/技术支持": 82,
+    "安全研发": 49,
+    "网络工程": 27,
+    "安全攻防研究": 24,
+    "安全运营服务": 20,
+    "安全管理合规": 5,
+    "其他": 3
+  },
+  "top_skills": [
+    [
+      "沟通表达与团队协作",
+      142,
+      "soft"
+    ],
+    [
+      "学习能力、责任心与抗压",
+      118,
+      "soft"
+    ],
+    [
+      "Python",
+      107,
+      "dev"
+    ],
+    [
+      "Linux 系统",
+      95,
+      "sys"
+    ],
+    [
+      "文档与报告撰写",
+      61,
+      "soft"
+    ],
+    [
+      "TCP/IP 与网络协议基础",
+      57,
+      "net"
+    ],
+    [
+      "Go",
+      56,
+      "dev"
+    ],
+    [
+      "Shell/PowerShell 脚本",
+      55,
+      "sys"
+    ],
+    [
+      "数据库与 SQL",
+      49,
+      "sys"
+    ],
+    [
+      "容器与 Kubernetes",
+      46,
+      "sys"
+    ],
+    [
+      "C/C++",
+      45,
+      "dev"
+    ],
+    [
+      "AI 与大模型安全",
+      40,
+      "sec"
+    ],
+    [
+      "监控、日志与可观测性",
+      39,
+      "sys"
+    ],
+    [
+      "自动化运维、CI/CD 与 IaC",
+      37,
+      "sys"
+    ],
+    [
+      "云平台与云计算",
+      36,
+      "sys"
+    ]
+  ],
+  "network": {
+    "nodes": 54,
+    "edges": 362,
+    "communities": 4,
+    "modularity": 0.368
+  },
+  "kmeans": {
+    "k": 3,
+    "ari_vs_role": 0.199,
+    "best_silhouette": 0.106
+  },
+  "ai_any_share": 0.24761904761904763,
+  "ai_patterns": {
+    "大模型 / LLM": 0.248,
+    "生成式 AI / AIGC": 0.024,
+    "机器学习 / 深度学习": 0.152,
+    "数据 / 算力 / MLOps": 0.119,
+    "AI 安全 / 治理": 0.119,
+    "泛 AI（人工智能 / AIOps）": 0.433,
+    "提示工程 / Agent / RAG": 0.214,
+    "任意 AI 相关表述（以上任一）": 0.481
+  },
+  "n_ai_sentences": 186,
+  "pipeline_agreement": {
+    "qwen27b_hints": {
+      "skills_per_jd": 8.92,
+      "ai_security_jds": 40,
+      "n_skills_observed": 82,
+      "spearman_vs_main": NaN,
+      "top15_overlap_vs_main": NaN,
+      "mean_jaccard_vs_main": NaN,
+      "role_agreement_vs_main": NaN
+    },
+    "regex": {
+      "skills_per_jd": 12.49,
+      "ai_security_jds": 41,
+      "n_skills_observed": 78,
+      "spearman_vs_main": 0.759,
+      "top15_overlap_vs_main": 10.0,
+      "mean_jaccard_vs_main": 0.539,
+      "role_agreement_vs_main": 0.695
+    },
+    "qwen9b_hints": {
+      "skills_per_jd": 7.33,
+      "ai_security_jds": 38,
+      "n_skills_observed": 76,
+      "spearman_vs_main": 0.896,
+      "top15_overlap_vs_main": 12.0,
+      "mean_jaccard_vs_main": 0.556,
+      "role_agreement_vs_main": 0.824
+    },
+    "hybrid9b_keeponly": {
+      "skills_per_jd": 10.68,
+      "ai_security_jds": 34,
+      "n_skills_observed": 78,
+      "spearman_vs_main": 0.813,
+      "top15_overlap_vs_main": 11.0,
+      "mean_jaccard_vs_main": 0.57,
+      "role_agreement_vs_main": 0.824
+    },
+    "hybrid27b_keeponly": {
+      "skills_per_jd": 10.04,
+      "ai_security_jds": 31,
+      "n_skills_observed": 78,
+      "spearman_vs_main": 0.87,
+      "top15_overlap_vs_main": 12.0,
+      "mean_jaccard_vs_main": 0.642,
+      "role_agreement_vs_main": 1.0
+    }
+  }
+}

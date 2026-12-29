@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0157",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 16.89,
+ "prompt_chars": 9543,
+ "candidates": [
+  "network_arch",
+  "windows_ad",
+  "cloud",
+  "ha_performance",
+  "itil_itsm",
+  "office_tools",
+  "communication"
+ ],
+ "content": "保留：2, 5, 7\n排除：1(仅出现在职责描述中，非技能要求); 3(仅作为业务背景提及，非技能要求); 4(原文未提及高可用/容灾等具体技能); 6(原文指办公地点/环境，非办公软件技能)\n补充：linux, shell_scripting, database, middleware, monitoring, automation_ops, storage, hardware_ops, documentation, project_management, customer_service, security_fundamentals, iam, data_security, security_compliance, security_mgmt, version_control, scripting, communication, professionalism, english, presales_solution, itil_itsm, cloud, containers, virtualization, windows_ad, network_arch, network_services, packet_analysis, routing_switching, firewall, ids_ips, waf, security_products, sec_ops, incident_response, vulnerability_mgmt, pentest, web_security, code_audit, secure_dev, red_blue, security_research, reverse_engineering, malware_analysis, threat_intel, cyber_recon, endpoint_security, cryptography, business_security, cloud_security, ot_iot_security, ai_security, classified_protection, security_compliance, security_mgmt, linux, shell_scripting, windows_ad, virtualization, cloud, containers, monitoring, automation_ops, database, middleware, storage, ha_performance, itil_itsm, hardware_ops, office_tools, python, java, c_cpp, csharp_dotnet, golang, rust, web_dev, network_programming, algorithms, version_control, software_testing, data_analysis, embedded, scripting, ml_dl, llm_app, cert_huawei, cert_cisco, cert_h3c, cert_cisp, cert_intl_security, cert_softexam, cert_oscp, cert_pmp, cert_ceh, cert_linux_k8s, cert_dengbao, cert_cloud_vendor, cert_english, communication, documentation, professionalism, english, project_management, presales_solution, customer_service",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3626,
+  "completion_tokens": 405,
+  "total_tokens": 4031,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3626
+ },
+ "ok": true
+}

@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0098",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.88,
+ "prompt_chars": 8641,
+ "candidates": [
+  "algorithms",
+  "automation_ops",
+  "cloud",
+  "communication",
+  "containers",
+  "customer_service",
+  "golang",
+  "ha_performance",
+  "incident_response",
+  "java",
+  "linux",
+  "llm_app",
+  "middleware",
+  "monitoring",
+  "presales_solution",
+  "professionalism",
+  "python",
+  "storage",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"incident_response\", \"linux\", \"cloud\", \"containers\", \"monitoring\", \"automation_ops\", \"middleware\", \"storage\", \"ha_performance\", \"python\", \"java\", \"golang\", \"algorithms\", \"llm_app\", \"communication\", \"professionalism\", \"presales_solution\", \"customer_service\"],\n\"排除\": {},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4394,
+  "completion_tokens": 87,
+  "total_tokens": 4481,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4394
+ },
+ "ok": true
+}

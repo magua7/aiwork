@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0052",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 11.59,
+ "prompt_chars": 7787,
+ "candidates": [
+  "c_cpp",
+  "communication",
+  "database",
+  "embedded",
+  "incident_response",
+  "java",
+  "monitoring",
+  "packet_analysis",
+  "presales_solution",
+  "professionalism",
+  "python",
+  "red_blue",
+  "reverse_engineering",
+  "sec_ops",
+  "security_products",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"packet_analysis\", \"sec_ops\", \"incident_response\", \"web_security\", \"red_blue\", \"reverse_engineering\", \"monitoring\", \"python\", \"java\", \"c_cpp\", \"communication\", \"professionalism\", \"presales_solution\"],\n\"排除\": {\n\"security_products\": \"JD 原文仅提及‘有商业安全产品的使用经验优先’，属于优先条件而非明确要求的技能，且未具体指明是防火墙、IDS 等特定设备或产品，不符合‘明确用到求职者身上’的严格字面匹配标准（通常需出现具体产品名或明确的操作要求），故排除。\",\n\"database\": \"JD 原文中'SQL 注入’属于 Web 攻击手法（web_security 范畴），并非要求求职者具备数据库管理、SQL 查询或数据库运维能力，词义不同，故排除。\",\n\"embedded\": \"JD 原文中‘逆向工程’属于二进制安全分析（reverse_engineering 范畴），并非要求求职者具备嵌入式系统开发、驱动编写或单片机操作能力，词义不同，故排除。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3959,
+  "completion_tokens": 238,
+  "total_tokens": 4197,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3959
+ },
+ "ok": true
+}

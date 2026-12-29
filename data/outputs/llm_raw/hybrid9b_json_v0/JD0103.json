@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0103",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.58,
+ "prompt_chars": 8652,
+ "candidates": [
+  "ha_performance",
+  "ot_iot_security",
+  "pentest",
+  "presales_solution",
+  "professionalism",
+  "project_management",
+  "secure_dev",
+  "security_compliance",
+  "security_fundamentals",
+  "security_mgmt",
+  "security_products",
+  "tcp_ip",
+  "vulnerability_mgmt",
+  "web_dev",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"security_fundamentals\", \"security_products\", \"vulnerability_mgmt\", \"pentest\", \"web_security\", \"secure_dev\", \"ot_iot_security\", \"security_compliance\", \"ha_performance\", \"web_dev\", \"professionalism\", \"project_management\"],\n\"排除\": {\n\"tcp_ip\": \"原文仅提及'计算机网络'专业背景，未明确要求求职者具备 TCP/IP 协议基础技能。\",\n\"security_mgmt\": \"原文仅提及职位名称含'安全项目'，未对求职者提出安全体系建设或管理的具体技能要求。\",\n\"presales_solution\": \"原文仅提及'商业化落地'和'支撑'，未要求求职者具备售前、解决方案编写或客户交流能力。\"\n},\n\"补充\": [\"network_services\", \"data_security\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4431,
+  "completion_tokens": 170,
+  "total_tokens": 4601,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4431
+ },
+ "ok": true
+}

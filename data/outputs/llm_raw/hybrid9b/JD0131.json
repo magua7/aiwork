@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0131",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.65,
+ "prompt_chars": 8650,
+ "candidates": [
+  "tcp_ip",
+  "automation_ops",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "java",
+  "c_cpp",
+  "rust",
+  "web_dev",
+  "algorithms",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留: 1,5,6,7,8,9,10,11,12,13,14,15,16,17\n排除: 2(职位名称含AI运维但职责未提自动化运维工具或CI/CD流程); 3(职责要求高可用高性能是开发目标，非求职者需具备的运维技能); 4(职责提到芯片硬件特点，未要求求职者具备硬件运维技能)\n补充: network_programming, data_security, cloud_security, security_compliance, security_mgmt, linux, shell_scripting, version_control, software_testing, communication, professionalism, project_management, presales_solution",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4420,
+  "completion_tokens": 140,
+  "total_tokens": 4560,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4420
+ },
+ "ok": true
+}

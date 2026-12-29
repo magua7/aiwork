@@ -1,0 +1,44 @@
+{
+ "jd_id": "JD0089",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.87,
+ "prompt_chars": 9597,
+ "candidates": [
+  "network_services",
+  "incident_response",
+  "security_compliance",
+  "linux",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "golang",
+  "software_testing",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18\n排除: 3(审计记录是运维手段非合规要求); 1(存储挂载是运维问题非存储服务要求)\n补充: monitoring,linux,containers,cloud,automation_ops,python,golang,software_testing,ml_dl,communication,professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5039,
+  "completion_tokens": 100,
+  "total_tokens": 5139,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5039
+ },
+ "ok": true
+}

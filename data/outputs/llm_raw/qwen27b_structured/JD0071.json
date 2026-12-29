@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0071",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.29,
+ "prompt_chars": 6250,
+ "content": "{\"学历要求\": \"硕士\", \"岗位类别\": \"网络工程\", \"技能\": [\"c_cpp\", \"python\", \"linux\", \"network_programming\", \"algorithms\"], \"经验要求\": \"未提及\"}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3135,
+  "completion_tokens": 46,
+  "total_tokens": 3181,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3135
+ },
+ "ok": true
+}

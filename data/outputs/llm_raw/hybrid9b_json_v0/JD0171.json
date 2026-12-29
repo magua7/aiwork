@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0171",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 25.84,
+ "prompt_chars": 8154,
+ "candidates": [
+  "ai_security",
+  "algorithms",
+  "business_security",
+  "c_cpp",
+  "data_analysis",
+  "database",
+  "ha_performance",
+  "linux",
+  "llm_app",
+  "ml_dl",
+  "project_management",
+  "python",
+  "security_compliance",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"business_security\", \"ai_security\", \"security_compliance\", \"linux\", \"database\", \"ha_performance\", \"python\", \"c_cpp\", \"web_dev\", \"algorithms\", \"data_analysis\", \"ml_dl\", \"llm_app\", \"project_management\"],\n\"排除\": {\n\"business_security\": \"虽然 JD 提到'业务风控'，但结合岗位名称'大模型安全算法工程师'及上下文'内容安全'，此处'业务风控'实指利用大模型进行内容风控（属于 AI 安全范畴），而非传统业务安全（如反欺诈、反作弊系统开发），故归类为 AI 安全更准确。\",\n\"ai_security\": \"JD 中明确提到'内容安全'、'风险治理'、'安全约束'、'智能体安全应用'，完全符合 AI 与大模型安全定义。\",\n\"security_compliance\": \"JD 中'风险治理'、'安全约束'属于技术层面的安全能力要求，而非'安全合规、审计与风险管理'（如等保、ISO 认证、合规审计流程）等管理或合规类技能。\",\n\"linux\": \"JD 仅要求'熟悉 Linux 系统的基本操作'，属于通用环境知识，未体现'Linux 系统'作为核心运维技能（如系统调优、内核开发、服务部署等）的深层要求，且该岗位核心为算法，Linux 仅为运行环境。\",\n\"database\": \"JD 要求'熟悉 SQL'，属于基础数据处理能力，未体现'数据库与 SQL'作为核心技能（如数据库架构设计、复杂查询优化、存储过程开发等）的深层要求。\",\n\"ha_performance\": \"JD 提到'系统的稳定性和灵活性'，属于系统运行目标，未明确要求求职者具备'高可用、容灾与性能优化'（如集群搭建、故障转移、性能瓶颈分析调优）的专项技能。\",\n\"python\": \"JD 要求'熟练使用 Python'，属于编程语言基础，未体现'Python'作为核心开发技能（如框架开发、复杂脚本编写、性能优化）的深层要求。\",\n\"c_cpp\": \"JD 要求'掌握 C++'，属于编程语言基础，未体现'C/C++'作为核心开发技能（如底层开发、内存管理、高性能计算）的深层要求。\",\n\"web_dev\": \"JD 提到'微信公众号、小程序'，属于应用载体，未要求求职者具备'Web 前后端开发'（如 HTML/CSS/JS 开发、API 接口设计、前端框架使用）的专项技能。\",\n\"algorithms\": \"JD 要求'扎实的算法基础'，属于通用素质，未体现'数据结构与算法基础'作为专项技能（如 LeetCode 刷题、复杂算法设计、算法竞赛经验）的深层要求。\",\n\"data_analysis\": \"JD 要求'数据处理能力'，属于通用能力，未体现'数据分析与大数据'作为专项技能（如统计建模、数据可视化、ETL 开发）的深层要求。\",\n\"ml_dl\": \"JD 要求'大模型训练及应用经验'、'模型训练、微调、推理'，属于 AI 应用范畴，未体现'机器学习与深度学习'（如传统 ML 算法、深度学习模型架构设计、训练调参）的深层要求。\",\n\"llm_app\": \"JD 要求'大模型与智能体相关知识与能力'、'RAG、Agent'，完全符合大模型应用开发定义。\",\n\"project_management\": \"JD 仅提到'项目经验'作为优先条件，未明确要求'项目管理与协调推进'（如 PMP 知识、进度管理、资源协调）的专项技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4166,
+  "completion_tokens": 793,
+  "total_tokens": 4959,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4166
+ },
+ "ok": true
+}

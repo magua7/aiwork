@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0161",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 5.27,
+ "prompt_chars": 8368,
+ "candidates": [
+  "security_products",
+  "sec_ops",
+  "incident_response",
+  "code_audit",
+  "endpoint_security",
+  "data_security",
+  "iam",
+  "business_security",
+  "cloud_security",
+  "ai_security",
+  "security_compliance",
+  "security_mgmt",
+  "communication",
+  "project_management"
+ ],
+ "content": "保留：2,3,5,6,7,9,10,11,12,13\n排除：1(仅描述管理流程非设备技能);4(原文未提及代码审计);8(风控为协同部门非岗位技能);14(原文未提及项目管理)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4379,
+  "completion_tokens": 68,
+  "total_tokens": 4447,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4379
+ },
+ "ok": true
+}

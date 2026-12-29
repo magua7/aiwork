@@ -1,0 +1,29 @@
+{
+ "jd_id": "JD0034",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.49,
+ "prompt_chars": 6346,
+ "candidates": [
+  "ha_performance",
+  "professionalism",
+  "routing_switching"
+ ],
+ "content": "{\n\"保留\": [\"routing_switching\", \"ha_performance\", \"professionalism\"],\n\"排除\": {},\n\"补充\": [\"network_services\", \"network_arch\", \"security_fundamentals\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3126,
+  "completion_tokens": 43,
+  "total_tokens": 3169,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3126
+ },
+ "ok": true
+}

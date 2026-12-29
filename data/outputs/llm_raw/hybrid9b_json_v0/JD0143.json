@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0143",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.64,
+ "prompt_chars": 7313,
+ "candidates": [
+  "communication",
+  "customer_service",
+  "cyber_recon",
+  "ha_performance",
+  "hardware_ops",
+  "itil_itsm",
+  "office_tools",
+  "professionalism",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"hardware_ops\", \"office_tools\", \"communication\", \"professionalism\", \"customer_service\"],\n\"排除\": {\n\"cyber_recon\": \"JD 原文仅提及'网络连接'和'办公设备'，未涉及网络空间测绘或信息收集技能要求。\",\n\"windows_ad\": \"JD 原文仅提及 Windows/Mac 系统安装与配置，未明确要求 Windows Server 或域环境（AD）相关技能。\",\n\"ha_performance\": \"JD 原文未提及高可用、容灾或性能优化相关技能要求。\",\n\"itil_itsm\": \"JD 原文虽提及'IT 服务请求'和'响应'，但未明确提及 ITIL、工单系统或流程管理等特定术语，且该岗位为纯实习岗，主要侧重基础运维而非服务管理体系。\"\n},\n\"补充\": [\"linux\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3669,
+  "completion_tokens": 189,
+  "total_tokens": 3858,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3669
+ },
+ "ok": true
+}

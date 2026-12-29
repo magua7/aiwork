@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0157",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.45,
+ "prompt_chars": 9539,
+ "candidates": [
+  "cloud",
+  "communication",
+  "ha_performance",
+  "itil_itsm",
+  "network_arch",
+  "office_tools",
+  "windows_ad"
+ ],
+ "content": "{\"保留\": [\"itil_itsm\", \"communication\"], \"排除\": {\"network_arch\": \"原文仅提及维护 WiFi 等基础设施，未要求求职者具备网络规划设计或组网实施能力，属于职责描述而非技能要求。\", \"windows_ad\": \"原文仅提及管理 Windows/MacOS 环境及 Exchange，未明确要求 Windows Server 或 AD 域管理技能。\", \"cloud\": \"原文提及 AWS 为现有基础设施，未要求求职者具备云平台或云计算技能。\", \"ha_performance\": \"原文提及解决复杂问题，未明确要求高可用、容灾或性能优化技能。\", \"office_tools\": \"原文提及支持办公室扩张和硬件，未要求求职者具备办公软件技能。\"}, \"补充\": []}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3590,
+  "completion_tokens": 153,
+  "total_tokens": 3743,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3590
+ },
+ "ok": true
+}

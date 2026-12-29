@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0019",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.7,
+ "prompt_chars": 6338,
+ "content": "{\"岗位类别\": \"运维/技术支持\", \"学历要求\": \"未提及\", \"经验要求\": \"5 年以上\", \"技能\": [\"linux\", \"shell_scripting\", \"middleware\", \"monitoring\", \"containers\", \"automation_ops\", \"python\", \"scripting\", \"cloud\", \"communication\", \"documentation\", \"professionalism\", \"project_management\"]}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3169,
+  "completion_tokens": 74,
+  "total_tokens": 3243,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3169
+ },
+ "ok": true
+}

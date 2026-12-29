@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0027",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.12,
+ "prompt_chars": 7449,
+ "candidates": [
+  "communication",
+  "ha_performance",
+  "hardware_ops",
+  "incident_response",
+  "presales_solution",
+  "professionalism",
+  "routing_switching",
+  "tcp_ip"
+ ],
+ "content": "{\"保留\": [\"hardware_ops\", \"communication\", \"professionalism\"], \"排除\": {\"tcp_ip\": \"JD 仅要求‘具备一定的网络基础知识’，未明确提及 TCP/IP 协议或网络协议基础的具体技能要求，属于常识推测。\", \"routing_switching\": \"JD 仅要求‘简单的网络设备配置’，未明确提及路由器、交换机配置或路由交换技术，属于职责描述而非具体技能要求。\", \"incident_response\": \"JD 中的‘应急响应’明确限定为‘硬件设备的应急预案’及‘硬件故障’，与候选技能定义的‘安全事件处置’（通常指网络安全）语义不同。\", \"ha_performance\": \"JD 中的‘提高硬件系统的性能和可靠性’属于设备管理目标，未明确要求求职者具备‘性能优化’或‘高可用’架构设计等具体技能。\", \"presales_solution\": \"JD 中的‘技术调研’是内部技术评估行为，非售前解决方案编写或客户交流。\"}, \"补充\": []}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3694,
+  "completion_tokens": 205,
+  "total_tokens": 3899,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3694
+ },
+ "ok": true
+}

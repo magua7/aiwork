@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0056",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.67,
+ "prompt_chars": 8357,
+ "candidates": [
+  "vulnerability_mgmt",
+  "web_security",
+  "code_audit",
+  "secure_dev",
+  "data_security",
+  "cryptography",
+  "cloud_security",
+  "ai_security",
+  "linux",
+  "cloud",
+  "containers",
+  "monitoring",
+  "storage",
+  "ha_performance",
+  "python",
+  "c_cpp",
+  "scripting",
+  "ml_dl",
+  "llm_app"
+ ],
+ "content": "保留：1,2,3,4,5,6,7,8,9,10,11,12,13,15,16,18\n排除：14(稳定性指模型抗干扰非系统高可用);17(恶意脚本指模型文件非求职者技能);19(评估大模型非应用开发)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4320,
+  "completion_tokens": 82,
+  "total_tokens": 4402,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4320
+ },
+ "ok": true
+}

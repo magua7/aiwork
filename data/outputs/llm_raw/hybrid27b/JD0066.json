@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0066",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.61,
+ "prompt_chars": 7695,
+ "candidates": [
+  "security_compliance",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "ha_performance",
+  "python",
+  "golang",
+  "web_dev",
+  "algorithms",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 3,4,5,6,7,8,9,10,11,12,13,14\n排除: 1(仅出现在合规要求描述，非技能要求);2(原文指编程语言集合容器，非Docker/K8s)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3909,
+  "completion_tokens": 67,
+  "total_tokens": 3976,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3909
+ },
+ "ok": true
+}

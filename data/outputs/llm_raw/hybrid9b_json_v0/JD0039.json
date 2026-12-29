@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0039",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.07,
+ "prompt_chars": 7029,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "communication",
+  "ha_performance",
+  "hardware_ops",
+  "itil_itsm",
+  "linux",
+  "llm_app",
+  "professionalism"
+ ],
+ "content": "{\n\"保留\": [\"linux\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"cloud\": \"JD 原文仅将‘云计算’作为公司业务背景（海量 CDN、云计算等 SLA 保障）进行描述，未要求求职者具备云平台操作或云计算技术能力，属于公司业务描述而非求职者技能要求。\",\n\"automation_ops\": \"JD 原文仅提到‘了解 SRE、DevOPS 工作’，属于对领域方向的认知，未明确要求掌握自动化运维工具（如 Ansible、Jenkins 等）或 CI/CD 流程实施能力。\",\n\"ha_performance\": \"JD 原文仅将‘高可用集群’、‘高性能’作为公司业务目标或系统特性描述，未要求求职者具备高可用架构设计或性能调优的具体技能。\",\n\"itil_itsm\": \"JD 原文未提及 ITIL、工单系统或 IT 服务管理流程，该候选技能无原文依据。\",\n\"hardware_ops\": \"JD 原文仅提到‘热爱计算机软/硬件’，属于专业背景或兴趣描述，未要求具备硬件运维、机房管理或设备巡检等具体技能。\",\n\"llm_app\": \"JD 原文要求‘了解主流 AI Agent、ChatOPS 实现，了解大语言模型的训练和应用’，这属于对大模型原理和应用的认知/了解，未达到‘开发’（LLM_app 定义中的 RAG/Agent 开发）的技能要求层级，且‘训练’通常指模型训练而非应用层开发。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3541,
+  "completion_tokens": 332,
+  "total_tokens": 3873,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3541
+ },
+ "ok": true
+}

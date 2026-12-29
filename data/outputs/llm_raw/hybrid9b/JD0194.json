@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0194",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.76,
+ "prompt_chars": 7895,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "linux",
+  "virtualization",
+  "cloud",
+  "containers",
+  "monitoring",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "c_cpp",
+  "network_programming",
+  "software_testing",
+  "communication",
+  "documentation",
+  "english"
+ ],
+ "content": "保留: 1,3,4,5,6,7,8,9,10,11,12,13,14,15,16\n排除: 2(路由交换未在任职要求中提及); 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4080,
+  "completion_tokens": 59,
+  "total_tokens": 4139,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4080
+ },
+ "ok": true
+}

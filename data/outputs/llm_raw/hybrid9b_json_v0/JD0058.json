@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0058",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.64,
+ "prompt_chars": 7378,
+ "candidates": [
+  "communication",
+  "database",
+  "documentation",
+  "ha_performance",
+  "hardware_ops",
+  "professionalism",
+  "routing_switching",
+  "scripting",
+  "sec_ops",
+  "shell_scripting",
+  "software_testing",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"routing_switching\", \"shell_scripting\", \"windows_ad\", \"database\", \"hardware_ops\", \"software_testing\", \"scripting\", \"communication\", \"documentation\", \"professionalism\"],\n\"排除\": {\n\"sec_ops\": \"JD 中仅提及 EDA 软件管理支持，未涉及安全运营、监控、SOC 或安全事件处置等安全运营工作内容。\",\n\"ha_performance\": \"JD 中虽提及‘项目跟踪’和‘设备检查’，但未明确要求高可用架构设计、容灾演练或性能调优等技能。\"\n},\n\"补充\": [\"linux\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3688,
+  "completion_tokens": 136,
+  "total_tokens": 3824,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3688
+ },
+ "ok": true
+}

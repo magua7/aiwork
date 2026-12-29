@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0053",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.96,
+ "prompt_chars": 7373,
+ "candidates": [
+  "cyber_recon",
+  "data_analysis",
+  "documentation",
+  "golang",
+  "network_programming",
+  "packet_analysis",
+  "professionalism",
+  "python",
+  "sec_ops",
+  "shell_scripting",
+  "tcp_ip",
+  "threat_intel"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"packet_analysis\", \"sec_ops\", \"threat_intel\", \"cyber_recon\", \"shell_scripting\", \"python\", \"golang\", \"network_programming\", \"data_analysis\", \"documentation\", \"professionalism\"],\n\"排除\": {},\n\"补充\": [\"linux\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3673,
+  "completion_tokens": 70,
+  "total_tokens": 3743,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3673
+ },
+ "ok": true
+}

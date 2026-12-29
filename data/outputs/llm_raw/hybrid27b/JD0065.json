@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0065",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.27,
+ "prompt_chars": 7195,
+ "candidates": [
+  "security_products",
+  "secure_dev",
+  "security_research",
+  "reverse_engineering",
+  "ai_security",
+  "algorithms",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "documentation"
+ ],
+ "content": "保留: 3, 5, 7, 8, 9, 10\n排除: 1(仅提及产品研发，非设备产品要求); 2(仅提及产品研发，非安全开发流程要求); 4(仅提及静态分析技术，非逆向工程); 6(仅提及算法框架，非数据结构算法基础)\n补充: code_audit, vulnerability_mgmt, english",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3691,
+  "completion_tokens": 84,
+  "total_tokens": 3775,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3691
+ },
+ "ok": true
+}

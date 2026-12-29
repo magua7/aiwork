@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0093",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.3,
+ "prompt_chars": 7083,
+ "candidates": [
+  "firewall",
+  "incident_response",
+  "vulnerability_mgmt",
+  "pentest",
+  "security_research",
+  "security_compliance",
+  "security_mgmt",
+  "linux",
+  "ha_performance",
+  "python",
+  "java",
+  "web_dev"
+ ],
+ "content": "保留: 1,2,3,4,5,8,10,11,12\n排除: 6(仅提及熟悉协议，未要求安全合规知识); 7(仅提及基线建设，未要求安全体系建设); 9(仅提及应急响应，未要求高可用性能优化); 13(原文未提及白盒审计对应技能); 14(原文未提及PHP对应技能)\n补充: security_fundamentals, web_security, code_audit, scripting, communication, professionalism, english",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3562,
+  "completion_tokens": 113,
+  "total_tokens": 3675,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3562
+ },
+ "ok": true
+}

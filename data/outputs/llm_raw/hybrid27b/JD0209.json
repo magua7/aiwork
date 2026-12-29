@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0209",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.78,
+ "prompt_chars": 8111,
+ "candidates": [
+  "security_mgmt",
+  "linux",
+  "shell_scripting",
+  "virtualization",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "python",
+  "network_programming",
+  "software_testing"
+ ],
+ "content": "保留：2,3,4,6,7,8,11,12\n排除：1(“安全保障体系”指防护动作，非安全体系建设管理);5(“云基础设施”为经验背景，非具体云平台技能);9(“稳定性”为工作目标，非高可用/容灾技术);10(“变更管理/SLA\"为流程，非 ITIL 体系);13(“网络配置与排障”属网络工程，非网络编程);14(“交付验收”属运维流程，非软件测试)\n补充：network_services",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4188,
+  "completion_tokens": 124,
+  "total_tokens": 4312,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4188
+ },
+ "ok": true
+}

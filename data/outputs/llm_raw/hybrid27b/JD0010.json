@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0010",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 85.11,
+ "prompt_chars": 6777,
+ "candidates": [
+  "sec_ops",
+  "incident_response",
+  "automation_ops",
+  "database",
+  "hardware_ops",
+  "communication",
+  "documentation",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留：2,4,5,6,7,8\n排除：1(日志收集属文档/监控，非安全运营);3(岗位名含开发，但职责未提自动化/CI/CD);9(解答咨询属客服，非售前方案)\n补充：middleware,erp_mes_aps,scripting,english\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无\n无",
+ "reasoning_chars": 0,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3376,
+  "completion_tokens": 1600,
+  "total_tokens": 4976,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3376
+ },
+ "ok": true
+}

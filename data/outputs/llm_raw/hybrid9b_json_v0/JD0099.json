@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0099",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.23,
+ "prompt_chars": 7653,
+ "candidates": [
+  "algorithms",
+  "automation_ops",
+  "database",
+  "golang",
+  "itil_itsm",
+  "java",
+  "llm_app",
+  "middleware",
+  "monitoring",
+  "network_programming",
+  "python",
+  "sec_ops",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"sec_ops\", \"monitoring\", \"automation_ops\", \"database\", \"middleware\", \"itil_itsm\", \"python\", \"java\", \"golang\", \"web_dev\", \"network_programming\", \"algorithms\", \"llm_app\"],\n\"排除\": {},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3867,
+  "completion_tokens": 70,
+  "total_tokens": 3937,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3867
+ },
+ "ok": true
+}

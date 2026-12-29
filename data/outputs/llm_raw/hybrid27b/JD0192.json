@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0192",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 8.41,
+ "prompt_chars": 7672,
+ "candidates": [
+  "firewall",
+  "incident_response",
+  "secure_dev",
+  "cyber_recon",
+  "data_security",
+  "cryptography",
+  "iam",
+  "security_compliance",
+  "security_mgmt",
+  "storage",
+  "data_analysis",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留：2,5,6,7,8,9,10,11,12,13,14,15\n排除：1(命中片段未明确提及防火墙);3(仅出现在职位名称，非技能要求);4(数据资产发现不等于网络空间测绘);16(解决方案指技术方案，非售前工作)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3854,
+  "completion_tokens": 78,
+  "total_tokens": 3932,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3854
+ },
+ "ok": true
+}

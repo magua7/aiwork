@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0127",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 22.36,
+ "prompt_chars": 7164,
+ "candidates": [
+  "cert_cisco",
+  "cert_h3c",
+  "cert_huawei",
+  "communication",
+  "customer_service",
+  "presales_solution",
+  "professionalism",
+  "project_management",
+  "routing_switching",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"cert_huawei\", \"cert_cisco\", \"cert_h3c\", \"communication\", \"project_management\", \"presales_solution\", \"customer_service\"],\n\"排除\": {\n\"tcp_ip\": \"原文仅提及'熟悉计算机网络体系结构'，未明确出现'TCP/IP'、'协议'等具体技能词，且根据规则'只作为行业惯例推测'的不算，此处未明确写出具体协议要求。\",\n\"routing_switching\": \"原文仅提及'设备调试'和'新华三ICT产品'，未明确出现'路由'、'交换'、'路由器'、'交换机'等具体技能词，属于职责描述而非明确的技能要求。\",\n\"professionalism\": \"原文'良好的学习能力'在词表中被归类为'professionalism'，但根据判断标准'只作为加分项/优先条件'的也算，且原文'积极进取，责任心强'也属于此范畴，故应保留。此处修正：原文明确写了'良好的学习能力'和'责任心强'，符合'算'的标准，应放入保留。\",\n\"cert_huawei\": \"原文提到'H3CIE/HCIE'，H3CIE是华为认证体系下的顶级认证（或等同），但严格来说H3CIE属于H3C认证，HCIE属于华为认证。原文将两者并列。根据规则'只依据给出的 JD 原文'，原文写了'HCIE'，所以cert_huawei算。原文写了'H3CIE'，所以cert_h3c算。原文写了'CCIE'，所以cert_cisco算。\",\n\"cert_cisco\": \"原文提到'CCIE'，符合。\",\n\"cert_h3c\": \"原文提到'H3CIE'，符合。\",\n\"professionalism\": \"原文'良好的学习能力'和'责任心强'明确对应。\",\n\"presales_solution\": \"原文'售前测试'明确对应售前。\",\n\"customer_service\": \"原文'客户服务满意度'、'服务意识'明确对应。\",\n\"communication\": \"原文'沟通能力'明确对应。\",\n\"project_management\": \"原文'项目交付和管理工作'、'统筹多方资源'明确对应。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3625,
+  "completion_tokens": 479,
+  "total_tokens": 4104,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3625
+ },
+ "ok": true
+}

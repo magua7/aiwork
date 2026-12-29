@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0178",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.56,
+ "prompt_chars": 7787,
+ "candidates": [
+  "cloud",
+  "communication",
+  "hardware_ops",
+  "llm_app",
+  "network_arch",
+  "network_programming",
+  "professionalism",
+  "project_management",
+  "routing_switching",
+  "tcp_ip",
+  "virtualization"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"network_arch\", \"virtualization\", \"cloud\", \"network_programming\", \"llm_app\", \"communication\", \"professionalism\", \"project_management\"],\n\"排除\": {\n\"hardware_ops\": \"JD 原文仅提到关注“网络新硬件的迭代更新”作为技术追踪方向，并未要求求职者具备硬件运维、机房管理或设备巡检等具体硬件运维技能。\",\n\"network_services\": \"JD 原文未提及 DNS、DHCP、VPN、负载均衡等具体网络服务的配置或管理经验。\"\n},\n\"补充\": [\"security_fundamentals\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3927,
+  "completion_tokens": 137,
+  "total_tokens": 4064,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3927
+ },
+ "ok": true
+}

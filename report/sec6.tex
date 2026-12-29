@@ -1,0 +1,88 @@
+\section{学习路径设计}\label{sec:path}
+
+\subsection{设计原则}
+学习路径面向网络安全专业本科生，从现阶段的课程基础出发，到具备投递“AI / 大模型安全工程师”实习和校招的能力为止，大约两年半。
+设计遵循四条原则：
+\begin{enumerate}
+  \item \textbf{按数据定顺序}。第~\ref{sec:stats} 节显示 Python、Linux、网络基础是跨岗位的底座，安全攻防是这个岗位区别于算法岗的根本，大模型应用是增量要求；所以顺序是“编程与系统 $\rightarrow$ 安全攻防 $\rightarrow$ 大模型应用 $\rightarrow$ 大模型安全”，而不是一上来就学大模型。
+  \item \textbf{每个阶段都有可验证的产出}。产出必须是别人能检查的东西：开源仓库、带数据的评测报告、公开的 writeup，而不是“学完了某门课”。
+  \item \textbf{项目对应岗位要求}。每个项目都能在表~\ref{tab:target_skills} 或表~\ref{tab:owasp} 里找到对应的技能或风险条目，写简历时可以直接引用。
+  \item \textbf{对照规范做验收}。专业阶段的验收标准参考 OWASP LLM Top 10 的风险分类和 GB/T 45654—2025 的评估思路，用通过率、误拦率这类可度量的指标说话。
+\end{enumerate}
+按每周 10$\sim$12 小时估算，各阶段的时间安排见表~\ref{tab:stages}。
+
+\begin{longtable}{@{}p{2.2cm}p{4.0cm}p{4.6cm}p{3.1cm}@{}}
+\caption{分阶段学习路径}\label{tab:stages}\\
+\toprule 阶段与时间 & 学习内容 & 产出（均公开在 GitHub） & 验收标准 \\
+\midrule
+\endfirsthead
+\toprule 阶段与时间 & 学习内容 & 产出（均公开在 GitHub） & 验收标准 \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+阶段 0\newline 编程与系统基础\newline（寒假，6 周） &
+Linux 命令行与 Shell；Python（ requests、多线程、正则）；TCP/IP、HTTP、DNS；Git 与单元测试；网络扫描原理（nmap、Wireshark） &
+① Python / Linux 练习仓库，100 道题的提交记录；② Wireshark 抓包笔记“一次 HTTPS 请求的完整过程”；③ 自写端口扫描器 + 子域名收集工具（不超过 300 行，带测试和 README） &
+工具在靶机上有单元测试且全部通过；抓包笔记能逐跳解释 DNS 解析、TCP 握手、TLS 协商；代码经静态检查无高危问题 \\
+\addlinespace
+阶段 1\newline 安全攻防基础\newline（大二下学期 + 暑假，6 个月） &
+Web 安全十大风险\cite{owasp2021}；渗透测试流程与工具（Burp Suite、nmap、sqlmap）；靶场练习（DVWA、PortSwigger Academy）；CTF 入门；漏洞原理与修复；网络安全等级保护的基本概念\cite{gbt22239} &
+① 10 类 Web 漏洞的复现报告集，每篇含“原理—复现—修复—验证”；② 自写简易漏洞扫描器，附自建测试集上的检出率与误报率；③ 为 Nginx / ModSecurity 编写的防护规则集；④ 两场 CTF 新人赛的 writeup &
+每篇报告都在靶场环境里可重做；扫描器检出率不低于 80\%、误报率不高于 20\%（测试集不少于 50 个页面）；规则集能拦截报告集里的全部攻击 payload \\
+\addlinespace
+阶段 2\newline 大模型应用基础\newline（大三上学期 + 寒假，6 个月） &
+Transformer 的基本概念（token、注意力、上下文窗口）；OpenAI 兼容接口与开源模型推理（如 Qwen 系列\cite{qwen3}）；提示词工程；RAG（文本切分、向量检索、引用溯源）；Agent 与工具调用、MCP；模型评测方法（准确率、引用率、幻觉率） &
+① 安全知识库问答应用（语料为公开安全公告和 CVE 描述），附检索评测；② 安全分析 Agent：输入日志后调用 whois、威胁情报等工具生成分析报告；③ 提示词策略评测报告（100 个问题，对比 3 种策略） &
+问答应用的回答带原文引用且引用正确率不低于 90\%；Agent 的工具调用有白名单并记录完整日志；评测报告有可重跑的脚本和结果表 \\
+\addlinespace
+阶段 3\newline 大模型安全专业\newline（大三下学期，4 个月） &
+OWASP LLM Top 10（2025）逐项原理与复现\cite{owasp_llm2025}；自动化探测工具（garak 等\cite{garak2024}）；间接提示注入\cite{greshake2023}；Guardrails 设计（输入检测、输出过滤、工具权限）；Agent 沙箱与最小权限；供应链与数据投毒；NIST AI RMF\cite{nist_airmf,nist_ai600}、GB/T 45654—2025\cite{gbt45654}、暂行办法\cite{cac2023} &
+① 对阶段 2 的应用做大模型安全评测报告：先评测、再加防护、再评测，给出前后对比；② 开源一份不少于 200 条的中文提示注入 / 越狱测试集，按 LLM01—LLM10 标注；③ 一个带单元测试的 Guardrails 组件（输入、输出、工具调用三道检查）；④ 复现两个公开的 LLM 攻击案例并写分析 &
+评测报告覆盖十项风险并给出通过率；加防护后注入类攻击成功率下降不低于 50\%，正常请求误拦率不高于 5\%；测试集抽查 50 条标注一致率不低于 90\%；Guardrails 组件测试覆盖率不低于 80\% \\
+\addlinespace
+阶段 4\newline 实习与作品集\newline（大三暑假 $\sim$ 大四上，6 个月） &
+投递安全研发 / AI 安全方向实习；参与开源项目（garak、LLM 防护类项目）；梳理简历与项目讲述；持续写技术博客 &
+① 不少于 2 个月的安全相关实习；② 个人作品集页面（4 个项目卡片，写明问题、方案、评测数据）；③ 至少 1 个被合并的开源 PR；④ 不少于 8 篇技术博客 &
+简历上每个项目都有可量化指标并能当场演示；GitHub 有连续两年的提交记录；能对每项 OWASP LLM 风险讲清原理、复现和防护 \\
+\end{longtable}
+
+\subsection{项目与作品集}
+作品集围绕岗位的三种形态（表~\ref{tab:role_types}）组织，表~\ref{tab:portfolio} 列出五个核心项目与岗位要求的对应关系。
+项目之间是递进的：阶段 1 的扫描器和阶段 2 的 RAG 应用在阶段 3 被当作“被保护的对象”，用来做安全评测，这样一个项目能同时体现开发能力和安全能力。
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{作品集项目与岗位要求的对应}\label{tab:portfolio}
+\begin{tabular}{@{}p{2.5cm}p{2.9cm}p{3.7cm}p{3.9cm}@{}}
+\toprule 项目 & 对应的岗位要求 & 用到的技术 & 简历上可以写的量化结果 \\
+\midrule
+安全知识库问答应用 & 大模型应用开发（RAG）、数据安全 &
+开源模型 API、向量数据库、文本切分与引用溯源、访问控制 &
+检索 Recall@5；回答引用正确率；多租户隔离测试通过 \\
+安全分析 Agent & Agent / 工具调用、应急响应、威胁情报 &
+Function Calling、MCP、工具白名单、日志审计 &
+工具调用成功率；越权调用拦截数；人工复核耗时下降比例 \\
+大模型安全评测报告 & AI 与大模型安全、红蓝对抗 &
+garak、自建测试集、OWASP LLM Top 10 分类、回归评测 &
+十项风险的通过率；防护前后攻击成功率与误拦率 \\
+Guardrails 组件 & 安全开发 / DevSecOps、零信任 &
+输入输出过滤、权限矩阵、单元测试与 CI &
+测试覆盖率、延迟开销、误拦率 \\
+Web 漏洞复现与防护规则集 & Web 安全、渗透测试、漏洞扫描与加固 &
+Burp Suite、Nmap、ModSecurity &
+覆盖的漏洞类型数；规则集拦截率；扫描器检出率与误报率 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{与课程和外部资源的衔接}
+学校课程里，计算机网络、操作系统、密码学、Web 安全、人工智能导论分别对应阶段 0--2 的理论部分，应当在课程学习时就有意识地留下实验记录。
+课外资源优先选择有公开靶场和开源工具的：PortSwigger Web Security Academy 练 Web 安全，garak 和 OWASP 的 LLM 测试指南练大模型安全，Hugging Face 上的开源模型练推理与评测。
+竞赛方面，CTF 的 Web 和 Misc 方向对应阶段 1，近年来各类大模型安全评测赛事对应阶段 3，参加一次并保存 writeup 就是一个作品。
+与课程要求相关的合规知识（等级保护、生成式 AI 备案与安全评估）可以在做评测报告时顺带学习，不必单独花时间。
+
+\subsection{风险与调整}
+这条路径的主要风险有三个。一是\textbf{基础不牢就追新}：大模型安全岗位仍然首先要求攻防和编程能力，阶段 0、1 的验收标准不达标时不应进入阶段 3。
+二是\textbf{技术变化快}：具体的工具和模型会过时，所以每个阶段的产出都强调“原理 + 评测数据”而不是工具使用；学习时以 OWASP LLM Top 10 和 NIST AI RMF 这类相对稳定的框架为主线。
+三是\textbf{岗位样本有限}：语料里这个岗位只有 \TargetN{} 条，且以腾讯等大厂为主，不同公司的要求会有差别，投递前应当用同一套方法（采集 $\rightarrow$ 抽取 $\rightarrow$ 对比词表）重新分析最新的 JD，本报告的代码可以直接复用。
+如果到阶段 3 发现对算法研究更有兴趣，可以转向“大模型安全算法”方向，那需要在阶段 2 补充数学和深度学习训练经验，并准备读研。

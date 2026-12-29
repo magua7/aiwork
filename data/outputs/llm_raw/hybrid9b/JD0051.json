@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0051",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.18,
+ "prompt_chars": 6373,
+ "candidates": [
+  "packet_analysis",
+  "security_products",
+  "sec_ops",
+  "red_blue",
+  "security_research",
+  "security_mgmt",
+  "monitoring"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7\n排除: 6(岗位职责中未明确提及体系建设或管理职责，仅涉及报告编写); 7(原文仅提及“编写安全分析报告”，未明确涉及监控、日志或可观测性工具/能力)\n补充: vulnerability_mgmt, pentest, web_security, reverse_engineering, security_fundamentals, security_compliance, communication, documentation, professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3214,
+  "completion_tokens": 92,
+  "total_tokens": 3306,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3214
+ },
+ "ok": true
+}

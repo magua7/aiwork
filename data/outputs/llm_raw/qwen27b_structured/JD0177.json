@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0177",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.72,
+ "prompt_chars": 6627,
+ "content": "{\"学历要求\": \"本科\", \"岗位类别\": \"安全攻防研究\", \"技能\": [\"ai_security\", \"pentest\", \"security_research\", \"reverse_engineering\", \"python\", \"golang\", \"containers\", \"virtualization\", \"scripting\"], \"经验要求\": \"3-5年\"}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3344,
+  "completion_tokens": 67,
+  "total_tokens": 3411,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3344
+ },
+ "ok": true
+}

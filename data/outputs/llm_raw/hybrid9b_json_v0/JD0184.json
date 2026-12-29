@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0184",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.26,
+ "prompt_chars": 7715,
+ "candidates": [
+  "ai_security",
+  "automation_ops",
+  "c_cpp",
+  "cloud",
+  "communication",
+  "ha_performance",
+  "java",
+  "linux",
+  "llm_app",
+  "monitoring",
+  "professionalism",
+  "python",
+  "red_blue",
+  "shell_scripting",
+  "software_testing",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"red_blue\", \"ai_security\", \"linux\", \"shell_scripting\", \"cloud\", \"monitoring\", \"automation_ops\", \"ha_performance\", \"python\", \"java\", \"c_cpp\", \"software_testing\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {},\n\"补充\": [\"network_arch\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3882,
+  "completion_tokens": 81,
+  "total_tokens": 3963,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3882
+ },
+ "ok": true
+}

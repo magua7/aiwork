@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0187",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 10.26,
+ "prompt_chars": 7238,
+ "candidates": [
+  "ai_security",
+  "c_cpp",
+  "communication",
+  "data_analysis",
+  "firewall",
+  "iam",
+  "linux",
+  "llm_app",
+  "professionalism",
+  "security_products",
+  "web_dev",
+  "windows_ad"
+ ],
+ "content": "{\n\"保留\": [\"c_cpp\", \"linux\", \"windows_ad\", \"professionalism\", \"communication\"],\n\"排除\": {\"firewall\": \"JD 仅提及与‘安全策略’协同，未要求求职者具备防火墙配置或策略编写技能\", \"security_products\": \"JD 仅提及职位名称含‘产品’，未要求求职者具备安全设备或厂商产品的使用/维护经验\", \"iam\": \"JD 提及‘零信任’产品架构，未明确要求求职者具备身份认证、权限管理或零信任技术的具体实施能力\", \"ai_security\": \"JD 提及‘Agent’架构，未要求求职者具备 AI 与大模型安全领域的专业知识\", \"data_analysis\": \"JD 仅要求‘具备数据分析能力’作为通用素质，未明确涉及数据分析与大数据领域的专业技能\", \"llm_app\": \"JD 提及‘Agent’架构，未要求求职者具备大模型应用开发（如 RAG、提示工程等）的具体技能\", \"web_dev\": \"JD 提及与后端团队协同，未要求求职者具备 Web 前后端开发技能\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3639,
+  "completion_tokens": 230,
+  "total_tokens": 3869,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3639
+ },
+ "ok": true
+}

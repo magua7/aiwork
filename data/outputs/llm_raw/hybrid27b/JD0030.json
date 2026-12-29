@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0030",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 7.03,
+ "prompt_chars": 7369,
+ "candidates": [
+  "network_arch",
+  "incident_response",
+  "code_audit",
+  "virtualization",
+  "monitoring",
+  "hardware_ops",
+  "communication",
+  "documentation",
+  "professionalism",
+  "project_management"
+ ],
+ "content": "保留: 1,2,6,7,8,9,10\n排除: 3(出现在团队业务介绍，非岗位要求);4(出现在团队业务介绍，非岗位要求);5(出现在团队业务介绍，非岗位要求)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3695,
+  "completion_tokens": 56,
+  "total_tokens": 3751,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3695
+ },
+ "ok": true
+}

@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0051",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.56,
+ "prompt_chars": 6369,
+ "candidates": [
+  "monitoring",
+  "packet_analysis",
+  "red_blue",
+  "sec_ops",
+  "security_mgmt",
+  "security_products",
+  "security_research"
+ ],
+ "content": "{\n\"保留\": [\"packet_analysis\", \"security_products\", \"sec_ops\", \"red_blue\", \"security_research\", \"security_mgmt\"],\n\"排除\": {\n\"monitoring\": \"JD 原文仅提及对‘安全设备告警’进行分析，属于安全运营（sec_ops）范畴，未明确要求求职者具备通用的监控、日志或可观测性（如 ELK、Prometheus 等）技能。\"\n},\n\"补充\": [\"vulnerability_mgmt\", \"web_security\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3178,
+  "completion_tokens": 107,
+  "total_tokens": 3285,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3178
+ },
+ "ok": true
+}

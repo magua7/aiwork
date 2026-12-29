@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0042",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.95,
+ "prompt_chars": 7561,
+ "candidates": [
+  "automation_ops",
+  "c_cpp",
+  "communication",
+  "containers",
+  "data_analysis",
+  "database",
+  "hardware_ops",
+  "incident_response",
+  "linux",
+  "monitoring",
+  "network_arch",
+  "professionalism",
+  "python",
+  "scripting",
+  "virtualization",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"network_arch\", \"incident_response\", \"linux\", \"virtualization\", \"containers\", \"monitoring\", \"automation_ops\", \"database\", \"hardware_ops\", \"python\", \"c_cpp\", \"scripting\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"web_dev\": \"JD 原文仅提及'后端开发语言'，未明确出现'Web'、'前端'、'JavaScript'或'Web 开发'等词，且'后端'不等于'Web 前后端开发'这一特定技能范畴。\",\n\"data_analysis\": \"JD 原文提及'数据平台管理和维护'，属于运维职责，未明确要求求职者具备'数据分析'、'数据挖掘'或'数据统计'等技能。\"\n},\n\"补充\": [\"shell_scripting\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3771,
+  "completion_tokens": 171,
+  "total_tokens": 3942,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3771
+ },
+ "ok": true
+}

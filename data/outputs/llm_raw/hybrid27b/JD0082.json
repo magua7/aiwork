@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0082",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.25,
+ "prompt_chars": 7226,
+ "candidates": [
+  "tcp_ip",
+  "itil_itsm",
+  "hardware_ops",
+  "communication",
+  "documentation",
+  "professionalism",
+  "english",
+  "presales_solution",
+  "customer_service"
+ ],
+ "content": "保留：1,2,4,5,6,7,8,9\n排除：3(仅出现在职位名称，非技能要求)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3643,
+  "completion_tokens": 34,
+  "total_tokens": 3677,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3643
+ },
+ "ok": true
+}

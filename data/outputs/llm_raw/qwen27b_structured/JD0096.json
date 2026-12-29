@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0096",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.39,
+ "prompt_chars": 6306,
+ "content": "{\"学历要求\": \"本科\", \"岗位类别\": \"运维/技术支持\", \"技能\": [\"linux\", \"c_cpp\", \"python\", \"shell_scripting\", \"packet_analysis\", \"english\"], \"经验要求\": \"应届/在校\"}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3161,
+  "completion_tokens": 52,
+  "total_tokens": 3213,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3161
+ },
+ "ok": true
+}

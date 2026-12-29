@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0207",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.34,
+ "prompt_chars": 7486,
+ "candidates": [
+  "firewall",
+  "waf",
+  "security_products",
+  "web_security",
+  "ha_performance",
+  "python",
+  "c_cpp",
+  "golang",
+  "algorithms",
+  "llm_app",
+  "communication"
+ ],
+ "content": "保留: 1,2,4,6,7,8,9,10,11\n排除: 3(安全产品仅作为热情对象，非技能要求); 5(高可用仅作为系统属性描述，非求职者技能)\n补充: web_security, security_fundamentals, algorithms, communication",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3784,
+  "completion_tokens": 68,
+  "total_tokens": 3852,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3784
+ },
+ "ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0159",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.93,
+ "prompt_chars": 7177,
+ "candidates": [
+  "communication",
+  "customer_service",
+  "endpoint_security",
+  "incident_response",
+  "malware_analysis",
+  "professionalism",
+  "red_blue",
+  "reverse_engineering",
+  "sec_ops",
+  "security_products"
+ ],
+ "content": "{\n\"保留\": [\"endpoint_security\", \"sec_ops\", \"incident_response\", \"red_blue\", \"reverse_engineering\", \"malware_analysis\", \"communication\", \"professionalism\", \"customer_service\"],\n\"排除\": {\n\"security_products\": \"JD 中虽提及‘终端安全产品’，但这是岗位负责的对象（产品运营），而非求职者需要掌握的具体安全设备或厂商产品知识（如防火墙、IDS 等），属于描述工作内容而非技能要求。\",\n\"1. security_products\": \"同上，命中片段描述的是岗位职责（负责产品建设），而非对求职者‘熟悉/掌握’某类安全设备或产品的技能要求。\"\n},\n\"补充\": [\"data_security\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3653,
+  "completion_tokens": 150,
+  "total_tokens": 3803,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3653
+ },
+ "ok": true
+}

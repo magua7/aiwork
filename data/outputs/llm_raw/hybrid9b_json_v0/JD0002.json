@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0002",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 50.08,
+ "prompt_chars": 7247,
+ "candidates": [
+  "code_audit",
+  "communication",
+  "incident_response",
+  "pentest",
+  "presales_solution",
+  "project_management",
+  "security_compliance",
+  "security_mgmt",
+  "security_products",
+  "vulnerability_mgmt",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"security_compliance\", \"security_mgmt\", \"communication\", \"project_management\", \"presales_solution\", \"incident_response\", \"vulnerability_mgmt\", \"pentest\", \"web_security\", \"code_audit\"],\n\"排除\": {\n\"security_products\": \"JD 原文仅提及“乙方安全厂商安全服务业务管理”，未明确要求求职者具备“安全设备与安全厂商产品”的具体技术能力或产品知识，且“安全厂商”出现在业务背景描述中，而非对求职者技能的具体要求。\",\n\"security_fundamentals\": \"JD 原文未出现“网络安全基础”、“信息安全基础”等通用基础知识的明确要求，未命中词表定义。\",\n\"firewall\": \"JD 原文未提及防火墙、iptables、acl 等具体访问控制策略或设备。\",\n\"ids_ips\": \"JD 原文未提及 IDS、IPS、入侵检测等具体技术。\",\n\"waf\": \"JD 原文未提及 WAF 或 Web 应用防火墙。\",\n\"sec_ops\": \"JD 原文未提及 SOC、安全监控、态势感知、告警处置等安全运营监控类技能。\",\n\"red_blue\": \"JD 原文未提及红蓝对抗、攻防演练、护网等。\",\n\"security_research\": \"JD 原文未提及漏洞挖掘、安全研究、0day 等。\",\n\"reverse_engineering\": \"JD 原文未提及逆向工程、二进制安全、ida 等。\",\n\"malware_analysis\": \"JD 原文未提及病毒分析、恶意样本分析等。\",\n\"threat_intel\": \"JD 原文未提及威胁情报、IOC、TTP 等。\",\n\"cyber_recon\": \"JD 原文未提及网络空间测绘、OSINT 等。\",\n\"endpoint_security\": \"JD 原文未提及终端安全、EDR、杀毒等。\",\n\"data_security\": \"JD 原文未提及数据安全、脱敏、分类分级、DLP 等。\",\n\"cryptography\": \"JD 原文未提及密码学、加密算法等。\",\n\"iam\": \"JD 原文未提及身份认证、零信任、OAuth、SSO 等。\",\n\"business_security\": \"JD 原文未提及业务安全、风控、反作弊、反欺诈等。\",\n\"cloud_security\": \"JD 原文未提及云安全、容器安全、K8s 安全等。\",\n\"ot_iot_security\": \"JD 原文未提及工控、物联网、车联网安全等。\",\n\"ai_security\": \"JD 原文未提及大模型安全、提示词注入等。\",\n\"classified_protection\": \"JD 原文未提及等保、等级保护测评等。\",\n\"security_compliance\": \"JD 原文虽提及“风险管理”，但未明确提及 ISO27001、网络安全法等具体合规标准或审计要求，且该词在词表中主要对应标准认证，JD 中未体现。\",\n\"linux\": \"JD 原文未提及 Linux 系统。\",\n\"shell_scripting\": \"JD 原文未提及 Shell 或 PowerShell 脚本。\",\n\"windows_ad\": \"JD 原文未提及 Windows Server 或 AD 域。\",\n\"virtualization\": \"JD 原文未提及虚拟化技术。\",\n\"cloud\": \"JD 原文未提及云平台或具体云厂商。\",\n\"containers\": \"JD 原文未提及 Docker、K8s 等容器技术。\",\n\"monitoring\": \"JD 原文未提及 Zabbix、Prometheus、ELK 等监控日志工具。\",\n\"automation_ops\": \"JD 原文未提及 Ansible、Jenkins 等自动化运维工具。\",\n\"database\": \"JD 原文未提及数据库。\",\n\"middleware\": \"JD 原文未提及中间件。\",\n\"storage\": \"JD 原文未提及存储技术。\",\n\"ha_performance\": \"JD 原文未提及高可用、容灾、性能优化。\",\n\"itil_itsm\": \"JD 原文未提及 ITIL、工单系统。\",\n\"hardware_ops\": \"JD 原文未提及硬件、机房运维。\",\n\"office_tools\": \"JD 原文未提及 Office 办公软件。\",\n\"python\": \"JD 原文未提及 Python。\",\n\"java\": \"JD 原文未提及 Java。\",\n\"c_cpp\": \"JD 原文未提及 C/C++。\",\n\"csharp_dotnet\": \"JD 原文未提及 C#/.NET。\",\n\"golang\": \"JD 原文未提及 Go。\",\n\"rust\": \"JD 原文未提及 Rust。\",\n\"web_dev\": \"JD 原文未提及 Web 前后端开发。\",\n\"network_programming\": \"JD 原文未提及网络编程。\",\n\"algorithms\": \"JD 原文未提及数据结构与算法。\",\n\"version_control\": \"JD 原文未提及 Git/SVN。\",\n\"software_testing\": \"JD 原文未提及软件测试。\",\n\"data_analysis\": \"JD 原文未提及数据分析。\",\n\"embedded\": \"JD 原文未提及嵌入式开发。\",\n\"scripting\": \"JD 原文未提及脚本编写能力。\",\n\"ml_dl\": \"JD 原文未提及机器学习与深度学习。\",\n\"llm_app\": \"JD 原文未提及大模型应用开发。\",\n\"cert_huawei\": \"JD 原文未提及华为认证。\",\n\"cert_cisco\": \"JD 原文未提及思科认证。\",\n\"cert_h3c\": \"JD 原文未提及 H3C 认证。\",\n\"cert_cisp\": \"JD 原文未提及 CISP 等国内安全认证。\",\n\"cert_intl_security\": \"JD 原文未提及 CISSP 等国际安全认证。\",\n\"cert_softexam\": \"JD 原文未提及软考。\",\n\"cert_oscp\": \"JD 原文未提及 OSCP 等 OffSec 认证。\",\n\"cert_pmp\": \"JD 原文未提及 PMP 认证。\",\n\"cert_ceh\": \"JD 原文未提及 CEH 认证。\",\n\"cert_linux_k8s\": \"JD 原文未提及 RHCE/CKA 等认证。\",\n\"cert_dengbao\": \"JD 原文未提及等保测评师认证。\",\n\"cert_cloud_vendor\": \"JD 原文未提及云厂商认证。\",\n\"cert_english\": \"JD 原文未提及英语等级证书。\",\n\"documentation\": \"JD 原文提及“报告编写”，但“报告编写”在词表中属于 documentation 的典型示例，且 JD 中明确提到“良好的报告编写”，应算作技能要求。\",\n\"english\": \"JD 原文未提及英语能力。\",\n\"professionalism\": \"JD 原文未明确提及学习能力、责任心等通用素质词汇。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3651,
+  "completion_tokens": 1485,
+  "total_tokens": 5136,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3651
+ },
+ "ok": true
+}

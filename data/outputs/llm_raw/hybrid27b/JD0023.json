@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0023",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.43,
+ "prompt_chars": 7176,
+ "candidates": [
+  "sec_ops",
+  "secure_dev",
+  "data_security",
+  "security_compliance",
+  "monitoring",
+  "database",
+  "ha_performance",
+  "python",
+  "algorithms",
+  "data_analysis",
+  "ml_dl",
+  "professionalism"
+ ],
+ "content": "保留：1,2,3,4,5,6,8,10,11,12\n排除：7(原文未提及高可用/容灾/性能优化);9(原文仅提竞赛经验，未明确要求掌握数据结构与算法)\n补充：incident_response,scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3604,
+  "completion_tokens": 64,
+  "total_tokens": 3668,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3604
+ },
+ "ok": true
+}

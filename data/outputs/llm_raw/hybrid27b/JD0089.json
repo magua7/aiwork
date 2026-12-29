@@ -1,0 +1,44 @@
+{
+ "jd_id": "JD0089",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 7.58,
+ "prompt_chars": 9597,
+ "candidates": [
+  "network_services",
+  "incident_response",
+  "security_compliance",
+  "linux",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "golang",
+  "software_testing",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留：2,4,5,6,7,8,9,10,11,12,13,17,18\n排除：1(仅作为故障排查场景提及，非服务运维要求);3(审计指操作记录，非合规审计);14(兼容性验证非软件测试技能);15(岗位名称非技能要求);16(Agent 指运维组件非大模型应用)\n补充：golang,python,linux,containers,monitoring,automation_ops,storage,ha_performance,hardware_ops,communication,professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 5039,
+  "completion_tokens": 122,
+  "total_tokens": 5161,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5039
+ },
+ "ok": true
+}

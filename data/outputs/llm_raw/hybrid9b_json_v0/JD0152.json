@@ -1,0 +1,31 @@
+{
+ "jd_id": "JD0152",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.5,
+ "prompt_chars": 6333,
+ "candidates": [
+  "cloud",
+  "hardware_ops",
+  "linux",
+  "office_tools",
+  "presales_solution"
+ ],
+ "content": "{\"保留\": [\"linux\", \"office_tools\", \"hardware_ops\"], \"排除\": {\"cloud\": \"JD 原文仅提及‘负责信息安全/云计算类的技术支撑’，属于岗位职责描述（做什么），而非对求职者‘熟悉/掌握/有……经验’的明确要求，符合排除标准第 2 条（描述公司产品或系统本身/职责而非求职者能力）及第 3 条（根据行业惯例推测）；且‘云计算’在任职要求中未出现。\", \"presales_solution\": \"JD 原文‘解决用户的各类咨询、问题解答’属于售后技术支持或运维服务范畴，并非‘售前、解决方案与客户交流’（presales_solution）所指的售前阶段工作，词义不符，符合排除标准第 4 条。\"}, \"补充\": []}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3134,
+  "completion_tokens": 165,
+  "total_tokens": 3299,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3134
+ },
+ "ok": true
+}

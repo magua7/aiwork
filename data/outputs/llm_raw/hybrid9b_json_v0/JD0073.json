@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0073",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.17,
+ "prompt_chars": 7083,
+ "candidates": [
+  "ai_security",
+  "communication",
+  "data_security",
+  "firewall",
+  "llm_app",
+  "security_compliance",
+  "vulnerability_mgmt"
+ ],
+ "content": "{\n\"保留\": [\"ai_security\", \"data_security\", \"llm_app\", \"security_compliance\"],\n\"排除\": {\n\"firewall\": \"命中片段提及 ACL 是学术会议名称，与防火墙技术无关。\",\n\"vulnerability_mgmt\": \"命中片段提及的是‘安全基线’和‘共谋绕过’，未明确提及漏洞扫描、验证或加固等具体操作。\",\n\"communication\": \"命中片段提及的是‘多智能体协作’中的博弈与安全风险，属于技术场景描述，非对求职者沟通表达能力的要求。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3579,
+  "completion_tokens": 130,
+  "total_tokens": 3709,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3579
+ },
+ "ok": true
+}

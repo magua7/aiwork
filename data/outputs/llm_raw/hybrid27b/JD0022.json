@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0022",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 38.91,
+ "prompt_chars": 7511,
+ "candidates": [
+  "security_products",
+  "incident_response",
+  "secure_dev",
+  "data_security",
+  "business_security",
+  "security_compliance",
+  "security_mgmt",
+  "monitoring",
+  "database",
+  "data_analysis",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,4,5,6,7,8,9,10,11,12\n排除: 3(仅出现在职位名称，非技能要求)\n补充: cryptography, data_analysis, scripting, security_compliance, security_mgmt, data_security, incident_response, security_products, monitoring, database, communication, professionalism, business_security, secure_dev, security_fundamentals, vulnerability_mgmt, threat_intel, endpoint_security, cloud_security, ai_security, classified_protection, security_research, reverse_engineering, malware_analysis, red_blue, pentest, code_audit, web_security, ids_ips, waf, firewall, network_services, packet_analysis, network_arch, routing_switching, tcp_ip, linux, shell_scripting, windows_ad, virtualization, cloud, containers, automation_ops, middleware, storage, ha_performance, itil_itsm, hardware_ops, office_tools, python, java, c_cpp, csharp_dotnet, golang, rust, web_dev, network_programming, algorithms, version_control, software_testing, embedded, ml_dl, llm_app, cert_huawei, cert_cisco, cert_h3c, cert_cisp, cert_intl_security, cert_softexam, cert_oscp, cert_pmp, cert_ceh, cert_linux_k8s, cert_dengbao, cert_cloud_vendor, cert_english, presales_solution, customer_service, documentation, english, project_management, professionalism, communication, data_analysis, scripting, secure_dev, security_fundamentals, vulnerability_mgmt, threat_intel, endpoint_security, cloud_security, ai_security, classified_protection, security_research, reverse_engineering, malware_analysis, red_blue, pentest, code_audit, web_security, ids_ips, waf, firewall, network_services, packet_analysis, network_arch, routing_switching, tcp_ip, linux, shell_scripting, windows_ad, virtualization, cloud, containers, automation_ops, middleware, storage, ha_performance, itil_itsm, hardware_ops, office_tools, python, java, c_cpp, csharp_dotnet, golang, rust, web_dev, network_programming, algorithms, version_control, software_testing, embedded, ml_dl, llm_app, cert_huawei, cert_cisco, cert_h3c, cert_cisp, cert_intl_security, cert_softexam, cert_oscp, cert_pmp, cert_ceh, cert_linux_k8s, cert_dengbao, cert_cloud_vendor, cert_english, presales_solution, customer_service, documentation, english, project_management\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3776,
+  "completion_tokens": 543,
+  "total_tokens": 4319,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3776
+ },
+ "ok": true
+}

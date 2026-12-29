@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0143",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 5.12,
+ "prompt_chars": 7317,
+ "candidates": [
+  "cyber_recon",
+  "windows_ad",
+  "ha_performance",
+  "itil_itsm",
+  "hardware_ops",
+  "office_tools",
+  "communication",
+  "professionalism",
+  "customer_service"
+ ],
+ "content": "保留: 2, 4, 5, 6, 7, 8, 9\n排除: 1(匹配片段为误报，JD 未要求网络空间测绘); 3(匹配片段为误报，JD 未要求高可用/容灾)\n补充: tcp_ip, linux, scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3705,
+  "completion_tokens": 70,
+  "total_tokens": 3775,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3705
+ },
+ "ok": true
+}

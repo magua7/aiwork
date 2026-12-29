@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0097",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.59,
+ "prompt_chars": 7362,
+ "candidates": [
+  "network_services",
+  "incident_response",
+  "vulnerability_mgmt",
+  "web_security",
+  "linux",
+  "shell_scripting",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "ha_performance",
+  "itil_itsm",
+  "python"
+ ],
+ "content": "保留：1,2,3,4,5,6,7,8,9,10,11,13\n排除：12(“运维流程”非 ITIL 标准体系)\n补充：cloud,containers,security_products,web_dev,version_control,scripting,documentation,communication,professionalism,project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3658,
+  "completion_tokens": 73,
+  "total_tokens": 3731,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3658
+ },
+ "ok": true
+}

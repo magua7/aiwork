@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0077",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.95,
+ "prompt_chars": 7553,
+ "candidates": [
+  "ai_security",
+  "algorithms",
+  "cryptography",
+  "data_security",
+  "embedded",
+  "ha_performance",
+  "llm_app",
+  "ml_dl",
+  "reverse_engineering",
+  "security_compliance",
+  "storage",
+  "vulnerability_mgmt"
+ ],
+ "content": "{\n\"保留\": [\"ai_security\", \"cryptography\", \"reverse_engineering\", \"data_security\", \"ml_dl\", \"security_compliance\"],\n\"排除\": {\n\"vulnerability_mgmt\": \"JD 原文仅提及‘自动化漏洞发现理论’和‘安全审计工具’，属于理论研究与工具开发范畴，未明确要求求职者具备漏洞扫描、验证或加固等具体运维/工程技能。\",\n\"storage\": \"JD 原文提及‘模型参数存储机制’，指对存储原理的理解，而非要求求职者具备存储技术（如 Ceph、SAN/NAS 等）的工程实施能力。\",\n\"ha_performance\": \"JD 原文提及‘异构算力集群’，指计算资源的调度环境，未要求求职者具备高可用架构设计或性能调优技能。\",\n\"algorithms\": \"JD 原文要求‘数学建模能力’及‘精通概率论、线性代数’，属于数学基础学科要求，而非通用的数据结构与算法工程能力。\",\n\"embedded\": \"JD 原文提及 TEE（Intel TDX, ARM TrustZone），指对特定硬件安全特性的理解与应用，未要求求职者具备嵌入式系统开发或底层驱动开发技能。\",\n\"llm_app\": \"JD 原文聚焦于大模型的‘安全防御’与‘鲁棒性’研究，未提及大模型应用开发（如 RAG、Agent 构建、提示工程）相关技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3811,
+  "completion_tokens": 308,
+  "total_tokens": 4119,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3811
+ },
+ "ok": true
+}

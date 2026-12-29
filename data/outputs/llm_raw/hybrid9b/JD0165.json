@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0165",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.85,
+ "prompt_chars": 8334,
+ "candidates": [
+  "firewall",
+  "incident_response",
+  "secure_dev",
+  "red_blue",
+  "security_research",
+  "business_security",
+  "ai_security",
+  "security_compliance",
+  "monitoring",
+  "software_testing",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,4,5,7,8,9,10,11,12,13,14,15\n排除: 3(职位名称非技能要求);6(仅提及风控策略经验，未明确匹配业务安全技能定义);16(仅提及方案设计，未匹配售前技能)\n补充: ai_security, business_security, security_research, secure_dev, red_blue, security_compliance, data_analysis, communication, professionalism, software_testing, monitoring, ml_dl, llm_app",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4315,
+  "completion_tokens": 114,
+  "total_tokens": 4429,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4315
+ },
+ "ok": true
+}

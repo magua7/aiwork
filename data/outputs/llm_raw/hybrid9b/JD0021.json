@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0021",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.16,
+ "prompt_chars": 7593,
+ "candidates": [
+  "virtualization",
+  "cloud",
+  "containers",
+  "monitoring",
+  "database",
+  "storage",
+  "ha_performance",
+  "python",
+  "java",
+  "communication",
+  "professionalism",
+  "presales_solution",
+  "customer_service"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11,12,13\n排除: 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3836,
+  "completion_tokens": 42,
+  "total_tokens": 3878,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3836
+ },
+ "ok": true
+}

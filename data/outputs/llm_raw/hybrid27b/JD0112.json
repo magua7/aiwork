@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0112",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.0,
+ "prompt_chars": 7951,
+ "candidates": [
+  "tcp_ip",
+  "network_arch",
+  "packet_analysis",
+  "firewall",
+  "cert_huawei",
+  "cert_cisco",
+  "cert_softexam",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution",
+  "customer_service"
+ ],
+ "content": "保留：1,2,3,4,5,6,7,8,9,10,11,12\n排除：无\n补充：routing_switching",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4109,
+  "completion_tokens": 38,
+  "total_tokens": 4147,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4109
+ },
+ "ok": true
+}

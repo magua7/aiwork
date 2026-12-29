@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0182",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 18.73,
+ "prompt_chars": 8026,
+ "candidates": [
+  "ai_security",
+  "algorithms",
+  "business_security",
+  "c_cpp",
+  "communication",
+  "data_analysis",
+  "data_security",
+  "ha_performance",
+  "java",
+  "llm_app",
+  "ml_dl",
+  "professionalism",
+  "python",
+  "security_research"
+ ],
+ "content": "{\n\"保留\": [\"security_research\", \"data_security\", \"business_security\", \"ai_security\", \"ha_performance\", \"python\", \"java\", \"c_cpp\", \"algorithms\", \"data_analysis\", \"ml_dl\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"security_research\": \"JD 原文中‘主动发现尚未被策略覆盖的新型攻击手法’描述的是通过数据挖掘和异常检测技术来发现攻击模式，属于数据分析和模型研发范畴，而非 JD 原文中明确要求的‘安全研究’或‘漏洞挖掘’工作。\",\n\"data_security\": \"JD 原文中‘数据安全与隐私保护’的命中片段实际引用的是‘跟踪大模型、Agent...在风控场景的落地’，这属于 AI 应用或业务安全范畴，而非数据脱敏、分类分级或隐私保护等数据安全技能。\",\n\"business_security\": \"JD 原文中‘业务安全与风控反作弊’的命中片段引用了‘职位名称’、‘岗位职责’等元数据以及‘风险识别模型研发’的具体描述，这些是岗位本身的定义而非求职者需要额外具备的‘业务安全’通用技能（如反欺诈体系搭建、风控策略管理等）。\",\n\"ai_security\": \"JD 原文中‘AI 与大模型安全’的命中片段引用的是‘抗压能力’，属于通用素质，与 AI 安全技能无关。\",\n\"ha_performance\": \"JD 原文中‘高可用、容灾与性能优化’的命中片段引用的是‘效果闭环与归因’，属于数据分析范畴，而非系统高可用或性能调优技能。\",\n\"communication\": \"JD 原文中‘沟通表达与团队协作’的命中片段引用的是‘全流程闭环’，属于项目管理或问题解决能力，而非沟通协作技能。\",\n\"professionalism\": \"JD 原文中‘学习能力、责任心与抗压’的命中片段引用的是‘异常模式挖掘’，属于数据分析或算法能力，而非通用素质。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4146,
+  "completion_tokens": 430,
+  "total_tokens": 4576,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4146
+ },
+ "ok": true
+}

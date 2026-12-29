@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0176",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.81,
+ "prompt_chars": 7442,
+ "candidates": [
+  "security_products",
+  "pentest",
+  "web_security",
+  "code_audit",
+  "red_blue",
+  "iam",
+  "cloud_security",
+  "ai_security",
+  "cloud",
+  "ha_performance",
+  "python",
+  "c_cpp",
+  "golang",
+  "rust",
+  "llm_app"
+ ],
+ "content": "保留：1,2,3,4,5,6,7,8,9,10,11,12,13,14,15\n排除：无\n补充：security_fundamentals,security_products,cloud_security,security_research,scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3817,
+  "completion_tokens": 61,
+  "total_tokens": 3878,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3817
+ },
+ "ok": true
+}

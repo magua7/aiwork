@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0193",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.32,
+ "prompt_chars": 7852,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "linux",
+  "cloud",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "c_cpp",
+  "network_programming",
+  "embedded",
+  "llm_app",
+  "communication",
+  "documentation",
+  "english"
+ ],
+ "content": "保留：1, 4, 5, 6, 8, 9, 10, 13, 14, 15\n排除：2(仅提及 RDMA 技术，未要求路由交换配置); 3(仅提及架构设计，非网络规划实施); 7(提及硬件卸载研发，非机房运维); 11(提及底层软件研发，非嵌入式开发); 12(提及大模型训练场景，非应用开发)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4067,
+  "completion_tokens": 108,
+  "total_tokens": 4175,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4067
+ },
+ "ok": true
+}

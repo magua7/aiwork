@@ -1,0 +1,30 @@
+{
+ "jd_id": "JD0054",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 6.9,
+ "prompt_chars": 6053,
+ "candidates": [
+  "web_security",
+  "security_research",
+  "scripting",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3\n排除: 4(仅出现在职责描述中，非售前或解决方案要求)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3026,
+  "completion_tokens": 31,
+  "total_tokens": 3057,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3026
+ },
+ "ok": true
+}

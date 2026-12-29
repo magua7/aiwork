@@ -1,0 +1,45 @@
+{
+ "jd_id": "JD0123",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.33,
+ "prompt_chars": 8410,
+ "candidates": [
+  "firewall",
+  "ids_ips",
+  "waf",
+  "security_products",
+  "sec_ops",
+  "incident_response",
+  "vulnerability_mgmt",
+  "pentest",
+  "secure_dev",
+  "red_blue",
+  "threat_intel",
+  "endpoint_security",
+  "iam",
+  "classified_protection",
+  "security_compliance",
+  "security_mgmt",
+  "monitoring",
+  "scripting",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,10,11,12,13,14,15,16,17,18,19\n排除: 9(原文仅出现在职责描述中，未作为任职要求)\n补充: cloud_security, data_security, security_research, security_fundamentals, security_products, vulnerability_mgmt, business_security, endpoint_security, threat_intel, classified_protection, security_compliance, security_mgmt, scripting, professionalism, communication, documentation, professionalism, english, project_management, presales_solution, customer_service, ml_dl, llm_app, cert_huawei, cert_cisco, cert_h3c, cert_cisp, cert_intl_security, cert_softexam, cert_oscp, cert_pmp, cert_ceh, cert_linux_k8s, cert_dengbao, cert_cloud_vendor, cert_english",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4426,
+  "completion_tokens": 196,
+  "total_tokens": 4622,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4426
+ },
+ "ok": true
+}

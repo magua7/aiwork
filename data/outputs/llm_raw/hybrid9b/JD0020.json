@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0020",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.17,
+ "prompt_chars": 7145,
+ "candidates": [
+  "linux",
+  "virtualization",
+  "cloud",
+  "automation_ops",
+  "storage",
+  "hardware_ops",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,4,5,6,7,8,9\n排除: 3(云平台与云计算仅作为加分项且原文未明确提及云平台管理职责，属于规则漏判但按字面匹配AWS支持经验应归为cloud，此处保留原判断逻辑修正：原文\"Preferred: AWS支持经验\"明确提及AWS，故3应保留；重新审视规则：只作为\"加分项/优先条件\"的也算。因此3应保留。排除项修正：无)\n补充: 无\n\n修正后的严格输出：\n保留: 1,2,3,4,5,6,7,8,9\n排除: 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3574,
+  "completion_tokens": 150,
+  "total_tokens": 3724,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3574
+ },
+ "ok": true
+}

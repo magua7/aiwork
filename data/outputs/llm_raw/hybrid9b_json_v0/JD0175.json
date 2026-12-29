@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0175",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 10.54,
+ "prompt_chars": 7728,
+ "candidates": [
+  "ai_security",
+  "communication",
+  "endpoint_security",
+  "iam",
+  "llm_app",
+  "presales_solution",
+  "professionalism",
+  "project_management",
+  "security_fundamentals",
+  "security_mgmt",
+  "security_products",
+  "security_research"
+ ],
+ "content": "{\n\"保留\": [\"security_fundamentals\", \"endpoint_security\", \"iam\", \"ai_security\", \"llm_app\", \"communication\", \"professionalism\", \"project_management\", \"presales_solution\"],\n\"排除\": {\n\"security_products\": \"职位名称中包含'产品'，但 JD 原文仅描述'输出完整安全解决方案'及'协同...安全服务商'，未明确要求求职者具备安全设备或厂商产品的具体使用、配置或维护经验，且'产品'在此处指代解决方案而非具体硬件设备。\",\n\"security_research\": \"JD 原文未提及'安全研究'、'漏洞挖掘'或'0day'等关键词，'POC 支撑'属于售前验证环节，不等于安全研究或漏洞挖掘。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3906,
+  "completion_tokens": 169,
+  "total_tokens": 4075,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3906
+ },
+ "ok": true
+}

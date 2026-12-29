@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0173",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.18,
+ "prompt_chars": 7937,
+ "candidates": [
+  "ai_security",
+  "c_cpp",
+  "communication",
+  "cryptography",
+  "embedded",
+  "firewall",
+  "golang",
+  "ha_performance",
+  "iam",
+  "llm_app",
+  "network_services",
+  "professionalism",
+  "python",
+  "routing_switching",
+  "scripting",
+  "security_fundamentals",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"routing_switching\", \"network_services\", \"security_fundamentals\", \"firewall\", \"cryptography\", \"iam\", \"ha_performance\", \"python\", \"c_cpp\", \"golang\", \"scripting\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"ai_security\": \"职位名称含'Agent'，但 JD 原文仅提及'跟踪零信任相关技术'及'Agent安全网关'作为产品名，未要求求职者具备大模型安全、提示词注入或 AI 安全研究能力，属于根据行业惯例推测。\",\n\"embedded\": \"JD 原文要求'精通 C/C++'和'网关底层开发'，虽隐含底层开发性质，但'嵌入式'特指单片机、驱动、内核等硬件相关领域，JD 未明确提及嵌入式开发经验或硬件交互，属于根据岗位名称推测。\",\n\"llm_app\": \"职位名称含'Agent'，但 JD 原文未提及大模型应用开发、RAG、提示工程等具体技能要求，属于根据行业惯例推测。\"\n},\n\"补充\": [\"network_arch\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3994,
+  "completion_tokens": 241,
+  "total_tokens": 4235,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3994
+ },
+ "ok": true
+}

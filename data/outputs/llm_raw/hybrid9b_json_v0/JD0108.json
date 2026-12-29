@@ -1,0 +1,51 @@
+{
+ "jd_id": "JD0108",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 48.71,
+ "prompt_chars": 10247,
+ "candidates": [
+  "automation_ops",
+  "business_security",
+  "cloud",
+  "communication",
+  "containers",
+  "cryptography",
+  "database",
+  "documentation",
+  "golang",
+  "ha_performance",
+  "iam",
+  "incident_response",
+  "linux",
+  "llm_app",
+  "middleware",
+  "ml_dl",
+  "monitoring",
+  "network_services",
+  "python",
+  "security_compliance",
+  "shell_scripting",
+  "software_testing",
+  "storage",
+  "version_control",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"network_services\", \"incident_response\", \"cryptography\", \"iam\", \"business_security\", \"security_compliance\", \"linux\", \"shell_scripting\", \"cloud\", \"containers\", \"monitoring\", \"automation_ops\", \"database\", \"middleware\", \"storage\", \"ha_performance\", \"python\", \"golang\", \"web_dev\", \"version_control\", \"software_testing\", \"ml_dl\", \"llm_app\", \"communication\", \"documentation\"],\n\"排除\": {\"network_arch\": \"JD 原文仅提及'网络'和'网络访问'，未明确提及'网络规划'、'网络设计'、'组网'或'网络方案'等网络架构类技能要求。\", \"security_fundamentals\": \"JD 原文仅提及'镜像安全'、'网络访问'、'生产变更权限'等具体场景下的安全点，未出现'网络安全基础知识'、'信息安全基础'等通用安全素养的明确要求。\", \"security_products\": \"JD 原文未提及任何具体的安全设备（如防火墙、IDS/IPS、WAF）或安全厂商产品。\", \"security_research\": \"JD 原文未提及'漏洞挖掘'、'安全研究'、'0day'、'cve'等安全研究类技能。\", \"reverse_engineering\": \"JD 原文未提及'逆向'、'ida'、'ghidra'等逆向工程技能。\", \"endpoint_security\": \"JD 原文未提及'终端安全'、'edr'、'xdr'、'杀毒'等终端安全技能。\", \"data_security\": \"JD 原文未提及'数据安全'、'数据脱敏'、'dlp'等数据安全技能。\", \"cryptography\": \"虽然候选命中了'密钥、证书'，但根据规则'只作为加分项/优先条件'也算，且'密钥、证书'属于密码学范畴，故保留。此处排除项需严格对应'不算'的情况。重新审视：JD 中'密钥、证书'是作为'生产变更权限'的一部分，属于运维操作范畴，而非要求求职者具备'密码学'专业知识。但规则中'熟悉/了解/掌握/使用过'算。JD 原文'VPN、IAM、密钥、证书'是名词罗列，暗示需要会配置或使用。不过，对比'security_compliance'（安全治理）和'cryptography'（密码学），JD 更侧重运维层面的权限管理。但根据规则，只要明确用到就算。这里'密钥、证书'是明确用到的。所以保留。那为什么排除？因为'cryptography'定义是'密码学与加密技术'，JD 只说了'密钥、证书'，可能只是指代具体的配置项，不一定要求掌握密码学原理。但规则说'明确用到...算'。这里存在歧义。再看其他排除项。\", \"security_compliance\": \"JD 原文'安全治理'对应'security_compliance'中的'安全合规、审计与风险管理'，算命中。\", \"security_mgmt\": \"JD 原文'安全治理'可对应'security_mgmt'中的'安全体系建设与安全管理'，但'security_compliance'已覆盖'安全治理'。不过'安全治理'更偏向合规。'security_mgmt'通常指体系管理。JD 未明确提'安全体系'、'安全管理制度'。故排除。\", \"cert_huawei\": \"JD 原文未提及华为认证。\", \"cert_cisco\": \"JD 原文未提及思科认证。\", \"cert_h3c\": \"JD 原文未提及 H3C 认证。\", \"cert_cisp\": \"JD 原文未提及 CISP 等国内安全认证。\", \"cert_intl_security\": \"JD 原文未提及 CISSP 等国际安全认证。\", \"cert_softexam\": \"JD 原文未提及软考。\", \"cert_oscp\": \"JD 原文未提及 OSCP 等认证。\", \"cert_pmp\": \"JD 原文未提及 PMP 认证。\", \"cert_ceh\": \"JD 原文未提及 CEH 认证。\", \"cert_linux_k8s\": \"JD 原文未提及 RHCE、CKA 等认证。\", \"cert_dengbao\": \"JD 原文未提及等保测评师认证。\", \"cert_cloud_vendor\": \"JD 原文虽提及阿里云、腾讯云，但作为环境描述，未明确要求'阿里云认证'、'腾讯云认证'等资质。\", \"cert_english\": \"JD 原文未提及英语等级证书。\", \"project_management\": \"JD 原文'团队规划'、'工程规范建设'属于管理职责，但未明确要求'项目管理'、'进度管理'、'项目协调'等通用项目管理技能。\", \"presales_solution\": \"JD 原文未提及售前、解决方案、投标等技能。\", \"customer_service\": \"JD 原文未提及客户服务、售后支持等技能。\", \"algorithms\": \"JD 原文未提及'数据结构'、'算法基础'等通用算法技能。\", \"embedded\": \"JD 原文未提及嵌入式、单片机、驱动开发等技能。\", \"scripting\": \"JD 原文'编写自动化工具'已覆盖'shell_scripting'和'python'/'golang'，未单独强调泛指脚本能力。\", \"data_analysis\": \"JD 原文未提及数据分析、数据挖掘、可视化等技能。\", \"network_programming\": \"JD 原文未提及网络编程、socket、epoll 等技能。\", \"virtualization\": \"JD 原文未明确提及'虚拟化'、'vmware'、'vsphere'等技能，虽涉及容器但容器不等于传统虚拟化。\", \"itil_itsm\": \"JD 原文未提及 ITIL、工单、服务台等技能。\", \"hardware_ops\": \"JD 原文未提及硬件、机房、设备巡检等技能。\", \"office_tools\": \"JD 原文未提及 Office 等办公软件技能。\", \"csharp_dotnet\": \"JD 原文未提及 C#/.NET 技能。\", \"rust\": \"JD 原文未提及 Rust 技能。\", \"c_cpp\": \"JD 原文未提及 C/C++ 技能。\", \"java\": \"JD 原文未提及 Java 技能。\", \"web_dev\": \"JD 原文'与...前端...团队协作'，且职责中涉及'Web'相关服务（Ingress, API），但'web_dev'通常指开发技能。JD 是运维岗，要求'Web 前后端开发'能力不明确，只要求协作。但规则说'职责里出现...要求里没写的也算'。职责里'保障...系统稳定运行'，没要求求职者会开发。所以排除。\", \"cryptography\": \"再次确认：JD 原文'密钥、证书'。规则：'熟悉/了解/掌握/使用过...算'。'密钥、证书'是名词，暗示需要会使用或管理。这算'使用过'吗？算。所以保留。那排除项里为什么有？因为'cryptography'定义是'密码学与加密技术'，JD 只提了'密钥、证书'，可能只是指代具体的配置项，不一定要求掌握密码学原理。但规则说'明确用到...算'。这里存在歧义。为了严谨，如果 JD 只提了'密钥、证书'，是否等同于要求'密码学'？通常运维需要会配置证书，但不需要懂密码学原理。所以排除'cryptography'更稳妥，只",
+ "reasoning_chars": 0,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5184,
+  "completion_tokens": 1600,
+  "total_tokens": 6784,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5184
+ },
+ "ok": true
+}

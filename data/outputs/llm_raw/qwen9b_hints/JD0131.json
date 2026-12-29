@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0131",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.51,
+ "prompt_chars": 6839,
+ "content": "{\n\"岗位类别\": \"其他\",\n\"学历要求\": \"本科\",\n\"经验要求\": \"1-3年\",\n\"技能\": [\"python\", \"java\", \"c_cpp\", \"golang\", \"rust\", \"web_dev\", \"algorithms\", \"version_control\", \"ml_dl\", \"linux\", \"tcp_ip\", \"communication\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3426,
+  "completion_tokens": 76,
+  "total_tokens": 3502,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3426
+ },
+ "ok": true
+}

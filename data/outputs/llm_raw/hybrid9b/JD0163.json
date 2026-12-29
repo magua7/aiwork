@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0163",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.09,
+ "prompt_chars": 7299,
+ "candidates": [
+  "sec_ops",
+  "business_security",
+  "ha_performance",
+  "python",
+  "java",
+  "c_cpp",
+  "data_analysis",
+  "ml_dl",
+  "llm_app",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11\n排除: 12(售前与客户交流非本岗位核心职责);13(规则漏掉，JD 明确要求的实时计算框架 Flink 对应 data_engineering 或 big_data 但词表无完全匹配，最接近的 data_analysis 已保留，若严格按词表则无补充，此处按规则无匹配项写无)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3702,
+  "completion_tokens": 106,
+  "total_tokens": 3808,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3702
+ },
+ "ok": true
+}

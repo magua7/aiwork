@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0177",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.96,
+ "prompt_chars": 8489,
+ "candidates": [
+  "ai_security",
+  "cloud",
+  "code_audit",
+  "containers",
+  "golang",
+  "llm_app",
+  "pentest",
+  "presales_solution",
+  "python",
+  "red_blue",
+  "reverse_engineering",
+  "scripting",
+  "security_compliance",
+  "security_products",
+  "security_research",
+  "virtualization",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"security_products\", \"pentest\", \"web_security\", \"code_audit\", \"red_blue\", \"security_research\", \"reverse_engineering\", \"ai_security\", \"security_compliance\", \"virtualization\", \"containers\", \"python\", \"golang\", \"scripting\", \"llm_app\"],\n\"排除\": {\"presales_solution\": \"JD 原文中未提及售前、解决方案或客户交流相关职责，仅因职位名称含'腾讯云'被错误匹配。\"},\n\"补充\": [\"cryptography\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4357,
+  "completion_tokens": 114,
+  "total_tokens": 4471,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4357
+ },
+ "ok": true
+}

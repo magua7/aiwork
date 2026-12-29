@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0203",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 7.63,
+ "prompt_chars": 7506,
+ "candidates": [
+  "routing_switching",
+  "network_services",
+  "firewall",
+  "sec_ops",
+  "incident_response",
+  "cloud",
+  "containers",
+  "monitoring",
+  "ha_performance",
+  "communication",
+  "professionalism",
+  "customer_service"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,10,11,12\n排除: 9(“保障业务稳定运营”是职责目标，非明确要求高可用/容灾技能)\n补充: automation_ops, shell_scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3815,
+  "completion_tokens": 61,
+  "total_tokens": 3876,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3815
+ },
+ "ok": true
+}

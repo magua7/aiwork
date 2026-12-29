@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0038",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.41,
+ "prompt_chars": 7219,
+ "candidates": [
+  "firewall",
+  "ids_ips",
+  "security_products",
+  "endpoint_security",
+  "cryptography",
+  "security_mgmt",
+  "data_analysis",
+  "communication",
+  "professionalism",
+  "project_management",
+  "presales_solution",
+  "customer_service"
+ ],
+ "content": "保留: 1,2,4,5,8,9,10,11,12\n排除: 3(仅出现在列举产品技术中，非能力要求); 6(原文未提及体系建设); 7(原文仅提及大数据软件，未要求数据分析能力)\n补充: documentation",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3617,
+  "completion_tokens": 66,
+  "total_tokens": 3683,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3617
+ },
+ "ok": true
+}

@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0026",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.72,
+ "prompt_chars": 6196,
+ "content": "{\n\"岗位类别\": \"网络工程\",\n\"学历要求\": \"本科\",\n\"经验要求\": \"未提及\",\n\"技能\": [\n\"network_arch\",\n\"routing_switching\",\n\"security_products\",\n\"security_fundamentals\",\n\"security_compliance\",\n\"cloud\"\n]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3090,
+  "completion_tokens": 68,
+  "total_tokens": 3158,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3090
+ },
+ "ok": true
+}

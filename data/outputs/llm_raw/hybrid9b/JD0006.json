@@ -1,0 +1,29 @@
+{
+ "jd_id": "JD0006",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.88,
+ "prompt_chars": 5886,
+ "candidates": [
+  "monitoring",
+  "hardware_ops",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3\n排除: 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 2939,
+  "completion_tokens": 18,
+  "total_tokens": 2957,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2939
+ },
+ "ok": true
+}

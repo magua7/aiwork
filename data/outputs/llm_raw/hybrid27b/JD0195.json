@@ -1,0 +1,44 @@
+{
+ "jd_id": "JD0195",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 8.19,
+ "prompt_chars": 8406,
+ "candidates": [
+  "network_services",
+  "security_fundamentals",
+  "waf",
+  "security_products",
+  "sec_ops",
+  "incident_response",
+  "web_security",
+  "cloud_security",
+  "security_compliance",
+  "cloud",
+  "monitoring",
+  "middleware",
+  "ha_performance",
+  "itil_itsm",
+  "web_dev",
+  "software_testing",
+  "communication",
+  "customer_service"
+ ],
+ "content": "保留：1,2,3,4,5,6,7,8,9,10,11,17,18\n排除：12(缓存/路由属网络基础非中间件);13(高可用未明确提及);14(变更管理非ITIL);15(协作非开发技能);16(验证非软件测试)\n补充：packet_analysis",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4381,
+  "completion_tokens": 85,
+  "total_tokens": 4466,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4381
+ },
+ "ok": true
+}

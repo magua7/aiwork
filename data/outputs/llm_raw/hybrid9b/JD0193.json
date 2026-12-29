@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0193",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.26,
+ "prompt_chars": 7852,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_arch",
+  "linux",
+  "cloud",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "c_cpp",
+  "network_programming",
+  "embedded",
+  "llm_app",
+  "communication",
+  "documentation",
+  "english"
+ ],
+ "content": "保留: 1,4,8,9,10,13,14,15\n排除: 2(仅提及协议栈原理，未涉及路由交换设备配置)；3(仅提及架构设计职责，未要求规划实施能力)；5(仅提及公有云业务场景，未要求云平台运维能力)；6(仅提及性能调优职责，未要求高可用容灾能力)；7(仅提及硬件技术，未要求机房桌面运维)；11(仅提及底层软件研发，未要求嵌入式开发)；12(仅提及大模型训练场景，未要求应用开发能力)\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4067,
+  "completion_tokens": 141,
+  "total_tokens": 4208,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4067
+ },
+ "ok": true
+}

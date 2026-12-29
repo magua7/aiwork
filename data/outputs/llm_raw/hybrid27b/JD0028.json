@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0028",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 5.64,
+ "prompt_chars": 7163,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "secure_dev",
+  "virtualization",
+  "database",
+  "hardware_ops",
+  "java",
+  "c_cpp",
+  "network_programming",
+  "communication",
+  "professionalism",
+  "project_management"
+ ],
+ "content": "保留: 1, 4, 5, 6, 7, 8, 10, 11\n排除: 2(仅提及网络故障，未要求路由交换技能); 3(仅提及安全系统维护，未要求安全开发); 9(仅提及网络系统，未要求网络编程); 12(提及项目实施，未明确要求项目管理技能)\n补充: csharp_dotnet, network_services, security_fundamentals, security_products, itil_itsm, scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3624,
+  "completion_tokens": 109,
+  "total_tokens": 3733,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3624
+ },
+ "ok": true
+}

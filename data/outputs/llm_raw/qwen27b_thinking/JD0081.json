@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0081",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 219.45,
+ "prompt_chars": 6132,
+ "content": ": \"熟悉网络路由交换相关知识\". Match.\n    *   Check `tcp_ip` definition: \"TCP/IP 与网络协议基础——如 tcp/ip、tcpip、tcp 协议、ip 协议、计算机网络\". JD: \"了解 TCP/IP 等常见协议\". Match.\n\n    *   One detail: \"经验要求类别\" options include \"未提及\". But since \"校招\" is provided in the input header, it counts as \"应届/在校\". If I ignore the header and only look at the text under \"【JD 原文】\", there is no experience requirement mentioned. However, the prompt says \"下面是一份招聘岗位 JD... 【招聘类型】校招 ... 【JD 原文】\". The \"校招\" is part of the provided job info. I will use it.\n\n    *   Wait, looking closely at the input structure:\n        \"下面是一份招聘岗位 JD，请抽取四项信息并输出 JSON。\"\n        ...\n        \"【招聘类型】校招\"\n        \"【JD 原文】\"\n        ...\n        The instruction says \"只依据给出的 JD 原文作答\". Does \"【招聘类型】校招\" count as \"JD 原文\"? Usually, in these tasks, the metadata provided alongside the text is considered part of the job description context. If I ignore it, Experience would be \"未提及\". But \"校招\" explicitly defines the target audience as fresh grads. The rule for \"应届/在校\" says: \"面向应届毕业生、在校生或实习生；或属于校招/实习岗位且没有写年限要求\". Since the input explicitly states \"【招聘类型】校招\", it fits the condition \"属于校招...岗位\". So \"应届/在校\" is correct.\n\n    *   Final check on JSON syntax. Keys must be quoted. Strings quoted. No trailing commas.\n\n    *   One more check on Skills: \"网络数据...分析\". If I exclude `packet_analysis`, is it okay? Yes, \"网络数据\" != \"流量\" strictly.\n    *   Is there `network_programming`? No.\n    *   Is there `linux`? No.\n    *   Is there `shell_scripting`? No.\n\n    *   Ready to generate.\n```json\n{\n  \"岗位类别\": \"网络工程\",\n  \"学历要求\": \"本科\",\n  \"经验要求\": \"应届/在校\",\n  \"技能\": [\n    \"tcp_ip\",\n    \"routing_switching\",\n    \"network_arch\",\n    \"communication\",\n    \"professionalism\"\n  ]\n}\n```\nWait, I need to make sure I don't output markdown code blocks if the instruction says \"只输出一个 JSON 对象\". The instruction says \"只输出一个 JSON 对象，不要输出任何解释\". Usually, this means raw JSON text. But often markdown blocks are accepted. I will output raw JSON text to be safe, or just the JSON block. The prompt example shows `{\"岗位类别\": \"...\", ...}`. I will output just the JSON string.\n\nWait, looking at the instruction \"输出格式（只要这个 JSON 对象）：{\"岗位类别\": \"...\", \"学历要求\": \"...\", \"经验要求\": \"...\", \"技能\": [\"id1\", \"id2\"]}\".\nI will follow this exactly.\n\nOne last check on `经验要求`.\nRule: \"应届/在校：面向应届毕业生、在校生或实习生；或属于校招/实习岗位且没有写年限要求\".\nInput: \"【招聘类型】校招\".\nJD Text: No years mentioned.\nConclusion: \"应届/在校\".\n\nOne last check on `技能`.\nJD: \"熟悉网络路由交换相关知识\" -> `routing_switching`.\nJD: \"了解 TCP/IP 等常见协议\" -> `tcp_ip`.\nJD: \"网络项目的",
+ "reasoning_chars": 10184,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3062,
+  "completion_tokens": 3872,
+  "total_tokens": 6934,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3073
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3062
+ },
+ "ok": true
+}

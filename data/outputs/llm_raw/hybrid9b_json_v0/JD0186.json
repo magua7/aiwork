@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0186",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.96,
+ "prompt_chars": 7844,
+ "candidates": [
+  "ai_security",
+  "business_security",
+  "communication",
+  "customer_service",
+  "data_analysis",
+  "database",
+  "llm_app",
+  "ml_dl",
+  "professionalism",
+  "python",
+  "software_testing"
+ ],
+ "content": "{\n\"保留\": [\"business_security\", \"data_analysis\", \"python\", \"ml_dl\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {\"ai_security\": \"JD 原文仅提及探索大模型在策略生成等场景的落地可行性，未要求求职者具备 AI 与大模型安全（如提示词注入、模型防御等）的专业技能。\", \"database\": \"JD 原文仅要求精通 SQL 进行数据分析，未提及数据库架构设计、运维或特定数据库产品的管理要求，属于技能点不匹配。\", \"software_testing\": \"JD 原文提及通过 A/B、影子模式等验证策略效果，属于策略上线后的效果度量与归因，并非软件研发流程中的软件测试工作。\", \"customer_service\": \"JD 原文提及能直面客户投诉并与售后对齐，属于内部协作与抗压能力要求，并非要求求职者具备客户服务或售后支持的专业技能。\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4051,
+  "completion_tokens": 200,
+  "total_tokens": 4251,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4051
+ },
+ "ok": true
+}

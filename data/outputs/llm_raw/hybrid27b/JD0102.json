@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0102",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 2.46,
+ "prompt_chars": 7105,
+ "candidates": [
+  "incident_response",
+  "linux",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "ha_performance",
+  "communication",
+  "documentation",
+  "professionalism",
+  "project_management",
+  "presales_solution"
+ ],
+ "content": "保留：1,2,3,5,7,8,9\n排除：4(仅出现在职位名称，非技能要求);6(原文未明确提及高可用/容灾/性能优化);10(原文未提及项目管理);11(解决方案指故障处理方案，非售前)\n补充：scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3595,
+  "completion_tokens": 68,
+  "total_tokens": 3663,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3595
+ },
+ "ok": true
+}

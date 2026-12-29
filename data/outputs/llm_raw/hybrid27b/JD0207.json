@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0207",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 4.97,
+ "prompt_chars": 7486,
+ "candidates": [
+  "firewall",
+  "waf",
+  "security_products",
+  "web_security",
+  "ha_performance",
+  "python",
+  "c_cpp",
+  "golang",
+  "algorithms",
+  "llm_app",
+  "communication"
+ ],
+ "content": "保留：2,4,5,6,7,8,9,10,11\n排除：1(仅提及理解策略机制，非防火墙配置技能);3(仅描述产品愿景，非设备操作技能)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3784,
+  "completion_tokens": 53,
+  "total_tokens": 3837,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3784
+ },
+ "ok": true
+}

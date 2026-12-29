@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0057",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.23,
+ "prompt_chars": 7078,
+ "candidates": [
+  "algorithms",
+  "communication",
+  "containers",
+  "data_analysis",
+  "database",
+  "documentation",
+  "llm_app",
+  "presales_solution",
+  "project_management",
+  "security_research"
+ ],
+ "content": "{\n\"保留\": [\"security_research\", \"containers\", \"database\", \"algorithms\", \"data_analysis\", \"llm_app\", \"communication\", \"documentation\"],\n\"排除\": {\n\"project_management\": \"JD 原文仅提及‘推进技术进步’和‘项目经验’作为加分项，未出现‘项目管理’、‘进度管理’、‘项目协调’等明确的管理职责描述，且该岗位核心为算法研究，非管理岗。\",\n\"presales_solution\": \"JD 原文中的‘技术交流’、‘撰写报告’均指向内部研发与学术产出，未涉及‘售前’、‘解决方案’、‘客户交流’、‘投标’等销售或售前业务场景。\"\n},\n\"补充\": [\"cert_cisp\", \"cert_oscp\", \"cert_ceh\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3573,
+  "completion_tokens": 174,
+  "total_tokens": 3747,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3573
+ },
+ "ok": true
+}

@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0063",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.57,
+ "prompt_chars": 7417,
+ "candidates": [
+  "communication",
+  "cryptography",
+  "endpoint_security",
+  "ha_performance",
+  "malware_analysis",
+  "ot_iot_security",
+  "pentest",
+  "professionalism",
+  "reverse_engineering",
+  "secure_dev",
+  "security_mgmt",
+  "security_research",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"pentest\", \"web_security\", \"secure_dev\", \"security_research\", \"reverse_engineering\", \"malware_analysis\", \"endpoint_security\", \"cryptography\", \"ot_iot_security\", \"security_mgmt\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"ha_performance\": \"JD 原文中‘高可用’是描述‘安全应用、组件和系统’的属性特征，而非要求求职者具备‘高可用、容灾与性能优化’的运维或架构技能，符合排除标准第 2 条。\"\n},\n\"补充\": [\"data_security\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3733,
+  "completion_tokens": 131,
+  "total_tokens": 3864,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3733
+ },
+ "ok": true
+}

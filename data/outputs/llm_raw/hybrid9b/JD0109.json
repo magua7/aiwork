@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0109",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.76,
+ "prompt_chars": 7436,
+ "candidates": [
+  "vulnerability_mgmt",
+  "pentest",
+  "secure_dev",
+  "red_blue",
+  "classified_protection",
+  "security_compliance",
+  "security_mgmt",
+  "software_testing",
+  "communication"
+ ],
+ "content": "保留: 1,2,4,5,6,7,8,9\n排除: 3(职位名称非技能要求); 安全测试工具 (属于 pentest 范畴，未单独列出); 漏洞平台 (属于 pentest 范畴，未单独列出); 法律法规 (属于 security_compliance 范畴，未单独列出); 黑客大赛 (属于 red_blue 范畴，未单独列出)\n补充: pentest, vulnerability_mgmt, security_compliance, security_mgmt, red_blue",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3822,
+  "completion_tokens": 104,
+  "total_tokens": 3926,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3822
+ },
+ "ok": true
+}

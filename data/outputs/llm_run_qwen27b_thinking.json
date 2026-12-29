@@ -1,0 +1,25 @@
+{
+  "run_tag": "qwen27b_thinking",
+  "model": "Qwen/Qwen3.5-27B",
+  "base_url": "https://api.siliconflow.cn/v1",
+  "ran_at_utc": "2026-12-29T16:53:30Z",
+  "params": {
+    "temperature": 0.0,
+    "thinking": true,
+    "thinking_budget": 3072,
+    "structured": false,
+    "with_hints": true,
+    "recall_mode": false,
+    "max_tokens": 800,
+    "concurrency": 3
+  },
+  "jds": 39,
+  "api_ok": 37,
+  "parse_ok": 32,
+  "jds_with_invalid_skills": 0,
+  "skills_per_jd_mean": 9.18,
+  "prompt_tokens_total": 120820,
+  "completion_tokens_total": 121776,
+  "reasoning_tokens_total": 113701,
+  "latency_s_mean": 292.31
+}

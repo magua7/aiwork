@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0160",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.14,
+ "prompt_chars": 7283,
+ "candidates": [
+  "firewall",
+  "sec_ops",
+  "incident_response",
+  "business_security",
+  "monitoring",
+  "data_analysis",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留：2,3,4,5,6,7,8\n排除：1(仅提及策略落地，未明确要求掌握防火墙技术);9(内部解决方案非售前)\n补充：documentation",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3720,
+  "completion_tokens": 42,
+  "total_tokens": 3762,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3720
+ },
+ "ok": true
+}

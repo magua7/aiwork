@@ -1,0 +1,31 @@
+{
+ "jd_id": "JD0081",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.39,
+ "prompt_chars": 6298,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_programming",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,4,5\n排除: 3(网络编程与高性能网络，JD 仅提及网络数据分析与性能提升，未要求编程能力)\n补充: network_services, packet_analysis, security_fundamentals, security_compliance, security_mgmt, linux, monitoring, hardware_ops, documentation, professionalism, communication, project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3139,
+  "completion_tokens": 73,
+  "total_tokens": 3212,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3139
+ },
+ "ok": true
+}

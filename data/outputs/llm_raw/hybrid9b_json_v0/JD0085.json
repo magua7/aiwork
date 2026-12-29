@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0085",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.61,
+ "prompt_chars": 7842,
+ "candidates": [
+  "ai_security",
+  "algorithms",
+  "business_security",
+  "data_security",
+  "database",
+  "llm_app",
+  "pentest",
+  "python",
+  "red_blue",
+  "secure_dev",
+  "security_research",
+  "shell_scripting",
+  "vulnerability_mgmt",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"pentest\", \"web_security\", \"secure_dev\", \"red_blue\", \"security_research\", \"data_security\", \"ai_security\", \"shell_scripting\", \"database\", \"python\", \"llm_app\"],\n\"排除\": {\"vulnerability_mgmt\": \"JD 原文仅提到'威胁建模'和'安全基线'，未出现'漏洞扫描、验证与安全加固'等具体词汇或明确动作。\", \"business_security\": \"JD 原文提到的'业务风险建模'属于 AI 安全中的威胁建模范畴，未涉及传统业务安全中的'风控、反作弊、反欺诈'等具体场景。\"},\n\"补充\": [\"cryptography\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3997,
+  "completion_tokens": 148,
+  "total_tokens": 4145,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3997
+ },
+ "ok": true
+}

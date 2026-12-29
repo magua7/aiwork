@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0110",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.64,
+ "prompt_chars": 6955,
+ "candidates": [
+  "linux",
+  "virtualization",
+  "containers",
+  "automation_ops",
+  "middleware",
+  "storage",
+  "ha_performance",
+  "itil_itsm"
+ ],
+ "content": "保留：1,2,3,4,5,6,7\n排除：8(原文未提及ITIL/工单/流程等关键词)\n补充：network_services,scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3517,
+  "completion_tokens": 41,
+  "total_tokens": 3558,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3517
+ },
+ "ok": true
+}

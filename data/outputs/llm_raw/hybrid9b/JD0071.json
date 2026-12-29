@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0071",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.65,
+ "prompt_chars": 7209,
+ "candidates": [
+  "tcp_ip",
+  "routing_switching",
+  "network_services",
+  "linux",
+  "ha_performance",
+  "hardware_ops",
+  "python",
+  "c_cpp",
+  "network_programming",
+  "embedded",
+  "ml_dl",
+  "llm_app"
+ ],
+ "content": "保留: 9,10,11,12\n排除: 1(原文仅提通信库原理，未明确TCP/IP协议基础)；2(原文仅提网络原理，未提路由交换配置)；3(原文仅提负载均衡，未提DNS/DHCP/VPN等)；4(原文仅提Linux内核，未提Linux系统操作)；5(原文仅提优化维护，未提高可用容灾)；6(原文仅提驱动开发，未提硬件运维)；7(原文仅提Python编程，未提系统使用)；8(原文仅提C++编程，未提底层开发)；1(原文仅提通信库，未提TCP/IP协议)；2(原文仅提网络原理，未提路由交换)；3(原文仅提负载均衡，未提其他网络服务)；4(原文仅提Linux内核，未提Linux系统)；5(原文仅提优化，未提高可用)；6(原文仅提驱动，未提硬件运维)；7(原文仅提Python，未提系统)；8(原文仅提C++，未提底层)\n补充: network_programming,embedded,scripting\n无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3676,
+  "completion_tokens": 261,
+  "total_tokens": 3937,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3676
+ },
+ "ok": true
+}

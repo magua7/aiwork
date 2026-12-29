@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0082",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.57,
+ "prompt_chars": 7222,
+ "candidates": [
+  "communication",
+  "customer_service",
+  "documentation",
+  "english",
+  "hardware_ops",
+  "itil_itsm",
+  "presales_solution",
+  "professionalism",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"communication\", \"documentation\", \"professionalism\", \"english\", \"presales_solution\", \"customer_service\"],\n\"排除\": {\"tcp_ip\": \"JD 仅要求‘对计算机网络工作原理有深入理解’，属于通用知识领域，未明确提及 TCP/IP 协议、IP 地址等具体技术细节或工具使用，不符合‘明确用到求职者身上’的硬性技能要求。\", \"itil_itsm\": \"JD 提及‘全项目周期管理’和‘IT 服务套餐’，但这是岗位职责描述（做什么），而非对求职者‘熟悉 ITIL/工单/流程’等具体管理方法论或工具能力的明确要求。\", \"hardware_ops\": \"JD 全文未提及任何硬件维护、机房管理、服务器上架或桌面运维等具体工作内容，仅职位名称含'IT 支持'，不足以推断具备硬件运维技能。\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3607,
+  "completion_tokens": 191,
+  "total_tokens": 3798,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3607
+ },
+ "ok": true
+}

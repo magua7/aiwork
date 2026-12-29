@@ -1,0 +1,35 @@
+{
+ "jd_id": "JD0070",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.37,
+ "prompt_chars": 8254,
+ "candidates": [
+  "ai_security",
+  "business_security",
+  "firewall",
+  "ha_performance",
+  "llm_app",
+  "ml_dl",
+  "python",
+  "red_blue",
+  "security_compliance"
+ ],
+ "content": "{\n\"保留\": [\"ai_security\", \"ml_dl\", \"python\", \"red_blue\", \"llm_app\", \"business_security\", \"security_compliance\", \"ha_performance\"],\n\"排除\": {\n\"firewall\": \"JD 原文仅出现在候选技能命中的片段中（如会议列表），并未在岗位职责或任职要求中要求求职者具备防火墙技能。\",\n\"security_compliance\": \"JD 原文中'安全合规'仅作为候选技能匹配词出现，JD 原文实际描述的是'前沿安全风险治理'（如 CBRN 防护、Agent 安全），并未提及求职者需要掌握通用的安全合规、审计与风险管理技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4208,
+  "completion_tokens": 148,
+  "total_tokens": 4356,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4208
+ },
+ "ok": true
+}

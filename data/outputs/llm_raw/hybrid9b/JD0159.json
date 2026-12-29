@@ -1,0 +1,36 @@
+{
+ "jd_id": "JD0159",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.25,
+ "prompt_chars": 7181,
+ "candidates": [
+  "security_products",
+  "sec_ops",
+  "incident_response",
+  "red_blue",
+  "reverse_engineering",
+  "malware_analysis",
+  "endpoint_security",
+  "communication",
+  "professionalism",
+  "customer_service"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10\n排除: 无\n补充: endpoint_security,reverse_engineering,malware_analysis,incident_response,red_blue,security_products,sec_ops,communication,professionalism,customer_service",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3689,
+  "completion_tokens": 61,
+  "total_tokens": 3750,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3689
+ },
+ "ok": true
+}

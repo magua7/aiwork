@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0115",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 9.08,
+ "prompt_chars": 8019,
+ "candidates": [
+  "firewall",
+  "incident_response",
+  "shell_scripting",
+  "cloud",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "ha_performance",
+  "python",
+  "software_testing",
+  "scripting",
+  "professionalism",
+  "project_management",
+  "customer_service"
+ ],
+ "content": "保留：3,4,5,6,7,8,9,11,12,14\n排除：1(策略配置指服务网格策略非防火墙);2(应急预案非安全事件处置);10(A/B 测试属流量管理非软件测试);13(项目落地经验非项目管理技能)\n补充：k8s,terraform,istio,envoy,ebpf,gateway_api",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 4127,
+  "completion_tokens": 88,
+  "total_tokens": 4215,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4127
+ },
+ "ok": true
+}

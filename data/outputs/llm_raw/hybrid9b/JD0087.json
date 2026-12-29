@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0087",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.54,
+ "prompt_chars": 7382,
+ "candidates": [
+  "security_products",
+  "sec_ops",
+  "linux",
+  "virtualization",
+  "cloud",
+  "monitoring",
+  "automation_ops",
+  "storage",
+  "hardware_ops",
+  "python",
+  "data_analysis",
+  "communication",
+  "professionalism",
+  "project_management"
+ ],
+ "content": "保留: 2,3,4,5,6,7,8,10,11,12,13,14\n排除: 1(堡垒机、CMDB 为运维工具，非安全设备产品); 9(“软硬件”为职责对象，非硬件运维技能)\n补充: linux, virtualization, cloud, monitoring, automation_ops, storage, data_analysis, communication, professionalism, project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3707,
+  "completion_tokens": 93,
+  "total_tokens": 3800,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3707
+ },
+ "ok": true
+}

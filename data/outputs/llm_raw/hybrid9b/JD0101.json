@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0101",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.66,
+ "prompt_chars": 7475,
+ "candidates": [
+  "tcp_ip",
+  "linux",
+  "shell_scripting",
+  "containers",
+  "automation_ops",
+  "middleware",
+  "ha_performance",
+  "itil_itsm",
+  "python",
+  "network_programming",
+  "scripting",
+  "communication",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,6,7,9,10,11,12,13\n排除: 5(仅职责提及，无任职要求)；8(仅职责提及，无任职要求)\n补充: containers, middleware, scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3822,
+  "completion_tokens": 59,
+  "total_tokens": 3881,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3822
+ },
+ "ok": true
+}

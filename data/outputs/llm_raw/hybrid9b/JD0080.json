@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0080",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.5,
+ "prompt_chars": 7233,
+ "candidates": [
+  "linux",
+  "shell_scripting",
+  "monitoring",
+  "automation_ops",
+  "hardware_ops",
+  "python",
+  "golang",
+  "data_analysis",
+  "communication",
+  "documentation",
+  "professionalism"
+ ],
+ "content": "保留: 1,2,3,4,5,6,7,8,9,10,11\n排除: 无\n补充: 无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3617,
+  "completion_tokens": 36,
+  "total_tokens": 3653,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3617
+ },
+ "ok": true
+}

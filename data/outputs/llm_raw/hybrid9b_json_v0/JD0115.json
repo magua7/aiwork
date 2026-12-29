@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0115",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.68,
+ "prompt_chars": 8015,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "containers",
+  "customer_service",
+  "firewall",
+  "ha_performance",
+  "incident_response",
+  "monitoring",
+  "professionalism",
+  "project_management",
+  "python",
+  "scripting",
+  "shell_scripting",
+  "software_testing"
+ ],
+ "content": "{\n\"保留\": [\"containers\", \"monitoring\", \"automation_ops\", \"ha_performance\", \"python\", \"scripting\", \"professionalism\", \"project_management\", \"customer_service\"],\n\"排除\": {\n\"firewall\": \"JD 原文仅提及 Istio 的'安全机制'配置，属于服务网格内部功能，未明确要求求职者具备防火墙或访问控制策略的独立技能。\",\n\"incident_response\": \"JD 原文提及'应急预案'，属于运维稳定性建设范畴，未明确要求求职者具备独立的应急响应与安全事件处置技能。\",\n\"shell_scripting\": \"JD 原文要求掌握 Shell/Python/Go 至少一门，但'脚本编写（泛指）'这一候选项与'Shell/PowerShell 脚本'这一具体技能项在词表中属于不同分类，且 JD 已明确列出 Shell，无需归类为泛指的 scripting，故排除该泛化项以避免重复或分类不准。\",\n\"software_testing\": \"JD 原文提及'灰度发布、蓝绿部署、A/B 测试'，这些是流量管理策略，并非软件测试技能。\"\n},\n\"补充\": [\"linux\", \"cloud\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4091,
+  "completion_tokens": 247,
+  "total_tokens": 4338,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4091
+ },
+ "ok": true
+}

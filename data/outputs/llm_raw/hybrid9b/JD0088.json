@@ -1,0 +1,38 @@
+{
+ "jd_id": "JD0088",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.4,
+ "prompt_chars": 7341,
+ "candidates": [
+  "security_compliance",
+  "linux",
+  "shell_scripting",
+  "cloud",
+  "monitoring",
+  "database",
+  "middleware",
+  "ha_performance",
+  "data_analysis",
+  "communication",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 2,4,6,7,8,9,10,11,12\n排除: 1(仅出现在岗位名称中，非技能要求); 3(原文拼写为 Pyhton，且 shell 已在候选 3 中命中); 5(原文未明确提及监控或日志相关技能)\n补充: cloud, data_analysis, database, linux, middleware, monitoring, presales_solution, professionalism, communication, shell_scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3667,
+  "completion_tokens": 100,
+  "total_tokens": 3767,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3667
+ },
+ "ok": true
+}

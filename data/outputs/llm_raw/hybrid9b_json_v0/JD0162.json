@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0162",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.17,
+ "prompt_chars": 7549,
+ "candidates": [
+  "communication",
+  "ha_performance",
+  "hardware_ops",
+  "llm_app",
+  "ml_dl",
+  "network_arch",
+  "network_programming",
+  "presales_solution",
+  "professionalism",
+  "project_management",
+  "security_research"
+ ],
+ "content": "{\n\"保留\": [\"network_arch\", \"network_programming\", \"ha_performance\", \"ml_dl\", \"communication\", \"project_management\", \"presales_solution\"],\n\"排除\": {\n\"security_research\": \"JD 仅提及网络技术方案设计与 PoC 验证，未涉及安全研究、漏洞挖掘或攻防相关内容。\",\n\"hardware_ops\": \"JD 提及硬件加速方案（SmartNIC/DPU）的部署与调优，属于网络架构师的技术栈范畴，而非机房、服务器硬件维护或桌面运维工作。\",\n\"llm_app\": \"JD 要求了解大模型训练/推理的机制及通信模型，侧重于底层网络通信与性能优化，而非大模型应用开发（如 RAG、Agent 构建等）。\"\n},\n\"补充\": [\"linux\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3794,
+  "completion_tokens": 171,
+  "total_tokens": 3965,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3794
+ },
+ "ok": true
+}

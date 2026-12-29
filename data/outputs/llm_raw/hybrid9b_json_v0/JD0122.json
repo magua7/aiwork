@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0122",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 39.08,
+ "prompt_chars": 8128,
+ "candidates": [
+  "cloud",
+  "communication",
+  "database",
+  "documentation",
+  "ha_performance",
+  "hardware_ops",
+  "linux",
+  "middleware",
+  "monitoring",
+  "network_services",
+  "professionalism",
+  "python",
+  "scripting",
+  "shell_scripting",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"linux\", \"shell_scripting\", \"cloud\", \"monitoring\", \"database\", \"middleware\", \"ha_performance\", \"hardware_ops\", \"python\", \"scripting\", \"communication\", \"documentation\", \"professionalism\"],\n\"排除\": {\n\"network_services\": \"JD 原文仅提及了解 DNS、HTTP/HTTPS 等基础知识，未明确要求掌握 DHCP、VPN、负载均衡等具体网络服务技能。\",\n\"network_arch\": \"JD 原文仅提及了解 IP、端口、DNS 等基础概念，未涉及网络规划、设计或架构能力要求。\",\n\"security_fundamentals\": \"JD 原文仅提及“具备基本的核验意识”和“注意保护账号凭据”，属于通用安全意识，未明确要求网络安全基础知识。\",\n\"security_products\": \"JD 原文未提及任何安全设备或厂商产品的使用要求。\",\n\"sec_ops\": \"JD 原文提及“监控和日志排查”，但这是运维职责，未明确要求安全运营或 SOC 等安全监控技能。\",\n\"incident_response\": \"JD 原文提及“跟进异常”，属于常规运维故障处理，未明确要求安全事件应急响应技能。\",\n\"vulnerability_mgmt\": \"JD 原文未提及漏洞扫描、验证或加固等安全技能。\",\n\"pentest\": \"JD 原文未提及渗透测试或攻防工具。\",\n\"web_security\": \"JD 原文未提及 Web 安全或常见漏洞原理。\",\n\"code_audit\": \"JD 原文未提及代码审计。\",\n\"secure_dev\": \"JD 原文未提及安全开发或 SDL/DevSecOps。\",\n\"red_blue\": \"JD 原文未提及红蓝对抗。\",\n\"security_research\": \"JD 原文未提及安全研究或漏洞挖掘。\",\n\"reverse_engineering\": \"JD 原文未提及逆向工程。\",\n\"malware_analysis\": \"JD 原文未提及恶意样本分析。\",\n\"threat_intel\": \"JD 原文未提及威胁情报。\",\n\"cyber_recon\": \"JD 原文未提及网络空间测绘。\",\n\"endpoint_security\": \"JD 原文未提及终端安全。\",\n\"data_security\": \"JD 原文仅提及“注意保护账号凭据和业务数据”，属于通用操作规范，未明确要求数据安全与隐私保护专业技能。\",\n\"cryptography\": \"JD 原文未提及密码学或加密技术。\",\n\"iam\": \"JD 原文未提及身份认证或权限管理。\",\n\"business_security\": \"JD 原文未提及业务安全或风控。\",\n\"cloud_security\": \"JD 原文提及“云资源”，但未明确要求云安全技能。\",\n\"ot_iot_security\": \"JD 原文未提及工控或物联网安全。\",\n\"ai_security\": \"JD 原文提及“对 AI 工具有兴趣”和“核验意识”，属于通用素养，未明确要求 AI 与大模型安全专业技能。\",\n\"classified_protection\": \"JD 原文未提及等保。\",\n\"security_compliance\": \"JD 原文未提及安全合规。\",\n\"security_mgmt\": \"JD 原文未提及安全体系建设。\",\n\"windows_ad\": \"JD 原文仅提及 Linux 服务器，未提及 Windows Server 或域环境。\",\n\"virtualization\": \"JD 原文未明确提及虚拟化技术（如 VMware、KVM 等）。\",\n\"containers\": \"JD 原文未明确提及容器或 Kubernetes。\",\n\"automation_ops\": \"JD 原文提及“自动化”兴趣，但未明确要求 Ansible、Jenkins 等具体自动化运维工具。\",\n\"storage\": \"JD 原文未明确提及存储技术（如 Ceph、SAN 等）。\",\n\"itil_itsm\": \"JD 原文未明确提及 ITIL 或工单系统。\",\n\"office_tools\": \"JD 原文未明确提及 Office 办公软件。\",\n\"version_control\": \"JD 原文未明确提及 Git 或版本控制。\",\n\"software_testing\": \"JD 原文未明确提及软件测试。\",\n\"data_analysis\": \"JD 原文未明确提及数据分析。\",\n\"algorithms\": \"JD 原文未明确提及算法基础。\",\n\"embedded\": \"JD 原文未明确提及嵌入式开发。\",\n\"ml_dl\": \"JD 原文未明确提及机器学习或深度学习。\",\n\"llm_app\": \"JD 原文提及“对 AI 工具有兴趣”，但未明确要求大模型应用开发（如 RAG、Agent）技能。\",\n\"cert_huawei\": \"JD 原文未提及华为认证。\",\n\"cert_cisco\": \"JD 原文未提及思科认证。\",\n\"cert_h3c\": \"JD 原文未提及 H3C 认证。\",\n\"cert_cisp\": \"JD 原文未提及 CISP 等认证。\",\n\"cert_intl_security\": \"JD 原文未提及 CISSP 等国际认证。\",\n\"cert_softexam\": \"JD 原文未提及软考。\",\n\"cert_oscp\": \"JD 原文未提及 OSCP 等认证。\",\n\"cert_pmp\": \"JD 原文未提及 PMP。\",\n\"cert_ceh\": \"JD 原文未提及 CEH。\",\n\"cert_linux_k8s\": \"JD 原文未提及 RHCE/CKA 等认证。\",\n\"cert_dengbao\": \"JD 原文未提及等保测评师。\",\n\"cert_cloud_vendor\": \"JD 原文未提及云厂商认证。\",\n\"cert_english\": \"JD 原文提及“阅读英文技术文档”，但未明确要求英语等级证书（CET-4/6）。\",\n\"project_management\": \"JD 原文未明确提及项目管理。\",\n\"presales_solution\": \"JD 原文未提及售前或解决方案。\",\n\"customer_service\": \"JD 原文未提及客户服务。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4150,
+  "completion_tokens": 1270,
+  "total_tokens": 5420,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4150
+ },
+ "ok": true
+}

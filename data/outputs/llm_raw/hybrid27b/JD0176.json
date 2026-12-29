@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0176",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 33.94,
+ "prompt_chars": 7442,
+ "candidates": [
+  "security_products",
+  "pentest",
+  "web_security",
+  "code_audit",
+  "red_blue",
+  "iam",
+  "cloud_security",
+  "ai_security",
+  "cloud",
+  "ha_performance",
+  "python",
+  "c_cpp",
+  "golang",
+  "rust",
+  "llm_app"
+ ],
+ "content": "保留: 1,5,6,7,8,11,12,13,14,15\n排除: 2(未提及渗透测试);3(未提及 Web 安全);4(未提及代码审计);9(云原生安全不等于通用云);10(高并发不等于高可用)\n补充: security_fundamentals,secure_dev,scripting",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3817,
+  "completion_tokens": 84,
+  "total_tokens": 3901,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3817
+ },
+ "ok": true
+}

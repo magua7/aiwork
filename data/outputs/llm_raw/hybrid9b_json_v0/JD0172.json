@@ -1,0 +1,43 @@
+{
+ "jd_id": "JD0172",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 9.18,
+ "prompt_chars": 8867,
+ "candidates": [
+  "ai_security",
+  "algorithms",
+  "business_security",
+  "c_cpp",
+  "communication",
+  "data_analysis",
+  "ha_performance",
+  "hardware_ops",
+  "llm_app",
+  "ml_dl",
+  "monitoring",
+  "presales_solution",
+  "professionalism",
+  "python",
+  "red_blue",
+  "security_compliance",
+  "security_research"
+ ],
+ "content": "{\n\"保留\": [\"red_blue\", \"business_security\", \"ai_security\", \"security_compliance\", \"monitoring\", \"ha_performance\", \"python\", \"c_cpp\", \"algorithms\", \"data_analysis\", \"ml_dl\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"security_research\": \"JD 原文仅提及“跟踪业界前沿风控技术”和“技术创新”，未明确要求“安全研究”或“漏洞挖掘”的具体技能，且该岗位核心是风控算法而非安全研究。\",\n\"presales_solution\": \"JD 原文中“解决方案”指“风控解决方案”（内部业务落地），并非“售前、解决方案与客户交流”（对外销售/投标）场景。\",\n\"hardware_ops\": \"JD 原文提及“硬件”仅作为“推理延迟、吞吐、成本”等工程挑战的上下文，未要求求职者具备硬件运维技能。\"\n},\n\"补充\": [\"network_programming\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4565,
+  "completion_tokens": 207,
+  "total_tokens": 4772,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4565
+ },
+ "ok": true
+}

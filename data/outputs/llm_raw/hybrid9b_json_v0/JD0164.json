@@ -1,0 +1,47 @@
+{
+ "jd_id": "JD0164",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 9.04,
+ "prompt_chars": 8882,
+ "candidates": [
+  "ai_security",
+  "business_security",
+  "communication",
+  "data_analysis",
+  "data_security",
+  "database",
+  "firewall",
+  "incident_response",
+  "llm_app",
+  "ml_dl",
+  "pentest",
+  "presales_solution",
+  "professionalism",
+  "red_blue",
+  "secure_dev",
+  "security_compliance",
+  "security_mgmt",
+  "security_products",
+  "security_research",
+  "software_testing",
+  "web_security"
+ ],
+ "content": "{\n\"保留\": [\"11\", \"18\"],\n\"排除\": {\"1\": \"JD 原文未提及防火墙或访问控制策略的具体要求，仅涉及大模型策略优化\", \"2\": \"JD 原文未提及安全设备或厂商产品的使用要求\", \"3\": \"JD 原文未提及应急响应或安全事件处置的具体要求\", \"4\": \"JD 原文未提及渗透测试或攻防工具的具体要求\", \"5\": \"JD 原文未提及 Web 安全或常见漏洞原理的具体要求\", \"6\": \"JD 原文未提及安全开发或 SDL/DevSecOps 的具体要求\", \"7\": \"JD 原文仅提及红队评测与蓝队防御体系，未明确红蓝对抗或攻防演练经验要求\", \"8\": \"JD 原文未提及安全研究或漏洞挖掘的具体要求\", \"9\": \"JD 原文虽提及数据安全，但主要指模型数据投毒等 AI 安全范畴，未明确通用数据安全技能要求\", \"10\": \"JD 原文虽提及风控策略，但主要指内容安全风控，未明确通用业务安全或反作弊技能要求\", \"12\": \"JD 原文提及合规政策，但未明确要求安全合规、审计与风险管理的具体技能\", \"13\": \"JD 原文提及安全体系规划，但未明确要求安全体系建设与管理的通用技能\", \"14\": \"JD 原文提及向量数据库安全，但未明确要求通用数据库与 SQL 技能\", \"15\": \"JD 原文提及测试框架，但未明确要求软件测试技能\", \"16\": \"JD 原文提及数据分析能力，但未明确要求数据分析与大数据技能\", \"17\": \"JD 原文提及大模型关键技术，但未明确要求机器学习与深度学习技能\", \"19\": \"JD 原文提及跨团队协作，但未明确要求沟通表达与团队协作技能\", \"20\": \"JD 原文提及自驱力与责任心，但未明确要求学习能力与抗压技能\", \"21\": \"JD 原文提及安全架构设计，但未明确要求售前、解决方案与客户交流技能\"},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4591,
+  "completion_tokens": 434,
+  "total_tokens": 5025,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4591
+ },
+ "ok": true
+}

@@ -1,0 +1,44 @@
+{
+ "jd_id": "JD0189",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.31,
+ "prompt_chars": 9804,
+ "candidates": [
+  "business_security",
+  "cloud",
+  "communication",
+  "containers",
+  "data_analysis",
+  "database",
+  "documentation",
+  "ha_performance",
+  "llm_app",
+  "middleware",
+  "network_arch",
+  "network_programming",
+  "presales_solution",
+  "professionalism",
+  "project_management",
+  "storage",
+  "virtualization",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"network_arch\", \"virtualization\", \"cloud\", \"containers\", \"database\", \"middleware\", \"storage\", \"ha_performance\", \"data_analysis\", \"llm_app\", \"communication\", \"documentation\", \"professionalism\", \"project_management\", \"presales_solution\"],\n\"排除\": {\"business_security\": \"JD 仅提及‘金融风控’作为行业场景案例，未要求求职者具备业务安全、风控反作弊等具体技能，属于行业背景而非岗位技能要求。\", \"network_programming\": \"JD 提及'RDMA/RoCE高性能无损网络’属于网络架构与基础设施范畴，未明确要求求职者具备网络编程（如 Socket、DPDK 开发）能力。\", \"web_dev\": \"JD 未提及 Web 前后端开发技能，仅涉及 AI 网关/服务化架构设计，属于架构师职责而非开发职责。\"},\n\"补充\": [\"linux\", \"security_fundamentals\", \"cert_cloud_vendor\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 5145,
+  "completion_tokens": 205,
+  "total_tokens": 5350,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5145
+ },
+ "ok": true
+}

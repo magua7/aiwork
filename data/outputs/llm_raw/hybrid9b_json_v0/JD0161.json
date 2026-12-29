@@ -1,0 +1,40 @@
+{
+ "jd_id": "JD0161",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.23,
+ "prompt_chars": 8364,
+ "candidates": [
+  "ai_security",
+  "business_security",
+  "cloud_security",
+  "code_audit",
+  "communication",
+  "data_security",
+  "endpoint_security",
+  "iam",
+  "incident_response",
+  "project_management",
+  "sec_ops",
+  "security_compliance",
+  "security_mgmt",
+  "security_products"
+ ],
+ "content": "{\n\"保留\": [\"security_products\", \"sec_ops\", \"incident_response\", \"endpoint_security\", \"data_security\", \"iam\", \"business_security\", \"cloud_security\", \"ai_security\", \"security_compliance\", \"security_mgmt\", \"communication\", \"project_management\"],\n\"排除\": {\n\"code_audit\": \"JD 原文仅提及“审计权”、“审计检查”、“审计检查清单”等管理动作和权限，未要求求职者具备“代码审计”或“软件成分分析”的技术能力。\"\n},\n\"补充\": [\"security_fundamentals\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4343,
+  "completion_tokens": 123,
+  "total_tokens": 4466,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4343
+ },
+ "ok": true
+}

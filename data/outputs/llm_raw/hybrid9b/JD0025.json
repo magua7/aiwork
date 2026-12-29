@@ -1,0 +1,31 @@
+{
+ "jd_id": "JD0025",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.81,
+ "prompt_chars": 6418,
+ "candidates": [
+  "security_compliance",
+  "database",
+  "ha_performance",
+  "professionalism",
+  "presales_solution"
+ ],
+ "content": "保留: 2,3,4\n排除: 1(仅提及风险治理，未要求安全合规技能); 5(仅提及业务咨询，未要求售前技能)\n补充: database,ha_performance,professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3236,
+  "completion_tokens": 48,
+  "total_tokens": 3284,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3236
+ },
+ "ok": true
+}

@@ -1,0 +1,39 @@
+{
+ "jd_id": "JD0078",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 14.43,
+ "prompt_chars": 7280,
+ "candidates": [
+  "algorithms",
+  "c_cpp",
+  "communication",
+  "containers",
+  "data_analysis",
+  "golang",
+  "java",
+  "monitoring",
+  "network_programming",
+  "network_services",
+  "professionalism",
+  "routing_switching",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"network_programming\", \"algorithms\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"routing_switching\": \"JD 仅提及负责白盒交换机系统研发，属于产品研发职责，未要求求职者具备路由交换设备配置或网络规划等运维技能。\",\n\"network_services\": \"JD 提及网关包含负载均衡、VxLan 等，属于研发实现的功能模块，未要求求职者具备 DNS/DHCP/VPN 等网络服务的配置或运维经验。\",\n\"containers\": \"JD 提及负责虚拟（容器）网络系统研发，侧重于容器网络技术的研发，而非通用的容器平台运维或 K8s 管理技能。\",\n\"monitoring\": \"JD 提及负责网络监控、遥测系统研发，侧重于监控系统的开发，而非使用监控工具进行日常运维。\",\n\"java\": \"JD 要求熟练掌握 C/C++/Golang/Java 等至少一种，Java 仅为可选语言之一，非核心强制要求（相比 C/C++/Golang），且未体现特定 Java 生态技能，故排除。\",\n\"c_cpp\": \"JD 要求熟练掌握 C/C++/Golang/Java 等至少一种，C/C++ 仅为可选语言之一，非核心强制要求（相比 Golang 在高性能网络中的通用性），且未体现特定 C/C++ 生态技能，故排除。\",\n\"golang\": \"JD 要求熟练掌握 C/C++/Golang/Java 等至少一种，Golang 仅为可选语言之一，非核心强制要求（相比 C/C++ 在底层网络开发中的通用性），且未体现特定 Golang 生态技能，故排除。\",\n\"data_analysis\": \"JD 提及网络大数据平台研发，侧重于大数据系统的开发，而非通用的数据分析技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3666,
+  "completion_tokens": 395,
+  "total_tokens": 4061,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3666
+ },
+ "ok": true
+}

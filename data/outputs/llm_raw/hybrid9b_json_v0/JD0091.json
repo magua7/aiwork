@@ -1,0 +1,33 @@
+{
+ "jd_id": "JD0091",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 9.05,
+ "prompt_chars": 6980,
+ "candidates": [
+  "cert_intl_security",
+  "communication",
+  "data_security",
+  "ha_performance",
+  "monitoring",
+  "professionalism",
+  "security_compliance"
+ ],
+ "content": "{\n\"保留\": [\"security_compliance\", \"communication\", \"professionalism\", \"cert_intl_security\"],\n\"排除\": {\n\"cert_huawei\": \"JD 仅提及 ISO27001、CCRC 等国际标准及 CISA/CISSP 等证书，未提及华为认证\",\n\"cert_cisco\": \"JD 未提及思科认证\",\n\"cert_h3c\": \"JD 未提及 H3C 认证\",\n\"cert_cisp\": \"JD 未提及 CISP/NISP 等国内安全认证\",\n\"cert_softexam\": \"JD 未提及软考\",\n\"cert_oscp\": \"JD 未提及 OSCP 等渗透测试认证\",\n\"cert_pmp\": \"JD 未提及 PMP 认证\",\n\"cert_ceh\": \"JD 未提及 CEH 认证\",\n\"cert_linux_k8s\": \"JD 未提及 Linux 或 K8s 相关认证\",\n\"cert_dengbao\": \"JD 未提及等保测评师认证\",\n\"cert_cloud_vendor\": \"JD 未提及云厂商认证\",\n\"cert_english\": \"JD 未提及英语等级证书\",\n\"data_security\": \"JD 中‘数据安全’出现在‘具备...数据安全相关技术基本理论基础’及‘数据安全风险’描述中，属于求职者需具备的基础知识领域，符合‘任职要求里...明确用到求职者身上’的标准，故不应排除\",\n\"monitoring\": \"JD 中‘维护日常隐私合规监控体系’描述的是岗位工作内容（维护体系），而非要求求职者具备‘监控、日志与可观测性’这一通用技术技能（如使用 Zabbix/Prometheus 等工具进行系统监控），且‘监控体系’在此语境下指合规管理流程而非技术监控工具，故不算\",\n\"ha_performance\": \"JD 中‘评估与审核’指业务需求评估，‘高可用’一词未出现，且‘高可用’通常指系统架构属性而非求职者技能，故不算\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3510,
+  "completion_tokens": 441,
+  "total_tokens": 3951,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3510
+ },
+ "ok": true
+}

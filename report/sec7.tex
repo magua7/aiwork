@@ -1,0 +1,118 @@
+\section{结论与局限}\label{sec:conclusion}
+
+\subsection{主要结论}
+\begin{enumerate}
+  \item \textbf{数据}：按爬虫规范从牛客网和腾讯招聘采集到 \RawN{} 条原始记录，清洗、去重、脱敏后得到 \CorpusN{} 条网工 / 网安 JD。
+        校招和实习岗位主要来自牛客，社招岗位有一半来自腾讯，后续分析都按来源做了解释。
+  \item \textbf{开源大模型 vs 正则}：在 \GoldJDs{} 条经逐对复核的标注测试集上，Qwen3.5-27B 的技能抽取精确率 \LlmP\%、召回率 \LlmR\%、F1 \LlmF\%，
+        正则基线为 \RegexP\%、\RegexR\%、\RegexF\%。F1 没有显著差异，但模型更准、正则更全；“正则 $\cup$ 模型”的召回率 \UnionR\%、F1 \UnionF\%，显著优于这两个单一系统。
+        岗位类别分类必须用模型（准确率 \LlmRoleAcc\% 对 \RegexRoleAcc\%），学历要求用正则就够（\RegexEduAcc\%）。
+  \item \textbf{误差来源不同}：模型漏掉的主要是只在职责段落、加分项和通用素质词里出现的技能，误抽主要是按岗位名称推断；正则的误抽主要是一词多义，漏抽主要是词表覆盖不全。
+        给 27B 模型加触发词示例有效，加“要抽全”的要求无效，结构化输出只保证格式；换成 9B 小模型 F1 下降约 19 个百分点；
+        思考模式能把成功解析的 JD 上的召回率从 \ThinkParsedBaseR\% 提到 \ThinkParsedR\%，但时延、费用和 18\% 的失败率使它不适合批量处理。
+  \item \textbf{小模型换了用法就能胜任}：针对“优先开源小模型”的约束，把抽取拆成“正则召回候选 + 模型逐项判定”。
+        9B 小模型只做判定时精确率 \HybNineKeepP\%、召回率 \HybNineKeepR\%、F1 \HybNineKeepF\%，与 27B 单次抽取（\LlmF\%）没有显著差异；
+        同样的拆分用在 27B 上得到全部方案里最高的 F1 \HybTwentySevenKeepF\%。让模型自由补充漏抽的技能会引入大量误抽，不可取。
+  \item \textbf{技能格局}：Python、Linux、TCP/IP 是跨岗位的底座；技能以“套餐”形式被要求，共现网络得到 \Communities{} 个社区（模块度 \Modularity）；
+        JD 聚类与岗位类别只有部分对应（ARI=\ARI），同一套技能可以投多类岗位。\AiAny\% 的 JD 提到 AI / 大模型，“AI 与大模型安全”出现在 \TargetN{} 条 JD 中。
+  \item \textbf{目标岗位与学习路径}：选定“AI / 大模型安全工程师”，它要求在安全攻防基础上叠加大模型应用、云原生和机器学习；
+       设计了五个阶段、每个阶段都有公开可验证产出的学习路径，验收标准对照 OWASP LLM Top 10、NIST AI RMF 和 GB/T 45654—2025。
+\end{enumerate}
+
+\subsection{局限}
+\begin{itemize}
+  \item \textbf{语料规模与代表性}：只有 \CorpusN{} 条、两个来源，腾讯占 26\% 且全部是社招，城市集中在北上广深。结论反映的是这两个站点、这个时间点的情况。
+  \item \textbf{标注}：标注初稿和逐对复核都由 AI 助手完成，没有多名独立的人工标注者，无法报告标注者间一致性；
+        复核是在看到系统输出之后做的，尽管隐藏了系统来源，仍可能有偏向。
+        307 对“边界”技能对没有计入评估，它们占复核量的三成，说明“什么算技能”本身有相当的主观性。
+  \item \textbf{模型}：只测试了 Qwen3.5 系列的两个规模，且通过云端 API 调用而非本地部署；服务端模型版本若更新，结果可能变化。
+        “规则召回 + 逐项判定”是在看到测试集的误差分析之后设计的，又用同一个测试集评估，属于探索性结果，没有在独立数据上验证；
+        它对岗位类别的判断仍取自模型的单次抽取。
+  \item \textbf{统计}：技能频率用的是主实验在全量语料上的抽取结果，没有换成测试集上更准的判定式方案（两者技能出现次数排序的秩相关为 \PipeTwentySevenKeepSpearman），
+        受主实验召回偏低的影响，绝对比例偏低；AI 相关表述靠正则判定，复杂的表述可能漏计。薪资只有一半 JD 有数字，按岗位比较时样本不足。
+\end{itemize}
+
+\subsection{后续工作}
+可以做三方面的改进：一是在独立采集的新数据上验证“规则召回 + 模型逐项判定”的方案，并补齐词表没有覆盖的写法，把剩余的漏抽补上，
+再用多模型、多随机种子检验结论的稳定性；
+二是补充更多来源（企业官网校招页、其他招聘平台）并按时间采集，做技能需求的趋势分析；
+三是把学习路径的验收标准做成可自动检查的评测脚本，让阶段 2、3 的项目可以用同一套指标打分。
+
+\newpage
+\appendix
+\section{技能词表}\label{app:taxonomy}
+\input{tables/taxonomy_full}
+
+\section{主实验提示词}\label{app:prompt}
+下面是由 \path{src/extract_llm.py} 的 \texttt{build\_prompt()} 生成的提示词（技能清单只保留前几行）。
+对照实验中，“无触发词示例”版本把清单里“——如 …”去掉；“完整性要求”版本在技能规则后加一段“输出前逐句核对……宁全勿漏”。
+
+\verbatiminput{prompt.txt}
+
+“规则召回 + 模型逐项判定”（第~\ref{sec:hybrid} 节）的提示词如下，以 JD0003 为例，技能清单同样只保留前几行。
+每个候选后面列出规则在原文中命中的位置（带上下文的片段）；输出是“保留 / 排除 / 补充”三行纯文本。
+
+\verbatiminput{hybrid_prompt.txt}
+
+\section{补充结果}\label{app:extra}
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{全部系统在测试集上的技能抽取指标（“判定式”即规则召回 + 模型逐项判定；方括号内为 95\% 置信区间）}\label{tab:all_systems}
+\input{tables/all_systems}
+\end{table}
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{配对检验（McNemar）}\label{tab:paired}
+\input{tables/paired_tests}
+\end{table}
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{各次模型运行的用量、时延与估算费用}\label{tab:cost}
+\input{tables/cost}
+\end{table}
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{出现次数最多的 25 项技能的逐项指标}\label{tab:per_skill}
+\input{tables/per_skill}
+\end{table}
+
+\section{复现步骤}\label{app:repro}
+代码在仓库 \path{src/} 下，按顺序执行即可复现全部数字和图表（需要 Python 3.10 以上和 \texttt{requirements.txt} 中的依赖）：
+\begin{enumerate}
+  \item 采集（可选，原始数据已随仓库发布）：\texttt{python -m src.crawl.run\_crawl --source nowcoder}、
+        \texttt{python -m src.crawl.run\_crawl --source tencent}。
+  \item 清洗：\texttt{python -m src.clean}，输出 \path{data/processed/jd_clean.csv}。
+  \item 正则基线：\texttt{python -m src.extract\_regex}。
+  \item 大模型抽取（需要在 \texttt{.env} 中配置 Key 和接口地址）：\texttt{python -m src.extract\_llm --run-tag qwen27b\_hints}；
+        对照实验分别加 \texttt{--no-hints}、\texttt{--structured}、\texttt{--recall}、\texttt{--model Qwen/Qwen3.5-9B}、\texttt{--thinking}。
+        指向本地 llama.cpp 时加 \texttt{--base-url} 参数和 \texttt{--no-enable-thinking-param}。
+  \item 规则召回 + 逐项判定：\texttt{python -m src.hybrid\_verify --run-tag hybrid9b}\allowbreak\texttt{{} --model Qwen/Qwen3.5-9B --class-from qwen9b\_hints}；
+        9B 的运行如上；换成 27B 时把运行名改为 \texttt{hybrid27b}，并把 \texttt{--class-from} 的值改为 \texttt{qwen27b\_hints}。
+  \item 评估与误差分析：\texttt{python -m src.evaluate}、\texttt{python -m src.error\_analysis}。
+  \item 统计与图表：\texttt{python -m src.analyze}、\texttt{python -m src.role\_profile}、\texttt{python -m src.visualize}。
+  \item 报告表格：\texttt{python -m src.report\_tables}、\texttt{python -m src.report\_appendix}。
+\end{enumerate}
+\texttt{python run\_all.py} 把第 2--8 步串起来（不加 \texttt{--llm} 时只用已保存的模型返回重新解析，不联网）。仓库里保留了每次模型请求的原始返回（\path{data/outputs/llm_raw/}），不重新调用模型也能复现评估和统计。
+单元测试：\texttt{python -m pytest tests -q}。
+\section{数据字段说明}\label{app:fields}
+数据集 \path{data/processed/jd_clean.csv} 的字段如下；标注集 \path{data/annotations/gold.jsonl} 每行一条 JD，
+含 \texttt{jd\_id}、\texttt{role}（岗位类别）、\texttt{education}（学历要求）、\texttt{exp\_class}（经验要求）、\texttt{skills}（金标准技能 id）
+和 \texttt{borderline}（复核时记为“边界”、不计分的技能 id）。
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{数据集 jd\_clean.csv 的字段}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{9.6cm}@{}}
+\toprule 字段 & 含义 \\
+\midrule
+jd\_id & 语料内的顺序编号（JD0001 起） \\
+source / source\_id / url & 来源站点、站点上的职位 ID、职位链接 \\
+title / recruit\_type & 职位标题；招聘类型（校招 / 实习 / 社招） \\
+text & 规范化、脱敏后的正文（职责与要求） \\
+city / salary\_text / salary\_min\_k / salary\_max\_k / salary\_unit & 城市；薪资原文；月薪下限、上限（千元）；薪资单位（面议、K/月、日薪折算） \\
+edu\_level\_site / work\_year\_site & 网站给出的学历、工作年限标签 \\
+lang / text\_len & 正文语言；正文长度 \\
+company\_alias / company\_industry / company\_scale / company\_size & 公司化名（哈希）、行业、融资阶段、规模 \\
+published\_at & 发布或更新日期 \\
+scope\_family / relevance\_reason & 相关性家族（网络安全 / 网络工程 / 运维·技术支持）与判定理由 \\
+pii\_masked & 是否命中脱敏规则 \\
+\bottomrule
+\end{tabular}
+\end{table}

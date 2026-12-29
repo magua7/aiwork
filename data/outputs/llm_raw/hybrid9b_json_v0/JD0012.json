@@ -1,0 +1,34 @@
+{
+ "jd_id": "JD0012",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.22,
+ "prompt_chars": 7090,
+ "candidates": [
+  "communication",
+  "embedded",
+  "hardware_ops",
+  "linux",
+  "monitoring",
+  "network_programming",
+  "professionalism",
+  "rust"
+ ],
+ "content": "{\n\"保留\": [\"linux\", \"rust\", \"network_programming\", \"embedded\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"monitoring\": \"JD 原文仅提及‘网络调试、监控’作为工作内容，未明确要求求职者具备‘监控、日志与可观测性’（如 zabbix/prometheus/elk 等）的运维技能，且‘监控’在此处指调试过程中的观察行为，非独立技能要求。\",\n\"hardware_ops\": \"JD 原文提及‘高性能网络硬件’是开发对象，未要求求职者具备‘硬件、机房与桌面运维’（如上架、巡检、维护）的运维技能。\"\n},\n\"补充\": [\"c_cpp\", \"algorithms\", \"cert_linux_k8s\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3537,
+  "completion_tokens": 164,
+  "total_tokens": 3701,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3537
+ },
+ "ok": true
+}

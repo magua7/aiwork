@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0113",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.64,
+ "prompt_chars": 7915,
+ "candidates": [
+  "firewall",
+  "pentest",
+  "security_research",
+  "data_security",
+  "cryptography",
+  "security_compliance",
+  "containers",
+  "monitoring",
+  "automation_ops",
+  "database",
+  "middleware",
+  "web_dev",
+  "data_analysis",
+  "llm_app",
+  "presales_solution"
+ ],
+ "content": "保留: 1,4,5,7,10,14\n排除: 2(仅提及平台落地经验，未要求渗透测试技能);3(仅提及制定策略，未要求安全研究技能);6(仅提及审计，未要求合规管理技能);8(仅提及 trace 与告警，未要求监控运维技能);9(仅提及岗位经验，未要求自动化运维技能);11(仅提及缓存与路由，未要求中间件技能);12(仅提及后端经验，未要求 Web 开发技能);13(仅提及成本可视化，未要求数据分析技能);15(仅提及 POC 与赋能，未要求售前技能)\n补充: data_security,containers,linux,shell_scripting,version_control,communication,professionalism",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4035,
+  "completion_tokens": 168,
+  "total_tokens": 4203,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4035
+ },
+ "ok": true
+}

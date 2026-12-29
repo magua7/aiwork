@@ -1,0 +1,42 @@
+{
+ "jd_id": "JD0139",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 19.64,
+ "prompt_chars": 8678,
+ "candidates": [
+  "algorithms",
+  "automation_ops",
+  "cloud",
+  "containers",
+  "database",
+  "ha_performance",
+  "hardware_ops",
+  "itil_itsm",
+  "linux",
+  "monitoring",
+  "network_services",
+  "python",
+  "scripting",
+  "shell_scripting",
+  "storage",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"linux\", \"shell_scripting\", \"cloud\", \"containers\", \"monitoring\", \"automation_ops\", \"database\", \"storage\", \"ha_performance\", \"python\", \"algorithms\", \"scripting\"],\n\"排除\": {\n\"tcp_ip\": \"原文仅提及'计算机网络'作为知识领域，未明确要求求职者具备 TCP/IP 协议的具体技能或经验。\",\n\"network_services\": \"原文提及'负载均衡'作为云资源之一，但未要求求职者具备 DNS/DHCP/VPN 等网络服务的配置或管理技能。\",\n\"hardware_ops\": \"原文提及'云主机'运维，属于云资源管理，未涉及物理硬件、机房或桌面运维工作。\",\n\"itil_itsm\": \"原文提及'操作标准化'和'SOP'，属于文档与流程规范，未明确提及 ITIL 方法论或工单系统管理。\",\n\"cert_huawei\": \"JD 为实习岗位，未提及任何华为认证要求。\",\n\"cert_cisco\": \"JD 为实习岗位，未提及任何思科认证要求。\",\n\"cert_h3c\": \"JD 为实习岗位，未提及任何 H3C 认证要求。\",\n\"cert_cisp\": \"JD 为实习岗位，未提及任何 CISP 等安全认证要求。\",\n\"cert_intl_security\": \"JD 为实习岗位，未提及任何国际安全认证要求。\",\n\"cert_softexam\": \"JD 为实习岗位，未提及任何软考要求。\",\n\"cert_oscp\": \"JD 为实习岗位，未提及任何 OffSec 认证要求。\",\n\"cert_pmp\": \"JD 为实习岗位，未提及任何项目管理认证要求。\",\n\"cert_ceh\": \"JD 为实习岗位，未提及任何 CEH 等安全认证要求。\",\n\"cert_linux_k8s\": \"JD 为实习岗位，未提及任何 RHCE/CKA 等认证要求。\",\n\"cert_dengbao\": \"JD 为实习岗位，未提及任何等保测评师要求。\",\n\"cert_cloud_vendor\": \"JD 为实习岗位，未提及任何云厂商认证要求。\",\n\"cert_english\": \"JD 为实习岗位，未提及任何英语等级证书要求。\",\n\"communication\": \"JD 未明确提及沟通表达或团队协作的具体要求。\",\n\"documentation\": \"JD 原文明确提到'参与运维文档、操作手册（SOP）的编写和维护'，属于明确要求的技能，不应排除。\",\n\"professionalism\": \"JD 未明确提及学习能力、责任心等通用素质要求。\",\n\"english\": \"JD 未明确提及英语能力要求。\",\n\"project_management\": \"JD 未明确提及项目管理或进度协调要求。\",\n\"presales_solution\": \"JD 未提及售前或解决方案工作。\",\n\"customer_service\": \"JD 未提及客户服务或售后支持工作。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4484,
+  "completion_tokens": 643,
+  "total_tokens": 5127,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4484
+ },
+ "ok": true
+}

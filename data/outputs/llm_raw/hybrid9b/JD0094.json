@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0094",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 18.36,
+ "prompt_chars": 7434,
+ "candidates": [
+  "ids_ips",
+  "waf",
+  "sec_ops",
+  "code_audit",
+  "secure_dev",
+  "endpoint_security",
+  "iam",
+  "security_mgmt",
+  "linux",
+  "shell_scripting",
+  "python",
+  "golang",
+  "algorithms",
+  "version_control",
+  "scripting"
+ ],
+ "content": "保留: 1,2,3,4,5,7,9,10,11,12,13,14,15\n排除: 6(原文未提及终端安全或EDR相关技能); 8(原文未提及安全体系建设或管理职责)\n补充: network_programming, data_security, cloud_security, reverse_engineering, vulnerability_mgmt, security_research, security_compliance, security_fundamentals, security_products, security_recon, business_security, ot_iot_security, ai_security, cryptography, software_testing, communication, documentation, professionalism, english, project_management",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3796,
+  "completion_tokens": 129,
+  "total_tokens": 3925,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3796
+ },
+ "ok": true
+}

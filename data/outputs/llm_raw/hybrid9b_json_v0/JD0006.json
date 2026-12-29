@@ -1,0 +1,29 @@
+{
+ "jd_id": "JD0006",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.12,
+ "prompt_chars": 5882,
+ "candidates": [
+  "hardware_ops",
+  "monitoring",
+  "professionalism"
+ ],
+ "content": "{\n\"保留\": [\"monitoring\", \"hardware_ops\"],\n\"排除\": {\n\"professionalism\": \"JD 原文仅要求‘不恐高、服从安排、吃苦耐劳’，属于身体素质与服从性要求，未明确提及‘学习能力’、‘责任心’或‘抗压’等通用素养关键词。\"\n},\n\"补充\": [\"network_services\", \"linux\"]\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 2903,
+  "completion_tokens": 82,
+  "total_tokens": 2985,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2903
+ },
+ "ok": true
+}

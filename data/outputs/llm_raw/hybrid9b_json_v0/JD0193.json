@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0193",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.32,
+ "prompt_chars": 7848,
+ "candidates": [
+  "c_cpp",
+  "cloud",
+  "communication",
+  "documentation",
+  "embedded",
+  "english",
+  "ha_performance",
+  "hardware_ops",
+  "linux",
+  "llm_app",
+  "network_arch",
+  "network_programming",
+  "python",
+  "routing_switching",
+  "tcp_ip"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"linux\", \"c_cpp\", \"python\", \"network_programming\", \"communication\", \"documentation\", \"english\"],\n\"排除\": {\n\"routing_switching\": \"JD 仅提及 RDMA/RoCE 协议栈和 VSwitch 技术，未涉及传统路由交换设备配置、OSPF 等路由交换核心技能。\",\n\"network_arch\": \"JD 提及'网络架构设计'，但结合岗位名称'高性能网络高级后台研发'及职责'底层软件研发'，此处指软件层面的网络架构设计，而非网络工程领域的网络规划与组网实施。\",\n\"cloud\": \"JD 提及'公有云'和'云平台'，但均作为业务场景或开发环境背景，未要求求职者具备云平台运维、架构或云原生相关技能。\",\n\"ha_performance\": \"JD 提及'性能调优'和'性能瓶颈'，但属于网络研发中的性能优化范畴，未涉及通用的高可用、容灾或系统级性能优化技能。\",\n\"hardware_ops\": \"JD 提及'DPU 硬件卸载'和'硬件加速'，属于软件研发对硬件特性的利用，而非硬件运维、机房管理或设备巡检技能。\",\n\"embedded\": \"JD 提及'底层软件研发'，但未明确要求嵌入式系统、单片机或驱动开发等嵌入式开发技能。\",\n\"llm_app\": \"JD 提及'大模型分布式训练'，属于通信库优化场景，未要求大模型应用开发、RAG 或提示工程等技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 4031,
+  "completion_tokens": 340,
+  "total_tokens": 4371,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4031
+ },
+ "ok": true
+}

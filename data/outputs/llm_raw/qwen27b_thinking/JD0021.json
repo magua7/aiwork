@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0021",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 333.81,
+ "prompt_chars": 6411,
+ "content": "\n\n{\n  \"岗位类别\": \"运维/技术支持\",\n  \"学历要求\": \"未提及\",\n  \"经验要求\": \"应届/在校\",\n  \"技能\": [\n    \"java\",\n    \"golang\",\n    \"python\",\n    \"cloud\",\n    \"containers\",\n    \"virtualization\",\n    \"storage\",\n    \"database\",\n    \"tcp_ip\",\n    \"security_fundamentals\",\n    \"monitoring\",\n    \"customer_service\",\n    \"communication\",\n    \"professionalism\",\n    \"presales_solution\",\n    \"project_management\"\n  ]\n}",
+ "reasoning_chars": 10430,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3206,
+  "completion_tokens": 3209,
+  "total_tokens": 6415,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3073
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3206
+ },
+ "ok": true
+}

@@ -1,0 +1,37 @@
+{
+ "jd_id": "JD0074",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 3.72,
+ "prompt_chars": 7398,
+ "candidates": [
+  "routing_switching",
+  "sec_ops",
+  "incident_response",
+  "security_compliance",
+  "itil_itsm",
+  "hardware_ops",
+  "office_tools",
+  "data_analysis",
+  "communication",
+  "professionalism",
+  "project_management"
+ ],
+ "content": "保留：3,4,5,6,7,8,9,10,11\n排除：1(仅描述管理对象非技能要求);2(仅描述运营流程非安全运营技能)\n补充：无",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3703,
+  "completion_tokens": 49,
+  "total_tokens": 3752,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3703
+ },
+ "ok": true
+}

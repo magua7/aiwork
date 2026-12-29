@@ -1,0 +1,41 @@
+{
+ "jd_id": "JD0119",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 10.85,
+ "prompt_chars": 7795,
+ "candidates": [
+  "automation_ops",
+  "cloud",
+  "communication",
+  "containers",
+  "database",
+  "golang",
+  "ha_performance",
+  "linux",
+  "llm_app",
+  "presales_solution",
+  "professionalism",
+  "project_management",
+  "python",
+  "tcp_ip",
+  "web_dev"
+ ],
+ "content": "{\n\"保留\": [\"tcp_ip\", \"linux\", \"cloud\", \"containers\", \"database\", \"ha_performance\", \"python\", \"golang\", \"web_dev\", \"llm_app\", \"communication\", \"professionalism\"],\n\"排除\": {\n\"automation_ops\": \"JD 原文仅提到‘推动各平台的自动化与智能化能力建设’和‘运维自动化’，未明确提及 Jenkins、Ansible、SaltStack、Puppet、Chef 等自动化运维工具或 CI/CD 流程，不符合‘只作为加分项/优先条件也算’中关于具体技能工具的认定标准（此处‘自动化’为通用概念，非特定工具技能），且命中片段中出现的‘自动化运维’字样在原文中并未出现，属于规则误匹配。\",\n\"project_management\": \"JD 原文未出现‘项目管理’、‘进度管理’、‘项目协调’等关键词，仅提到‘需求分析’和‘架构设计’，属于开发职责而非项目管理职责。\",\n\"presales_solution\": \"JD 原文未出现‘售前’、‘解决方案’、‘投标’、‘客户交流’等关键词，仅提到‘业务理解能力’，属于通用素质而非售前技能。\"\n},\n\"补充\": []\n}",
+ "reasoning_chars": 0,
+ "finish_reason": "stop",
+ "served_model": "Qwen/Qwen3.5-9B",
+ "usage": {
+  "prompt_tokens": 3833,
+  "completion_tokens": 263,
+  "total_tokens": 4096,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3833
+ },
+ "ok": true
+}

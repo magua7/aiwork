@@ -1,0 +1,24 @@
+{
+ "jd_id": "JD0001",
+ "model": "Qwen/Qwen3.5-27B",
+ "latency_s": 476.08,
+ "prompt_chars": 6876,
+ "content": "、SQLSERVER、DB2\". Match.\n        *   `shell_scripting`: \"SHELL 脚本\". Match.\n        *   `python`: \"Python\". Match.\n        *   `golang`: \"Golang\". Match.\n        *   `automation_ops`: \"Devops 相关运维自动化技术\", \"持续集成、快速发布\". Match.\n        *   `sec_ops`: \"安全监控\". Match (Definition includes 安全监控).\n        *   `ha_performance`: \"容灾\". Match (Definition includes 容灾).\n        *   `middleware`: \"Nginx\", \"Kafka\", \"中间件\". Match (Nginx in examples, Kafka is message queue).\n        *   `storage`: \"存储\". Match (Definition includes 存储).\n        *   `hardware_ops`: \"服务器、存储等资源的分配和管理\", \"硬件理论知识\". Match (Definition includes 服务器硬件).\n        *   `documentation`: \"书面表达能力... 转化成专业的文档\". Match.\n        *   `tcp_ip`: \"网络相关理论知识\". Match (Definition includes 网络协议基础).\n        *   `data_analysis`: \"Hbase, HDFS, Hive, Pig, Spark, Storm\". These are big data tools. `data_analysis` description: \"数据分析与大数据\". Match.\n        *   `linux`: JD says \"操作系统\". Not explicitly \"Linux\". Skip to be rigorous.\n        *   `monitoring`: JD says \"安全监控\". `sec_ops` covers \"安全监控\". `monitoring` covers \"zabbix...\". I'll stick with `sec_ops` for \"安全监控\".\n        *   `cloud`: JD doesn't mention cloud platforms explicitly (Aliyun, etc.), just \"Devops\", \"容器\" not mentioned explicitly (K8s not mentioned, though DevOps often implies it). JD mentions \"HDFS, Hbase\" which are Hadoop ecosystem, often on-prem or cloud. But no explicit \"Cloud\" keyword like \"阿里云\". Skip `cloud`.\n        *   `containers`: Not mentioned (Docker/K8s not in text).\n        *   `version_control`: Not mentioned (Git/SVN not in text).\n        *   `communication`: \"归纳总结能力\" is more about `documentation` or `professionalism`. \"书面表达能力\" -> `documentation`.\n        *   `professionalism`: \"归纳总结能力\" could be `professionalism` (学习能力、责任心...). But `documentation` is more specific for \"文档\". I will include `documentation`.\n\n    *   Re-evaluating `tcp_ip`: JD says \"网络相关理论知识\". `tcp_ip` is \"TCP/IP 与网络协议基础\". Is \"网络\" enough? The instruction says \"JD 没有提到的不要选\". \"网络\" is mentioned. `tcp_ip` is the only network skill category that fits \"theory/basics\". `routing_switching` is config. `network_arch` is planning. `tcp_ip` is the best fit for \"network theory\".\n    *   Re-evaluating `data_analysis`: JD lists Hadoop stack tools. `data_analysis` description includes \"大数据\". This is a match.\n    *   Re-evaluating `middleware`: Nginx is explicitly in the example list for `middleware`. Kafka is a message queue (in description). Redis is tricky. I will include `middleware` because of Nginx and Kafka and the word \"中间件\".\n    *   Re-evaluating `storage`: JD says \"存储\". `storage` description says \"存储技术——如 存储...\". Match.\n    *   Re-evaluating `hardware_ops`: JD says \"服务器... 硬件\". `hardware_ops` says \"服务器硬件\". Match.\n\n    *   Final Skill List",
+ "reasoning_chars": 9542,
+ "finish_reason": "length",
+ "served_model": "Qwen/Qwen3.5-27B",
+ "usage": {
+  "prompt_tokens": 3472,
+  "completion_tokens": 3872,
+  "total_tokens": 7344,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3073
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3472
+ },
+ "ok": true
+}
