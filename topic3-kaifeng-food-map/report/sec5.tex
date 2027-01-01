@@ -1,0 +1,44 @@
+\section{推荐对照实验与路线}\label{sec:res}
+
+\subsection{主对照：六种方法 × 十个画像}
+表 \ref{tab:rec_eval} 汇总了 10 个画像上的平均结果（逐画像的 nDCG@10 见图 \ref{fig:rec_persona}，图 \ref{fig:rec_eval}）。
+
+\begin{table}[htbp]\centering\zihao{6}
+\caption{推荐方法对照（10 个画像平均；预算/忌口违反、真实感、片区数、热门集中度均在 Top10 上统计）}\label{tab:rec_eval}
+\resizebox{\textwidth}{!}{\input{tables/rec_eval}}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.95\textwidth]{fig_rec_eval.png}
+\caption{六种方法的三组指标：nDCG@10、硬约束违反数、热门集中度与片区覆盖。}\label{fig:rec_eval}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.72\textwidth]{fig_rec_persona.png}
+\caption{逐画像 × 方法 nDCG@10 热力图。}\label{fig:rec_persona}
+\end{figure}
+
+可以读出四点：
+\begin{enumerate}
+  \item \textbf{在这个小集合上，规则匹配并不弱，向量反而被“不看约束”拖累。}规则匹配（偏好文本与门店文本的二元组重合）nDCG@10 为 \NdcgRule{}，纯向量 \NdcgEmbed{}、向量 + 重排 \NdcgEmbedRerank{}、纯 LLM 直接打分 \NdcgLlm{}。原因有两层：一是照第 \ref{sec:rec} 节的定义，硬约束违反的店真值为 0，纯向量与纯 LLM 在 Top10 里各放了 \BudvEmbed{} / \BudvLlm{} 家超预算、\AvdvEmbed{} / \AvdvLlm{} 家犯忌口的店，分数自然被拉低；二是这 58 家店的口味属性与查询词高度重合（“灌汤包”“胡辣汤”直接出现在店名或招牌里），关键词命中就能拿到不低的真值。
+  这提醒了两件事：\textbf{在封闭的小集合上，“向量”不是自动更优}；比换模型收益更大的单步是\textbf{先把硬约束写进流程}——所有违反约束的店在融合里被直接过滤，nDCG 随之从 0.4 档跳到 0.8 档。
+  \item \textbf{融合的增益来自“约束过滤 + 重排 + LLM 重排 + 真实感”的组合。}融合 nDCG@10 为 \NdcgFusion{}、真值均值 \GtFusion{}、Top10 里“相关店” \RelFusion{} 家（纯向量 \RelEmbed{} 家），且不犯任何硬约束。LLM 重排主要贡献两件事：在同分候选里挑更契合场景的（如“早餐汤馆”画像会把汤馆顶上去），以及对 Top10 给出有依据的推荐理由（表 \ref{tab:pzero3_top10}）。逐画像看（图 \ref{fig:rec_persona}），收益最大的是带强约束的画像：P01（学生·怕辣·预算 25）从规则 0.48、向量 0.17 提到融合 0.88；P07（清真）与 P10（伴手礼）的融合 nDCG@10 接近 1.0。
+  \item \textbf{反网红化：热门集中度从 \PopFusion{} 压到 \PopFusionAnti{}，代价是 nDCG 略降。}融合 + 反网红化的 nDCG@10 为 \NdcgFusionAnti{}（对比融合 \NdcgFusion{}，降约 3\%，配对 Wilcoxon $p=\PwilFusion$，未达 0.05 显著），Top10 的热门店占比从 \PopFusion{} 降到 \PopFusionAnti{}、平均真实感从 \AuthFusion{} 升到 \AuthFusionAnti{}；片区覆盖基本持平（\AreasFusion{} 对 \AreasFusionAnti{}）。下降集中在“嗜辣夜宵”（P02，0.73 到 0.67）、“早餐汤馆”（P04，0.98 到 0.87）与“游客灌汤包”（P03，0.95 到 0.87）：这些画像的优质候选本来就集中在少数热门老字号，压热门会换进更本地但口味未必更贴的店；“本地老饕”（P09）与“伴手礼”（P10）几乎不受影响，P05（甜食控）还从 0.79 升到 0.81。是否值得取决于产品取向——如果目标是“本地人带朋友吃”，这 3\% 的精度换“几乎不推网红店”是划算的；如果目标是“游客第一次来”，默认用融合、把反网红化做成可选项更合适。
+  \item \textbf{纯 LLM 打分在个别画像上反而最好。}P09（本地老饕）纯 LLM 0.86，高于融合 0.74；P02 纯 LLM 0.74 也高于融合 0.73。前者因为“本地老饕”要的“不要景区、要老店”是纯文本判断，LLM 凭标签（本地人常去 / 苍蝇馆子）比向量更敏感；但它在 P04（早餐汤馆）只有 0.37、P07（清真）只有 0.16、P01（学生）只有 0.10——LLM 对“清真 / 预算”这类硬约束不可靠，正是融合要用硬过滤兜底的原因。
+\end{enumerate}
+
+\subsection{案例：游客画像的 Top10 与推荐理由}
+表 \ref{tab:pzero3_top10} 是“灌汤包朝圣（P03）”在融合 + 反网红化下的 Top10 与 LLM 重排给出的理由；每条理由都能在门店资料卡里找到对应（招牌 / 价格 / 标签）。
+\begin{table}[htbp]\centering\zihao{6}
+\caption{P03（游客·灌汤包·预算 60）的推荐 Top10（融合 + 反网红化）}\label{tab:pzero3_top10}
+\resizebox{\textwidth}{!}{\input{tables/pzero3_top10}}
+\end{table}
+“本地老饕（P09）”的 Top10 则把景区店挤到后面、老字号与苍蝇馆子上来（附录表 \ref{tab:pzero9_top10}），说明反网红化的修正对不同画像都在起作用。
+
+\subsection{一日五站：把推荐排成能走的路线}
+有了推荐列表之后，一个很自然的问题是“这些店能不能一天走下来”。我们按一天的五顿饭各选一站（示例路线由作者在在册门店里挑选，坐标与路线里程由程序计算）：寺门的四味烩菜当早点、鼓楼的第一楼吃灌汤包、老城甜点海枣糕、又一新的豫菜正餐（鲤鱼焙面）、最后到西司广场夜市收尾。相邻两站的路程用 OSRM 计算，结果见表 \ref{tab:route}。
+\begin{table}[htbp]\centering\zihao{6}
+\caption{一日 \RouteStops{} 站示例路线（作者按“早—午—下午茶—晚—夜宵”在册门店中选点；路程为 OSRM 路线，全程约 \RouteKm{} km）}\label{tab:route}
+\input{tables/route}
+\end{table}
+五站总路程约 \RouteKm{} km：其中最大的一段（寺门 $\to$ 鼓楼，7.7 km）横穿老城，实际更适合坐公交或打车；其余 0.2--3.4 km 都在步行范围内。需要说明的是：(1) 站序是按“时间槽位”定的（早点必须在早上），不是全局最优路线；(2) OSRM 演示服务器的 \code{foot} 配置给出的时长与驾车一致（7.7 km 仅 10 分钟），明显偏乐观，表中因此只列距离、不列时间，步行时间可按 4--5 km/h 自行折算；(3) 这条路线是“看地图的人怎么吃”的示范，个性化推荐 Top10 见附录表 \ref{tab:pzero3_top10}、\ref{tab:pzero9_top10}。

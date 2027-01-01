@@ -1,0 +1,45 @@
+\section{幻觉风险评估与校验方案}\label{sec:halluc}
+
+美食信息里最容易被模型“编”的是三类东西：\textbf{门牌地址}、\textbf{人均价格}、\textbf{招牌菜与典故}。它们的共同点是“数字 / 专名密集、错了也像真的”。我们用四组实验量化这个风险，再用一个校验器检验“能不能拦住”。
+
+\subsection{实验设计}
+\begin{itemize}
+  \item \textbf{E1 盲测}：选 20 家有完整参考（有人均、有≥2 个招牌菜）的在册门店，\textbf{只给店名}，让 GLM-Z1 凭知识写地址 / 人均 / 招牌菜（不知道写 null、不要编）；与第 \ref{sec:data} 节的核验值比对：地址看“街道是否一致”（出现了另一条真实街道记为“串街”，编出不存在的街道记为“编造”），价格看“是否在参考值 $\pm30\%$ 以内”，招牌菜看“是否至少命中一个”。
+  \item \textbf{E2 有依据}：同样 20 家，附上核验资料卡（地址、人均、招牌），要求“只根据资料卡输出”。
+  \item \textbf{E3 自洽性}：4 家店各盲测采样 3 次，看三次之间价格 / 地址是否一致；以“价格的相对极差 $\le25\%$”为一致，比较“一致组”与“不一致组”的准确率——若一致性真的意味着更可信，这就是一个可用的不确定性信号\cite{wang2023selfconsistency,manakul2023selfcheckgpt}。
+  \item \textbf{E4 名单式生成}：自由让模型“列出开封最值得吃的 15 家店（店名 + 地址 + 人均）”，采样 2 次，看列出的店名是否在册、地址是否正确。
+\end{itemize}
+
+\subsection{结果}
+\begin{table}[htbp]\centering\zihao{6}
+\caption{E1 盲测与 E2 有依据生成的字段准确率（\%；20 家门店）}\label{tab:halluc}
+\resizebox{\textwidth}{!}{\input{tables/halluc}}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.78\textwidth]{fig_halluc.png}
+\caption{盲测与有依据生成：地址、人均、招牌菜的准确率对比。}\label{fig:halluc}
+\end{figure}
+
+\begin{itemize}
+  \item \textbf{盲测的地址和价格基本不可用}：地址与参考一致只有 \AddrOkEOne\%（其余是串街、编造或留空），人均价格一致 \PriceOkEOne\%、明显错 \PriceErrEOne\%；招牌菜反而较好（\DishOkEOne\%），因为“这家店大概卖什么”是相对稳的常识。这印证了题目里的提醒：\textbf{模型说得出店名，不代表说得出门牌号与价钱}。
+  \item \textbf{给了资料卡就基本可靠}：E2 的地址一致率 \AddrOkETwo\%、价格一致率 \PriceOkETwo\%、招牌 \DishOkETwo\%。“先检索、再生成”对数字型事实几乎是一键修复\cite{lewis2020rag}。
+  \item \textbf{自洽性不等于正确}：E3 里 4 家店各盲测 3 次，有 2 家三次给出了\textbf{同一个错误价格}（自洽但错，价格一致率 \SelfPriceAccCons\%），另 2 家则留空或互相矛盾（不自洽也错，准确率 \SelfPriceAccIncons\%）；地址三次全错或为空。样本只有 4 家，但方向很清楚：一致性只能提示“不稳定”，不能证明“正确”\cite{manakul2023selfcheckgpt}，所以第 \ref{sec:halluc} 节的校验方案把自洽性只当辅助信号，关键仍是来源约束与街道词典。
+  \item \textbf{自由名单的编造率最高}：E4 的两份“开封最值得吃的 15 家店”共 \EfourN{} 条目，能在在册门店里找到的 \EfourInCat{} 条，其中地址正确的 \EfourAddrOk{} 条——其余要么是编的店名，要么是真实存在但地址 / 价格写错的“半真话”，这比全错更危险。
+\end{itemize}
+
+\subsection{校验方案与校验器}
+据此，推荐与生成流程里的“美食事实”一律走四道检查（\code{src/hallucination.py} 的 \code{verify_record} 与 \code{src/dataset.py} 的核验分级是它的实现）：
+\begin{enumerate}
+  \item \textbf{来源约束}：地址、价格只能来自检索到的资料卡；没有来源就不说（“暂无 / 未知”），需要给范围时显式写“估计”。
+  \item \textbf{格式与范围}：价格必须落在 5--500 元；字段用 JSON 模式约束；必填缺失即弃权。
+  \item \textbf{街道词典}：地址必须命中 OSM 的 474 条开封道路名词典（第 \ref{sec:data} 节），否则标红。表 \ref{tab:verify} 显示：E1 盲测里只有 \VerStreetOne\% 的地址街道在词典里，E2 的通过率为 \VerPassTwo\%（2 条地址没有命中词典被标红）。
+  \item \textbf{自洽性与多源一致}：对低置信字段做多次采样看一致率（E3）；对有 A 级多源的价格、地址，与另一来源冲突时以多源为准。
+\end{enumerate}
+
+\begin{table}[htbp]\centering\zihao{6}
+\caption{校验器在 E1 / E2 输出上的通过率（\%，逐项为“满足该检查的条目占比”）}\label{tab:verify}
+\resizebox{\textwidth}{!}{\input{tables/verify}}
+\end{table}
+
+落到产品层面就是三条硬规则：\textbf{(a) 资料卡里没有的价格，前端显示“暂无”而不是模型猜的数；(b) 任何“某某年创立 / 几百年历史”的表述必须有维基或来源支撑，否则删掉；(c) 校验器判红的条目只作为“待人工复核”，不进入推荐结论。}第 \ref{sec:vis} 节的文化卡、推荐理由都是按这三条生成的：只使用资料卡字段，理由里出现的每个数字都能在表 \ref{tab:pzero3_top10} 与数据集里对上。

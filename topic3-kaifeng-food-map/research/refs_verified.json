@@ -1,0 +1,481 @@
+{
+ "min2019food": {
+  "kind": "doi",
+  "doi": "10.1145/3329168",
+  "title": "A Survey on Food Computing",
+  "authors": [
+   [
+    "Min",
+    "Weiqing"
+   ],
+   [
+    "Jiang",
+    "Shuqiang"
+   ],
+   [
+    "Liu",
+    "Linhu"
+   ],
+   [
+    "Rui",
+    "Yong"
+   ],
+   [
+    "Jain",
+    "Ramesh"
+   ]
+  ],
+  "year": 2019,
+  "container": "ACM Computing Surveys",
+  "volume": "52",
+  "issue": "5",
+  "page": "1-36",
+  "publisher": "Association for Computing Machinery (ACM)"
+ },
+ "hahlay2008osm": {
+  "kind": "doi",
+  "doi": "10.1109/MPRV.2008.80",
+  "title": "OpenStreetMap: User-Generated Street Maps",
+  "authors": [
+   [
+    "Haklay",
+    "M."
+   ],
+   [
+    "Weber",
+    "P."
+   ]
+  ],
+  "year": 2008,
+  "container": "IEEE Pervasive Computing",
+  "volume": "7",
+  "issue": "4",
+  "page": "12-18",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+ },
+ "ji2023hallucination": {
+  "kind": "doi",
+  "doi": "10.1145/3571730",
+  "title": "Survey of Hallucination in Natural Language Generation",
+  "authors": [
+   [
+    "Ji",
+    "Ziwei"
+   ],
+   [
+    "Lee",
+    "Nayeon"
+   ],
+   [
+    "Frieske",
+    "Rita"
+   ],
+   [
+    "Yu",
+    "Tiezheng"
+   ],
+   [
+    "Su",
+    "Dan"
+   ],
+   [
+    "Xu",
+    "Yan"
+   ],
+   [
+    "Ishii",
+    "Etsuko"
+   ],
+   [
+    "Bang",
+    "Ye Jin"
+   ],
+   [
+    "Madotto",
+    "Andrea"
+   ],
+   [
+    "Fung",
+    "Pascale"
+   ]
+  ],
+  "year": 2023,
+  "container": "ACM Computing Surveys",
+  "volume": "55",
+  "issue": "12",
+  "page": "1-38",
+  "publisher": "Association for Computing Machinery (ACM)"
+ },
+ "chen2024m3": {
+  "kind": "doi",
+  "doi": "10.18653/v1/2024.findings-acl.137",
+  "title": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+  "authors": [
+   [
+    "Chen",
+    "Jianlyu"
+   ],
+   [
+    "Xiao",
+    "Shitao"
+   ],
+   [
+    "Zhang",
+    "Peitian"
+   ],
+   [
+    "Luo",
+    "Kun"
+   ],
+   [
+    "Lian",
+    "Defu"
+   ],
+   [
+    "Liu",
+    "Zheng"
+   ]
+  ],
+  "year": 2024,
+  "container": "Findings of the Association for Computational Linguistics ACL 2024",
+  "volume": null,
+  "issue": null,
+  "page": "2318-2335",
+  "publisher": "Association for Computational Linguistics"
+ },
+ "lewis2020rag": {
+  "kind": "arxiv",
+  "arxiv_id": "2005.11401",
+  "ok": true,
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "authors": [
+   "Patrick Lewis",
+   "Ethan Perez",
+   "Aleksandra Piktus",
+   "Fabio Petroni",
+   "Vladimir Karpukhin",
+   "Naman Goyal",
+   "Heinrich Küttler",
+   "Mike Lewis",
+   "Wen-tau Yih",
+   "Tim Rocktäschel",
+   "Sebastian Riedel",
+   "Douwe Kiela"
+  ],
+  "year": "2020"
+ },
+ "wang2023selfconsistency": {
+  "kind": "arxiv",
+  "arxiv_id": "2203.11171",
+  "ok": true,
+  "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+  "authors": [
+   "Xuezhi Wang",
+   "Jason Wei",
+   "Dale Schuurmans",
+   "Quoc Le",
+   "Ed Chi",
+   "Sharan Narang",
+   "Aakanksha Chowdhery",
+   "Denny Zhou"
+  ],
+  "year": "2022"
+ },
+ "manakul2023selfcheckgpt": {
+  "kind": "arxiv",
+  "arxiv_id": "2303.08896",
+  "ok": true,
+  "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+  "authors": [
+   "Potsawee Manakul",
+   "Adian Liusie",
+   "Mark J. F. Gales"
+  ],
+  "year": "2023"
+ },
+ "dhuliawala2023cov": {
+  "kind": "arxiv",
+  "arxiv_id": "2309.11495",
+  "ok": true,
+  "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+  "authors": [
+   "Shehzaad Dhuliawala",
+   "Mojtaba Komeili",
+   "Jing Xu",
+   "Roberta Raileanu",
+   "Xian Li",
+   "Asli Celikyilmaz",
+   "Jason Weston"
+  ],
+  "year": "2023"
+ },
+ "min2023factscore": {
+  "kind": "arxiv",
+  "arxiv_id": "2305.14251",
+  "ok": true,
+  "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+  "authors": [
+   "Sewon Min",
+   "Kalpesh Krishna",
+   "Xinxi Lyu",
+   "Mike Lewis",
+   "Wen-tau Yih",
+   "Pang Wei Koh",
+   "Mohit Iyyer",
+   "Luke Zettlemoyer",
+   "Hannaneh Hajishirzi"
+  ],
+  "year": "2023"
+ },
+ "zheng2023llmjudge": {
+  "kind": "arxiv",
+  "arxiv_id": "2306.05685",
+  "ok": true,
+  "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+  "authors": [
+   "Lianmin Zheng",
+   "Wei-Lin Chiang",
+   "Ying Sheng",
+   "Siyuan Zhuang",
+   "Zhanghao Wu",
+   "Yonghao Zhuang",
+   "Zi Lin",
+   "Zhuohan Li",
+   "Dacheng Li",
+   "Eric P. Xing",
+   "Hao Zhang",
+   "Joseph E. Gonzalez",
+   "Ion Stoica"
+  ],
+  "year": "2023"
+ },
+ "he2023llmrec": {
+  "kind": "arxiv",
+  "arxiv_id": "2305.19860",
+  "ok": true,
+  "title": "A Survey on Large Language Models for Recommendation",
+  "authors": [
+   "Likang Wu",
+   "Zhi Zheng",
+   "Zhaopeng Qiu",
+   "Hao Wang",
+   "Hongchao Gu",
+   "Tingjia Shen",
+   "Chuan Qin",
+   "Chen Zhu",
+   "Hengshu Zhu",
+   "Qi Liu",
+   "Hui Xiong",
+   "Enhong Chen"
+  ],
+  "year": "2023"
+ },
+ "feng2023chatgptrec": {
+  "kind": "arxiv",
+  "arxiv_id": "2305.02182",
+  "ok": true,
+  "title": "Uncovering ChatGPT's Capabilities in Recommender Systems",
+  "authors": [
+   "Sunhao Dai",
+   "Ninglu Shao",
+   "Haiyuan Zhao",
+   "Weijie Yu",
+   "Zihua Si",
+   "Chen Xu",
+   "Zhongxiang Sun",
+   "Xiao Zhang",
+   "Jun Xu"
+  ],
+  "year": "2023"
+ },
+ "xie2024travelplanner": {
+  "kind": "arxiv",
+  "arxiv_id": "2402.01622",
+  "ok": true,
+  "title": "TravelPlanner: A Benchmark for Real-World Planning with Language Agents",
+  "authors": [
+   "Jian Xie",
+   "Kai Zhang",
+   "Jiangjie Chen",
+   "Tinghui Zhu",
+   "Renze Lou",
+   "Yuandong Tian",
+   "Yanghua Xiao",
+   "Yu Su"
+  ],
+  "year": "2024"
+ },
+ "xiao2023cpack": {
+  "kind": "arxiv",
+  "arxiv_id": "2309.07597",
+  "ok": true,
+  "title": "C-Pack: Packed Resources For General Chinese Embeddings",
+  "authors": [
+   "Shitao Xiao",
+   "Zheng Liu",
+   "Peitian Zhang",
+   "Niklas Muennighoff",
+   "Defu Lian",
+   "Jian-Yun Nie"
+  ],
+  "year": "2023"
+ },
+ "qwen3": {
+  "kind": "arxiv",
+  "arxiv_id": "2505.09388",
+  "ok": true,
+  "title": "Qwen3 Technical Report",
+  "authors": [
+   "An Yang",
+   "Anfeng Li",
+   "Baosong Yang",
+   "Beichen Zhang",
+   "Binyuan Hui",
+   "Bo Zheng",
+   "Bowen Yu",
+   "Chang Gao",
+   "Chengen Huang",
+   "Chenxu Lv",
+   "Chujie Zheng",
+   "Dayiheng Liu",
+   "Fan Zhou",
+   "Fei Huang",
+   "Feng Hu",
+   "Hao Ge",
+   "Haoran Wei",
+   "Huan Lin",
+   "Jialong Tang",
+   "Jian Yang",
+   "Jianhong Tu",
+   "Jianwei Zhang",
+   "Jianxin Yang",
+   "Jiaxi Yang",
+   "Jing Zhou",
+   "Jingren Zhou",
+   "Junyang Lin",
+   "Kai Dang",
+   "Keqin Bao",
+   "Kexin Yang",
+   "Le Yu",
+   "Lianghao Deng",
+   "Mei Li",
+   "Mingfeng Xue",
+   "Mingze Li",
+   "Pei Zhang",
+   "Peng Wang",
+   "Qin Zhu",
+   "Rui Men",
+   "Ruize Gao",
+   "Shixuan Liu",
+   "Shuang Luo",
+   "Tianhao Li",
+   "Tianyi Tang",
+   "Wenbiao Yin",
+   "Xingzhang Ren",
+   "Xinyu Wang",
+   "Xinyu Zhang",
+   "Xuancheng Ren",
+   "Yang Fan",
+   "Yang Su",
+   "Yichang Zhang",
+   "Yinger Zhang",
+   "Yu Wan",
+   "Yuqiong Liu",
+   "Zekun Wang",
+   "Zeyu Cui",
+   "Zhenru Zhang",
+   "Zhipeng Zhou",
+   "Zihan Qiu"
+  ],
+  "year": "2025"
+ },
+ "abdollahpouri2019popularity": {
+  "kind": "arxiv",
+  "arxiv_id": "1907.13286",
+  "ok": true,
+  "title": "The Unfairness of Popularity Bias in Recommendation",
+  "authors": [
+   "Himan Abdollahpouri",
+   "Masoud Mansoury",
+   "Robin Burke",
+   "Bamshad Mobasher"
+  ],
+  "year": "2019"
+ },
+ "es2023ragas": {
+  "kind": "arxiv",
+  "arxiv_id": "2309.15217",
+  "ok": true,
+  "title": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+  "authors": [
+   "Shahul Es",
+   "Jithin James",
+   "Luis Espinosa-Anke",
+   "Steven Schockaert"
+  ],
+  "year": "2023"
+ },
+ "siliconflow_pricing": {
+  "kind": "web",
+  "url": "https://siliconflow.cn/pricing",
+  "ok": true,
+  "status": 200,
+  "title": "大模型 API 价格方案 - 硅基流动 SiliconFlow"
+ },
+ "glmz1": {
+  "kind": "web",
+  "url": "https://huggingface.co/THUDM/GLM-Z1-9B-0414",
+  "ok": true,
+  "status": 200,
+  "title": "zai-org/GLM-Z1-9B-0414 · Hugging Face"
+ },
+ "bge_reranker": {
+  "kind": "web",
+  "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+  "ok": true,
+  "status": 200,
+  "title": "BAAI/bge-reranker-v2-m3 · Hugging Face"
+ },
+ "kolors_hf": {
+  "kind": "web",
+  "url": "https://huggingface.co/Kwai-Kolors/Kolors",
+  "ok": true,
+  "status": 200,
+  "title": "Kwai-Kolors/Kolors · Hugging Face"
+ },
+ "osrm": {
+  "kind": "web",
+  "url": "http://project-osrm.org/",
+  "ok": true,
+  "status": 200,
+  "title": "Project OSRM"
+ },
+ "folium": {
+  "kind": "web",
+  "url": "https://python-visualization.github.io/folium/",
+  "ok": true,
+  "status": 200,
+  "title": "Redirecting to latest Folium documentation"
+ },
+ "nominatim": {
+  "kind": "web",
+  "url": "https://nominatim.org/",
+  "ok": true,
+  "status": 200,
+  "title": "Nominatim"
+ },
+ "osm_copyright": {
+  "kind": "web",
+  "url": "https://www.openstreetmap.org/copyright",
+  "ok": true,
+  "status": 200,
+  "title": "Copyright and License | OpenStreetMap"
+ },
+ "ctrip_kaifeng": {
+  "kind": "web",
+  "url": "https://you.ctrip.com/restaurantlist/kaifeng165/p1.html",
+  "ok": true,
+  "status": 200,
+  "title": ""
+ }
+}

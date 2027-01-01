@@ -1,0 +1,24 @@
+\section{相关工作}\label{sec:related}
+
+\paragraph{美食计算与地理数据。}
+Min 等把“以食物为中心”的各类计算任务（食谱、图像、餐馆数据）系统综述为 food computing，并指出餐饮数据天然带有地理、文化与人这两个维度\cite{min2019food}。
+本作业的门店与坐标参照系来自 OpenStreetMap：其道路与地标由志愿者维护、以 ODbL 许可开放\cite{haklay2008osm,osm_copyright}，本作业用它做街道词典与校验参照；地理编码用 Nominatim\cite{nominatim}，步行路线用开源路径规划引擎 OSRM\cite{osrm}，地图渲染用 folium\cite{folium}。
+现实是在中国城市里 OSM 的餐饮 POI 极稀（第 \ref{sec:data} 节实测开封全市仅 23 个），这正是本作业要另找门店数据源、并把“每条事实都留来源”作为硬要求的原因。
+
+\paragraph{向量表示与两阶段检索。}
+中文检索长期依赖 BGE 系列：从 C-Pack 的通用中文嵌入\cite{xiao2023cpack}到多语言、多粒度、支持稠密 + 稀疏 + 多向量三合一的 bge-m3\cite{chen2024m3}，再到交叉编码器重排模型 bge-reranker-v2-m3\cite{bge_reranker}。
+“向量召回 + 重排 + 大模型精排”是工业推荐与 RAG 的常见结构\cite{lewis2020rag}，本作业把这条路直接套在“门店文本 $\leftrightarrow$ 口味偏好文本”上，并在第 \ref{sec:res} 节逐级消融（纯向量、向量 + 重排、再加 LLM 重排）。
+
+\paragraph{大模型做推荐。}
+Wu 等与 Dai 等的工作表明，大模型凭提示就能完成排序、解释与对话推荐，但在精确的数值偏好与冷门物品上不稳定\cite{wu2023llmrec,dai2023chatgptrec}。
+本作业没有把 LLM 当“万能排序器”，而是让它只做两件事：把自然语言偏好转成结构化约束，以及在给定门店资料卡的前提下做小范围重排与写推荐理由。对照实验里“纯 LLM 直接打分”的 nDCG 明显低于向量检索 + 重排（表 \ref{tab:rec_eval}），与上述文献的观察一致。
+
+\paragraph{幻觉风险与校验。}
+Ji 等把生成式模型的幻觉归纳为“与输入矛盾、与事实矛盾、无依据”等类别\cite{ji2023hallucination}。针对幻觉的检测与缓解已有一批代表性方法：
+自洽性采样（同一问题多次采样，用多数或一致性度量不确定性）\cite{wang2023selfconsistency}、SelfCheckGPT 用采样一致性判断陈述是否有依据\cite{manakul2023selfcheckgpt}、
+CoVe 先自问自答再核对\cite{dhuliawala2023cov}、FActScore 把长文本拆成原子事实逐条核验\cite{min2023factscore}、RAG 先检索再生成\cite{lewis2020rag}、以及以模型为裁判的 LLM-as-a-Judge\cite{zheng2023llmjudge}。
+在旅行与本地生活这种“数字密集、长尾琐碎”的场景，TravelPlanner 发现即便是强模型也会编造不存在的餐厅、算错距离与预算\cite{xie2024travelplanner}。
+本作业的幻觉实验（第 \ref{sec:halluc} 节）正是把“盲测 $\to$ 有依据 $\to$ 自洽性 $\to$ 校验器”这一套搬到开封门店上，并刻意选择\textbf{最便宜}的免费模型，给出“廉价模型 + 好流程”能达到的下限。
+
+\paragraph{热门偏置与反网红化。}
+推荐系统对热门物品的系统性偏置会让“大家都推的店”越来越被推、长尾老店越来越看不到\cite{abdollahpouri2019popularity}。本作业把它操作化为两个可量化指标——“Top10 中高热度店占比”与“Top10 覆盖的片区数”，并检验在融合分数上加“反热门 + 探索 + 非景区”项后精度是否受损（第 \ref{sec:res} 节）。

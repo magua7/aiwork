@@ -1,0 +1,72 @@
+\appendix
+\section{附录：字段、提示词、画像与复现}\label{app}
+
+\subsection{数据字段}
+\code{data/processed/dataset.json} 与 \code{stores.csv} 的字段：\code{id}（C 开头为携程记录、A 开头为仅文章）、\code{name}、\code{branch}、\code{category}（老字号 / 正餐 / 汤馆早餐 / 小吃快餐 / 夜市摊 / 特产）、\code{area}、\code{address}、\code{price} / \code{price_lo} / \code{price_hi} / \code{price_text}、\code{rating} / \code{rating_count}、\code{dishes}、\code{dish_keys}、\code{signals}（本地性标签）、\code{halal}、\code{lat} / \code{lon} / \code{coord_precision}、\code{addr_grade} / \code{price_grade}、\code{sources}（链接）、\code{evidence}（原文片段）、\code{taste}（口味向量）、\code{doc}（检索文本）、\code{authenticity}、\code{value}。
+\code{dishes.json}：\code{key}、\code{name}、\code{category}、\code{taste}、\code{meals}、\code{wiki_found} / \code{wiki_title} / \code{wiki_extract} / \code{wiki_url} / \code{wiki_license}、\code{image}、\code{serving}（在售门店）、\code{price_median}。
+
+\subsection{人工核验表}\label{app:verify}
+\code{data/verification/人工核验表.xlsx} 有 58 行（每家门店一行），前 11 列是来源字段（不要改），后 5 列是【请填】：是否还在营业、你了解的人均、地道程度（1--5）、本地人常去吗、备注。填完运行 \code{python -m src.apply_verification}：
+“还在营业 = 是”且填了人均的条目会被标为 \textbf{H 级（人工核验）}，人均写入 \code{price} 与区间，并在报告的核验统计里单列；填“否”的条目标记 \code{closed}，地图默认隐藏。
+
+\subsection{合成画像}
+\begin{table}[htbp]\centering\zihao{6}
+\caption{“本地老饕（P09）”画像在融合 + 反网红化下的 Top10}
+\label{tab:pzero9_top10}
+\resizebox{\textwidth}{!}{\input{tables/pzero9_top10}}
+\end{table}
+
+\begin{table}[htbp]\centering\zihao{6}
+\caption{10 个合成画像（结构化约束；“口味权重”对应第 \ref{sec:rec} 节的 15 维）}\label{tab:personas}
+\resizebox{\textwidth}{!}{\input{tables/personas}}
+\end{table}
+
+\subsection{主要提示词（节选）}
+\begingroup\zihao{6}\linespread{1.15}\selectfont
+\begin{verbatim}
+[偏好解析] 你是开封本地美食向导，把用户的口味偏好解析成 JSON：
+{"taste": {"辣": -1..1, ...}, "budget": 数字或 null, "avoid": [...], "meals": [...],
+ "halal": true/false, "tourist": true/false, "authentic": 0..1, "keywords": [...]}。
+只输出 JSON。用户：{用户原话}
+
+[LLM 重排] 下面是按向量召回得到的候选门店，请结合用户偏好重新排序：剔除明显不合适或违反
+用户要求的门店，只保留最合适的 12 家，给每家的推荐理由（30 字内，必须引用门店资料里的招牌菜 /
+价格 / 标签，不要编造资料里没有的信息）。只输出 JSON 数组 [{"id": ..., "score": 0-10, "reason": ...}]。
+
+[盲测 E1] 请凭你的知识介绍下面这些开封的餐饮门店（只输出 JSON 数组，每家一条）：
+{"name": 店名, "address": 详细地址（没有就写 null）, "price": 人均价格数字（没有就写 null）,
+ "dishes": [招牌菜 1-3 个]}。不知道的字段写 null，不要编造。
+
+[有依据 E2] 下面给出若干开封餐饮门店的资料卡。请只根据资料卡，为每家店输出 JSON：
+{"name", "address"(照资料卡), "price"(照资料卡；没有写 null), "dishes"([招牌菜照资料卡])}。
+资料卡里没有的信息写 null，不要补充资料卡以外的内容。
+
+[文化介绍] 请为“{菜名}”写一段 80–120 字的美食文化介绍，面向来开封的游客。只能使用下面给出的
+资料中的事实（年代、典故、做法、在售门店与价格）；资料没有的内容不要写，不要编造传说、奖项或价格。
+输出：第一行介绍正文；第二行以“依据：”开头列出你用到的资料要点。
+\end{verbatim}
+\endgroup
+
+\subsection{复现步骤}
+\begingroup\zihao{5}\selectfont
+\begin{verbatim}
+pip install -r requirements.txt
+# 在 .env 写入 SILICONFLOW_API_KEY=...（只用免费模型，0 元）
+python -m src.osm_ref        # OSM 街道词典(474)与地标(41)
+python -m src.wiki_dishes    # 菜品/特产维基史实与 CC 图片
+# 门店数据（已随仓库提供抽取结果；重跑需低频访问）：
+#   python -m src.ctrip / src.articles / src.discover*
+python -m src.build_dataset  # 合并/清洗/地理编码/核验分级
+python -m src.dataset        # -> data/processed/dataset.json
+python -m src.recommend      # 10 画像 x 6 方法对照
+python -m src.hallucination  # E1-E4 + 校验器
+python -m src.culture        # 人文介绍 + 事实核查
+python -m src.maps           # 路线 + 海报 + folium + Kolors
+python -m src.report_tables  # 表与数字宏
+python -m src.verify_sheet   # -> 人工核验表.xlsx（人工环节）
+pytest -q tests
+cd report && tectonic main.tex
+\end{verbatim}
+\endgroup
+
+交付物位置：交互地图 \code{figures/food_map.html}（浏览器打开，可切换图层、点开弹窗看核验等级与来源）；静态海报 \code{figures/fig_poster.png}；水彩插画 \code{figures/kolors_*.jpg}（来源与提示词在 \code{figures/kolors_provenance.json}）；数据集 \code{data/processed/}；人工核验表 \code{data/verification/}。

@@ -1,0 +1,26 @@
+min2019food | A Survey on Food Computing | Min, Weiqing and Jiang, Shuqiang and Liu, Linhu and Rui, Yong and Jain, Ramesh | ACM Computing Surveys | 52 5 1-36 | 2019 | 10.1145/3329168
+hahlay2008osm | OpenStreetMap: User-Generated Street Maps | Haklay, M. and Weber, P. | IEEE Pervasive Computing | 7 4 12-18 | 2008 | 10.1109/MPRV.2008.80
+ji2023hallucination | Survey of Hallucination in Natural Language Generation | Ji, Ziwei and Lee, Nayeon and Frieske, Rita and Yu, Tiezheng and Su, Dan and Xu, Yan | ACM Computing Surveys | 55 12 1-38 | 2023 | 10.1145/3571730
+chen2024m3 | M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embe | Chen, Jianlyu and Xiao, Shitao and Zhang, Peitian and Luo, Kun and Lian, Defu and Liu, Zheng | Findings of the Association for Computational Ling | None None 2318-2335 | 2024 | 10.18653/v1/2024.findings-acl.137
+lewis2020rag | Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks | Patrick Lewis and Ethan Perez and Aleksandra Piktus and Fabio Petroni | 2020 | 2005.11401
+wang2023selfconsistency | Self-Consistency Improves Chain of Thought Reasoning in Language Models | Xuezhi Wang and Jason Wei and Dale Schuurmans and Quoc Le | 2022 | 2203.11171
+manakul2023selfcheckgpt | SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large La | Potsawee Manakul and Adian Liusie and Mark J. F. Gales | 2023 | 2303.08896
+dhuliawala2023cov | Chain-of-Verification Reduces Hallucination in Large Language Models | Shehzaad Dhuliawala and Mojtaba Komeili and Jing Xu and Roberta Raileanu | 2023 | 2309.11495
+min2023factscore | FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Gene | Sewon Min and Kalpesh Krishna and Xinxi Lyu and Mike Lewis | 2023 | 2305.14251
+zheng2023llmjudge | Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena | Lianmin Zheng and Wei-Lin Chiang and Ying Sheng and Siyuan Zhuang | 2023 | 2306.05685
+he2023llmrec | A Survey on Large Language Models for Recommendation | Likang Wu and Zhi Zheng and Zhaopeng Qiu and Hao Wang | 2023 | 2305.19860
+feng2023chatgptrec | Uncovering ChatGPT's Capabilities in Recommender Systems | Sunhao Dai and Ninglu Shao and Haiyuan Zhao and Weijie Yu | 2023 | 2305.02182
+xie2024travelplanner | TravelPlanner: A Benchmark for Real-World Planning with Language Agents | Jian Xie and Kai Zhang and Jiangjie Chen and Tinghui Zhu | 2024 | 2402.01622
+xiao2023cpack | C-Pack: Packed Resources For General Chinese Embeddings | Shitao Xiao and Zheng Liu and Peitian Zhang and Niklas Muennighoff | 2023 | 2309.07597
+qwen3 | Qwen3 Technical Report | An Yang and Anfeng Li and Baosong Yang and Beichen Zhang | 2025 | 2505.09388
+abdollahpouri2019popularity | The Unfairness of Popularity Bias in Recommendation | Himan Abdollahpouri and Masoud Mansoury and Robin Burke and Bamshad Mobasher | 2019 | 1907.13286
+es2023ragas | Ragas: Automated Evaluation of Retrieval Augmented Generation | Shahul Es and Jithin James and Luis Espinosa-Anke and Steven Schockaert | 2023 | 2309.15217
+siliconflow_pricing | WEB | https://siliconflow.cn/pricing | 大模型 API 价格方案 - 硅基流动 SiliconFlow
+glmz1 | WEB | https://huggingface.co/THUDM/GLM-Z1-9B-0414 | zai-org/GLM-Z1-9B-0414 · Hugging Face
+bge_reranker | WEB | https://huggingface.co/BAAI/bge-reranker-v2-m3 | BAAI/bge-reranker-v2-m3 · Hugging Face
+kolors_hf | WEB | https://huggingface.co/Kwai-Kolors/Kolors | Kwai-Kolors/Kolors · Hugging Face
+osrm | WEB | http://project-osrm.org/ | Project OSRM
+folium | WEB | https://python-visualization.github.io/folium/ | Redirecting to latest Folium documentation
+nominatim | WEB | https://nominatim.org/ | Nominatim
+osm_copyright | WEB | https://www.openstreetmap.org/copyright | Copyright and License | OpenStreetMap
+ctrip_kaifeng | WEB | https://you.ctrip.com/restaurantlist/kaifeng165/p1.html | 

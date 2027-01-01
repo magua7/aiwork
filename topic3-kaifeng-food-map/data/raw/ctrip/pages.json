@@ -1,0 +1,98 @@
+[
+ {
+  "url": "https://you.ctrip.com/restaurantlist/kaifeng165/p1.html",
+  "kind": "list",
+  "records": 15,
+  "fetched_at": "2027-01-01 15:51:46"
+ },
+ {
+  "url": "https://you.ctrip.com/fooditem/kaifeng165/7755960-p1.html",
+  "kind": "fooditem",
+  "records": 10,
+  "fetched_at": "2027-01-01 15:51:50"
+ },
+ {
+  "url": "https://you.ctrip.com/fooditem/kaifeng165/7755973-p1.html",
+  "kind": "fooditem",
+  "records": 9,
+  "fetched_at": "2027-01-01 15:51:55"
+ },
+ {
+  "url": "https://you.ctrip.com/fooditem/kaifeng165/7755957-p1.html",
+  "kind": "fooditem",
+  "records": 8,
+  "fetched_at": "2027-01-01 15:52:00"
+ },
+ {
+  "url": "https://you.ctrip.com/fooditem/kaifeng165/24193448-p1.html",
+  "kind": "fooditem",
+  "records": 9,
+  "fetched_at": "2027-01-01 15:52:05"
+ },
+ {
+  "url": "https://you.ctrip.com/fooditem/kaifeng165/7960677-p1.html",
+  "kind": "fooditem",
+  "records": 10,
+  "fetched_at": "2027-01-01 15:52:09"
+ },
+ {
+  "url": "https://you.ctrip.com/fooditem/kaifeng165/7778147-p1.html",
+  "kind": "fooditem",
+  "records": 11,
+  "fetched_at": "2027-01-01 15:52:15"
+ },
+ {
+  "url": "https://you.ctrip.com/food/kaifeng165/107296.html",
+  "kind": "detail",
+  "records": 7,
+  "fetched_at": "2027-01-01 15:52:20"
+ },
+ {
+  "url": "https://you.ctrip.com/food/kaifeng165/4926443.html",
+  "kind": "detail",
+  "records": 7,
+  "fetched_at": "2027-01-01 15:52:25"
+ },
+ {
+  "url": "https://you.ctrip.com/food/kaifeng165/12814379.html",
+  "kind": "detail",
+  "records": 7,
+  "fetched_at": "2027-01-01 15:52:30"
+ },
+ {
+  "url": "https://you.ctrip.com/food/kaifeng165/15451252.html",
+  "kind": "detail",
+  "records": 7,
+  "fetched_at": "2027-01-01 15:52:35"
+ },
+ {
+  "url": "https://you.ctrip.com/food/kaifeng165/16003220.html",
+  "kind": "detail",
+  "records": 7,
+  "fetched_at": "2027-01-01 15:52:40"
+ },
+ {
+  "url": "https://you.ctrip.com/food/kaifeng165/16004487.html",
+  "kind": "detail",
+  "records": 7,
+  "fetched_at": "2027-01-01 15:52:45"
+ },
+ {
+  "url": "https://you.ctrip.com/food/kaifeng165/16492835.html",
+  "kind": "detail",
+  "records": 7,
+  "fetched_at": "2027-01-01 15:52:50"
+ },
+ {
+  "url": "https://you.ctrip.com/food/kaifeng165/20370939.html",
+  "kind": "detail",
+  "records": 1,
+  "fetched_at": "2027-01-01 15:52:55"
+ },
+ {
+  "url": "https://you.ctrip.com/food/kaifeng165/21282993.html",
+  "kind": "detail",
+  "records": 1,
+  "fetched_at": "2027-01-01 15:53:00"
+ }
+]

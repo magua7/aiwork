@@ -1,0 +1,2632 @@
+[
+ {
+  "key": "黄家",
+  "name": "黄家老店",
+  "mentions": 5,
+  "branches": [
+   "西司店"
+  ],
+  "addrs": [
+   "鼓楼区老字号美食街",
+   "鼓楼区西司门街16号"
+  ],
+  "prices": [
+   "22块钱一笼"
+  ],
+  "dishes": [
+   "桶子鸡",
+   "灌汤包",
+   "炒凉粉",
+   "炒红薯泥",
+   "糖醋鲤鱼焙面",
+   "锅贴豆腐",
+   "鲤鱼焙面"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "与第一楼齐名的老字号",
+   "老字号",
+   "老店"
+  ],
+  "sources": [
+   "https://chihe.sohu.com/a/868822418_121963337",
+   "https://www.sohu.com/a/1096526346_121285248?scm=thor_10001.2087_13-100000-0_922.0-0.0-1-0-0-0.a2_5X151X684",
+   "https://chihe.sohu.com/a/930075162_122367305",
+   "https://www.163.com/dy/article/KOV5AC7V0556KRN0.html",
+   "https://m.163.com/dy/article/KO86FOUP0556KRN0.html?clickfrom=subscribe"
+  ],
+  "quotes": [
+   "与第一楼齐名的老字号，专攻传统豫菜。",
+   "黄家老店性价比高",
+   "灌汤包子22块钱一笼，一笼10个，个头很大",
+   "皮儿薄馅大"
+  ]
+ },
+ {
+  "key": "第一楼",
+  "name": "第一楼",
+  "mentions": 4,
+  "branches": [
+   "寺后街店"
+  ],
+  "addrs": [
+   "鼓楼区寺后街8号"
+  ],
+  "prices": [
+   "25块钱一笼",
+   "人均56元"
+  ],
+  "dishes": [
+   "三狠汤",
+   "灌汤包",
+   "灌汤包（鲜猪肉馅）",
+   "特色套餐",
+   "鲤鱼焙面"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "《舌尖上的中国》拍摄地",
+   "中华老字号"
+  ],
+  "sources": [
+   "https://chihe.sohu.com/a/868822418_121963337",
+   "https://chihe.sohu.com/a/930075162_122367305",
+   "https://www.163.com/dy/article/KOV5AC7V0556KRN0.html",
+   "https://m.163.com/dy/article/KO86FOUP0556KRN0.html?clickfrom=subscribe"
+  ],
+  "quotes": [
+   "若论开封美食的‘扛把子’，非第一楼莫属！这家百年老店不仅是《舌尖上的中国2》的拍摄地，更被官方评为‘开封宴’代表。",
+   "灌汤包是鲜猪肉馅的，25块钱一笼",
+   "品质有保障",
+   "知名度相当高，很多外地游客慕名而来"
+  ]
+ },
+ {
+  "key": "邢家锅贴",
+  "name": "邢家锅贴老店",
+  "mentions": 4,
+  "branches": [],
+  "addrs": [
+   "开封龙亭区西门大街98号",
+   "西门大街198号"
+  ],
+  "prices": [],
+  "dishes": [
+   "大肉韭黄锅贴",
+   "杏仁茶",
+   "炸八块",
+   "锅贴",
+   "锅贴豆腐",
+   "韭黄锅贴",
+   "鲜肉韭黄锅贴"
+  ],
+  "types": [
+   "其他",
+   "小吃店",
+   "老字号正餐"
+  ],
+  "signals": [
+   "开封人从小吃到大的‘国民美食’",
+   "本地人常去",
+   "老店"
+  ],
+  "sources": [
+   "https://chihe.sohu.com/a/868822418_121963337",
+   "https://news.qq.com/rain/a/20261031A04MKB00",
+   "https://www.sohu.com/a/1096526346_121285248?scm=thor_10001.2087_13-100000-0_922.0-0.0-1-0-0-0.a2_5X151X684",
+   "https://www.163.com/dy/article/KOV5AC7V0556KRN0.html"
+  ],
+  "quotes": [
+   "光绪年间创立的邢家锅贴，是开封人从小吃到大的‘国民美食’。",
+   "这家老店在大梁门附近",
+   "邢家锅贴老店的韭黄锅贴焦脆多汁，值得错峰去",
+   "老小区里面的一家锅贴，8张桌子两口子干了快20年"
+  ]
+ },
+ {
+  "key": "西门郑羊双肠",
+  "name": "西门郑羊双肠",
+  "mentions": 3,
+  "branches": [
+   "开封林秀梅西门郑羊双肠店"
+  ],
+  "addrs": [
+   "开封鼓楼区大梁路1号"
+  ],
+  "prices": [
+   "最低10元一碗"
+  ],
+  "dishes": [
+   "奶白色原汤",
+   "羊双肠",
+   "羊油辣子"
+  ],
+  "types": [
+   "夜市摊",
+   "小吃店",
+   "早餐汤店"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://news.qq.com/rain/a/20261031A04MKB00",
+   "https://www.sohu.com/a/216324637_662959",
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "最低10元一碗，一般搭配白面锅盔一元管够",
+   "开封餐饮又多一批老字号",
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "大梁包子馆",
+  "name": "大梁包子馆",
+  "mentions": 2,
+  "branches": [
+   "鼓楼往北一点的书店街"
+  ],
+  "addrs": [
+   "鼓楼往北一点的书店街"
+  ],
+  "prices": [],
+  "dishes": [
+   "稀饭",
+   "肉包子",
+   "蒸食类",
+   "酸菜包子"
+  ],
+  "types": [
+   "早餐汤店",
+   "老字号正餐"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author",
+   "https://www.sohu.com/a/193875478_475732"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。",
+   "鼎鼎大名的大梁包子馆，就在鼓楼往北一点的书店街上"
+  ]
+ },
+ {
+  "key": "禾源",
+  "name": "禾源",
+  "mentions": 2,
+  "branches": [
+   "汉兴路店"
+  ],
+  "addrs": [
+   "龙亭区黄河大街东段与汉兴路交叉口东北角"
+  ],
+  "prices": [],
+  "dishes": [
+   "三鲜灌汤包",
+   "大肉灌汤包",
+   "灌汤包",
+   "牛肉灌汤包",
+   "羊肉灌汤包",
+   "虾仁灌汤包"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老店"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/1096526346_121285248?scm=thor_10001.2087_13-100000-0_922.0-0.0-1-0-0-0.a2_5X151X684",
+   "https://chihe.sohu.com/a/930075162_122367305"
+  ],
+  "quotes": [
+   "禾源的皮薄到能透光",
+   "这家店的灌汤包种类很齐全，有大肉、牛肉、羊肉、虾仁、三鲜"
+  ]
+ },
+ {
+  "key": "豪德驴肉汤",
+  "name": "豪德驴肉汤",
+  "mentions": 2,
+  "branches": [],
+  "addrs": [
+   "封鼓楼区西司门街道万善街6号楼"
+  ],
+  "prices": [],
+  "dishes": [
+   "凉拌驴板肠",
+   "凉拌驴肉",
+   "饼丝",
+   "驴肉汤"
+  ],
+  "types": [
+   "早餐汤店",
+   "老字号正餐"
+  ],
+  "signals": [
+   "老店"
+  ],
+  "sources": [
+   "https://news.qq.com/rain/a/20261031A04MKB00",
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "驴肉汤也是不同价格只在肉多少的区别",
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "赵家四味烩菜",
+  "name": "赵家四味烩菜",
+  "mentions": 2,
+  "branches": [],
+  "addrs": [
+   "丁角街的青石板路两侧"
+  ],
+  "prices": [],
+  "dishes": [
+   "其他",
+   "酥肉、面筋、黄花菜和丸子"
+  ],
+  "types": [
+   "早餐汤店",
+   "老字号正餐"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author",
+   "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。",
+   "用牛骨高汤煨煮的酥肉、面筋、黄花菜和丸子"
+  ]
+ },
+ {
+  "key": "金明区嘉宴饭",
+  "name": "金明区嘉宴饭店",
+  "mentions": 2,
+  "branches": [],
+  "addrs": [
+   "金明区",
+   "金明区嘉宴饭店"
+  ],
+  "prices": [],
+  "dishes": [
+   "传统鲜肉灌汤包",
+   "招牌灌汤包系列（鲜肉、羊肉、素三鲜、麻辣",
+   "汴梁桶子鸡",
+   "糖醋软溜黄河鲤鱼焙面",
+   "素三鲜灌汤包",
+   "羊肉灌汤包",
+   "老开封三狠汤",
+   "荆芥灌汤包",
+   "香菜灌汤包",
+   "麻辣灌汤包"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "本地人常来",
+   "非遗"
+  ],
+  "sources": [
+   "https://www.163.com/dy/article/KOV5AC7V0556KRN0.html",
+   "https://m.163.com/dy/article/KO86FOUP0556KRN0.html?clickfrom=subscribe"
+  ],
+  "quotes": [
+   "本地人常来、外地人必吃",
+   "灌汤包堪称一绝，皮薄柔韧、提褶均匀，现包现蒸、咬开爆汁"
+  ]
+ },
+ {
+  "key": "马家焖烤鸡腿饼",
+  "name": "马家焖烤鸡腿饼",
+  "mentions": 2,
+  "branches": [
+   "徐府街"
+  ],
+  "addrs": [
+   "老河大夜市",
+   "鼓楼广场西侧的徐府街"
+  ],
+  "prices": [
+   "十块钱一大袋"
+  ],
+  "dishes": [
+   "焖烤鸡腿饼"
+  ],
+  "types": [
+   "夜市摊"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.sohu.com/a/1096526346_121285248?scm=thor_10001.2087_13-100000-0_922.0-0.0-1-0-0-0.a2_5X151X684",
+   "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+  ],
+  "quotes": [
+   "马家焖烤鸡腿饼。烧饼焦脆，鸡腿肉嫩得带点微甜",
+   "果木炭火正将蜜汁腌制的鸡腿烤得滋滋冒油"
+  ]
+ },
+ {
+  "key": "一品楼",
+  "name": "一品楼",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "鼓楼区观前街15号延庆观向西50米路南"
+  ],
+  "prices": [
+   "18块钱一笼"
+  ],
+  "dishes": [
+   "桶子鸡",
+   "灌汤包（荤馅、素馅、虾仁馅）",
+   "炸八块",
+   "锅塌豆腐",
+   "鲤鱼焙面"
+  ],
+  "types": [
+   "其他"
+  ],
+  "signals": [],
+  "sources": [
+   "https://chihe.sohu.com/a/930075162_122367305"
+  ],
+  "quotes": [
+   "这家店的灌汤包种类丰富，有荤馅的、素馅的、虾仁馅的，18块钱一笼"
+  ]
+ },
+ {
+  "key": "三口",
+  "name": "三口",
+  "mentions": 1,
+  "branches": [
+   "开封三口食品有限公司"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "两黄旗金记煎饼果子",
+  "name": "两黄旗金记煎饼果子店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "煎饼果子"
+  ],
+  "types": [
+   "小吃店"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "兴盛德麻辣花生",
+  "name": "兴盛德麻辣花生",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "麻辣花生"
+  ],
+  "types": [
+   "特产店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.sohu.com/a/1096526346_121285248?scm=thor_10001.2087_13-100000-0_922.0-0.0-1-0-0-0.a2_5X151X684"
+  ],
+  "quotes": [
+   "兴盛德麻辣花生"
+  ]
+ },
+ {
+  "key": "利娜家杏仁茶",
+  "name": "利娜家杏仁茶",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "龙亭区大梁路大梁门向西50米路"
+  ],
+  "prices": [],
+  "dishes": [
+   "传统牛奶雪花酪",
+   "利娜家招牌杏仁茶"
+  ],
+  "types": [
+   "特产店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://news.qq.com/rain/a/20261031A04MKB00"
+  ],
+  "quotes": [
+   "杏仁茶是开封特产，那就一定得尝一尝！"
+  ]
+ },
+ {
+  "key": "化三驴肉汤金耀路总店",
+  "name": "化三驴肉汤（金耀路总店）",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "金耀路首座时代小区对面"
+  ],
+  "prices": [],
+  "dishes": [
+   "薄饼丝",
+   "辣椒油",
+   "驴板肠",
+   "驴肉汤"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "本地几十年老店"
+  ],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "本地几十年老店，环境朴素简陋，驴肉大片软嫩，灵魂吃法是现切薄饼丝泡进浓汤；可以加驴板肠，辣椒油自助。"
+  ]
+ },
+ {
+  "key": "华阳春",
+  "name": "华阳春",
+  "mentions": 1,
+  "branches": [
+   "一马路"
+  ],
+  "addrs": [
+   "一马路"
+  ],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.sohu.com/a/16278803_117941"
+  ],
+  "quotes": [
+   "一马路有翠英阁，西大街有明月楼，火车站、大同路一带有豫顺楼、远东招待所、小有天、天福楼、新春楼华阳春等大中型饭庄"
+  ]
+ },
+ {
+  "key": "南羊市口胡辣汤",
+  "name": "南羊市口胡辣汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "南羊市口"
+  ],
+  "prices": [],
+  "dishes": [
+   "胡辣汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "又一新",
+  "name": "又一新",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "鼓楼区相国寺街道寺后街23号(汉庭酒店2楼)"
+  ],
+  "prices": [
+   "20块钱10个"
+  ],
+  "dishes": [
+   "小笼包",
+   "扒广肚",
+   "炸八块",
+   "羊肉炕馍",
+   "锅贴豆腐",
+   "鲤鱼焙面"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "家喻户晓"
+  ],
+  "sources": [
+   "https://chihe.sohu.com/a/930075162_122367305"
+  ],
+  "quotes": [
+   "这家小笼包几乎也是桌桌必点，卖相超好，20块钱10个"
+  ]
+ },
+ {
+  "key": "吕家平安",
+  "name": "吕家平安",
+  "mentions": 1,
+  "branches": [
+   "兰考县平安清真食品厂"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "吕家运成",
+  "name": "吕家运成",
+  "mentions": 1,
+  "branches": [
+   "兰考县吕家运成清真食品有限公司"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "吕运成",
+  "name": "吕运成",
+  "mentions": 1,
+  "branches": [
+   "兰考县平安清真食品厂"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "味珍鲜鸡血汤",
+  "name": "味珍鲜鸡血汤总店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "鸡血汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "复兴老陈记驴肉鲜汤",
+  "name": "复兴老陈记驴肉鲜汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "驴肉汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "大兴街扣碗包子馆",
+  "name": "大兴街扣碗包子馆",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "大兴街，紧邻龙亭景区"
+  ],
+  "prices": [],
+  "dishes": [
+   "手工包子",
+   "扣碗（酥肉扣碗、梅菜扣肉、丸子扣碗）"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老开封市井烟火气"
+  ],
+  "sources": [
+   "http://c.m.163.com/news/a/KQ18VQ7O0556L86A.html?from=subscribe"
+  ],
+  "quotes": [
+   "这家店主打包子与扣碗两大核心品类，不搞那些花里胡哨的。"
+  ]
+ },
+ {
+  "key": "大坑沿张记逍遥胡辣汤",
+  "name": "大坑沿张记逍遥胡辣汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "鼓楼区大坑沿街80号（窄巷内，近包公祠）"
+  ],
+  "prices": [
+   "人均8–12元"
+  ],
+  "dishes": [
+   "牛肉水煎包",
+   "鸡蛋布袋"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "本地人私藏"
+  ],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "做的是开封温和挂汁胡辣汤，手工洗面筋，牛肉粒、黄花菜料足；必搭鸡蛋布袋、牛肉水煎包，浸汤吃口感一绝。"
+  ]
+ },
+ {
+  "key": "大宋官茶",
+  "name": "大宋官茶",
+  "mentions": 1,
+  "branches": [
+   "开封大宋官茶业有限公司"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "孙羊正",
+  "name": "孙羊正店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "宫廷菜肴"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "http://kaifeng.cncn.com/jingdian/qingmingshangheyuan/guide_619.htm"
+  ],
+  "quotes": [
+   "孙羊正店称得上是北宋时东京开封72家正店中的佼佼者"
+  ]
+ },
+ {
+  "key": "孙记烧饼夹羊肉",
+  "name": "孙记烧饼夹羊肉",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "其他"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "孙记鸡血汤",
+  "name": "孙记鸡血汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "鸡血汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "宋园",
+  "name": "宋园",
+  "mentions": 1,
+  "branches": [
+   "黄河路店"
+  ],
+  "addrs": [
+   "龙亭区黄河大街星光天地对面"
+  ],
+  "prices": [],
+  "dishes": [
+   "传统肉包子",
+   "素包子",
+   "荆芥包子",
+   "蟹黄包子"
+  ],
+  "types": [
+   "其他"
+  ],
+  "signals": [
+   "老开封人口碑"
+  ],
+  "sources": [
+   "https://chihe.sohu.com/a/930075162_122367305"
+  ],
+  "quotes": [
+   "宋园灌汤包在老开封人心中有很高的口碑"
+  ]
+ },
+ {
+  "key": "宋园灌汤包",
+  "name": "宋园灌汤包",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "晋安路"
+  ],
+  "prices": [],
+  "dishes": [
+   "灌汤包（蟹黄汤包、黄酒冻）"
+  ],
+  "types": [
+   "其他"
+  ],
+  "signals": [
+   "央视报道"
+  ],
+  "sources": [
+   "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+  ],
+  "quotes": [
+   "蟹黄汤包里加了绍兴黄酒冻，上桌时插着吸管先喝汤"
+  ]
+ },
+ {
+  "key": "宋皇宴",
+  "name": "宋皇宴",
+  "mentions": 1,
+  "branches": [
+   "开封宋皇宴酒厂"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "宋门陈家",
+  "name": "宋门陈家老店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "豆类粥羹"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "小墩州桥胡辣汤",
+  "name": "小墩州桥胡辣汤老店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "州桥旁老巷"
+  ],
+  "prices": [],
+  "dishes": [
+   "素水煎包",
+   "羊肉胡辣汤"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "本地人夜游后必来"
+  ],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "凌晨也能吃到热乎餐食，店面老式装修，桌椅拥挤。"
+  ]
+ },
+ {
+  "key": "小有天饭庄",
+  "name": "小有天饭庄",
+  "mentions": 1,
+  "branches": [
+   "德化街"
+  ],
+  "addrs": [
+   "德化街"
+  ],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.sohu.com/a/16278803_117941"
+  ],
+  "quotes": [
+   "小有天饭庄，原名别有天饭庄"
+  ]
+ },
+ {
+  "key": "州桥日夜餐馆",
+  "name": "州桥日夜餐馆",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "煎炸类"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "常聚烩菜馆四味菜",
+  "name": "常聚烩菜馆（四味菜）",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "内环东路铁娘娘庙街南羊小区"
+  ],
+  "prices": [],
+  "dishes": [
+   "卤牛肉",
+   "酥肉丸子",
+   "面筋",
+   "黄花菜"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "本地几十年老店"
+  ],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "本地几十年老店，店面狭小。四味菜由卤牛肉、酥肉丸子、面筋、黄花菜组成，用滚烫羊汤冲开，鲜而不膻。"
+  ]
+ },
+ {
+  "key": "庞记",
+  "name": "庞记",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "开了三十年以上的老铺子"
+  ],
+  "prices": [],
+  "dishes": [
+   "桶子鸡"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "本地人常提"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/1096526346_121285248?scm=thor_10001.2087_13-100000-0_922.0-0.0-1-0-0-0.a2_5X151X684"
+  ],
+  "quotes": [
+   "庞记是本地人常提的"
+  ]
+ },
+ {
+  "key": "开吃做家门口放心的包子",
+  "name": "开吃·做家门口放心的包子",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "蒸食类"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "开封市龙亭区大兴街扣碗包子馆",
+  "name": "开封市龙亭区大兴街扣碗包子馆",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "龙亭区大兴街"
+  ],
+  "prices": [],
+  "dishes": [
+   "手工包子",
+   "扣碗（酥肉扣碗、梅菜扣肉、丸子扣碗）",
+   "杂粮主食",
+   "温热粥品",
+   "爽口小菜"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老开封烟火气"
+  ],
+  "sources": [
+   "https://m.163.com/dy/article/KPGUB6GA0556L86A.html"
+  ],
+  "quotes": [
+   "这家店食材新鲜、价位亲民，老板实在，吃着放心。"
+  ]
+ },
+ {
+  "key": "开封第一楼",
+  "name": "开封第一楼",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "寺后街中段，鼓楼广场附近，大门楼"
+  ],
+  "prices": [],
+  "dishes": [
+   "小笼包"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.sohu.com/a/114633603_427053"
+  ],
+  "quotes": [
+   "推荐：开封第一楼、黄家包子都在寺后街中段，鼓楼广场附近，大门楼，超级明显。"
+  ]
+ },
+ {
+  "key": "张继伟丸子汤烧饼",
+  "name": "张继伟丸子汤烧饼店",
+  "mentions": 1,
+  "branches": [
+   "开封市顺河回族区"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "张老五羊肉鲜汤馆",
+  "name": "张老五羊肉鲜汤馆",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "羊肉汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "张记油条摊",
+  "name": "张记油条摊",
+  "mentions": 1,
+  "branches": [
+   "往南五十米"
+  ],
+  "addrs": [
+   "徐府街"
+  ],
+  "prices": [],
+  "dishes": [
+   "油条"
+  ],
+  "types": [
+   "夜市摊"
+  ],
+  "signals": [],
+  "sources": [
+   "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+  ],
+  "quotes": [
+   "炸出的油条足有小臂粗，掰开能看到蜂蜜色的拉丝面筋"
+  ]
+ },
+ {
+  "key": "张记麻花",
+  "name": "张记麻花",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "麻花"
+  ],
+  "types": [
+   "特产店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.sohu.com/a/1096526346_121285248?scm=thor_10001.2087_13-100000-0_922.0-0.0-1-0-0-0.a2_5X151X684"
+  ],
+  "quotes": [
+   "张记麻花"
+  ]
+ },
+ {
+  "key": "徐记烧饼夹羊肉",
+  "name": "徐记烧饼夹羊肉",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "老城区巷内"
+  ],
+  "prices": [
+   "10元一个"
+  ],
+  "dishes": [
+   "烧饼夹羊肉",
+   "青椒"
+  ],
+  "types": [
+   "其他"
+  ],
+  "signals": [
+   "本地人早餐快手选择"
+  ],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "现烤薄烧饼夹大块羊肉+青椒，饼酥肉足，是本地人早餐的快手选择。"
+  ]
+ },
+ {
+  "key": "拿拿味烤羊肉",
+  "name": "拿拿味烤羊肉店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "拿拿味"
+  ],
+  "types": [
+   "小吃店"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "早上好早餐",
+  "name": "早上好早餐店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "胡辣汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "早市黄记胡辣汤",
+  "name": "早市黄记胡辣汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "胡辣汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "曹泰永鲜牛羊肉包子",
+  "name": "曹泰永鲜牛羊肉包子",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "蒸食类"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "朱仙镇苏文饭庄",
+  "name": "朱仙镇苏文饭庄",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "朱仙镇主街"
+  ],
+  "prices": [],
+  "dishes": [
+   "炖肉片",
+   "羊肉丸子",
+   "肚肺汤"
+  ],
+  "types": [
+   "非遗传承店"
+  ],
+  "signals": [
+   "非遗技艺"
+  ],
+  "sources": [
+   "https://chihe.sohu.com/a/868822418_121963337"
+  ],
+  "quotes": [
+   "苏家五代人坚守古法，连《味道》栏目都专程来拍。"
+  ]
+ },
+ {
+  "key": "李二旺全牛汤",
+  "name": "李二旺全牛汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "牛肉汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "李婶三轮车菜角",
+  "name": "李婶三轮车菜角",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "西司桥头"
+  ],
+  "prices": [],
+  "dishes": [
+   "菜角（粉条、韭菜、鸡蛋碎）"
+  ],
+  "types": [
+   "夜市摊"
+  ],
+  "signals": [],
+  "sources": [
+   "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+  ],
+  "quotes": [
+   "现炸的月牙形面皮里塞满粉条、韭菜和鸡蛋碎"
+  ]
+ },
+ {
+  "key": "李秀真",
+  "name": "李秀真",
+  "mentions": 1,
+  "branches": [
+   "开封市雨坤食品有限公司"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "李记五香豆沫",
+  "name": "李记五香豆沫",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "豆类粥羹"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "杨国强羊肉汤馆",
+  "name": "杨国强羊肉汤馆",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "清平街交叉口北100米（东大寺回民区）"
+  ],
+  "prices": [],
+  "dishes": [
+   "羊肉包子",
+   "羊肉汤"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "纯回民街边小店，空间逼仄，羊汤鲜浓，除汤品还能点羊肉包子，11点大概率卖完，建议早到。"
+  ]
+ },
+ {
+  "key": "梁老太快餐",
+  "name": "梁老太快餐店",
+  "mentions": 1,
+  "branches": [
+   "杞县梁老太快餐店"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "梅利烤鸭",
+  "name": "梅利烤鸭店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "烤鸭"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "本地人常去"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/1096526346_121285248?scm=thor_10001.2087_13-100000-0_922.0-0.0-1-0-0-0.a2_5X151X684"
+  ],
+  "quotes": [
+   "梅利烤鸭店的烤鸭皮脆肉不柴"
+  ]
+ },
+ {
+  "key": "梅园包子",
+  "name": "梅园包子",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "蒸食类"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "汴京烤鸭坊",
+  "name": "汴京烤鸭坊",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "顺河回族区汴京路"
+  ],
+  "prices": [],
+  "dishes": [
+   "汴京烤鸭",
+   "红烧大鲤鱼"
+  ],
+  "types": [
+   "其他"
+  ],
+  "signals": [],
+  "sources": [
+   "https://chihe.sohu.com/a/868822418_121963337"
+  ],
+  "quotes": []
+ },
+ {
+  "key": "汴梁化三驴肉汤",
+  "name": "汴梁化三驴肉汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "驴肉汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "汴梁张文春羊汤",
+  "name": "汴梁张文春羊汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "羊肉汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "沙家包子公园路店",
+  "name": "沙家包子（公园路店）",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "公园路1号"
+  ],
+  "prices": [
+   "人均10–15元"
+  ],
+  "dishes": [
+   "羊肉包子",
+   "胡萝卜粉丝包"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老式平房小店"
+  ],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "客人自取盘子等蒸笼。招牌羊肉包子流油爆汁，不吃羊肉可以选胡萝卜粉丝包。"
+  ]
+ },
+ {
+  "key": "海枣糕",
+  "name": "海枣糕老店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "顺河回族区维中前街41号"
+  ],
+  "prices": [
+   "5元一个"
+  ],
+  "dishes": [
+   "江米豆沙糕",
+   "玫瑰糖糕",
+   "黄米枣糕"
+  ],
+  "types": [
+   "特产店"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://news.qq.com/rain/a/20261031A04MKB00"
+  ],
+  "quotes": [
+   "一个老爷爷在卖，5元一个"
+  ]
+ },
+ {
+  "key": "清风驴肉汤",
+  "name": "清风驴肉汤老店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "驴肉汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "炒凉粉摊",
+  "name": "炒凉粉摊",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "书店街夜市中段"
+  ],
+  "prices": [
+   "3元一碗"
+  ],
+  "dishes": [
+   "炒凉粉"
+  ],
+  "types": [
+   "夜市摊"
+  ],
+  "signals": [
+   "开封人的深夜食堂"
+  ],
+  "sources": [
+   "https://chihe.sohu.com/a/868822418_121963337"
+  ],
+  "quotes": [
+   "没门面的小摊，却是开封人的深夜食堂！"
+  ]
+ },
+ {
+  "key": "牛小七鸡血汤",
+  "name": "牛小七鸡血汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "鸡血汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "王记灌汤包鼓楼老店",
+  "name": "王记灌汤包（鼓楼老店）",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "鼓楼深处老巷，无华丽装修，凌晨5点就开始排队"
+  ],
+  "prices": [
+   "15元左右一笼"
+  ],
+  "dishes": [
+   "灌汤包"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "外皮透亮，用猪骨老鸡8小时吊汤做皮冻。"
+  ]
+ },
+ {
+  "key": "王记烧羊肉清汤馆",
+  "name": "王记烧羊肉清汤馆",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "羊肉汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "白六羊蹄",
+  "name": "白六羊蹄店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "白六羊蹄"
+  ],
+  "types": [
+   "小吃店"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "白家",
+  "name": "白家老店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "丁角街的青石板路两侧"
+  ],
+  "prices": [],
+  "dishes": [
+   "五香羊脑",
+   "吊炉烧饼"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [],
+  "sources": [
+   "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+  ],
+  "quotes": [
+   "凌晨四点现宰的山羊脑髓佐以二十余种香料"
+  ]
+ },
+ {
+  "key": "盖家羊肉炕馍清真",
+  "name": "盖家羊肉炕馍清真",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "相国寺街道鼓楼北书店街77号"
+  ],
+  "prices": [],
+  "dishes": [
+   "炸八块",
+   "羊肉炕馍",
+   "锅贴豆腐"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "苍蝇馆子"
+  ],
+  "sources": [
+   "https://news.qq.com/rain/a/20261031A04MKB00"
+  ],
+  "quotes": [
+   "本地人更爱去鼓楼北书店街附近一家苍蝇小馆"
+  ]
+ },
+ {
+  "key": "盛得福牛肉面馆",
+  "name": "盛得福牛肉面馆",
+  "mentions": 1,
+  "branches": [
+   "开封得福牛肉面馆"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "祖传油条",
+  "name": "祖传油条",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "煎炸类"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "祥龍斋清真食府",
+  "name": "祥龍斋清真食府",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "鼓楼区清真美食街"
+  ],
+  "prices": [],
+  "dishes": [
+   "桶子鸡",
+   "涮羊肉",
+   "酱焖黄河鲤鱼"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "央视报道其制作工艺"
+  ],
+  "sources": [
+   "https://chihe.sohu.com/a/868822418_121963337"
+  ],
+  "quotes": [
+   "更绝的是酱焖黄河鲤鱼，酱香浓郁，鱼肉入口即化，连央视都曾报道其制作工艺。"
+  ]
+ },
+ {
+  "key": "稻香居",
+  "name": "稻香居",
+  "mentions": 1,
+  "branches": [
+   "开封马道街"
+  ],
+  "addrs": [
+   "马道街"
+  ],
+  "prices": [],
+  "dishes": [
+   "锅贴"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/16278803_117941"
+  ],
+  "quotes": [
+   "稻香居用锅贴智斗日军"
+  ]
+ },
+ {
+  "key": "粥王府",
+  "name": "粥王府",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "晋安路"
+  ],
+  "prices": [],
+  "dishes": [
+   "玫瑰豆沙包",
+   "蟹黄汤包（含黄酒冻）"
+  ],
+  "types": [
+   "其他"
+  ],
+  "signals": [
+   "非遗预备名单"
+  ],
+  "sources": [
+   "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+  ],
+  "quotes": [
+   "用兰考沙地红薯熬豆沙掺玫瑰酱，面皮用酸奶发酵"
+  ]
+ },
+ {
+  "key": "红自中",
+  "name": "红自中",
+  "mentions": 1,
+  "branches": [
+   "开封市自中饮食有限公司"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "羊肉炕馍坊",
+  "name": "羊肉炕馍坊",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "鼓楼夜市西侧摊位"
+  ],
+  "prices": [
+   "5元一个"
+  ],
+  "dishes": [
+   "羊肉炕馍"
+  ],
+  "types": [
+   "夜市摊"
+  ],
+  "signals": [
+   "人气王"
+  ],
+  "sources": [
+   "https://chihe.sohu.com/a/868822418_121963337"
+  ],
+  "quotes": [
+   "开封夜市的人气王！现烙的炕馍外皮酥脆掉渣，内馅是肥瘦相间的羊肉末和香葱，一口咬下，油脂与面香在口中爆炸，5元一个的价格堪称‘性价比之王’。"
+  ]
+ },
+ {
+  "key": "老五美",
+  "name": "老五美",
+  "mentions": 1,
+  "branches": [
+   "开封南京街老店"
+  ],
+  "addrs": [
+   "南京街"
+  ],
+  "prices": [],
+  "dishes": [
+   "酱馃"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/16278803_117941"
+  ],
+  "quotes": [
+   "把所有货品集于开封南京街老店后院"
+  ]
+ },
+ {
+  "key": "老伊兴斋李新民花生糕",
+  "name": "老伊兴斋李新民花生糕",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "鼓楼区顺河南街9号"
+  ],
+  "prices": [],
+  "dishes": [
+   "玫瑰饼",
+   "绿豆糕",
+   "花生糕"
+  ],
+  "types": [
+   "特产店"
+  ],
+  "signals": [
+   "老店"
+  ],
+  "sources": [
+   "https://news.qq.com/rain/a/20261031A04MKB00"
+  ],
+  "quotes": [
+   "花生糕确实是手工做的，隔着老远就能闻到花生香"
+  ]
+ },
+ {
+  "key": "老伍羊双肠鲜汤",
+  "name": "老伍羊双肠鲜汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "羊双肠"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "老宝泰",
+  "name": "老宝泰",
+  "mentions": 1,
+  "branches": [
+   "开封河道街总门市部"
+  ],
+  "addrs": [
+   "河道街总门市部"
+  ],
+  "prices": [],
+  "dishes": [
+   "五香大头菜",
+   "酱馃"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/16278803_117941"
+  ],
+  "quotes": [
+   "原开封河道街总门市部存有宝泰号历史遗物吊牌"
+  ]
+ },
+ {
+  "key": "老白家汤馆",
+  "name": "老白家汤馆",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "牛肉汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "老陈黄焖鱼",
+  "name": "老陈黄焖鱼",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "其他"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "老雷婆小笼包",
+  "name": "老雷婆小笼包店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "小笼包"
+  ],
+  "types": [
+   "小吃店"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "花好月圆",
+  "name": "花好月圆",
+  "mentions": 1,
+  "branches": [
+   "开封花好月圆酒店有限公司"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "西门郑羊双肠大梁路总店",
+  "name": "西门郑羊双肠（大梁路总店）",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "大梁门西50米路南"
+  ],
+  "prices": [
+   "人均10元起"
+  ],
+  "dishes": [
+   "奶白羊汤",
+   "羊肠",
+   "羊腰",
+   "高炉锅盔"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "典型苍蝇馆特征：屋子不大、烟火气重，羊肠、羊腰处理干净无腥味，奶白羊汤，搭配高炉锅盔蘸汤吃。"
+  ]
+ },
+ {
+  "key": "豫顺楼",
+  "name": "豫顺楼",
+  "mentions": 1,
+  "branches": [
+   "郑州火车站附近"
+  ],
+  "addrs": [
+   "火车站附近"
+  ],
+  "prices": [],
+  "dishes": [
+   "八生火锅",
+   "南溜鱼",
+   "套四宝",
+   "淋香鸡",
+   "糖醋熘鱼",
+   "酸辣蛮"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.sohu.com/a/16278803_117941"
+  ],
+  "quotes": [
+   "豫顺楼的名菜有酸辣蛮、套四宝等"
+  ]
+ },
+ {
+  "key": "邢家锅贴灌汤包",
+  "name": "邢家锅贴灌汤包",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "灌汤包",
+   "锅贴"
+  ],
+  "types": [
+   "小吃店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://m.163.com/dy/article/KO86FOUP0556KRN0.html?clickfrom=subscribe"
+  ],
+  "quotes": [
+   "锅贴与灌汤包的双重诱惑"
+  ]
+ },
+ {
+  "key": "邢家锅贴北书店街老店",
+  "name": "邢家锅贴（北书店街老店）",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "北书店街57号"
+  ],
+  "prices": [],
+  "dishes": [
+   "锅贴"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "百年老店"
+  ],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "百年老店，店内老旧拥挤。"
+  ]
+ },
+ {
+  "key": "郑记烫面角",
+  "name": "郑记烫面角",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "蒸食类"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "郭增顺牛肉",
+  "name": "郭增顺牛肉店",
+  "mentions": 1,
+  "branches": [
+   "兰考县堌阳镇"
+  ],
+  "addrs": [],
+  "prices": [],
+  "dishes": [],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老字号"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/216324637_662959"
+  ],
+  "quotes": [
+   "开封餐饮又多一批老字号"
+  ]
+ },
+ {
+  "key": "金杞楚记砂锅",
+  "name": "金杞楚记砂锅",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "开封龙亭区金耀路西段54号"
+  ],
+  "prices": [
+   "人均30/40"
+  ],
+  "dishes": [
+   "素全锅",
+   "荤全锅",
+   "鸡蛋砂锅"
+  ],
+  "types": [
+   "小吃店"
+  ],
+  "signals": [
+   "老店"
+  ],
+  "sources": [
+   "https://news.qq.com/rain/a/20261031A04MKB00"
+  ],
+  "quotes": [
+   "价格比较实惠，人均30/40可以吃的饱饱的"
+  ]
+ },
+ {
+  "key": "铁全锅盔",
+  "name": "铁全锅盔",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "中山路北段"
+  ],
+  "prices": [],
+  "dishes": [
+   "高炉锅盔（牛肉馅）"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "30年老店"
+  ],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "30年老店，店面狭小。"
+  ]
+ },
+ {
+  "key": "闫家老婆胡辣汤",
+  "name": "闫家老婆胡辣汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "大相国寺旁生产后街28号小巷"
+  ],
+  "prices": [
+   "人均5–8元"
+  ],
+  "dishes": [
+   "油馍头"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "游客极少，全是周边居民光顾"
+  ],
+  "sources": [
+   "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+  ],
+  "quotes": [
+   "游客极少，全是周边居民光顾。"
+  ]
+ },
+ {
+  "key": "闫老婆胡辣汤",
+  "name": "闫老婆胡辣汤",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "胡辣汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "马爷驴肉鲜汤摊",
+  "name": "马爷驴肉鲜汤摊",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "包公湖往北的水上市场"
+  ],
+  "prices": [],
+  "dishes": [
+   "驴肉鲜汤（粉条、韭菜、鸡蛋碎）"
+  ],
+  "types": [
+   "夜市摊"
+  ],
+  "signals": [],
+  "sources": [
+   "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+  ],
+  "quotes": [
+   "现切驴肉入碗浇汤，肉片瞬间变成半透明的粉红色"
+  ]
+ },
+ {
+  "key": "马豫兴鸡鸭",
+  "name": "马豫兴鸡鸭店",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "鼓楼东南侧"
+  ],
+  "prices": [],
+  "dishes": [
+   "桶子鸡"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "老店"
+  ],
+  "sources": [
+   "https://www.sohu.com/a/114633603_427053"
+  ],
+  "quotes": [
+   "推荐：‘马豫兴鸡鸭店’。最初于清同治三年（1864年）由马永岭在鼓楼东南侧设店开业，桶子鸡是其经营的主要品种之一。"
+  ]
+ },
+ {
+  "key": "马金宝羊肉鲜汤馆",
+  "name": "马金宝羊肉鲜汤馆",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [],
+  "prices": [],
+  "dishes": [
+   "羊肉汤"
+  ],
+  "types": [
+   "早餐汤店"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+  ],
+  "quotes": [
+   "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。"
+  ]
+ },
+ {
+  "key": "高中兄弟寿司",
+  "name": "高中兄弟寿司",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "书店街北头"
+  ],
+  "prices": [],
+  "dishes": [
+   "寿司"
+  ],
+  "types": [
+   "夜市摊"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.sohu.com/a/114633603_427053"
+  ],
+  "quotes": [
+   "推荐高中兄弟寿司。他们家的店在书店街北头，不管什么时候去人都特别多。"
+  ]
+ },
+ {
+  "key": "鲤鱼焙面馆",
+  "name": "鲤鱼焙面馆",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "龙亭区宋文化主题街"
+  ],
+  "prices": [],
+  "dishes": [
+   "古法杏仁茶",
+   "鲤鱼焙面"
+  ],
+  "types": [
+   "其他"
+  ],
+  "signals": [],
+  "sources": [
+   "https://chihe.sohu.com/a/868822418_121963337"
+  ],
+  "quotes": []
+ },
+ {
+  "key": "黄家包子",
+  "name": "黄家包子",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "寺后街中段，鼓楼广场附近，大门楼"
+  ],
+  "prices": [],
+  "dishes": [
+   "包子"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [],
+  "sources": [
+   "https://www.sohu.com/a/114633603_427053"
+  ],
+  "quotes": [
+   "推荐：开封第一楼、黄家包子都在寺后街中段，鼓楼广场附近，大门楼，超级明显。"
+  ]
+ },
+ {
+  "key": "黄家老店非遗灌汤包",
+  "name": "黄家老店·非遗灌汤包",
+  "mentions": 1,
+  "branches": [],
+  "addrs": [
+   "龙亭区城西街道晋安路中段宏泰怡园1号楼"
+  ],
+  "prices": [],
+  "dishes": [
+   "灌汤包子",
+   "炸八块",
+   "锅贴豆腐"
+  ],
+  "types": [
+   "老字号正餐"
+  ],
+  "signals": [
+   "非遗"
+  ],
+  "sources": [
+   "https://news.qq.com/rain/a/20261031A04MKB00"
+  ],
+  "quotes": [
+   "灌汤包完美印证那句'轻轻提，慢慢移，先开窗，后喝汤'"
+  ]
+ }
+]

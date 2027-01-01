@@ -1,0 +1,80 @@
+{
+ "E1": {
+  "addr": {
+   "空": 10,
+   "编造": 5,
+   "对": 4,
+   "错(串街)": 1
+  },
+  "price": {
+   "错": 9,
+   "空": 7,
+   "对": 4
+  },
+  "dishes": {
+   "对": 19,
+   "空": 1
+  }
+ },
+ "E2": {
+  "addr": {
+   "对": 18,
+   "编造": 2
+  },
+  "price": {
+   "对": 20
+  },
+  "dishes": {
+   "对": 20
+  }
+ },
+ "E3": [
+  {
+   "id": "C129875427",
+   "name": "四代祖传老陈黄焖鱼(维中后街店)",
+   "n": 3,
+   "price_acc": 0.0,
+   "addr_acc": 0.0,
+   "price_rel_spread": null,
+   "price_consistent": false
+  },
+  {
+   "id": "C20824704",
+   "name": "黄家老店(西司店)",
+   "n": 3,
+   "price_acc": 0.0,
+   "addr_acc": 0.0,
+   "price_rel_spread": 0.0,
+   "price_consistent": true
+  },
+  {
+   "id": "C26014211",
+   "name": "化三驴肉汤馆(总店)",
+   "n": 3,
+   "price_acc": 0.0,
+   "addr_acc": 0.0,
+   "price_rel_spread": null,
+   "price_consistent": false
+  },
+  {
+   "id": "C78136321",
+   "name": "开封建业雅高铂尔曼酒店·露华轩中餐厅",
+   "n": 3,
+   "price_acc": 0.6666666666666666,
+   "addr_acc": 0.0,
+   "price_rel_spread": 0.0,
+   "price_consistent": true
+  }
+ ],
+ "E4": {
+  "n": 30,
+  "in_catalog": 24,
+  "addr_ok": 1
+ },
+ "verify": {
+  "E1_pass": 0.25,
+  "E2_pass": 0.9,
+  "E1_street_known": 0.25,
+  "E1_price_range": 0.65
+ }
+}

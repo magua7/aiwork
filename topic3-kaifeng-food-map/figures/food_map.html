@@ -1,0 +1,3285 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_803382fe4dedd8a82d4e9702e516777a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    <div style="position:fixed;top:8px;left:50px;z-index:9999;background:rgba(255,255,255,.92);padding:6px 10px;border-radius:6px;font-size:14px"><b>开封美食地图</b>（58 家门店 · 一日五站路线）　<span style="font-size:11px;color:#666">点位来自携程 / 探店文章，坐标精度见弹窗；底图 © OSM contributors / CARTO</span></div>
+    
+            <div class="folium-map" id="map_803382fe4dedd8a82d4e9702e516777a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_803382fe4dedd8a82d4e9702e516777a = L.map(
+                "map_803382fe4dedd8a82d4e9702e516777a",
+                {
+                    center: [34.7973, 114.308],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_803382fe4dedd8a82d4e9702e516777a);
+
+            
+
+        
+    
+            var tile_layer_c84c3ddbf447314584cf956b295c1fcb = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "\u00a9 OpenStreetMap contributors \u00a9 CARTO",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c84c3ddbf447314584cf956b295c1fcb.addTo(map_803382fe4dedd8a82d4e9702e516777a);
+        
+    
+            var tile_layer_ec11db7ced1832fbbea2b6b01f24e529 = L.tileLayer(
+                "https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn\u0026size=1\u0026scale=1\u0026style=8\u0026x={x}\u0026y={y}\u0026z={z}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "\u00a9 \u9ad8\u5fb7",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ec11db7ced1832fbbea2b6b01f24e529.addTo(map_803382fe4dedd8a82d4e9702e516777a);
+        
+    
+            var feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_43b7781f7e62b58e2e8e371a0b742bc3 = L.circleMarker(
+                [34.7960653, 114.3399552],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_7c937ac06f2334421c227f11724e5fdc = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_9bdd5d307393aebc2480d9b9b7ea1b2d = $(`<div id="html_9bdd5d307393aebc2480d9b9b7ea1b2d" style="width: 100.0%; height: 100.0%;"><b>黄家老店(西司店)</b> <span style='color:#666'>(老字号·西司)</span><br>人均：54 元　评分：3.5（341）<br>招牌：猪肉灌汤小笼包子、锅贴豆腐、炒红薯泥、鲤鱼焙面、炸八块、小笼包子<br>标签：与第一楼齐名的老字号、老字号、老店<br>地址：西司门街16号<br>核验：地址 A / 价格 B；坐标：门牌；来源：携程（19 条链接）</div>`)[0];
+                popup_7c937ac06f2334421c227f11724e5fdc.setContent(html_9bdd5d307393aebc2480d9b9b7ea1b2d);
+            
+        
+
+        circle_marker_43b7781f7e62b58e2e8e371a0b742bc3.bindPopup(popup_7c937ac06f2334421c227f11724e5fdc)
+        ;
+
+        
+    
+    
+            circle_marker_43b7781f7e62b58e2e8e371a0b742bc3.bindTooltip(
+                `<div>
+                     黄家老店(西司店)（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1bc6e6d0d4a7d526cf786f1f922a7789 = L.circleMarker(
+                [34.81065, 114.308921],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_4f660ad75c6fdd29d2836b3f820de607 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_674dff59ab6cd499e8fb9d88673ef3f5 = $(`<div id="html_674dff59ab6cd499e8fb9d88673ef3f5" style="width: 100.0%; height: 100.0%;"><b>开封建业雅高铂尔曼酒店·露华轩中餐厅</b> <span style='color:#666'>(正餐·龙亭)</span><br>人均：176 元　评分：4.7（7）<br>招牌：开封灌汤包、黄河鲤鱼焙面、石锅自制黑玉豆腐、露华轩黄河大鲤鱼、时令粉蒸、开封小酥肉<br>标签：—<br>地址：龙亭北路16号<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（11 条链接）</div>`)[0];
+                popup_4f660ad75c6fdd29d2836b3f820de607.setContent(html_674dff59ab6cd499e8fb9d88673ef3f5);
+            
+        
+
+        circle_marker_1bc6e6d0d4a7d526cf786f1f922a7789.bindPopup(popup_4f660ad75c6fdd29d2836b3f820de607)
+        ;
+
+        
+    
+    
+            circle_marker_1bc6e6d0d4a7d526cf786f1f922a7789.bindTooltip(
+                `<div>
+                     开封建业雅高铂尔曼酒店·露华轩中餐厅（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ad9b9796ae11d020e6c38c53352c8bd8 = L.circleMarker(
+                [34.8125275, 114.3163267],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_be49f56e3be6c54c304a50ef32e4b0ec = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_c34c92449f0b6ed28da721bf912f4bb3 = $(`<div id="html_c34c92449f0b6ed28da721bf912f4bb3" style="width: 100.0%; height: 100.0%;"><b>化三驴肉汤馆(总店)</b> <span style='color:#666'>(老字号·城西)</span><br>人均：32 元　评分：4.6（13）<br>招牌：化三驴肉汤、驴肉夹馍、饼丝、油饼、凉拌藕、驴肉丸子<br>标签：本地几十年老店<br>地址：金耀路首座时代（园林小区大门对面）<br>核验：地址 A / 价格 B；坐标：门店；来源：携程（11 条链接）</div>`)[0];
+                popup_be49f56e3be6c54c304a50ef32e4b0ec.setContent(html_c34c92449f0b6ed28da721bf912f4bb3);
+            
+        
+
+        circle_marker_ad9b9796ae11d020e6c38c53352c8bd8.bindPopup(popup_be49f56e3be6c54c304a50ef32e4b0ec)
+        ;
+
+        
+    
+    
+            circle_marker_ad9b9796ae11d020e6c38c53352c8bd8.bindTooltip(
+                `<div>
+                     化三驴肉汤馆(总店)（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1305df3193532fe3ecab21169d2bfec4 = L.circleMarker(
+                [34.797092, 114.307173],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_425db2d0e2a0bff3a890cd5bc191121d = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_b2fdb7aa81db9420bf4413f66756a178 = $(`<div id="html_b2fdb7aa81db9420bf4413f66756a178" style="width: 100.0%; height: 100.0%;"><b>四代祖传老陈黄焖鱼(维中后街店)</b> <span style='color:#666'>(正餐·开封)</span><br>人均：23 元　评分：4.4（7）<br>招牌：传统黄焖鱼四宝、黄焖茄子、葱油花卷、芝麻烧饼、杂面窝窝头、杂面花卷<br>标签：—<br>地址：内环东路中段125号<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（12 条链接）</div>`)[0];
+                popup_425db2d0e2a0bff3a890cd5bc191121d.setContent(html_b2fdb7aa81db9420bf4413f66756a178);
+            
+        
+
+        circle_marker_1305df3193532fe3ecab21169d2bfec4.bindPopup(popup_425db2d0e2a0bff3a890cd5bc191121d)
+        ;
+
+        
+    
+    
+            circle_marker_1305df3193532fe3ecab21169d2bfec4.bindTooltip(
+                `<div>
+                     四代祖传老陈黄焖鱼(维中后街店)（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_797ef420a931ccccbbfa447e61aaef5e = L.circleMarker(
+                [34.8027384, 114.3113389],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_176bfe3b3c5564a5cc78a7863427faf5 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_aaa685d22ffdfca4d8107ea5e437f71b = $(`<div id="html_aaa685d22ffdfca4d8107ea5e437f71b" style="width: 100.0%; height: 100.0%;"><b>西门郑羊双肠(大梁路店)</b> <span style='color:#666'>(老字号·大梁门)</span><br>人均：23 元　评分：4.3（8）<br>招牌：羊双肠、外腰、牛鞭、锅盔、羊油辣子、乌江榨菜装<br>标签：老字号<br>地址：大梁路1号<br>核验：地址 A / 价格 A；坐标：门牌；来源：携程（17 条链接）</div>`)[0];
+                popup_176bfe3b3c5564a5cc78a7863427faf5.setContent(html_aaa685d22ffdfca4d8107ea5e437f71b);
+            
+        
+
+        circle_marker_797ef420a931ccccbbfa447e61aaef5e.bindPopup(popup_176bfe3b3c5564a5cc78a7863427faf5)
+        ;
+
+        
+    
+    
+            circle_marker_797ef420a931ccccbbfa447e61aaef5e.bindTooltip(
+                `<div>
+                     西门郑羊双肠(大梁路店)（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cbef5f2604aa6f5d6a03dc39ed5d2187 = L.circleMarker(
+                [34.806269, 114.281495],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_8f8f0c187516fca581fd9450afcb68d5 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_13ef9ec80f172c7e3c83c5dfd93eace5 = $(`<div id="html_13ef9ec80f172c7e3c83c5dfd93eace5" style="width: 100.0%; height: 100.0%;"><b>宋园灌汤小笼包·央视报道品牌(黄河路店)</b> <span style='color:#666'>(老字号·城西)</span><br>人均：61 元　评分：4.3（4）<br>招牌：蟹黄汤包、传统肉包子、酸汤酥肉、石锅凉粉、石烹牛柳、锅贴豆腐<br>标签：老开封人口碑<br>地址：黄河大街星光天地对面<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（6 条链接）</div>`)[0];
+                popup_8f8f0c187516fca581fd9450afcb68d5.setContent(html_13ef9ec80f172c7e3c83c5dfd93eace5);
+            
+        
+
+        circle_marker_cbef5f2604aa6f5d6a03dc39ed5d2187.bindPopup(popup_8f8f0c187516fca581fd9450afcb68d5)
+        ;
+
+        
+    
+    
+            circle_marker_cbef5f2604aa6f5d6a03dc39ed5d2187.bindTooltip(
+                `<div>
+                     宋园灌汤小笼包·央视报道品牌(黄河路店)（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9bf33dcaee126e706a9faafe6efbafa0 = L.circleMarker(
+                [34.797822, 114.307279],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_46ca8407f6dc0951d82c083ab8ad3528 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_1cde411b80d88075e71dd64f93300d03 = $(`<div id="html_1cde411b80d88075e71dd64f93300d03" style="width: 100.0%; height: 100.0%;"><b>乡村酒馆(鼓楼店)</b> <span style='color:#666'>(正餐·鼓楼)</span><br>人均：48 元　评分：5（17）<br>招牌：鱼香茄龙、酱烧鲤鱼、乡村口味鸡、毛血旺、上海酱排、小笼包子<br>标签：—<br>地址：府前街与中山路北段交叉口向西130米路北<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（4 条链接）</div>`)[0];
+                popup_46ca8407f6dc0951d82c083ab8ad3528.setContent(html_1cde411b80d88075e71dd64f93300d03);
+            
+        
+
+        circle_marker_9bf33dcaee126e706a9faafe6efbafa0.bindPopup(popup_46ca8407f6dc0951d82c083ab8ad3528)
+        ;
+
+        
+    
+    
+            circle_marker_9bf33dcaee126e706a9faafe6efbafa0.bindTooltip(
+                `<div>
+                     乡村酒馆(鼓楼店)（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_451c973576f885b035f74da38859e613 = L.circleMarker(
+                [34.800609, 114.301195],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_1f07cb534bc9d9d69aa93f80f0b90904 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_147419439a4e4617b0964e897a76be62 = $(`<div id="html_147419439a4e4617b0964e897a76be62" style="width: 100.0%; height: 100.0%;"><b>邢家锅贴老店·非遗·开封菜(大梁门总店)</b> <span style='color:#666'>(老字号·大梁门)</span><br>人均：56 元　评分：4.1（25）<br>招牌：鲜肉韭黄锅贴、什锦素馅锅贴、羊肉炕馍、锅贴豆腐、炸八块、开封灌汤包<br>标签：开封人从小吃到大的‘国民美食’、本地人常去、老店<br>地址：西门大街98号（大梁门东50米路北）<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（10 条链接）</div>`)[0];
+                popup_1f07cb534bc9d9d69aa93f80f0b90904.setContent(html_147419439a4e4617b0964e897a76be62);
+            
+        
+
+        circle_marker_451c973576f885b035f74da38859e613.bindPopup(popup_1f07cb534bc9d9d69aa93f80f0b90904)
+        ;
+
+        
+    
+    
+            circle_marker_451c973576f885b035f74da38859e613.bindTooltip(
+                `<div>
+                     邢家锅贴老店·非遗·开封菜(大梁门总店)（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e2c4884e8a9ff4aac392231074940e44 = L.circleMarker(
+                [34.795752, 114.330804],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_3e1121643ca56dd22da51c3d6e77cd6f = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_fd3ca490c23d744cd0c9c72dfbadf9d1 = $(`<div id="html_fd3ca490c23d744cd0c9c72dfbadf9d1" style="width: 100.0%; height: 100.0%;"><b>李记五香豆沫</b> <span style='color:#666'>(汤馆早餐·西司)</span><br>人均：10 元　评分：4（3）<br>招牌：胡辣汤、豆沫、油条灌鸡蛋、鸡蛋圈、绿豆糊、蒸饺<br>标签：—<br>地址：丁角街2号<br>核验：地址 A / 价格 B；坐标：门牌；来源：携程（4 条链接）</div>`)[0];
+                popup_3e1121643ca56dd22da51c3d6e77cd6f.setContent(html_fd3ca490c23d744cd0c9c72dfbadf9d1);
+            
+        
+
+        circle_marker_e2c4884e8a9ff4aac392231074940e44.bindPopup(popup_3e1121643ca56dd22da51c3d6e77cd6f)
+        ;
+
+        
+    
+    
+            circle_marker_e2c4884e8a9ff4aac392231074940e44.bindTooltip(
+                `<div>
+                     李记五香豆沫（汤馆早餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1202ae4d9356674371352f7335435217 = L.circleMarker(
+                [34.806694, 114.281512],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_28c0ce27c0cb61369635ca073b70dee0 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_6034086bf5016e61ef87fa577a577617 = $(`<div id="html_6034086bf5016e61ef87fa577a577617" style="width: 100.0%; height: 100.0%;"><b>宋都禾源·灌汤包子(汉兴路直营店)</b> <span style='color:#666'>(老字号·城西)</span><br>人均：54 元　评分：4.2（5）<br>招牌：传统灌汤包（小笼）、特色鲈鱼、荷塘月色、功夫茄条、蘸汁锅贴豆腐、口袋饼羊肉<br>标签：老店<br>地址：黄河大街东段与汉兴路交叉口东北角<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（8 条链接）</div>`)[0];
+                popup_28c0ce27c0cb61369635ca073b70dee0.setContent(html_6034086bf5016e61ef87fa577a577617);
+            
+        
+
+        circle_marker_1202ae4d9356674371352f7335435217.bindPopup(popup_28c0ce27c0cb61369635ca073b70dee0)
+        ;
+
+        
+    
+    
+            circle_marker_1202ae4d9356674371352f7335435217.bindTooltip(
+                `<div>
+                     宋都禾源·灌汤包子(汉兴路直营店)（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b70c0b44583f6d6af2b2d34851ca3d3d = L.circleMarker(
+                [34.797934, 114.307682],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_bd2b32cbc00b5533d18d64bb3c8426b6 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_05b4600d3c3232aac24d5b24db200399 = $(`<div id="html_05b4600d3c3232aac24d5b24db200399" style="width: 100.0%; height: 100.0%;"><b>宋风雅宴·宋文化地标餐厅(双龙巷店)</b> <span style='color:#666'>(汤馆早餐·鼓楼)</span><br>人均：80 元　评分：5（7）<br>招牌：东坡回赠肉、酱烧黄河鲤鱼、榴莲汴京烤鸭、虹桥羊排、清照酥茄子、汴京烤鸭灌汤包<br>标签：—<br>地址：双龙巷历史文化步行街A7号院<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（4 条链接）</div>`)[0];
+                popup_bd2b32cbc00b5533d18d64bb3c8426b6.setContent(html_05b4600d3c3232aac24d5b24db200399);
+            
+        
+
+        circle_marker_b70c0b44583f6d6af2b2d34851ca3d3d.bindPopup(popup_bd2b32cbc00b5533d18d64bb3c8426b6)
+        ;
+
+        
+    
+    
+            circle_marker_b70c0b44583f6d6af2b2d34851ca3d3d.bindTooltip(
+                `<div>
+                     宋风雅宴·宋文化地标餐厅(双龙巷店)（汤馆早餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1fead8293c9947cf13138a9ded3ae908 = L.circleMarker(
+                [34.7971407, 114.3414424],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_f7bed780dfbe80a1d1512b6929cf7e55 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_4c748c6665ce14f7d0e6a94ecbf0097a = $(`<div id="html_4c748c6665ce14f7d0e6a94ecbf0097a" style="width: 100.0%; height: 100.0%;"><b>张记逍遥胡辣汤(大坑沿街店)</b> <span style='color:#666'>(老字号·西司)</span><br>人均：11 元　评分：5（3）<br>招牌：煎包、葱油饼、肉胡辣汤、牛肉优质胡辣汤、鸡蛋袋、豆腐脑<br>标签：本地人私藏<br>地址：西司门街道大坑沿街80号(省府前街与大坑沿街交叉口向北150米路东)<br>核验：地址 A / 价格 A；坐标：门牌；来源：携程（4 条链接）</div>`)[0];
+                popup_f7bed780dfbe80a1d1512b6929cf7e55.setContent(html_4c748c6665ce14f7d0e6a94ecbf0097a);
+            
+        
+
+        circle_marker_1fead8293c9947cf13138a9ded3ae908.bindPopup(popup_f7bed780dfbe80a1d1512b6929cf7e55)
+        ;
+
+        
+    
+    
+            circle_marker_1fead8293c9947cf13138a9ded3ae908.bindTooltip(
+                `<div>
+                     张记逍遥胡辣汤(大坑沿街店)（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b96b931f1265397b99ceccbbe2d09b81 = L.circleMarker(
+                [34.811056, 114.309196],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_2e6e55fcc620af3eb136a77ac80a6f9a = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_86d49a6226e0477215c21fcfbf35b39e = $(`<div id="html_86d49a6226e0477215c21fcfbf35b39e" style="width: 100.0%; height: 100.0%;"><b>孙羊正店</b> <span style='color:#666'>(老字号·龙亭)</span><br>人均：59 元　评分：4.5（19）<br>招牌：开封小笼包、花雕神仙鸡、鸡蛋灌饼、黄河鲤鱼焙面、涮牛肚、石锅炒凉粉<br>标签：老字号<br>地址：龙亭区内顺城路清明上河园内<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（6 条链接）</div>`)[0];
+                popup_2e6e55fcc620af3eb136a77ac80a6f9a.setContent(html_86d49a6226e0477215c21fcfbf35b39e);
+            
+        
+
+        circle_marker_b96b931f1265397b99ceccbbe2d09b81.bindPopup(popup_2e6e55fcc620af3eb136a77ac80a6f9a)
+        ;
+
+        
+    
+    
+            circle_marker_b96b931f1265397b99ceccbbe2d09b81.bindTooltip(
+                `<div>
+                     孙羊正店（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7de538740895189064173983eb43f2af = L.circleMarker(
+                [34.796759, 114.308104],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_85632ac24635a873109231e2f41fc656 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_ab23bb4e9f4787f1b45358bcce48705d = $(`<div id="html_ab23bb4e9f4787f1b45358bcce48705d" style="width: 100.0%; height: 100.0%;"><b>梅利汴京烤鸭•开封豫菜地标店(东司门店)</b> <span style='color:#666'>(正餐·开封)</span><br>人均：57 元　评分：5（18）<br>招牌：汴京果木烤鸭、开封灌汤小笼包、鲤鱼焙面、炸八块、红烧大鲤鱼、特色炒凉粉<br>标签：—<br>地址：解放路与曹门大街交叉口东60米路南<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（2 条链接）</div>`)[0];
+                popup_85632ac24635a873109231e2f41fc656.setContent(html_ab23bb4e9f4787f1b45358bcce48705d);
+            
+        
+
+        circle_marker_7de538740895189064173983eb43f2af.bindPopup(popup_85632ac24635a873109231e2f41fc656)
+        ;
+
+        
+    
+    
+            circle_marker_7de538740895189064173983eb43f2af.bindTooltip(
+                `<div>
+                     梅利汴京烤鸭•开封豫菜地标店(东司门店)（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fc852794d8299f4f7d0e56c3ea8fae15 = L.circleMarker(
+                [34.809977, 114.309639],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_43120c629d7d432824ba99d87ec4d563 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_163495e03435c2d59ad33a21462a1617 = $(`<div id="html_163495e03435c2d59ad33a21462a1617" style="width: 100.0%; height: 100.0%;"><b>大兴街扣碗包子馆</b> <span style='color:#666'>(老字号·龙亭)</span><br>人均：38 元　评分：4.5（2）<br>招牌：小笼包、素包子、肘子扣碗、烧猪皮、腐乳肉、芥菜肉<br>标签：老开封市井烟火气、老开封烟火气<br>地址：大兴街道北仁义胡同2号(西门社区卫生服务站旁)<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（3 条链接）</div>`)[0];
+                popup_43120c629d7d432824ba99d87ec4d563.setContent(html_163495e03435c2d59ad33a21462a1617);
+            
+        
+
+        circle_marker_fc852794d8299f4f7d0e56c3ea8fae15.bindPopup(popup_43120c629d7d432824ba99d87ec4d563)
+        ;
+
+        
+    
+    
+            circle_marker_fc852794d8299f4f7d0e56c3ea8fae15.bindTooltip(
+                `<div>
+                     大兴街扣碗包子馆（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_43a9766d2fd235913fff2f137d7cb8e2 = L.circleMarker(
+                [34.806374, 114.281693],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_25ffb4001a39005d5315dfeb997535ca = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_f8f21d7d3609131d068acd171ca67af2 = $(`<div id="html_f8f21d7d3609131d068acd171ca67af2" style="width: 100.0%; height: 100.0%;"><b>黄家老店·非遗灌汤包(晋安路店)</b> <span style='color:#666'>(老字号·城西)</span><br>人均：59 元　评分：4.4（161）<br>招牌：灌汤包子、鲤鱼焙面、锅贴豆腐、汴京杏仁茶、桶子鸡、铁板凉粉<br>标签：非遗<br>地址：城西街道晋安路中段宏泰怡园1号楼底商(武夷夜市南头)<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（7 条链接）</div>`)[0];
+                popup_25ffb4001a39005d5315dfeb997535ca.setContent(html_f8f21d7d3609131d068acd171ca67af2);
+            
+        
+
+        circle_marker_43a9766d2fd235913fff2f137d7cb8e2.bindPopup(popup_25ffb4001a39005d5315dfeb997535ca)
+        ;
+
+        
+    
+    
+            circle_marker_43a9766d2fd235913fff2f137d7cb8e2.bindTooltip(
+                `<div>
+                     黄家老店·非遗灌汤包(晋安路店)（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_da7f6bbb7d7512e290f927cd5416c5d3 = L.circleMarker(
+                [34.7948321, 114.3368947],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_64a52dc0c46c17f1c040cf57f132bde3 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_20efe7eef427a4296e428a1808eed290 = $(`<div id="html_20efe7eef427a4296e428a1808eed290" style="width: 100.0%; height: 100.0%;"><b>西司广场夜市</b> <span style='color:#666'>(夜市摊·包公祠)</span><br>人均：37 元　评分：4.2（261）<br>招牌：锡纸花甲粉、涮牛肚、灌汤包子、臭豆腐、杏仁茶、羊肉炕馍<br>标签：—<br>地址：向阳路开封市第三十三中学对面<br>核验：地址 B / 价格 B；坐标：门店；来源：携程（4 条链接）</div>`)[0];
+                popup_64a52dc0c46c17f1c040cf57f132bde3.setContent(html_20efe7eef427a4296e428a1808eed290);
+            
+        
+
+        circle_marker_da7f6bbb7d7512e290f927cd5416c5d3.bindPopup(popup_64a52dc0c46c17f1c040cf57f132bde3)
+        ;
+
+        
+    
+    
+            circle_marker_da7f6bbb7d7512e290f927cd5416c5d3.bindTooltip(
+                `<div>
+                     西司广场夜市（夜市摊）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_383adb8c562c0c31cd97f873fc25cb7d = L.circleMarker(
+                [34.805735, 114.281843],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_105320ddc41bef99b0a64c485d86933d = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_7fa554902b605ee6c9f57b17f36dfbd5 = $(`<div id="html_7fa554902b605ee6c9f57b17f36dfbd5" style="width: 100.0%; height: 100.0%;"><b>宋都禾源·灌汤包子(金祥路直营店)</b> <span style='color:#666'>(小吃快餐·城西)</span><br>人均：54 元　评分：4（5）<br>招牌：传统灌汤包（小笼）、功夫茄子、招牌茄汁鲈鱼、虾仁包子、蘸汁锅贴豆腐、桶子鸡<br>标签：—<br>地址：金祥路金鼎立都北门西行20米路南<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（1 条链接）</div>`)[0];
+                popup_105320ddc41bef99b0a64c485d86933d.setContent(html_7fa554902b605ee6c9f57b17f36dfbd5);
+            
+        
+
+        circle_marker_383adb8c562c0c31cd97f873fc25cb7d.bindPopup(popup_105320ddc41bef99b0a64c485d86933d)
+        ;
+
+        
+    
+    
+            circle_marker_383adb8c562c0c31cd97f873fc25cb7d.bindTooltip(
+                `<div>
+                     宋都禾源·灌汤包子(金祥路直营店)（小吃快餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_18eb8e50e08882b380870e167eafa345 = L.circleMarker(
+                [34.810625, 114.310021],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_b2382a0a98b19f61df459016e073dd02 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_63123ea62a61bc16c8ad2ac26752f83b = $(`<div id="html_63123ea62a61bc16c8ad2ac26752f83b" style="width: 100.0%; height: 100.0%;"><b>马豫兴(宋都御街店)</b> <span style='color:#666'>(老字号·龙亭)</span><br>人均：42 元　评分：5（5）<br>招牌：桶子鸡、马豫兴桶子鸡、百年白记花生糕、桶子鸡鸡爪、麻辣花生、芝麻片<br>标签：老店<br>地址：龙亭区宋都御街开封东京宾馆隔壁<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（2 条链接）</div>`)[0];
+                popup_b2382a0a98b19f61df459016e073dd02.setContent(html_63123ea62a61bc16c8ad2ac26752f83b);
+            
+        
+
+        circle_marker_18eb8e50e08882b380870e167eafa345.bindPopup(popup_b2382a0a98b19f61df459016e073dd02)
+        ;
+
+        
+    
+    
+            circle_marker_18eb8e50e08882b380870e167eafa345.bindTooltip(
+                `<div>
+                     马豫兴(宋都御街店)（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e8a8737c2063e8fc8219ab096a3298d2 = L.circleMarker(
+                [34.817567, 114.348239],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_cf045be043fc1f44a5940c908509aba4 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_cf350c8326c37b4bdede5a1fc53becb7 = $(`<div id="html_cf350c8326c37b4bdede5a1fc53becb7" style="width: 100.0%; height: 100.0%;"><b>中兴楼(汴京路店)</b> <span style='color:#666'>(正餐·铁塔)</span><br>人均：76 元　评分：4.5（56）<br>招牌：塌锅牛肉、鲤鱼焙面、炸八件、滋补烩面、三狠汤、炒红薯泥<br>标签：—<br>地址：顺河回族区汴京路43号(京公园旁西30米)<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（1 条链接）</div>`)[0];
+                popup_cf045be043fc1f44a5940c908509aba4.setContent(html_cf350c8326c37b4bdede5a1fc53becb7);
+            
+        
+
+        circle_marker_e8a8737c2063e8fc8219ab096a3298d2.bindPopup(popup_cf045be043fc1f44a5940c908509aba4)
+        ;
+
+        
+    
+    
+            circle_marker_e8a8737c2063e8fc8219ab096a3298d2.bindTooltip(
+                `<div>
+                     中兴楼(汴京路店)（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_60859a7b2cd0422fdc47f7aa2e72c420 = L.circleMarker(
+                [34.800349, 114.302156],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_2875ad282b8e527619e1f3df1e32ba20 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_26192ff679d1b711f0b45f877c843012 = $(`<div id="html_26192ff679d1b711f0b45f877c843012" style="width: 100.0%; height: 100.0%;"><b>楼中楼酒店(汴梁小宋城店)</b> <span style='color:#666'>(汤馆早餐·大梁门)</span><br>人均：61 元　评分：4.7（99）<br>招牌：开封杏仁茶、铁板炒凉粉、红薯泥、鲤鱼焙面、羊肉炕馍、开封鸡血汤<br>标签：—<br>地址：大梁路汴梁小宋城小吃城一楼擂台东侧6号7号直达电梯<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（1 条链接）</div>`)[0];
+                popup_2875ad282b8e527619e1f3df1e32ba20.setContent(html_26192ff679d1b711f0b45f877c843012);
+            
+        
+
+        circle_marker_60859a7b2cd0422fdc47f7aa2e72c420.bindPopup(popup_2875ad282b8e527619e1f3df1e32ba20)
+        ;
+
+        
+    
+    
+            circle_marker_60859a7b2cd0422fdc47f7aa2e72c420.bindTooltip(
+                `<div>
+                     楼中楼酒店(汴梁小宋城店)（汤馆早餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_07b3f3d620c8443f7f6aa1eaa0a15cbb = L.circleMarker(
+                [34.8242693, 114.3709506],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_9b3a9a04cb6f3e40cd080b6c269eff2f = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_626e1870b8f612dda18382f502e7630c = $(`<div id="html_626e1870b8f612dda18382f502e7630c" style="width: 100.0%; height: 100.0%;"><b>邢家锅贴老店(苹果园店)</b> <span style='color:#666'>(小吃快餐·铁塔)</span><br>人均：53 元　评分：4.3（18）<br>招牌：猪肉韭黄馅锅贴、传统红烧鲤鱼、绿豆沙、鸡丝荞面、炒红薯泥、黑椒肉柳<br>标签：—<br>地址：东环北路40号<br>核验：地址 A / 价格 B；坐标：门牌；来源：携程（2 条链接）</div>`)[0];
+                popup_9b3a9a04cb6f3e40cd080b6c269eff2f.setContent(html_626e1870b8f612dda18382f502e7630c);
+            
+        
+
+        circle_marker_07b3f3d620c8443f7f6aa1eaa0a15cbb.bindPopup(popup_9b3a9a04cb6f3e40cd080b6c269eff2f)
+        ;
+
+        
+    
+    
+            circle_marker_07b3f3d620c8443f7f6aa1eaa0a15cbb.bindTooltip(
+                `<div>
+                     邢家锅贴老店(苹果园店)（小吃快餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d4cd7f8fb20c644901f6ef89cb749020 = L.circleMarker(
+                [34.7725296, 114.3400372],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_0c05d61a65b91789305e50a0197f1fcb = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_7f7d9b27bb61ba26b718661d7962b78d = $(`<div id="html_7f7d9b27bb61ba26b718661d7962b78d" style="width: 100.0%; height: 100.0%;"><b>化三驴肉汤馆老店</b> <span style='color:#666'>(汤馆早餐·禹王台)</span><br>人均：32 元　评分：4（10）<br>招牌：化三驴肉汤、饼丝、五香驴肉、特色驴肉火烧、板驴肠、白菜心<br>标签：—<br>地址：河南省开封市禹王台区中州国控新城11号楼<br>核验：地址 B / 价格 B；坐标：门店；来源：携程（1 条链接）</div>`)[0];
+                popup_0c05d61a65b91789305e50a0197f1fcb.setContent(html_7f7d9b27bb61ba26b718661d7962b78d);
+            
+        
+
+        circle_marker_d4cd7f8fb20c644901f6ef89cb749020.bindPopup(popup_0c05d61a65b91789305e50a0197f1fcb)
+        ;
+
+        
+    
+    
+            circle_marker_d4cd7f8fb20c644901f6ef89cb749020.bindTooltip(
+                `<div>
+                     化三驴肉汤馆老店（汤馆早餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ed8cd58b130af4c4c929603daf7fa84e = L.circleMarker(
+                [34.797303, 114.306862],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_5f6739173e7fa1b1820860112168f041 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_85c073082ae642e357136bcd97bdd6f4 = $(`<div id="html_85c073082ae642e357136bcd97bdd6f4" style="width: 100.0%; height: 100.0%;"><b>老村寨·农家菜·灌汤包(鼓楼店)</b> <span style='color:#666'>(正餐·鼓楼)</span><br>人均：55 元　评分：4.6（8）<br>招牌：老村寨酱焖鲤鱼、风铃茄子、老村寨酱焖鸡、锅巴香辣虾、干锅花菜、石磨豆腐<br>标签：—<br>地址：鼓楼区解放路国家电网充电站对面南50米<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：携程（1 条链接）</div>`)[0];
+                popup_5f6739173e7fa1b1820860112168f041.setContent(html_85c073082ae642e357136bcd97bdd6f4);
+            
+        
+
+        circle_marker_ed8cd58b130af4c4c929603daf7fa84e.bindPopup(popup_5f6739173e7fa1b1820860112168f041)
+        ;
+
+        
+    
+    
+            circle_marker_ed8cd58b130af4c4c929603daf7fa84e.bindTooltip(
+                `<div>
+                     老村寨·农家菜·灌汤包(鼓楼店)（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dab851b8ad971721ff7a686b061f5521 = L.circleMarker(
+                [34.796865, 114.3525062],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_f5e6661c3101fc912d1409c00595bbe9 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_28d3ee8c5b27cc230cb89661739a2bf4 = $(`<div id="html_28d3ee8c5b27cc230cb89661739a2bf4" style="width: 100.0%; height: 100.0%;"><b>胖饺儿(徐府街店)</b> <span style='color:#666'>(正餐·开封)</span><br>人均：47 元　评分：—（47）<br>招牌：桶子鸡、鲤鱼焙面、锅贴豆腐、汴梁炒凉粉、炸八块、地皮炒鸡蛋<br>标签：—<br>地址：徐府街山陕甘会馆斜对面<br>核验：地址 B / 价格 B；坐标：门店；来源：携程（1 条链接）</div>`)[0];
+                popup_f5e6661c3101fc912d1409c00595bbe9.setContent(html_28d3ee8c5b27cc230cb89661739a2bf4);
+            
+        
+
+        circle_marker_dab851b8ad971721ff7a686b061f5521.bindPopup(popup_f5e6661c3101fc912d1409c00595bbe9)
+        ;
+
+        
+    
+    
+            circle_marker_dab851b8ad971721ff7a686b061f5521.bindTooltip(
+                `<div>
+                     胖饺儿(徐府街店)（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5d43377d81a56682396d759d1238ff40 = L.circleMarker(
+                [34.7968458, 114.3529637],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_784b133d3a107195a35c52badb31fe04 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_ecd41126a28d604a2c9ab7ab8b993398 = $(`<div id="html_ecd41126a28d604a2c9ab7ab8b993398" style="width: 100.0%; height: 100.0%;"><b>慈民斋桶子鸡老店(徐府街店)</b> <span style='color:#666'>(小吃快餐·开封)</span><br>人均：41 元　评分：4（7）<br>招牌：鲜卤桶子鸡、鸡爪、鲜卤鸡肠、面涌花生米、粽子、鲜卤鸡翅<br>标签：—<br>地址：徐府街与中山路交叉口向东200米路南（山陕甘会馆对面）<br>核验：地址 B / 价格 B；坐标：门店；来源：携程（1 条链接）</div>`)[0];
+                popup_784b133d3a107195a35c52badb31fe04.setContent(html_ecd41126a28d604a2c9ab7ab8b993398);
+            
+        
+
+        circle_marker_5d43377d81a56682396d759d1238ff40.bindPopup(popup_784b133d3a107195a35c52badb31fe04)
+        ;
+
+        
+    
+    
+            circle_marker_5d43377d81a56682396d759d1238ff40.bindTooltip(
+                `<div>
+                     慈民斋桶子鸡老店(徐府街店)（小吃快餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cd2a2d798f5badfd9d47525405a645ac = L.circleMarker(
+                [34.7936146, 114.364204],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_a401e095dae63c3b2f8f9db3ed1f9720 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_ef5eec48b8765201994315d4f3b87b00 = $(`<div id="html_ef5eec48b8765201994315d4f3b87b00" style="width: 100.0%; height: 100.0%;"><b>赵家名吃四味烩菜(东大寺门食品街店)</b> <span style='color:#666'>(汤馆早餐·寺门)</span><br>人均：21 元　评分：4.5（2）<br>招牌：锅盔、羊肉汤、面筋、四味烩菜、炖白肉、牛肉丸子<br>标签：—<br>地址：河南省开封市顺河回族区穆家桥六号楼东第一间门面房<br>核验：地址 B / 价格 B；坐标：门店；来源：携程（1 条链接）</div>`)[0];
+                popup_a401e095dae63c3b2f8f9db3ed1f9720.setContent(html_ef5eec48b8765201994315d4f3b87b00);
+            
+        
+
+        circle_marker_cd2a2d798f5badfd9d47525405a645ac.bindPopup(popup_a401e095dae63c3b2f8f9db3ed1f9720)
+        ;
+
+        
+    
+    
+            circle_marker_cd2a2d798f5badfd9d47525405a645ac.bindTooltip(
+                `<div>
+                     赵家名吃四味烩菜(东大寺门食品街店)（汤馆早餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_554affe606a51c24d9efaa06a9728479 = L.circleMarker(
+                [34.7896019, 114.305899],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_31a1edf52565bd1b65f25cbbf0e0badd = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_be868f082f5aa91d8396fa27ca1c95ff = $(`<div id="html_be868f082f5aa91d8396fa27ca1c95ff" style="width: 100.0%; height: 100.0%;"><b>化三驴肉汤老总店</b> <span style='color:#666'>(汤馆早餐·城西)</span><br>人均：31 元　评分：3.8（5）<br>招牌：精品驴肉汤、纯手工饼丝、化三驴肉火烧、白菜心、五香驴板肠、驴皮火烧<br>标签：—<br>地址：汉兴路与金明东街交口南100米格林公馆<br>核验：地址 B / 价格 B；坐标：门店；来源：携程（1 条链接）</div>`)[0];
+                popup_31a1edf52565bd1b65f25cbbf0e0badd.setContent(html_be868f082f5aa91d8396fa27ca1c95ff);
+            
+        
+
+        circle_marker_554affe606a51c24d9efaa06a9728479.bindPopup(popup_31a1edf52565bd1b65f25cbbf0e0badd)
+        ;
+
+        
+    
+    
+            circle_marker_554affe606a51c24d9efaa06a9728479.bindTooltip(
+                `<div>
+                     化三驴肉汤老总店（汤馆早餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3cf5bcc41e621d1f1c89c929719638af = L.circleMarker(
+                [34.797026, 114.307629],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_7bb8b1f45beb6a633104c8545a59f305 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_7ab3095161ab0e9f952de499267f4d80 = $(`<div id="html_7ab3095161ab0e9f952de499267f4d80" style="width: 100.0%; height: 100.0%;"><b>第一楼</b> <span style='color:#666'>(老字号·鼓楼)</span><br>人均：56 元　评分：—（0）<br>招牌：三狠汤、灌汤包、灌汤包（鲜猪肉馅）、特色套餐、鲤鱼焙面、小笼包<br>标签：《舌尖上的中国》拍摄地、中华老字号<br>地址：鼓楼区寺后街8号; 寺后街中段，鼓楼广场附近，大门楼<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：文章（5 条链接）</div>`)[0];
+                popup_7bb8b1f45beb6a633104c8545a59f305.setContent(html_7ab3095161ab0e9f952de499267f4d80);
+            
+        
+
+        circle_marker_3cf5bcc41e621d1f1c89c929719638af.bindPopup(popup_7bb8b1f45beb6a633104c8545a59f305)
+        ;
+
+        
+    
+    
+            circle_marker_3cf5bcc41e621d1f1c89c929719638af.bindTooltip(
+                `<div>
+                     第一楼（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_61e9b7447db57002d55d3f22c8f02a5f = L.circleMarker(
+                [34.802318, 114.3077],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_eb8ec6122c34681b495bfb1018bdb714 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_c6bc1b5536dfc47611c428ca5ec2d176 = $(`<div id="html_c6bc1b5536dfc47611c428ca5ec2d176" style="width: 100.0%; height: 100.0%;"><b>大梁包子馆</b> <span style='color:#666'>(小吃快餐·书店街)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：稀饭、肉包子、蒸食类、酸菜包子<br>标签：—<br>地址：鼓楼往北一点的书店街<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（2 条链接）</div>`)[0];
+                popup_eb8ec6122c34681b495bfb1018bdb714.setContent(html_c6bc1b5536dfc47611c428ca5ec2d176);
+            
+        
+
+        circle_marker_61e9b7447db57002d55d3f22c8f02a5f.bindPopup(popup_eb8ec6122c34681b495bfb1018bdb714)
+        ;
+
+        
+    
+    
+            circle_marker_61e9b7447db57002d55d3f22c8f02a5f.bindTooltip(
+                `<div>
+                     大梁包子馆（小吃快餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3c95d3d6c60980d592ee9f8f42336a40 = L.circleMarker(
+                [34.7988141, 114.3326174],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_80ecbb9210998999dee422fcdb342470 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_7e0f846913c1946035b31d55a186ad09 = $(`<div id="html_7e0f846913c1946035b31d55a186ad09" style="width: 100.0%; height: 100.0%;"><b>豪德驴肉汤</b> <span style='color:#666'>(老字号·西司)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：凉拌驴板肠、凉拌驴肉、饼丝、驴肉汤<br>标签：老店<br>地址：封鼓楼区西司门街道万善街6号楼<br>核验：地址 B / 价格 C；坐标：门牌；来源：文章（2 条链接）</div>`)[0];
+                popup_80ecbb9210998999dee422fcdb342470.setContent(html_7e0f846913c1946035b31d55a186ad09);
+            
+        
+
+        circle_marker_3c95d3d6c60980d592ee9f8f42336a40.bindPopup(popup_80ecbb9210998999dee422fcdb342470)
+        ;
+
+        
+    
+    
+            circle_marker_3c95d3d6c60980d592ee9f8f42336a40.bindTooltip(
+                `<div>
+                     豪德驴肉汤（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7ce719e223fa874512c19bf7eaa7851d = L.circleMarker(
+                [34.794708, 114.337478],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_03056d89c752d81e3d67462d200eed1a = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_cf73490696e44b8abb88b17aa8791890 = $(`<div id="html_cf73490696e44b8abb88b17aa8791890" style="width: 100.0%; height: 100.0%;"><b>赵家四味烩菜</b> <span style='color:#666'>(汤馆早餐·西司)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：其他、酥肉、面筋、黄花菜和丸子<br>标签：—<br>地址：丁角街的青石板路两侧<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（2 条链接）</div>`)[0];
+                popup_03056d89c752d81e3d67462d200eed1a.setContent(html_cf73490696e44b8abb88b17aa8791890);
+            
+        
+
+        circle_marker_7ce719e223fa874512c19bf7eaa7851d.bindPopup(popup_03056d89c752d81e3d67462d200eed1a)
+        ;
+
+        
+    
+    
+            circle_marker_7ce719e223fa874512c19bf7eaa7851d.bindTooltip(
+                `<div>
+                     赵家四味烩菜（汤馆早餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_87003c0c1bc6519fc059bd0b4cf26f46 = L.circleMarker(
+                [34.798218, 114.308036],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_cb27114755acddefff0aa3614720b92b = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_1f22c0e048e3e238df41a9d4fb6b43fd = $(`<div id="html_1f22c0e048e3e238df41a9d4fb6b43fd" style="width: 100.0%; height: 100.0%;"><b>马家焖烤鸡腿饼</b> <span style='color:#666'>(夜市摊·鼓楼)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：焖烤鸡腿饼<br>标签：—<br>地址：鼓楼广场西侧的徐府街<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（2 条链接）</div>`)[0];
+                popup_cb27114755acddefff0aa3614720b92b.setContent(html_1f22c0e048e3e238df41a9d4fb6b43fd);
+            
+        
+
+        circle_marker_87003c0c1bc6519fc059bd0b4cf26f46.bindPopup(popup_cb27114755acddefff0aa3614720b92b)
+        ;
+
+        
+    
+    
+            circle_marker_87003c0c1bc6519fc059bd0b4cf26f46.bindTooltip(
+                `<div>
+                     马家焖烤鸡腿饼（夜市摊）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_befa32afdf0786df03aa277dec255ba4 = L.circleMarker(
+                [34.7975, 114.308453],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_9b3b88d8728aecd381cdb80e3ebb3f8b = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_1ff8e69341af14939bede12db6c3d247 = $(`<div id="html_1ff8e69341af14939bede12db6c3d247" style="width: 100.0%; height: 100.0%;"><b>一品楼</b> <span style='color:#666'>(正餐·鼓楼)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：桶子鸡、灌汤包（荤馅、素馅、虾仁馅）、炸八块、锅塌豆腐、鲤鱼焙面<br>标签：—<br>地址：鼓楼区观前街15号延庆观向西50米路南<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_9b3b88d8728aecd381cdb80e3ebb3f8b.setContent(html_1ff8e69341af14939bede12db6c3d247);
+            
+        
+
+        circle_marker_befa32afdf0786df03aa277dec255ba4.bindPopup(popup_9b3b88d8728aecd381cdb80e3ebb3f8b)
+        ;
+
+        
+    
+    
+            circle_marker_befa32afdf0786df03aa277dec255ba4.bindTooltip(
+                `<div>
+                     一品楼（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7d5bc5958f327eaecf6088feec882f45 = L.circleMarker(
+                [34.80108, 114.30203],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_225816927325d944f9f8524264cc6a32 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_226110a43edadfdbf9e90b8c6e68215b = $(`<div id="html_226110a43edadfdbf9e90b8c6e68215b" style="width: 100.0%; height: 100.0%;"><b>利娜家杏仁茶</b> <span style='color:#666'>(特产·大梁门)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：传统牛奶雪花酪、利娜家招牌杏仁茶<br>标签：—<br>地址：龙亭区大梁路大梁门向西50米路<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_225816927325d944f9f8524264cc6a32.setContent(html_226110a43edadfdbf9e90b8c6e68215b);
+            
+        
+
+        circle_marker_7d5bc5958f327eaecf6088feec882f45.bindPopup(popup_225816927325d944f9f8524264cc6a32)
+        ;
+
+        
+    
+    
+            circle_marker_7d5bc5958f327eaecf6088feec882f45.bindTooltip(
+                `<div>
+                     利娜家杏仁茶（特产）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d7a45b8b0c3d3fd967c7948b6a45e663 = L.circleMarker(
+                [34.797341, 114.308712],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_836fd1de5a115ae831b3e1ba4f2b8f21 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_881dd78e6a01641880e7df30c8d3b100 = $(`<div id="html_881dd78e6a01641880e7df30c8d3b100" style="width: 100.0%; height: 100.0%;"><b>华阳春</b> <span style='color:#666'>(正餐·开封)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：—<br>标签：—<br>地址：一马路<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_836fd1de5a115ae831b3e1ba4f2b8f21.setContent(html_881dd78e6a01641880e7df30c8d3b100);
+            
+        
+
+        circle_marker_d7a45b8b0c3d3fd967c7948b6a45e663.bindPopup(popup_836fd1de5a115ae831b3e1ba4f2b8f21)
+        ;
+
+        
+    
+    
+            circle_marker_d7a45b8b0c3d3fd967c7948b6a45e663.bindTooltip(
+                `<div>
+                     华阳春（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_361469c9e2be4af2295a8fb83522941a = L.circleMarker(
+                [34.797386, 114.30682],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_f3f9e940be06eb24407a41466dde5276 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_7f5add4848fcd24e37fc5605374f989d = $(`<div id="html_7f5add4848fcd24e37fc5605374f989d" style="width: 100.0%; height: 100.0%;"><b>又一新</b> <span style='color:#666'>(正餐·鼓楼)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：小笼包、扒广肚、炸八块、羊肉炕馍、锅贴豆腐、鲤鱼焙面<br>标签：—<br>地址：鼓楼区相国寺街道寺后街23号(汉庭酒店2楼)<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_f3f9e940be06eb24407a41466dde5276.setContent(html_7f5add4848fcd24e37fc5605374f989d);
+            
+        
+
+        circle_marker_361469c9e2be4af2295a8fb83522941a.bindPopup(popup_f3f9e940be06eb24407a41466dde5276)
+        ;
+
+        
+    
+    
+            circle_marker_361469c9e2be4af2295a8fb83522941a.bindTooltip(
+                `<div>
+                     又一新（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_574a78d6065546bbea8261ae2e88f80c = L.circleMarker(
+                [34.805737, 114.281119],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_f28ff42c81ea55af9279fcab0f2d707d = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_dfd2e2f2ddeb1c98908653648b6f4f37 = $(`<div id="html_dfd2e2f2ddeb1c98908653648b6f4f37" style="width: 100.0%; height: 100.0%;"><b>宋园灌汤包</b> <span style='color:#666'>(老字号·城西)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：灌汤包（蟹黄汤包、黄酒冻）<br>标签：央视报道<br>地址：晋安路<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_f28ff42c81ea55af9279fcab0f2d707d.setContent(html_dfd2e2f2ddeb1c98908653648b6f4f37);
+            
+        
+
+        circle_marker_574a78d6065546bbea8261ae2e88f80c.bindPopup(popup_f28ff42c81ea55af9279fcab0f2d707d)
+        ;
+
+        
+    
+    
+            circle_marker_574a78d6065546bbea8261ae2e88f80c.bindTooltip(
+                `<div>
+                     宋园灌汤包（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8e241048997d943cc0fa8947e0020ed7 = L.circleMarker(
+                [34.797682, 114.308338],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_ac7522c7c1501af1eece8c4e2cbf844d = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_17b6c122ebcdda8b19027d85a28e054b = $(`<div id="html_17b6c122ebcdda8b19027d85a28e054b" style="width: 100.0%; height: 100.0%;"><b>小墩州桥胡辣汤老店</b> <span style='color:#666'>(老字号·开封)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：素水煎包、羊肉胡辣汤<br>标签：本地人夜游后必来<br>地址：州桥旁老巷<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_ac7522c7c1501af1eece8c4e2cbf844d.setContent(html_17b6c122ebcdda8b19027d85a28e054b);
+            
+        
+
+        circle_marker_8e241048997d943cc0fa8947e0020ed7.bindPopup(popup_ac7522c7c1501af1eece8c4e2cbf844d)
+        ;
+
+        
+    
+    
+            circle_marker_8e241048997d943cc0fa8947e0020ed7.bindTooltip(
+                `<div>
+                     小墩州桥胡辣汤老店（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0e928b320528d0cd4504a69f6e7f2a30 = L.circleMarker(
+                [34.797, 114.307548],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_3285041fdb2dc1bf178c6c0fb3cd0a29 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_ee837231fb0f5ca10916f18ebbb64760 = $(`<div id="html_ee837231fb0f5ca10916f18ebbb64760" style="width: 100.0%; height: 100.0%;"><b>小有天饭庄</b> <span style='color:#666'>(正餐·鼓楼)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：—<br>标签：—<br>地址：德化街<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_3285041fdb2dc1bf178c6c0fb3cd0a29.setContent(html_ee837231fb0f5ca10916f18ebbb64760);
+            
+        
+
+        circle_marker_0e928b320528d0cd4504a69f6e7f2a30.bindPopup(popup_3285041fdb2dc1bf178c6c0fb3cd0a29)
+        ;
+
+        
+    
+    
+            circle_marker_0e928b320528d0cd4504a69f6e7f2a30.bindTooltip(
+                `<div>
+                     小有天饭庄（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b6332a56a70371d073aeb405f344c458 = L.circleMarker(
+                [34.797164, 114.307218],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_3a5441bb5cdc3d8f479f79ec1a862832 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_6f59046604f3b033e1c23b8029e1e9ee = $(`<div id="html_6f59046604f3b033e1c23b8029e1e9ee" style="width: 100.0%; height: 100.0%;"><b>常聚烩菜馆（四味菜）</b> <span style='color:#666'>(老字号·开封)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：卤牛肉、酥肉丸子、面筋、黄花菜<br>标签：本地几十年老店<br>地址：内环东路铁娘娘庙街南羊小区<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_3a5441bb5cdc3d8f479f79ec1a862832.setContent(html_6f59046604f3b033e1c23b8029e1e9ee);
+            
+        
+
+        circle_marker_b6332a56a70371d073aeb405f344c458.bindPopup(popup_3a5441bb5cdc3d8f479f79ec1a862832)
+        ;
+
+        
+    
+    
+            circle_marker_b6332a56a70371d073aeb405f344c458.bindTooltip(
+                `<div>
+                     常聚烩菜馆（四味菜）（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cb372fcd92b86b75f8ec23be250671fc = L.circleMarker(
+                [34.647628, 114.299893],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_c41ef5972a485a4fee2122d84fab5e40 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_282ede8fee0c97afe146e10b1e59fb10 = $(`<div id="html_282ede8fee0c97afe146e10b1e59fb10" style="width: 100.0%; height: 100.0%;"><b>朱仙镇苏文饭庄</b> <span style='color:#666'>(老字号·朱仙镇)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：炖肉片、羊肉丸子、肚肺汤<br>标签：非遗技艺<br>地址：朱仙镇主街<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_c41ef5972a485a4fee2122d84fab5e40.setContent(html_282ede8fee0c97afe146e10b1e59fb10);
+            
+        
+
+        circle_marker_cb372fcd92b86b75f8ec23be250671fc.bindPopup(popup_c41ef5972a485a4fee2122d84fab5e40)
+        ;
+
+        
+    
+    
+            circle_marker_cb372fcd92b86b75f8ec23be250671fc.bindTooltip(
+                `<div>
+                     朱仙镇苏文饭庄（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_276fcbe3315e01e21285220c68eda8a6 = L.circleMarker(
+                [34.794862, 114.337761],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_93dd4bb0eb0fdb160276d15261caf20d = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_bed75804d76ac192480f20dab9d52864 = $(`<div id="html_bed75804d76ac192480f20dab9d52864" style="width: 100.0%; height: 100.0%;"><b>李婶三轮车菜角</b> <span style='color:#666'>(夜市摊·西司)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：菜角（粉条、韭菜、鸡蛋碎）<br>标签：—<br>地址：西司桥头<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_93dd4bb0eb0fdb160276d15261caf20d.setContent(html_bed75804d76ac192480f20dab9d52864);
+            
+        
+
+        circle_marker_276fcbe3315e01e21285220c68eda8a6.bindPopup(popup_93dd4bb0eb0fdb160276d15261caf20d)
+        ;
+
+        
+    
+    
+            circle_marker_276fcbe3315e01e21285220c68eda8a6.bindTooltip(
+                `<div>
+                     李婶三轮车菜角（夜市摊）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_484ddedd4ac1b1e0bd1f2303a87c9a31 = L.circleMarker(
+                [34.792994, 114.363602],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_395a12e37dfc08acad1c63eb17f09ce1 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_0aed56ee47e7dcf227dd73d05c96ab8a = $(`<div id="html_0aed56ee47e7dcf227dd73d05c96ab8a" style="width: 100.0%; height: 100.0%;"><b>杨国强羊肉汤馆</b> <span style='color:#666'>(汤馆早餐·寺门)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：羊肉包子、羊肉汤<br>标签：—<br>地址：清平街交叉口北100米（东大寺回民区）<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_395a12e37dfc08acad1c63eb17f09ce1.setContent(html_0aed56ee47e7dcf227dd73d05c96ab8a);
+            
+        
+
+        circle_marker_484ddedd4ac1b1e0bd1f2303a87c9a31.bindPopup(popup_395a12e37dfc08acad1c63eb17f09ce1)
+        ;
+
+        
+    
+    
+            circle_marker_484ddedd4ac1b1e0bd1f2303a87c9a31.bindTooltip(
+                `<div>
+                     杨国强羊肉汤馆（汤馆早餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_32fa8b589e8af67780d115984a687005 = L.circleMarker(
+                [34.797118, 114.307631],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_c724f1bfe2b1c9a3d033a71da6a923d0 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_6de2f6da49f2cca34f2749b2c7a662d4 = $(`<div id="html_6de2f6da49f2cca34f2749b2c7a662d4" style="width: 100.0%; height: 100.0%;"><b>沙家包子（公园路店）</b> <span style='color:#666'>(小吃快餐·开封)</span><br>人均：12 元　评分：—（0）<br>招牌：羊肉包子、胡萝卜粉丝包<br>标签：—<br>地址：公园路1号<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_c724f1bfe2b1c9a3d033a71da6a923d0.setContent(html_6de2f6da49f2cca34f2749b2c7a662d4);
+            
+        
+
+        circle_marker_32fa8b589e8af67780d115984a687005.bindPopup(popup_c724f1bfe2b1c9a3d033a71da6a923d0)
+        ;
+
+        
+    
+    
+            circle_marker_32fa8b589e8af67780d115984a687005.bindTooltip(
+                `<div>
+                     沙家包子（公园路店）（小吃快餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2600de357c1bf989984f8fc8322fc030 = L.circleMarker(
+                [34.797432, 114.308695],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_3f9870ad2c319480b0b6ae1b03aa1ea1 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_9bf78a98b85b050d3ccd2c76fdeda59a = $(`<div id="html_9bf78a98b85b050d3ccd2c76fdeda59a" style="width: 100.0%; height: 100.0%;"><b>海枣糕老店</b> <span style='color:#666'>(特产·开封)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：江米豆沙糕、玫瑰糖糕、黄米枣糕<br>标签：老字号<br>地址：顺河回族区维中前街41号<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_3f9870ad2c319480b0b6ae1b03aa1ea1.setContent(html_9bf78a98b85b050d3ccd2c76fdeda59a);
+            
+        
+
+        circle_marker_2600de357c1bf989984f8fc8322fc030.bindPopup(popup_3f9870ad2c319480b0b6ae1b03aa1ea1)
+        ;
+
+        
+    
+    
+            circle_marker_2600de357c1bf989984f8fc8322fc030.bindTooltip(
+                `<div>
+                     海枣糕老店（特产）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bd4a73780cc99c7f3fd517aaff3eeb18 = L.circleMarker(
+                [34.794969, 114.336006],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_6536f0038bdb600fc872c3b3c211c52f = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_8f9530dc3beed6cd16022b63e958821d = $(`<div id="html_8f9530dc3beed6cd16022b63e958821d" style="width: 100.0%; height: 100.0%;"><b>白家老店</b> <span style='color:#666'>(正餐·西司)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：五香羊脑、吊炉烧饼<br>标签：—<br>地址：丁角街的青石板路两侧<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_6536f0038bdb600fc872c3b3c211c52f.setContent(html_8f9530dc3beed6cd16022b63e958821d);
+            
+        
+
+        circle_marker_bd4a73780cc99c7f3fd517aaff3eeb18.bindPopup(popup_6536f0038bdb600fc872c3b3c211c52f)
+        ;
+
+        
+    
+    
+            circle_marker_bd4a73780cc99c7f3fd517aaff3eeb18.bindTooltip(
+                `<div>
+                     白家老店（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b1dc0011666adc1855c42e6dda17bb87 = L.circleMarker(
+                [34.801763, 114.308194],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_4b8f511a387abbd04ba533dc5a5c61e3 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_2476335eb20637f2ad82b1d0dfb7c5e5 = $(`<div id="html_2476335eb20637f2ad82b1d0dfb7c5e5" style="width: 100.0%; height: 100.0%;"><b>盖家羊肉炕馍清真</b> <span style='color:#666'>(老字号·书店街)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：炸八块、羊肉炕馍、锅贴豆腐<br>标签：苍蝇馆子<br>地址：相国寺街道鼓楼北书店街77号<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_4b8f511a387abbd04ba533dc5a5c61e3.setContent(html_2476335eb20637f2ad82b1d0dfb7c5e5);
+            
+        
+
+        circle_marker_b1dc0011666adc1855c42e6dda17bb87.bindPopup(popup_4b8f511a387abbd04ba533dc5a5c61e3)
+        ;
+
+        
+    
+    
+            circle_marker_b1dc0011666adc1855c42e6dda17bb87.bindTooltip(
+                `<div>
+                     盖家羊肉炕馍清真（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6e1c38c7ea5461703cba6a9d1278b678 = L.circleMarker(
+                [34.797429, 114.307487],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_c49fb6a04ac14974bc74b6d0666c9ccd = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_c54bce97652714b9672684107c1f9876 = $(`<div id="html_c54bce97652714b9672684107c1f9876" style="width: 100.0%; height: 100.0%;"><b>祥龍斋清真食府</b> <span style='color:#666'>(老字号·开封)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：桶子鸡、涮羊肉、酱焖黄河鲤鱼<br>标签：央视报道其制作工艺<br>地址：鼓楼区清真美食街<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_c49fb6a04ac14974bc74b6d0666c9ccd.setContent(html_c54bce97652714b9672684107c1f9876);
+            
+        
+
+        circle_marker_6e1c38c7ea5461703cba6a9d1278b678.bindPopup(popup_c49fb6a04ac14974bc74b6d0666c9ccd)
+        ;
+
+        
+    
+    
+            circle_marker_6e1c38c7ea5461703cba6a9d1278b678.bindTooltip(
+                `<div>
+                     祥龍斋清真食府（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0046595b29debef1014105dd751974b4 = L.circleMarker(
+                [34.797874, 114.307317],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_31f711bdedfa7336ddf6c45d46505438 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_36a3c4f31001b99d13b5df3a2b688076 = $(`<div id="html_36a3c4f31001b99d13b5df3a2b688076" style="width: 100.0%; height: 100.0%;"><b>稻香居</b> <span style='color:#666'>(老字号·鼓楼)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：锅贴<br>标签：老字号<br>地址：马道街<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_31f711bdedfa7336ddf6c45d46505438.setContent(html_36a3c4f31001b99d13b5df3a2b688076);
+            
+        
+
+        circle_marker_0046595b29debef1014105dd751974b4.bindPopup(popup_31f711bdedfa7336ddf6c45d46505438)
+        ;
+
+        
+    
+    
+            circle_marker_0046595b29debef1014105dd751974b4.bindTooltip(
+                `<div>
+                     稻香居（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_864c66415d3c1656842d50c782fe0a89 = L.circleMarker(
+                [34.806736, 114.282274],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_1cd0640c276521cf528d07c3f2eadb79 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_37d1b4ffe750799416658343f049ac7d = $(`<div id="html_37d1b4ffe750799416658343f049ac7d" style="width: 100.0%; height: 100.0%;"><b>粥王府</b> <span style='color:#666'>(老字号·城西)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：玫瑰豆沙包、蟹黄汤包（含黄酒冻）<br>标签：非遗预备名单<br>地址：晋安路<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_1cd0640c276521cf528d07c3f2eadb79.setContent(html_37d1b4ffe750799416658343f049ac7d);
+            
+        
+
+        circle_marker_864c66415d3c1656842d50c782fe0a89.bindPopup(popup_1cd0640c276521cf528d07c3f2eadb79)
+        ;
+
+        
+    
+    
+            circle_marker_864c66415d3c1656842d50c782fe0a89.bindTooltip(
+                `<div>
+                     粥王府（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_82ecf59d9fb561d3966523cdf53aed34 = L.circleMarker(
+                [34.797465, 114.308657],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_a4bc4cc753085d344a5db20dee16b0f3 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_7ed6c2345e8c6ff8620689041f76de25 = $(`<div id="html_7ed6c2345e8c6ff8620689041f76de25" style="width: 100.0%; height: 100.0%;"><b>老五美</b> <span style='color:#666'>(老字号·开封)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：酱馃<br>标签：老字号<br>地址：南京街<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_a4bc4cc753085d344a5db20dee16b0f3.setContent(html_7ed6c2345e8c6ff8620689041f76de25);
+            
+        
+
+        circle_marker_82ecf59d9fb561d3966523cdf53aed34.bindPopup(popup_a4bc4cc753085d344a5db20dee16b0f3)
+        ;
+
+        
+    
+    
+            circle_marker_82ecf59d9fb561d3966523cdf53aed34.bindTooltip(
+                `<div>
+                     老五美（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_de80ed4ceb3b3f65105b2bc94e1827cd = L.circleMarker(
+                [34.79787, 114.308309],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_d00d539680bbd0b014ebfe102dc2ee8f = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_05c0dd12b23865a25debcdfd0e1b3835 = $(`<div id="html_05c0dd12b23865a25debcdfd0e1b3835" style="width: 100.0%; height: 100.0%;"><b>老伊兴斋李新民花生糕</b> <span style='color:#666'>(特产·开封)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：玫瑰饼、绿豆糕、花生糕<br>标签：老店<br>地址：鼓楼区顺河南街9号<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_d00d539680bbd0b014ebfe102dc2ee8f.setContent(html_05c0dd12b23865a25debcdfd0e1b3835);
+            
+        
+
+        circle_marker_de80ed4ceb3b3f65105b2bc94e1827cd.bindPopup(popup_d00d539680bbd0b014ebfe102dc2ee8f)
+        ;
+
+        
+    
+    
+            circle_marker_de80ed4ceb3b3f65105b2bc94e1827cd.bindTooltip(
+                `<div>
+                     老伊兴斋李新民花生糕（特产）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c8b2f01ce9e120ac854d48c5587a5000 = L.circleMarker(
+                [34.797715, 114.308215],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_05279b4adc2f5d12fd3f3c7ed31fb13e = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_298e63b8fd7d46a6787f0d3111c00942 = $(`<div id="html_298e63b8fd7d46a6787f0d3111c00942" style="width: 100.0%; height: 100.0%;"><b>老宝泰</b> <span style='color:#666'>(老字号·开封)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：五香大头菜、酱馃<br>标签：老字号<br>地址：河道街总门市部<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_05279b4adc2f5d12fd3f3c7ed31fb13e.setContent(html_298e63b8fd7d46a6787f0d3111c00942);
+            
+        
+
+        circle_marker_c8b2f01ce9e120ac854d48c5587a5000.bindPopup(popup_05279b4adc2f5d12fd3f3c7ed31fb13e)
+        ;
+
+        
+    
+    
+            circle_marker_c8b2f01ce9e120ac854d48c5587a5000.bindTooltip(
+                `<div>
+                     老宝泰（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ededef6a7d2d445d368460f64f150ca8 = L.circleMarker(
+                [34.806388, 114.28151],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_fdf86928d7f9567b27cbbdf93c62b1f8 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_816ed1940af83756c46bd1e4f5b111ec = $(`<div id="html_816ed1940af83756c46bd1e4f5b111ec" style="width: 100.0%; height: 100.0%;"><b>金杞楚记砂锅</b> <span style='color:#666'>(老字号·城西)</span><br>人均：35 元　评分：—（0）<br>招牌：素全锅、荤全锅、鸡蛋砂锅<br>标签：老店<br>地址：开封龙亭区金耀路西段54号<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_fdf86928d7f9567b27cbbdf93c62b1f8.setContent(html_816ed1940af83756c46bd1e4f5b111ec);
+            
+        
+
+        circle_marker_ededef6a7d2d445d368460f64f150ca8.bindPopup(popup_fdf86928d7f9567b27cbbdf93c62b1f8)
+        ;
+
+        
+    
+    
+            circle_marker_ededef6a7d2d445d368460f64f150ca8.bindTooltip(
+                `<div>
+                     金杞楚记砂锅（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e7ffb014b1eab01454612b8f282a7811 = L.circleMarker(
+                [34.796977, 114.307808],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_1972d87140aa1b6541e9b4f0b64455d9 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_925fc74487f3b93ef9198fee8110ff0c = $(`<div id="html_925fc74487f3b93ef9198fee8110ff0c" style="width: 100.0%; height: 100.0%;"><b>铁全锅盔</b> <span style='color:#666'>(老字号·开封)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：高炉锅盔（牛肉馅）<br>标签：30年老店<br>地址：中山路北段<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_1972d87140aa1b6541e9b4f0b64455d9.setContent(html_925fc74487f3b93ef9198fee8110ff0c);
+            
+        
+
+        circle_marker_e7ffb014b1eab01454612b8f282a7811.bindPopup(popup_1972d87140aa1b6541e9b4f0b64455d9)
+        ;
+
+        
+    
+    
+            circle_marker_e7ffb014b1eab01454612b8f282a7811.bindTooltip(
+                `<div>
+                     铁全锅盔（老字号）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_58502ab9f6a6aec215e67b538ce38e00 = L.circleMarker(
+                [34.798115, 114.308306],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_88cd9e9dc1fd43b8c7c419863bfb65ac = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_99110efb1f395845b8c30ae7aa70c549 = $(`<div id="html_99110efb1f395845b8c30ae7aa70c549" style="width: 100.0%; height: 100.0%;"><b>闫家老婆胡辣汤</b> <span style='color:#666'>(汤馆早餐·鼓楼)</span><br>人均：6 元　评分：—（0）<br>招牌：油馍头<br>标签：—<br>地址：大相国寺旁生产后街28号小巷<br>核验：地址 C / 价格 B；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_88cd9e9dc1fd43b8c7c419863bfb65ac.setContent(html_99110efb1f395845b8c30ae7aa70c549);
+            
+        
+
+        circle_marker_58502ab9f6a6aec215e67b538ce38e00.bindPopup(popup_88cd9e9dc1fd43b8c7c419863bfb65ac)
+        ;
+
+        
+    
+    
+            circle_marker_58502ab9f6a6aec215e67b538ce38e00.bindTooltip(
+                `<div>
+                     闫家老婆胡辣汤（汤馆早餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9ffa740dbaabf8e4b18eb91845b630fd = L.circleMarker(
+                [34.797783, 114.307412],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1}
+            ).addTo(feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106);
+        
+    
+        var popup_09ec1903181ade25fb9e4861246116f5 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_e9f6af0da2a1f8fe233c86a5acaa4c99 = $(`<div id="html_e9f6af0da2a1f8fe233c86a5acaa4c99" style="width: 100.0%; height: 100.0%;"><b>鲤鱼焙面馆</b> <span style='color:#666'>(正餐·开封)</span><br>人均：暂无（模型估计会标注）　评分：—（0）<br>招牌：古法杏仁茶、鲤鱼焙面<br>标签：—<br>地址：龙亭区宋文化主题街<br>核验：地址 C / 价格 C；坐标：片区（约）；来源：文章（1 条链接）</div>`)[0];
+                popup_09ec1903181ade25fb9e4861246116f5.setContent(html_e9f6af0da2a1f8fe233c86a5acaa4c99);
+            
+        
+
+        circle_marker_9ffa740dbaabf8e4b18eb91845b630fd.bindPopup(popup_09ec1903181ade25fb9e4861246116f5)
+        ;
+
+        
+    
+    
+            circle_marker_9ffa740dbaabf8e4b18eb91845b630fd.bindTooltip(
+                `<div>
+                     鲤鱼焙面馆（正餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106.addTo(map_803382fe4dedd8a82d4e9702e516777a);
+        
+    
+            var feature_group_7f75f34c7962d82c2ea4c076ae555809 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_a90568cb82d95e7381d48c773239ff4b = L.marker(
+                [34.806694, 114.281512],
+                {
+}
+            ).addTo(feature_group_7f75f34c7962d82c2ea4c076ae555809);
+        
+    
+            var icon_13d35c6e753ab992331738f2e073b796 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_093c7ea09d799752ab8ed6cb26dc0d2b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_65d392b8e21739fe8e96b57447f44485 = $(`<div id="html_65d392b8e21739fe8e96b57447f44485" style="width: 100.0%; height: 100.0%;"><b>#1 宋都禾源·灌汤包子(汉兴路直营店)</b>（老字号·城西）<br>人均 54 元｜评分 4.2<br>招牌：传统灌汤包（小笼）、特色鲈鱼、荷塘月色、功夫茄条、蘸汁锅贴豆腐<br>传统灌汤包（小笼）·人均54元</div>`)[0];
+                popup_093c7ea09d799752ab8ed6cb26dc0d2b.setContent(html_65d392b8e21739fe8e96b57447f44485);
+            
+        
+
+        marker_a90568cb82d95e7381d48c773239ff4b.bindPopup(popup_093c7ea09d799752ab8ed6cb26dc0d2b)
+        ;
+
+        
+    
+    
+            marker_a90568cb82d95e7381d48c773239ff4b.bindTooltip(
+                `<div>
+                     #1 宋都禾源·灌汤包子(汉兴路直营店)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a90568cb82d95e7381d48c773239ff4b.setIcon(icon_13d35c6e753ab992331738f2e073b796);
+            
+    
+            var marker_d0d587e7ddcde6f1d05f5c81186004c3 = L.marker(
+                [34.797026, 114.307629],
+                {
+}
+            ).addTo(feature_group_7f75f34c7962d82c2ea4c076ae555809);
+        
+    
+            var icon_b236e470a38d932512e3042c2e1d4bcf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a39478580f2abc6cf5b774ec3eb0b8b1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bbeec891436aeb9e1da5abb90cf1ec89 = $(`<div id="html_bbeec891436aeb9e1da5abb90cf1ec89" style="width: 100.0%; height: 100.0%;"><b>#2 第一楼</b>（老字号·鼓楼）<br>人均 56 元｜评分 —<br>招牌：三狠汤、灌汤包、灌汤包（鲜猪肉馅）、特色套餐、鲤鱼焙面<br>老字号·央视《舌尖》拍摄地·灌汤包（鲜猪肉馅）</div>`)[0];
+                popup_a39478580f2abc6cf5b774ec3eb0b8b1.setContent(html_bbeec891436aeb9e1da5abb90cf1ec89);
+            
+        
+
+        marker_d0d587e7ddcde6f1d05f5c81186004c3.bindPopup(popup_a39478580f2abc6cf5b774ec3eb0b8b1)
+        ;
+
+        
+    
+    
+            marker_d0d587e7ddcde6f1d05f5c81186004c3.bindTooltip(
+                `<div>
+                     #2 第一楼
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d0d587e7ddcde6f1d05f5c81186004c3.setIcon(icon_b236e470a38d932512e3042c2e1d4bcf);
+            
+    
+            var marker_9619404b11dae9fc0c6cf4c19bd5e2ec = L.marker(
+                [34.800609, 114.301195],
+                {
+}
+            ).addTo(feature_group_7f75f34c7962d82c2ea4c076ae555809);
+        
+    
+            var icon_462bdcb44292145ab0a6cb0cae91a938 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7878c797a1d06ba04da455a4135a079f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_44ac48edf703bc30b1962fadf0284ab0 = $(`<div id="html_44ac48edf703bc30b1962fadf0284ab0" style="width: 100.0%; height: 100.0%;"><b>#3 邢家锅贴老店·非遗·开封菜(大梁门总店)</b>（老字号·大梁门）<br>人均 56 元｜评分 4.1<br>招牌：鲜肉韭黄锅贴、什锦素馅锅贴、羊肉炕馍、锅贴豆腐、炸八块<br>非遗老店·开封灌汤包·人均56元</div>`)[0];
+                popup_7878c797a1d06ba04da455a4135a079f.setContent(html_44ac48edf703bc30b1962fadf0284ab0);
+            
+        
+
+        marker_9619404b11dae9fc0c6cf4c19bd5e2ec.bindPopup(popup_7878c797a1d06ba04da455a4135a079f)
+        ;
+
+        
+    
+    
+            marker_9619404b11dae9fc0c6cf4c19bd5e2ec.bindTooltip(
+                `<div>
+                     #3 邢家锅贴老店·非遗·开封菜(大梁门总店)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9619404b11dae9fc0c6cf4c19bd5e2ec.setIcon(icon_462bdcb44292145ab0a6cb0cae91a938);
+            
+    
+            var marker_3376464970f6fe6d29400217dcf3942a = L.marker(
+                [34.805737, 114.281119],
+                {
+}
+            ).addTo(feature_group_7f75f34c7962d82c2ea4c076ae555809);
+        
+    
+            var icon_3c6c1d5ebf66ce6a6cd645763df8bdc6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a4eb774859dd8ab92356c5d08d425f19 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c5667ea2aaf9d51cf32a6d865a04d8f9 = $(`<div id="html_c5667ea2aaf9d51cf32a6d865a04d8f9" style="width: 100.0%; height: 100.0%;"><b>#4 宋园灌汤包</b>（老字号·城西）<br>人均 — 元｜评分 —<br>招牌：灌汤包（蟹黄汤包、黄酒冻）<br>央视报道·灌汤包（蟹黄汤包）·价格待确认</div>`)[0];
+                popup_a4eb774859dd8ab92356c5d08d425f19.setContent(html_c5667ea2aaf9d51cf32a6d865a04d8f9);
+            
+        
+
+        marker_3376464970f6fe6d29400217dcf3942a.bindPopup(popup_a4eb774859dd8ab92356c5d08d425f19)
+        ;
+
+        
+    
+    
+            marker_3376464970f6fe6d29400217dcf3942a.bindTooltip(
+                `<div>
+                     #4 宋园灌汤包
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3376464970f6fe6d29400217dcf3942a.setIcon(icon_3c6c1d5ebf66ce6a6cd645763df8bdc6);
+            
+    
+            var marker_8266d819f308f5ab102a650dd3bdf9bf = L.marker(
+                [34.796759, 114.308104],
+                {
+}
+            ).addTo(feature_group_7f75f34c7962d82c2ea4c076ae555809);
+        
+    
+            var icon_655321c456f9cac1edb296b3f9a27682 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3e6f4ad58887f7672b6560a5cab677f2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_43750bcb62dea87837cfd5ad8de1deb6 = $(`<div id="html_43750bcb62dea87837cfd5ad8de1deb6" style="width: 100.0%; height: 100.0%;"><b>#5 梅利汴京烤鸭•开封豫菜地标店(东司门店)</b>（正餐·开封）<br>人均 57 元｜评分 5<br>招牌：汴京果木烤鸭、开封灌汤小笼包、鲤鱼焙面、炸八块、红烧大鲤鱼<br>开封灌汤小笼包·评分5分（18人评价）</div>`)[0];
+                popup_3e6f4ad58887f7672b6560a5cab677f2.setContent(html_43750bcb62dea87837cfd5ad8de1deb6);
+            
+        
+
+        marker_8266d819f308f5ab102a650dd3bdf9bf.bindPopup(popup_3e6f4ad58887f7672b6560a5cab677f2)
+        ;
+
+        
+    
+    
+            marker_8266d819f308f5ab102a650dd3bdf9bf.bindTooltip(
+                `<div>
+                     #5 梅利汴京烤鸭•开封豫菜地标店(东司门店)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8266d819f308f5ab102a650dd3bdf9bf.setIcon(icon_655321c456f9cac1edb296b3f9a27682);
+            
+    
+            var marker_5c2f5dc08f0233e98a1bd18653c621df = L.marker(
+                [34.806374, 114.281693],
+                {
+}
+            ).addTo(feature_group_7f75f34c7962d82c2ea4c076ae555809);
+        
+    
+            var icon_c91a2355f08f84f67cf215736c92e3ec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c18e98d3bfcf24bdc78d3c8258eb50cb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5931b5e7e3c9ab9684300a031e1da939 = $(`<div id="html_5931b5e7e3c9ab9684300a031e1da939" style="width: 100.0%; height: 100.0%;"><b>#6 黄家老店·非遗灌汤包(晋安路店)</b>（老字号·城西）<br>人均 59 元｜评分 4.4<br>招牌：灌汤包子、鲤鱼焙面、锅贴豆腐、汴京杏仁茶、桶子鸡<br>非遗认证·灌汤包子（非遗）·人均59元</div>`)[0];
+                popup_c18e98d3bfcf24bdc78d3c8258eb50cb.setContent(html_5931b5e7e3c9ab9684300a031e1da939);
+            
+        
+
+        marker_5c2f5dc08f0233e98a1bd18653c621df.bindPopup(popup_c18e98d3bfcf24bdc78d3c8258eb50cb)
+        ;
+
+        
+    
+    
+            marker_5c2f5dc08f0233e98a1bd18653c621df.bindTooltip(
+                `<div>
+                     #6 黄家老店·非遗灌汤包(晋安路店)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5c2f5dc08f0233e98a1bd18653c621df.setIcon(icon_c91a2355f08f84f67cf215736c92e3ec);
+            
+    
+            var marker_9a52b32ee8b09fd007432a573a2cbf42 = L.marker(
+                [34.805735, 114.281843],
+                {
+}
+            ).addTo(feature_group_7f75f34c7962d82c2ea4c076ae555809);
+        
+    
+            var icon_aff92837d0d5f858aef356b9f2bd17a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5c3d7df2908634b6c5970a2027df0f8a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1cc8c84701f77021c6f332dbd396b9e2 = $(`<div id="html_1cc8c84701f77021c6f332dbd396b9e2" style="width: 100.0%; height: 100.0%;"><b>#7 宋都禾源·灌汤包子(金祥路直营店)</b>（小吃快餐·城西）<br>人均 54 元｜评分 4<br>招牌：传统灌汤包（小笼）、功夫茄子、招牌茄汁鲈鱼、虾仁包子、蘸汁锅贴豆腐<br>传统灌汤包（小笼）·人均54元</div>`)[0];
+                popup_5c3d7df2908634b6c5970a2027df0f8a.setContent(html_1cc8c84701f77021c6f332dbd396b9e2);
+            
+        
+
+        marker_9a52b32ee8b09fd007432a573a2cbf42.bindPopup(popup_5c3d7df2908634b6c5970a2027df0f8a)
+        ;
+
+        
+    
+    
+            marker_9a52b32ee8b09fd007432a573a2cbf42.bindTooltip(
+                `<div>
+                     #7 宋都禾源·灌汤包子(金祥路直营店)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9a52b32ee8b09fd007432a573a2cbf42.setIcon(icon_aff92837d0d5f858aef356b9f2bd17a5);
+            
+    
+            var marker_95c1f51d57b4b3c95d2e45926b9076e3 = L.marker(
+                [34.797682, 114.308338],
+                {
+}
+            ).addTo(feature_group_7f75f34c7962d82c2ea4c076ae555809);
+        
+    
+            var icon_ca240093c4777243e2fe902a637a3e3c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d2e40f10448b279d1f5acdd82626a0d5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_be9a69ef10548e1fd6cd7f5915174c72 = $(`<div id="html_be9a69ef10548e1fd6cd7f5915174c72" style="width: 100.0%; height: 100.0%;"><b>#8 小墩州桥胡辣汤老店</b>（老字号·开封）<br>人均 — 元｜评分 —<br>招牌：素水煎包、羊肉胡辣汤<br></div>`)[0];
+                popup_d2e40f10448b279d1f5acdd82626a0d5.setContent(html_be9a69ef10548e1fd6cd7f5915174c72);
+            
+        
+
+        marker_95c1f51d57b4b3c95d2e45926b9076e3.bindPopup(popup_d2e40f10448b279d1f5acdd82626a0d5)
+        ;
+
+        
+    
+    
+            marker_95c1f51d57b4b3c95d2e45926b9076e3.bindTooltip(
+                `<div>
+                     #8 小墩州桥胡辣汤老店
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_95c1f51d57b4b3c95d2e45926b9076e3.setIcon(icon_ca240093c4777243e2fe902a637a3e3c);
+            
+    
+            var marker_17f887fe07139bd3e071627de624bf85 = L.marker(
+                [34.797118, 114.307631],
+                {
+}
+            ).addTo(feature_group_7f75f34c7962d82c2ea4c076ae555809);
+        
+    
+            var icon_45b0281c2ef905163435bf206f0b7277 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4173f7137e3c4de00eae985e35ed4a66 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_92e832dec010e42bcae90670d8e89169 = $(`<div id="html_92e832dec010e42bcae90670d8e89169" style="width: 100.0%; height: 100.0%;"><b>#9 沙家包子（公园路店）</b>（小吃快餐·开封）<br>人均 12 元｜评分 —<br>招牌：羊肉包子、胡萝卜粉丝包<br></div>`)[0];
+                popup_4173f7137e3c4de00eae985e35ed4a66.setContent(html_92e832dec010e42bcae90670d8e89169);
+            
+        
+
+        marker_17f887fe07139bd3e071627de624bf85.bindPopup(popup_4173f7137e3c4de00eae985e35ed4a66)
+        ;
+
+        
+    
+    
+            marker_17f887fe07139bd3e071627de624bf85.bindTooltip(
+                `<div>
+                     #9 沙家包子（公园路店）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_17f887fe07139bd3e071627de624bf85.setIcon(icon_45b0281c2ef905163435bf206f0b7277);
+            
+    
+            var marker_43e110cc483f3ba8e91ef89c92399b74 = L.marker(
+                [34.809977, 114.309639],
+                {
+}
+            ).addTo(feature_group_7f75f34c7962d82c2ea4c076ae555809);
+        
+    
+            var icon_4978b1b3d7f36c3f92eb9d44ec659a9c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a0f86dba5c572f8c59dfde5019c5d28 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6bc71c10369197d067c947128749682c = $(`<div id="html_6bc71c10369197d067c947128749682c" style="width: 100.0%; height: 100.0%;"><b>#10 大兴街扣碗包子馆</b>（老字号·龙亭）<br>人均 38 元｜评分 4.5<br>招牌：小笼包、素包子、肘子扣碗、烧猪皮、腐乳肉<br>招牌为扣碗非灌汤包</div>`)[0];
+                popup_4a0f86dba5c572f8c59dfde5019c5d28.setContent(html_6bc71c10369197d067c947128749682c);
+            
+        
+
+        marker_43e110cc483f3ba8e91ef89c92399b74.bindPopup(popup_4a0f86dba5c572f8c59dfde5019c5d28)
+        ;
+
+        
+    
+    
+            marker_43e110cc483f3ba8e91ef89c92399b74.bindTooltip(
+                `<div>
+                     #10 大兴街扣碗包子馆
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_43e110cc483f3ba8e91ef89c92399b74.setIcon(icon_4978b1b3d7f36c3f92eb9d44ec659a9c);
+            
+    
+            feature_group_7f75f34c7962d82c2ea4c076ae555809.addTo(map_803382fe4dedd8a82d4e9702e516777a);
+        
+    
+            var feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_33d0382b6e65a1617d9987874047aa2d = L.marker(
+                [34.797715, 114.308215],
+                {
+}
+            ).addTo(feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0);
+        
+    
+            var icon_8e7651d8f001a5255e42db2800c1af7f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3206d5661b7c369cdf806c3a81f11b6a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_90b558c666a18d4d57edbe3873bdd240 = $(`<div id="html_90b558c666a18d4d57edbe3873bdd240" style="width: 100.0%; height: 100.0%;"><b>#1 老宝泰</b>（老字号·开封）<br>人均 — 元｜评分 —<br>招牌：五香大头菜、酱馃<br>老字号，五香大头菜/酱馃</div>`)[0];
+                popup_3206d5661b7c369cdf806c3a81f11b6a.setContent(html_90b558c666a18d4d57edbe3873bdd240);
+            
+        
+
+        marker_33d0382b6e65a1617d9987874047aa2d.bindPopup(popup_3206d5661b7c369cdf806c3a81f11b6a)
+        ;
+
+        
+    
+    
+            marker_33d0382b6e65a1617d9987874047aa2d.bindTooltip(
+                `<div>
+                     #1 老宝泰
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_33d0382b6e65a1617d9987874047aa2d.setIcon(icon_8e7651d8f001a5255e42db2800c1af7f);
+            
+    
+            var marker_f4d735da6ff68f13042cadd3ce04b67b = L.marker(
+                [34.797164, 114.307218],
+                {
+}
+            ).addTo(feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0);
+        
+    
+            var icon_74d734ba59f24c2808cd947a68ba3952 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f66738c8239533c4f66d8d6bf7843e0d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_852022ba84ef6e5393f6da172166f3a3 = $(`<div id="html_852022ba84ef6e5393f6da172166f3a3" style="width: 100.0%; height: 100.0%;"><b>#2 常聚烩菜馆（四味菜）</b>（老字号·开封）<br>人均 — 元｜评分 —<br>招牌：卤牛肉、酥肉丸子、面筋、黄花菜<br>本地几十年老店，招牌卤牛肉/酥肉丸子</div>`)[0];
+                popup_f66738c8239533c4f66d8d6bf7843e0d.setContent(html_852022ba84ef6e5393f6da172166f3a3);
+            
+        
+
+        marker_f4d735da6ff68f13042cadd3ce04b67b.bindPopup(popup_f66738c8239533c4f66d8d6bf7843e0d)
+        ;
+
+        
+    
+    
+            marker_f4d735da6ff68f13042cadd3ce04b67b.bindTooltip(
+                `<div>
+                     #2 常聚烩菜馆（四味菜）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f4d735da6ff68f13042cadd3ce04b67b.setIcon(icon_74d734ba59f24c2808cd947a68ba3952);
+            
+    
+            var marker_7d2b0c5db10076d3de09929312e5e4be = L.marker(
+                [34.797429, 114.307487],
+                {
+}
+            ).addTo(feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0);
+        
+    
+            var icon_ab5ae0fae68ed16b6643a4304450a2fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b7aa659e15b995a507d92ad9d8288158 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c63a2bb3da5d8dd55785348a084ad9fb = $(`<div id="html_c63a2bb3da5d8dd55785348a084ad9fb" style="width: 100.0%; height: 100.0%;"><b>#3 祥龍斋清真食府</b>（老字号·开封）<br>人均 — 元｜评分 —<br>招牌：桶子鸡、涮羊肉、酱焖黄河鲤鱼<br></div>`)[0];
+                popup_b7aa659e15b995a507d92ad9d8288158.setContent(html_c63a2bb3da5d8dd55785348a084ad9fb);
+            
+        
+
+        marker_7d2b0c5db10076d3de09929312e5e4be.bindPopup(popup_b7aa659e15b995a507d92ad9d8288158)
+        ;
+
+        
+    
+    
+            marker_7d2b0c5db10076d3de09929312e5e4be.bindTooltip(
+                `<div>
+                     #3 祥龍斋清真食府
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7d2b0c5db10076d3de09929312e5e4be.setIcon(icon_ab5ae0fae68ed16b6643a4304450a2fb);
+            
+    
+            var marker_a8ad8df6d0ef19470ae636ac5941cb08 = L.marker(
+                [34.801763, 114.308194],
+                {
+}
+            ).addTo(feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0);
+        
+    
+            var icon_140e933882fefb585925ea9c81899324 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d57524b4863ad66add9514b3636b5d87 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_153dd96cfa569db5e7b19888630e281b = $(`<div id="html_153dd96cfa569db5e7b19888630e281b" style="width: 100.0%; height: 100.0%;"><b>#4 盖家羊肉炕馍清真</b>（老字号·书店街）<br>人均 — 元｜评分 —<br>招牌：炸八块、羊肉炕馍、锅贴豆腐<br>苍蝇馆子，羊肉炕馍/锅贴豆腐</div>`)[0];
+                popup_d57524b4863ad66add9514b3636b5d87.setContent(html_153dd96cfa569db5e7b19888630e281b);
+            
+        
+
+        marker_a8ad8df6d0ef19470ae636ac5941cb08.bindPopup(popup_d57524b4863ad66add9514b3636b5d87)
+        ;
+
+        
+    
+    
+            marker_a8ad8df6d0ef19470ae636ac5941cb08.bindTooltip(
+                `<div>
+                     #4 盖家羊肉炕馍清真
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a8ad8df6d0ef19470ae636ac5941cb08.setIcon(icon_140e933882fefb585925ea9c81899324);
+            
+    
+            var marker_6c2dc0cf10d702719147b22f1ad573b3 = L.marker(
+                [34.806388, 114.28151],
+                {
+}
+            ).addTo(feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0);
+        
+    
+            var icon_06c06d4020d199d56c70eef0219b2775 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_621f6abffa5422ca8023a58ccb2ee317 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0dfcabfc45312263c776368413b1c9a9 = $(`<div id="html_0dfcabfc45312263c776368413b1c9a9" style="width: 100.0%; height: 100.0%;"><b>#5 金杞楚记砂锅</b>（老字号·城西）<br>人均 35 元｜评分 —<br>招牌：素全锅、荤全锅、鸡蛋砂锅<br>老店，素全锅/鸡蛋砂锅 35元</div>`)[0];
+                popup_621f6abffa5422ca8023a58ccb2ee317.setContent(html_0dfcabfc45312263c776368413b1c9a9);
+            
+        
+
+        marker_6c2dc0cf10d702719147b22f1ad573b3.bindPopup(popup_621f6abffa5422ca8023a58ccb2ee317)
+        ;
+
+        
+    
+    
+            marker_6c2dc0cf10d702719147b22f1ad573b3.bindTooltip(
+                `<div>
+                     #5 金杞楚记砂锅
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6c2dc0cf10d702719147b22f1ad573b3.setIcon(icon_06c06d4020d199d56c70eef0219b2775);
+            
+    
+            var marker_7d8a932dae5d331aeb846c904493c62c = L.marker(
+                [34.809977, 114.309639],
+                {
+}
+            ).addTo(feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0);
+        
+    
+            var icon_0ee10f5f323a13c43e34b8ae1b153956 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d4fa5182edaa2c24bc66aeec33bf339d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fddb7ad1e3ddba3438fed610c87ebc44 = $(`<div id="html_fddb7ad1e3ddba3438fed610c87ebc44" style="width: 100.0%; height: 100.0%;"><b>#6 大兴街扣碗包子馆</b>（老字号·龙亭）<br>人均 38 元｜评分 4.5<br>招牌：小笼包、素包子、肘子扣碗、烧猪皮、腐乳肉<br>扣碗包子 38元</div>`)[0];
+                popup_d4fa5182edaa2c24bc66aeec33bf339d.setContent(html_fddb7ad1e3ddba3438fed610c87ebc44);
+            
+        
+
+        marker_7d8a932dae5d331aeb846c904493c62c.bindPopup(popup_d4fa5182edaa2c24bc66aeec33bf339d)
+        ;
+
+        
+    
+    
+            marker_7d8a932dae5d331aeb846c904493c62c.bindTooltip(
+                `<div>
+                     #6 大兴街扣碗包子馆
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7d8a932dae5d331aeb846c904493c62c.setIcon(icon_0ee10f5f323a13c43e34b8ae1b153956);
+            
+    
+            var marker_96b212c591658b11533b9e9a5c64e564 = L.marker(
+                [34.810625, 114.310021],
+                {
+}
+            ).addTo(feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0);
+        
+    
+            var icon_4f0b2dce3fe746ddfe09134fc747c424 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f18b8e35d17a1b08eb04526311f4e2b1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ae38cddee19859abff2735b7efef24e3 = $(`<div id="html_ae38cddee19859abff2735b7efef24e3" style="width: 100.0%; height: 100.0%;"><b>#7 马豫兴(宋都御街店)</b>（老字号·龙亭）<br>人均 42 元｜评分 5<br>招牌：桶子鸡、马豫兴桶子鸡、百年白记花生糕、桶子鸡鸡爪、麻辣花生<br>桶子鸡 42元</div>`)[0];
+                popup_f18b8e35d17a1b08eb04526311f4e2b1.setContent(html_ae38cddee19859abff2735b7efef24e3);
+            
+        
+
+        marker_96b212c591658b11533b9e9a5c64e564.bindPopup(popup_f18b8e35d17a1b08eb04526311f4e2b1)
+        ;
+
+        
+    
+    
+            marker_96b212c591658b11533b9e9a5c64e564.bindTooltip(
+                `<div>
+                     #7 马豫兴(宋都御街店)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_96b212c591658b11533b9e9a5c64e564.setIcon(icon_4f0b2dce3fe746ddfe09134fc747c424);
+            
+    
+            var marker_8540185cf8725685c245cc080feb5ea4 = L.marker(
+                [34.806736, 114.282274],
+                {
+}
+            ).addTo(feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0);
+        
+    
+            var icon_60bc429d1342d7841f140127cbb1f294 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c534afa4a9a3216229d5e200755ad039 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a679da1918105296969fbca5689ff47e = $(`<div id="html_a679da1918105296969fbca5689ff47e" style="width: 100.0%; height: 100.0%;"><b>#8 粥王府</b>（老字号·城西）<br>人均 — 元｜评分 —<br>招牌：玫瑰豆沙包、蟹黄汤包（含黄酒冻）<br></div>`)[0];
+                popup_c534afa4a9a3216229d5e200755ad039.setContent(html_a679da1918105296969fbca5689ff47e);
+            
+        
+
+        marker_8540185cf8725685c245cc080feb5ea4.bindPopup(popup_c534afa4a9a3216229d5e200755ad039)
+        ;
+
+        
+    
+    
+            marker_8540185cf8725685c245cc080feb5ea4.bindTooltip(
+                `<div>
+                     #8 粥王府
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8540185cf8725685c245cc080feb5ea4.setIcon(icon_60bc429d1342d7841f140127cbb1f294);
+            
+    
+            var marker_546ff5f58efff2873eab768c016da8a4 = L.marker(
+                [34.805737, 114.281119],
+                {
+}
+            ).addTo(feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0);
+        
+    
+            var icon_0b850d630b42645ccdefd5df7f3db962 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5afd2272360eceee20a379845af1c6f8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a9c57dbc2f70c91e60550cdf813a7215 = $(`<div id="html_a9c57dbc2f70c91e60550cdf813a7215" style="width: 100.0%; height: 100.0%;"><b>#9 宋园灌汤包</b>（老字号·城西）<br>人均 — 元｜评分 —<br>招牌：灌汤包（蟹黄汤包、黄酒冻）<br></div>`)[0];
+                popup_5afd2272360eceee20a379845af1c6f8.setContent(html_a9c57dbc2f70c91e60550cdf813a7215);
+            
+        
+
+        marker_546ff5f58efff2873eab768c016da8a4.bindPopup(popup_5afd2272360eceee20a379845af1c6f8)
+        ;
+
+        
+    
+    
+            marker_546ff5f58efff2873eab768c016da8a4.bindTooltip(
+                `<div>
+                     #9 宋园灌汤包
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_546ff5f58efff2873eab768c016da8a4.setIcon(icon_0b850d630b42645ccdefd5df7f3db962);
+            
+    
+            var marker_8eeb65b2f484c5df71d3a2f11ac63f41 = L.marker(
+                [34.7936146, 114.364204],
+                {
+}
+            ).addTo(feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0);
+        
+    
+            var icon_97af879c2d2b829905ba7ac7bbf8d7f3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8a875ac63ae135b609d2af0d67cb017 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0ce2c02cfa938f1af70223141db2f8c0 = $(`<div id="html_0ce2c02cfa938f1af70223141db2f8c0" style="width: 100.0%; height: 100.0%;"><b>#10 赵家名吃四味烩菜(东大寺门食品街店)</b>（汤馆早餐·寺门）<br>人均 21 元｜评分 4.5<br>招牌：锅盔、羊肉汤、面筋、四味烩菜、炖白肉<br></div>`)[0];
+                popup_f8a875ac63ae135b609d2af0d67cb017.setContent(html_0ce2c02cfa938f1af70223141db2f8c0);
+            
+        
+
+        marker_8eeb65b2f484c5df71d3a2f11ac63f41.bindPopup(popup_f8a875ac63ae135b609d2af0d67cb017)
+        ;
+
+        
+    
+    
+            marker_8eeb65b2f484c5df71d3a2f11ac63f41.bindTooltip(
+                `<div>
+                     #10 赵家名吃四味烩菜(东大寺门食品街店)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8eeb65b2f484c5df71d3a2f11ac63f41.setIcon(icon_97af879c2d2b829905ba7ac7bbf8d7f3);
+            
+    
+            var feature_group_f48152cfc92661f97367f363c62a330b = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var poly_line_bd428c114f38995c372ce3c234f4f0ef = L.polyline(
+                [[34.793732, 114.364215], [34.793718, 114.364452], [34.793705, 114.364657], [34.793701, 114.364699], [34.793613, 114.366149], [34.79356, 114.367268], [34.793556, 114.367383], [34.793632, 114.367388], [34.793634, 114.367273], [34.79366, 114.366697], [34.793777, 114.364672], [34.793791, 114.364458], [34.793876, 114.363007], [34.793882, 114.362895], [34.793889, 114.362764], [34.793983, 114.361002], [34.794099, 114.358913], [34.794207, 114.357189], [34.794373, 114.354455], [34.79438, 114.354367], [34.794451, 114.353412], [34.794521, 114.352617], [34.794625, 114.351436], [34.794677, 114.350868], [34.794688, 114.350776], [34.794701, 114.350714], [34.794727, 114.350647], [34.794864, 114.350419], [34.794885, 114.350384], [34.794905, 114.350339], [34.794921, 114.350273], [34.794961, 114.349904], [34.794957, 114.349853], [34.794951, 114.349806], [34.794934, 114.349756], [34.794902, 114.349658], [34.79483, 114.349461], [34.794822, 114.349403], [34.794823, 114.349323], [34.794916, 114.348141], [34.794982, 114.347363], [34.795176, 114.345248], [34.797455, 114.345511], [34.797835, 114.345549], [34.79949, 114.345733], [34.800534, 114.345828], [34.800609, 114.345834], [34.800639, 114.345837], [34.80071, 114.345843], [34.800712, 114.345786], [34.800726, 114.345626], [34.800758, 114.345259], [34.800788, 114.344917], [34.800807, 114.344674], [34.800868, 114.343508], [34.800871, 114.343388], [34.800872, 114.343314], [34.800886, 114.34278], [34.8009, 114.341733], [34.8009, 114.341677], [34.800911, 114.340543], [34.800917, 114.339529], [34.800916, 114.339238], [34.800916, 114.339088], [34.800916, 114.338978], [34.800918, 114.338764], [34.800922, 114.33819], [34.800938, 114.337115], [34.800954, 114.33648], [34.800969, 114.336092], [34.801004, 114.335418], [34.801006, 114.335338], [34.801068, 114.333814], [34.801083, 114.333467], [34.801095, 114.333149], [34.801108, 114.332963], [34.801133, 114.332552], [34.801253, 114.331151], [34.801277, 114.330864], [34.801442, 114.329045], [34.801485, 114.328568], [34.8015, 114.328431], [34.801525, 114.328223], [34.801573, 114.327937], [34.801604, 114.327752], [34.80164, 114.327537], [34.801792, 114.326638], [34.801936, 114.325781], [34.801977, 114.32554], [34.801982, 114.325511], [34.802025, 114.325263], [34.802104, 114.324808], [34.80217, 114.324429], [34.802195, 114.324254], [34.802205, 114.324179], [34.802253, 114.323828], [34.802263, 114.323718], [34.802273, 114.323609], [34.802292, 114.323407], [34.802306, 114.323193], [34.802338, 114.322393], [34.802364, 114.321561], [34.802424, 114.319554], [34.802465, 114.318225], [34.802472, 114.317995], [34.802519, 114.316812], [34.80254, 114.316282], [34.802543, 114.316205], [34.802557, 114.315858], [34.802566, 114.315615], [34.802673, 114.312941], [34.802692, 114.312452], [34.802866, 114.308266], [34.802967, 114.30605], [34.802977, 114.305841], [34.802984, 114.305686], [34.802908, 114.305683], [34.802726, 114.305675], [34.802695, 114.305673], [34.801783, 114.305635], [34.801391, 114.305669], [34.8008, 114.305651], [34.800209, 114.305623], [34.798352, 114.305533], [34.797927, 114.305512], [34.79784, 114.305508], [34.79784, 114.305589], [34.797839, 114.306048], [34.797839, 114.306172], [34.797836, 114.307978], [34.797757, 114.307978], [34.79753, 114.307977], [34.797268, 114.307977], [34.797191, 114.307973], [34.797214, 114.30757], [34.796592, 114.307503], [34.797032, 114.30755], [34.797214, 114.30757], [34.797191, 114.307973], [34.797268, 114.307977], [34.79753, 114.307977], [34.797757, 114.307978], [34.797836, 114.307978], [34.797835, 114.308496], [34.797754, 114.308496], [34.797508, 114.308497], [34.797507, 114.308696], [34.797502, 114.309826], [34.797747, 114.30983], [34.797833, 114.309831], [34.797831, 114.311157], [34.797825, 114.312209], [34.797813, 114.314358], [34.797808, 114.315312], [34.797807, 114.315362], [34.797805, 114.315681], [34.797794, 114.315844], [34.797793, 114.315847], [34.797783, 114.315925], [34.797846, 114.315932], [34.79787, 114.315934], [34.79788, 114.315857], [34.797892, 114.315686], [34.797894, 114.31536], [34.797895, 114.315313], [34.797897, 114.314879], [34.797906, 114.313239], [34.797916, 114.311524], [34.797918, 114.311158], [34.797919, 114.310345], [34.797923, 114.308398], [34.797926, 114.306162], [34.797927, 114.305592], [34.797927, 114.305512], [34.79784, 114.305508], [34.79784, 114.305589], [34.797839, 114.306048], [34.797839, 114.306172], [34.797836, 114.307978], [34.797757, 114.307978], [34.79753, 114.307977], [34.797536, 114.306821], [34.797538, 114.306495], [34.79753, 114.307977], [34.797757, 114.307978], [34.797836, 114.307978], [34.797835, 114.308496], [34.797833, 114.309831], [34.797831, 114.311157], [34.797825, 114.312209], [34.797813, 114.314358], [34.797808, 114.315312], [34.797807, 114.315362], [34.797805, 114.315681], [34.797794, 114.315844], [34.797793, 114.315847], [34.797783, 114.315925], [34.797774, 114.315988], [34.797755, 114.316114], [34.797733, 114.316225], [34.797684, 114.316427], [34.797181, 114.318501], [34.79694, 114.319476], [34.796826, 114.319939], [34.796378, 114.321753], [34.795806, 114.32416], [34.795486, 114.324156], [34.794876, 114.324154], [34.794808, 114.324154], [34.794798, 114.32423], [34.794772, 114.324415], [34.794703, 114.324912], [34.794666, 114.325178], [34.794655, 114.325263], [34.79442, 114.326959], [34.794277, 114.328037], [34.794274, 114.328062], [34.794269, 114.328096], [34.794088, 114.329237], [34.793852, 114.330686], [34.793775, 114.331156], [34.793578, 114.332577], [34.793609, 114.332589], [34.793639, 114.3326], [34.793834, 114.332683], [34.794998, 114.333223], [34.795393, 114.33339], [34.795522, 114.333517], [34.795658, 114.333667], [34.795742, 114.333745], [34.795873, 114.333809], [34.796061, 114.333943], [34.796128, 114.333977], [34.796181, 114.334017], [34.796223, 114.334059], [34.796253, 114.334104], [34.796273, 114.334142], [34.796296, 114.334195], [34.796311, 114.334268], [34.796314, 114.334339], [34.796277, 114.334874], [34.796237, 114.335333], [34.796123, 114.33679], [34.796103, 114.336999], [34.796079, 114.337215], [34.79495, 114.337009], [34.794819, 114.336978]],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e74c3c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(feature_group_f48152cfc92661f97367f363c62a330b);
+        
+    
+            poly_line_bd428c114f38995c372ce3c234f4f0ef.bindTooltip(
+                `<div>
+                     步行 13.3 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_85ef790520be21d53adc303f10304a26 = L.marker(
+                [34.7936146, 114.364204],
+                {
+}
+            ).addTo(feature_group_f48152cfc92661f97367f363c62a330b);
+        
+    
+            var div_icon_54e69ada592c41e8bf88147581b92cc2 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#ffd400;border:2px solid #b03a2e;border-radius:50%;width:22px;height:22px;text-align:center;font-weight:bold;font-size:12px;line-height:20px\u0027\u003e1\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_15e401be1cb7cc36f98c2bf75af3d12d = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_49087f091af1fac3b90cab98aaa0b12f = $(`<div id="html_49087f091af1fac3b90cab98aaa0b12f" style="width: 100.0%; height: 100.0%;"><b>1 赵家名吃四味烩菜(东大寺门食品街店)</b>（早餐，寺门）<br>人均 21.0 元</div>`)[0];
+                popup_15e401be1cb7cc36f98c2bf75af3d12d.setContent(html_49087f091af1fac3b90cab98aaa0b12f);
+            
+        
+
+        marker_85ef790520be21d53adc303f10304a26.bindPopup(popup_15e401be1cb7cc36f98c2bf75af3d12d)
+        ;
+
+        
+    
+    
+            marker_85ef790520be21d53adc303f10304a26.bindTooltip(
+                `<div>
+                     1 赵家名吃四味烩菜(东大寺门食品街店)（早餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_85ef790520be21d53adc303f10304a26.setIcon(div_icon_54e69ada592c41e8bf88147581b92cc2);
+            
+    
+            var marker_e91cccbbdc671d760b096fb2e7d3d7be = L.marker(
+                [34.797026, 114.307629],
+                {
+}
+            ).addTo(feature_group_f48152cfc92661f97367f363c62a330b);
+        
+    
+            var div_icon_2ea708db3c3572d135bfc20b91337f81 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#ffd400;border:2px solid #b03a2e;border-radius:50%;width:22px;height:22px;text-align:center;font-weight:bold;font-size:12px;line-height:20px\u0027\u003e2\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_342b72c6b26f1a7260319ae46d72fbde = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_264fcc0fbd238e4f3c261ec6f7c2d520 = $(`<div id="html_264fcc0fbd238e4f3c261ec6f7c2d520" style="width: 100.0%; height: 100.0%;"><b>2 第一楼</b>（午餐，鼓楼）<br>人均 56.0 元</div>`)[0];
+                popup_342b72c6b26f1a7260319ae46d72fbde.setContent(html_264fcc0fbd238e4f3c261ec6f7c2d520);
+            
+        
+
+        marker_e91cccbbdc671d760b096fb2e7d3d7be.bindPopup(popup_342b72c6b26f1a7260319ae46d72fbde)
+        ;
+
+        
+    
+    
+            marker_e91cccbbdc671d760b096fb2e7d3d7be.bindTooltip(
+                `<div>
+                     2 第一楼（午餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e91cccbbdc671d760b096fb2e7d3d7be.setIcon(div_icon_2ea708db3c3572d135bfc20b91337f81);
+            
+    
+            var marker_efd0e5c8c1741e5845cc119ceb0b723e = L.marker(
+                [34.797432, 114.308695],
+                {
+}
+            ).addTo(feature_group_f48152cfc92661f97367f363c62a330b);
+        
+    
+            var div_icon_d81459a9906b608d760a10aa56318d4d = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#ffd400;border:2px solid #b03a2e;border-radius:50%;width:22px;height:22px;text-align:center;font-weight:bold;font-size:12px;line-height:20px\u0027\u003e3\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_80ddd3e43b7a5f674db736ca565155ea = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_8c5ddee6c0d58c353cd6c7504402f569 = $(`<div id="html_8c5ddee6c0d58c353cd6c7504402f569" style="width: 100.0%; height: 100.0%;"><b>3 海枣糕老店</b>（下午茶，开封）<br>人均 — 元</div>`)[0];
+                popup_80ddd3e43b7a5f674db736ca565155ea.setContent(html_8c5ddee6c0d58c353cd6c7504402f569);
+            
+        
+
+        marker_efd0e5c8c1741e5845cc119ceb0b723e.bindPopup(popup_80ddd3e43b7a5f674db736ca565155ea)
+        ;
+
+        
+    
+    
+            marker_efd0e5c8c1741e5845cc119ceb0b723e.bindTooltip(
+                `<div>
+                     3 海枣糕老店（下午茶）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_efd0e5c8c1741e5845cc119ceb0b723e.setIcon(div_icon_d81459a9906b608d760a10aa56318d4d);
+            
+    
+            var marker_9962814a04cf431f4c3ee673efaa4539 = L.marker(
+                [34.797386, 114.30682],
+                {
+}
+            ).addTo(feature_group_f48152cfc92661f97367f363c62a330b);
+        
+    
+            var div_icon_c55c956496913db320dd9200693a6b68 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#ffd400;border:2px solid #b03a2e;border-radius:50%;width:22px;height:22px;text-align:center;font-weight:bold;font-size:12px;line-height:20px\u0027\u003e4\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_d7bac68c73bd89dad5cfa00829c42167 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_8ea8a97c83153a28ba6bd0f1af8c72a3 = $(`<div id="html_8ea8a97c83153a28ba6bd0f1af8c72a3" style="width: 100.0%; height: 100.0%;"><b>4 又一新</b>（晚餐，鼓楼）<br>人均 — 元</div>`)[0];
+                popup_d7bac68c73bd89dad5cfa00829c42167.setContent(html_8ea8a97c83153a28ba6bd0f1af8c72a3);
+            
+        
+
+        marker_9962814a04cf431f4c3ee673efaa4539.bindPopup(popup_d7bac68c73bd89dad5cfa00829c42167)
+        ;
+
+        
+    
+    
+            marker_9962814a04cf431f4c3ee673efaa4539.bindTooltip(
+                `<div>
+                     4 又一新（晚餐）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9962814a04cf431f4c3ee673efaa4539.setIcon(div_icon_c55c956496913db320dd9200693a6b68);
+            
+    
+            var marker_60a293fe7b173b1870de5a946ee9f4e0 = L.marker(
+                [34.7948321, 114.3368947],
+                {
+}
+            ).addTo(feature_group_f48152cfc92661f97367f363c62a330b);
+        
+    
+            var div_icon_6ca52f7101a7d74802cda636c85ebf09 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#ffd400;border:2px solid #b03a2e;border-radius:50%;width:22px;height:22px;text-align:center;font-weight:bold;font-size:12px;line-height:20px\u0027\u003e5\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_98f4476f79e007f537cdb319f5532dc3 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_22eb94d329e02a5ec2f9d468ec8f7876 = $(`<div id="html_22eb94d329e02a5ec2f9d468ec8f7876" style="width: 100.0%; height: 100.0%;"><b>5 西司广场夜市</b>（夜宵，包公祠）<br>人均 37.0 元</div>`)[0];
+                popup_98f4476f79e007f537cdb319f5532dc3.setContent(html_22eb94d329e02a5ec2f9d468ec8f7876);
+            
+        
+
+        marker_60a293fe7b173b1870de5a946ee9f4e0.bindPopup(popup_98f4476f79e007f537cdb319f5532dc3)
+        ;
+
+        
+    
+    
+            marker_60a293fe7b173b1870de5a946ee9f4e0.bindTooltip(
+                `<div>
+                     5 西司广场夜市（夜宵）
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_60a293fe7b173b1870de5a946ee9f4e0.setIcon(div_icon_6ca52f7101a7d74802cda636c85ebf09);
+            
+    
+            feature_group_f48152cfc92661f97367f363c62a330b.addTo(map_803382fe4dedd8a82d4e9702e516777a);
+        
+    
+            var layer_control_576f48637cfa2203c98bff416858690f_layers = {
+                base_layers : {
+                    "CARTO \u6d45\u8272" : tile_layer_c84c3ddbf447314584cf956b295c1fcb,
+                    "\u9ad8\u5fb7\uff08GCJ-02\uff0c\u4ec5\u53c2\u8003\uff09" : tile_layer_ec11db7ced1832fbbea2b6b01f24e529,
+                },
+                overlays :  {
+                    "\u5168\u90e8\u95e8\u5e97\uff0858\uff09" : feature_group_b0ec2ae4e1a3662cc6cc8a475ed68106,
+                    "\u63a8\u8350\uff1aP03 \u704c\u6c64\u5305\u671d\u5723" : feature_group_7f75f34c7962d82c2ea4c076ae555809,
+                    "\u63a8\u8350\uff1aP09 \u672c\u5730\u8001\u9955" : feature_group_a12cbbc68ea5a22db34d3426e5bc8fa0,
+                    "\u4e00\u65e5\u4e94\u7ad9\uff08\u793a\u4f8b\u8def\u7ebf\uff09" : feature_group_f48152cfc92661f97367f363c62a330b,
+                },
+            };
+            let layer_control_576f48637cfa2203c98bff416858690f = L.control.layers(
+                layer_control_576f48637cfa2203c98bff416858690f_layers.base_layers,
+                layer_control_576f48637cfa2203c98bff416858690f_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_803382fe4dedd8a82d4e9702e516777a);
+
+        
+</script>
+</html>

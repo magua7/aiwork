@@ -1,0 +1,37 @@
+\section{可视化与人文介绍}\label{sec:vis}
+
+\subsection{三张图：交互地图、静态海报、AI 插画}
+\textbf{交互地图}（\code{figures/food_map.html}，单文件、浏览器直接打开）：底图可切换 CARTO 浅色（OSM 坐标）或高德（仅参考，GCJ-02 未纠偏）；图层包括“全部门店（\NStores{} 家，按品类着色）”、“推荐：P03 灌汤包朝圣 Top10”、“推荐：P09 本地老饕 Top10”、“一日五站路线”（红色折线 + 黄色编号）。点开任意门店的弹窗可以看到：人均、评分与点评数、招牌菜、本地性标签、来源地址、\textbf{核验等级（地址 XY / 价格 XY）}、坐标精度与来源链接数——这些正是第 \ref{sec:data}、\ref{sec:halluc} 节讲的“可追溯”落到界面上的样子。
+
+\textbf{静态海报}（图 \ref{fig:poster}，\code{figures/fig_poster.png}）：用 CARTO 瓦片拼出老城区底图，\NStores{} 家门店按品类着色、一日五站用黄色编号标出并连成路线，图例与数据来源写在图内。海报适合打印或放进汇报幻灯片。
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.92\textwidth]{fig_poster.png}
+\caption{开封美食地图海报：\NStores{} 家在册门店（按品类着色）与“一日五站”示例路线（OSRM 路线约 \RouteKm{} km）。}\label{fig:poster}
+\end{figure}
+
+\textbf{AI 插画}（图 \ref{fig:kolors}）：用免费的 Kolors 文生图模型画了 \NKolors{} 张水彩插画——鼓楼夜市、老城早餐汤馆、开封特产铺——用于海报与报告的装饰。每张图右下角都带平台生成的“AI 生成”角标，\code{figures/kolors_provenance.json} 里记录了提示词、负向提示词、随机种子与生成时间。\textbf{我们刻意不用生成图冒充实景照片，也不把它当作“这家店长这样”的证据}：店长什么样，请以地图弹窗里的来源链接为准。
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.32\textwidth]{kolors_night_market.jpg}\hfill
+\includegraphics[width=0.32\textwidth]{kolors_breakfast.jpg}\hfill
+\includegraphics[width=0.32\textwidth]{kolors_specialty.jpg}
+\caption{Kolors 生成的水彩插画（左：鼓楼夜市；中：老城早餐汤馆；右：开封特产铺）。AI 生成，非实景，仅作装饰。}\label{fig:kolors}
+\end{figure}
+
+\subsection{人文介绍：只写有依据的话}
+菜品 / 特产与片区的介绍全部由 GLM-Z1 在“只许用资料”的提示下生成：菜品介绍的“资料”是维基百科条目摘要与该菜的在售门店（含价格）；片区介绍的“资料”是该片区在册门店的名称、品类、招牌、人均与标签。每段介绍后附“依据”一行，列出用到的资料要点。
+例如“开封灌汤包”的介绍：
+\begin{quote}\zihao{-5}
+开封灌汤包是北宋时期传承至今的美食，起源于北宋都城开封，现为全国知名小吃。当地老字号如黄家老店（猪肉灌汤小笼包子）、宋园（蟹黄汤包）、宋都禾源（传统灌汤包）等，均保留传统工艺，以薄皮多汁、鲜香浓郁为特色。邢家锅贴老店作为非遗传承单位，亦提供地道开封风味。\par
+依据：灌汤包起源于北宋都城开封；黄家老店招牌猪肉灌汤小笼包子；宋园招牌蟹黄汤包；宋都禾源招牌传统灌汤包；邢家锅贴老店非遗传承单位。
+\end{quote}
+“鲤鱼焙面”的介绍则把做法（炸后浇糖醋汁）与在售门店、价格区间（54--176 元，由数据集中的门店人均直接算出）写了进去，没有编造“乾隆下江南”之类的传闻。全报告共生成菜品介绍 \NDishIntro{} 段、片区介绍 \NAreaIntro{} 段，原文、依据与来源链接都在 \code{data/outputs/culture.json} 里。
+
+\subsection{事实核查：盲写 vs 有依据}
+为了检验上面这些“有依据”的介绍是否真的更可靠，我们对同一批菜品做了对照：同一提示词，一组\textbf{盲写}（不给任何资料），一组\textbf{有依据}（给维基摘要与在售门店）；再把每段介绍拆成原子事实，用 GLM-Z1 充当裁判，对着参考资料逐条判“有依据 / 无依据 / 矛盾”（提示词见附录；裁判与被评模型同源，存在自袒风险，故只作为相对比较）。
+\begin{table}[htbp]\centering\zihao{6}
+\caption{菜品文化介绍的事实核查（原子陈述逐条判定，\%）}\label{tab:factcheck}
+\input{tables/factcheck}
+\end{table}
+盲写的介绍里“无依据”陈述占 \FactUnsupportedBlind\%、“矛盾”占 \FactContraBlind\%，有依据组“无依据”降到 \FactUnsupportedGround\%、“有依据”达 \FactSupGround\%（盲写组 \FactSupBlind\%）。需要说明：这组对照只完成了 1 道菜（灌汤包）的两段介绍（盲写 8 条、有依据 19 条原子陈述），样本很小，只能作示意；裁判与被评模型同源（都是 GLM-Z1），存在自袒风险。即便如此也要承认：即使给了资料，介绍里“依据”之外的过渡句仍可能带一点发挥（比如把锅贴说成“伴手礼”），这正是“生成后校验 + 人工复核”这一环不能省的原因（第 \ref{sec:halluc} 节）。

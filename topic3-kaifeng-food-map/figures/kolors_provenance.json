@@ -1,0 +1,32 @@
+[
+ {
+  "name": "kolors_night_market",
+  "prompt": "中国水彩插画，河南开封鼓楼夜市，古城楼与红灯笼，小吃摊位暖黄灯光，人群热闹，夜色，构图饱满，无文字无水印",
+  "negative": "文字, 水印, 招牌文字, 低质量, 变形",
+  "seed": 1112788702,
+  "model": "Kwai-Kolors/Kolors",
+  "file": "kolors_night_market.jpg",
+  "generated_at": "2027-01-01 22:32:17",
+  "label": "AI 生成插画，非实景"
+ },
+ {
+  "name": "kolors_breakfast",
+  "prompt": "中国水彩插画，开封老城清晨的羊肉汤馆，大锅热气腾腾的羊汤，锅盔烧饼，市井早餐摊，温暖晨光，无文字",
+  "negative": "文字, 水印, 招牌文字, 低质量",
+  "seed": 1556836846,
+  "model": "Kwai-Kolors/Kolors",
+  "file": "kolors_breakfast.jpg",
+  "generated_at": "2027-01-01 22:32:24",
+  "label": "AI 生成插画，非实景"
+ },
+ {
+  "name": "kolors_specialty",
+  "prompt": "中国水彩插画，开封传统特产：花生糕、桶子鸡、酱菜，老字号铺面木招牌，怀旧暖色，静物，无文字",
+  "negative": "文字, 水印, 招牌文字, 低质量",
+  "seed": 1631763449,
+  "model": "Kwai-Kolors/Kolors",
+  "file": "kolors_specialty.jpg",
+  "generated_at": "2027-01-01 22:32:30",
+  "label": "AI 生成插画，非实景"
+ }
+]

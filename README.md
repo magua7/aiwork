@@ -5,6 +5,9 @@
 
 > 本仓库还包含题目 2：《面向 AI 写作场景“去 AI 味”：文本 AI 检测、去 AI 特征攻防研究》，在子目录
 > [`topic2-ai-text-detection/`](topic2-ai-text-detection/)，报告与复现说明见其中的 README。
+>
+> 题目 3：《基于开源大模型构建贴合个人口味、高性价比的家乡美食地图（河南开封）》在子目录
+> [`topic3-kaifeng-food-map/`](topic3-kaifeng-food-map/)，报告与地图见其中的 README 与 `figures/`。
 
 ## 先说三件事（如实说明）
 

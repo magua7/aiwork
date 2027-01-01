@@ -1,0 +1,96 @@
+% 基于开源大模型构建贴合个人口味、高性价比的家乡美食地图 —— 课程大作业报告（题目 3）
+% 编译：在 report 目录下运行 tectonic main.tex（需要能访问 ../figures/ 与 tables/）
+\documentclass[UTF8,a4paper,zihao=-4,fontset=none]{ctexart}
+\newif\ifwinfonts
+\IfFontExistsTF{SimSun}{\winfontstrue}{}
+\ifwinfonts
+  \setCJKmainfont[BoldFont=SimHei,ItalicFont=KaiTi]{SimSun}
+  \setCJKsansfont{Microsoft YaHei}
+  \setCJKmonofont{FangSong}
+  \newcommand{\songti}{\CJKfamily{rm}}
+  \newcommand{\heiti}{\CJKfamily{sf}}
+  \newcommand{\fangsong}{\CJKfamily{tt}}
+  \newcommand{\kaishu}{\CJKfamily{it}}
+  \songti
+\else
+  \setCJKmainfont[BoldFont=Noto Serif CJK SC Bold]{Noto Serif CJK SC}
+  \setCJKsansfont{Noto Sans CJK SC}
+  \setCJKmonofont{Noto Sans Mono CJK SC}
+  \newcommand{\songti}{\CJKfamily{rm}}
+  \newcommand{\heiti}{\CJKfamily{sf}}
+  \newcommand{\fangsong}{\CJKfamily{tt}}
+  \newcommand{\kaishu}{\CJKfamily{rm}}
+\fi
+\xeCJKDeclareCharClass{CJK}{"2260, "2264, "2265, "2460 -> "2473}
+
+\usepackage[top=2.5cm,bottom=2.5cm,left=2.6cm,right=2.6cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,multirow,makecell,array,longtable}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{verbatim}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric,arrows.meta,positioning,fit,backgrounds}
+\usepackage[hidelinks]{hyperref}
+\usepackage{gbt7714}
+\hypersetup{pdftitle={基于开源大模型构建贴合个人口味、高性价比的家乡美食地图},pdfauthor={陈陆洋}}
+
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+\setlist{nosep,leftmargin=2em}
+\setlength{\parskip}{2pt}
+\linespread{1.25}
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.7}
+\renewcommand{\textfraction}{0.08}\renewcommand{\floatpagefraction}{0.85}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\emergencystretch}{2em}
+\graphicspath{{../figures/}}
+\pagestyle{fancy}\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}
+
+\input{macros}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+
+\begin{document}
+\sloppy
+\thispagestyle{empty}
+\begin{center}
+\vspace*{2.2cm}
+{\zihao{3}\heiti 基于开源大模型构建贴合个人口味、\\高性价比的家乡美食地图}\\[10pt]
+{\zihao{-4} 《开源人工智能》课程大作业报告（题目 3）}\\[10pt]
+{\zihao{4} 陈陆洋\quad 长沙理工大学 计算机与通信工程学院 网安2401班}\\[4pt]
+{\zihao{4} 学号 202408060105}\\[10pt]
+{\zihao{-5} 2027 年 1 月}
+\end{center}
+\vspace{1.2cm}
+\begin{abstract}
+\noindent
+本作业以作者的家乡河南开封为对象，做了一套“数据—推荐—地图—校验”闭环的家乡美食地图。
+数据上，用免费公开渠道收集并清洗了 \NStores{} 家门店（\NCtrip{} 家来自携程平台的结构化记录，其余来自探店文章）和 \NDishes{} 个开封菜品 / 特产条目，逐条记录来源、给出门店级 / 街道级 / 片区级三级坐标与“多源互证—单一来源—仅片区”的地址、价格核验等级，并剔除电话等个人信息。
+推荐上，只用免费的硅基流动模型（GLM-Z1-9B 文本、bge-m3 向量、bge-reranker-v2-m3 重排），把自然语言口味偏好解析成口味画像，用“硬约束过滤 + 向量召回 + 重排 + LLM 重排”做个性化匹配，并在 \NPersonas{} 个合成画像上做对照：规则匹配、纯向量、向量 + 重排、纯 LLM 直接打分、融合、融合 + 反网红化的 nDCG@10 分别为 \NdcgRule{}、\NdcgEmbed{}、\NdcgEmbedRerank{}、\NdcgLlm{}、\NdcgFusion{}、\NdcgFusionAnti{}\\；
+融合把预算 / 忌口违反从纯向量的 \BudvEmbed{} 条压到 \BudvFusionAnti{} 条；反网红化以约 3\% 的 nDCG 为代价，把 Top10 的热门店占比从 \PopFusion{} 降到 \PopFusionAnti{}。
+地图上，用 folium 生成交互地图、用 matplotlib 拼底图生成静态海报，按槽位与 OSRM 步行路线排出“一日 \RouteStops{} 站”示例路线（全程约 \RouteKm{} km），用免费文生图模型 Kolors 画了 \NKolors{} 张水彩插画（明确标注“AI 生成”），并为 \NDishIntro{} 个菜品、\NAreaIntro{} 个片区写了可追溯到资料的人文介绍。
+针对大模型美食信息最危险的“价格 / 地址幻觉”，做了盲测与有依据生成、自洽性、名单式生成四组实验：只给店名时，模型给出的地址与参考一致的比例仅 \AddrOkEOne\%，人均价格一致 \PriceOkEOne\%；提供核验资料卡后升到 \AddrOkETwo\% 与 \PriceOkETwo\%；自由列 15 家店时 \EfourInCat{}/\EfourN{} 家能在册。我们据此给出了“生成前检索、生成后校验（街道词典 / 价格区间 / 自洽性 / 多源一致）、不确定就弃权并交人工”的校验方案与可运行的校验器。
+全部脚本、数据（含原始证据字段）、图表、参考文\hspace{0pt}献随报告开源；接口花费 \TotalCost{} 元。
+\end{abstract}
+\vspace{4pt}\noindent{\heiti 关键词：}美食地图；开源大模型；向量嵌入；个性化推荐；幻觉风险；开封；数据核验
+\newpage
+{\zihao{-5}\linespread{1.15}\selectfont
+\tableofcontents\par}
+\newpage
+
+\input{sec1}
+\input{sec2}
+\input{sec3}
+\input{sec4}
+\input{sec5}
+\input{sec6}
+\input{sec7}
+\input{sec8}
+\input{sec9}
+\input{secA}
+
+\bibliography{refs}
+
+\end{document}

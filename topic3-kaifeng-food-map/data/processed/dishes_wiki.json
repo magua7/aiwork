@@ -1,0 +1,660 @@
+[
+ {
+  "key": "guantangbao",
+  "name": "开封灌汤包",
+  "category": "面点",
+  "where": "第一楼、黄家老店、夜市",
+  "wiki": {
+   "title": "灌汤包",
+   "found": true,
+   "canonical": "灌汤包",
+   "url": "https://zh.wikipedia.org/wiki/%E7%81%8C%E6%B1%A4%E5%8C%85",
+   "extract": "灌汤包，俗称汤包、也称灌汤小笼包或小籠湯包，是一款起源于北宋都城开封、现流行于中国各地的著名點心。",
+   "image_file": "开封第一楼小笼包.JPG",
+   "image_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/%E5%BC%80%E5%B0%81%E7%AC%AC%E4%B8%80%E6%A5%BC%E5%B0%8F%E7%AC%BC%E5%8C%85.JPG/960px-%E5%BC%80%E5%B0%81%E7%AC%AC%E4%B8%80%E6%A5%BC%E5%B0%8F%E7%AC%BC%E5%8C%85.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 3.0",
+   "artist": "Gisling",
+   "image_desc_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E5%B0%81%E7%AC%AC%E4%B8%80%E6%A5%BC%E5%B0%8F%E7%AC%BC%E5%8C%85.JPG"
+  },
+  "relation": "exact",
+  "mentions": true,
+  "image": "dish_guantangbao.jpg",
+  "tried": [
+   "灌汤包"
+  ]
+ },
+ {
+  "key": "guotie",
+  "name": "开封锅贴",
+  "category": "面点",
+  "where": "邢家锅贴老店、稻香居、西司夜市",
+  "wiki": {
+   "title": "锅贴",
+   "found": true,
+   "canonical": "锅贴",
+   "url": "https://zh.wikipedia.org/wiki/%E9%94%85%E8%B4%B4",
+   "extract": "锅贴是指包有餡長型兩端開口，用少量油和水煎熟的麵食。在中国北方農村指在大鐵鍋中以雜糧麵做成的餅。\n锅贴通常的做法是在平底锅锅底涂一些食用油以防粘底，然后将锅贴排放到锅内，在火上浇入水，有时加入一些醋，再盖上锅盖焖熟。",
+   "image_file": "Guotie_in_Ningxia_Night_Market_20070923.jpg",
+   "image_thumb": "https://upload.wikimedia.org/wikipedia/commons/4/41/Guotie_in_Ningxia_Night_Market_20070923.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "CC BY-SA 4.0",
+   "artist": "User: (WT-shared) ResTpeTw at  wts wikivoyage",
+   "image_desc_url": "https://commons.wikimedia.org/wiki/File:Guotie_in_Ningxia_Night_Market_20070923.jpg"
+  },
+  "relation": "exact",
+  "mentions": true,
+  "image": "",
+  "tried": [
+   "锅贴"
+  ]
+ },
+ {
+  "key": "tongziji",
+  "name": "桶子鸡",
+  "category": "卤味",
+  "where": "马豫兴、东大寺门一带",
+  "wiki": {
+   "title": "桶子雞",
+   "found": true,
+   "canonical": "桶子雞",
+   "url": "https://zh.wikipedia.org/wiki/%E6%A1%B6%E5%AD%90%E9%9B%9E",
+   "extract": "桶子雞是一種以滷水浸泡而成的菜餚，均採用油脂高年头足的老母鸡作为原材料。",
+   "image_file": "20240806_Tong_Zi_Chicken_for_sale_at_Pang_Ji.jpg",
+   "image_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20240806_Tong_Zi_Chicken_for_sale_at_Pang_Ji.jpg/960px-20240806_Tong_Zi_Chicken_for_sale_at_Pang_Ji.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "artist": "Windmemories",
+   "image_desc_url": "https://commons.wikimedia.org/wiki/File:20240806_Tong_Zi_Chicken_for_sale_at_Pang_Ji.jpg"
+  },
+  "relation": "exact",
+  "mentions": false,
+  "image": "dish_tongziji.jpg",
+  "tried": [
+   "桶子鸡",
+   "桶子雞"
+  ]
+ },
+ {
+  "key": "yangrou_kangmo",
+  "name": "羊肉炕馍",
+  "category": "小吃",
+  "where": "鼓楼夜市、西司夜市",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "羊肉炕馍",
+   "炕馍"
+  ]
+ },
+ {
+  "key": "chaoliangfen",
+  "name": "炒凉粉",
+  "category": "小吃",
+  "where": "鼓楼夜市、西司夜市",
+  "wiki": {
+   "title": "凉粉",
+   "found": true,
+   "canonical": "涼粉",
+   "url": "https://zh.wikipedia.org/wiki/%E6%B6%BC%E7%B2%89",
+   "extract": "涼粉可以指：\n\n北方凉粉，用大米、豌豆或绿豆制成的，通常为白色胶状，流行于中国大部分地区的一种小吃。\n燒仙草，港澳稱作凉粉，由仙草（凉粉草）制成，通常为黑色凝胶，流行于广东省和港澳地区的一种小吃，為了和北方涼粉所稱的白涼粉相區別，常被叫做黑涼粉，在福建以及台湾称为“烧仙草”。\n涼粉，臺灣改以蕃薯澱粉（地瓜粉）製作，食用時沾「麵茶粉」，大致參考日本葛粉、葛切（沾「黃豆粉」）。",
+   "image_file": "",
+   "image_thumb": ""
+  },
+  "relation": "exact",
+  "mentions": true,
+  "image": "",
+  "tried": [
+   "炒凉粉",
+   "凉粉"
+  ]
+ },
+ {
+  "key": "huangmenyu",
+  "name": "黄焖鱼",
+  "category": "小吃",
+  "where": "鼓楼夜市、东大寺门",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "黄焖鱼"
+  ]
+ },
+ {
+  "key": "xingrencha",
+  "name": "杏仁茶",
+  "category": "甜品汤羹",
+  "where": "鼓楼夜市、西司夜市",
+  "wiki": {
+   "title": "杏仁茶",
+   "found": true,
+   "canonical": "杏仁茶",
+   "url": "https://zh.wikipedia.org/wiki/%E6%9D%8F%E4%BB%81%E8%8C%B6",
+   "extract": "杏仁茶，又称杏仁露、杏酪、杏仁霜，是由杏仁制成的饮料。",
+   "image_file": "",
+   "image_thumb": ""
+  },
+  "relation": "exact",
+  "mentions": true,
+  "image": "",
+  "tried": [
+   "杏仁茶"
+  ]
+ },
+ {
+  "key": "jiangmitianjiu",
+  "name": "江米甜酒",
+  "category": "甜品汤羹",
+  "where": "夜市、老城小吃店",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "江米甜酒",
+   "醪糟"
+  ]
+ },
+ {
+  "key": "bingtanglishui",
+  "name": "冰糖梨水",
+  "category": "甜品汤羹",
+  "where": "夜市、书店街一带",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "冰糖雪梨",
+   "冰糖梨水"
+  ]
+ },
+ {
+  "key": "shuangmahuoshao",
+  "name": "双麻火烧",
+  "category": "面点",
+  "where": "老城早点铺",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "双麻火烧",
+   "火烧 (食品)"
+  ]
+ },
+ {
+  "key": "huashengao",
+  "name": "花生糕",
+  "category": "特产",
+  "where": "白记、老孙家、白凤杰、土小宝等特产店",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "花生糕"
+  ]
+ },
+ {
+  "key": "zhimazhongzhongchi",
+  "name": "芝麻翅中翅",
+  "category": "名菜",
+  "where": "豫菜馆",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "芝麻翅中翅"
+  ]
+ },
+ {
+  "key": "liyu_peimian",
+  "name": "鲤鱼焙面",
+  "category": "名菜",
+  "where": "又一新、第一楼",
+  "wiki": {
+   "title": "糖醋鲤鱼",
+   "found": true,
+   "canonical": "糖醋鲤鱼",
+   "url": "https://zh.wikipedia.org/wiki/%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC",
+   "extract": "糖醋鲤鱼，为一道中国名菜，为鲁菜济南派系的代表菜之一。\n主要用料为鲤鱼，其中尤以黄河鲤鱼为最佳。调料有白糖、醋等。制作时，首先将鲤鱼炸熟，然后再将糖醋汁浇于鱼体之上，并达到“外焦里嫩”的效果即可成菜。正宗糖醋汁不用番茄酱调味。",
+   "image_file": "糖醋鲤鱼2024（德州）.jpg",
+   "image_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC2024%EF%BC%88%E5%BE%B7%E5%B7%9E%EF%BC%89.jpg/960px-%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC2024%EF%BC%88%E5%BE%B7%E5%B7%9E%EF%BC%89.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC0",
+   "artist": "Suginami",
+   "image_desc_url": "https://commons.wikimedia.org/wiki/File:%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC2024%EF%BC%88%E5%BE%B7%E5%B7%9E%EF%BC%89.jpg"
+  },
+  "relation": "alias",
+  "mentions": true,
+  "image": "dish_liyu_peimian.jpg",
+  "tried": [
+   "鲤鱼焙面",
+   "糖醋鲤鱼"
+  ]
+ },
+ {
+  "key": "taosibao",
+  "name": "套四宝",
+  "category": "名菜",
+  "where": "又一新等豫菜馆",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "套四宝"
+  ]
+ },
+ {
+  "key": "qingtang_dongporou",
+  "name": "清汤东坡肉",
+  "category": "名菜",
+  "where": "豫菜馆",
+  "wiki": {
+   "title": "东坡肉",
+   "found": true,
+   "canonical": "东坡肉",
+   "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%9D%A1%E8%82%89",
+   "extract": "東坡肉為江浙菜系中的一道名菜，相传为苏东坡以古法改良而创。其以豬肉加之醬油、冰糖、紹酒等調料慢火紅燒而成。一般採用二寸餘立方體狀、半肥半瘦的豬肉。元代倪瓚《雲林堂飲食制度集》中的「燒豬肉」已近似现代做法。明代馮夢龍和沈德符書中正式出現「東坡肉」一詞。\n東坡肉於明代經海上貿易傳至琉球、日本。日本九州的角煮和琉球的羅火腿（ラフテー）便衍生自東坡肉。\n\n",
+   "image_file": "BCfood12.JPG",
+   "image_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/BCfood12.JPG/960px-BCfood12.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Public domain",
+   "artist": "Archon6812",
+   "image_desc_url": "https://commons.wikimedia.org/wiki/File:BCfood12.JPG"
+  },
+  "relation": "exact",
+  "mentions": false,
+  "image": "dish_qingtang_dongporou.jpg",
+  "tried": [
+   "清汤东坡肉",
+   "东坡肉"
+  ]
+ },
+ {
+  "key": "zhabakuai",
+  "name": "炸八块",
+  "category": "名菜",
+  "where": "豫菜馆",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "炸八块"
+  ]
+ },
+ {
+  "key": "bianjing_kaoya",
+  "name": "汴京烤鸭",
+  "category": "名菜",
+  "where": "又一新、开封餐馆",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "汴京烤鸭",
+   "开封烤鸭"
+  ]
+ },
+ {
+  "key": "guotie_doufu",
+  "name": "锅贴豆腐",
+  "category": "名菜",
+  "where": "第一楼、豫菜馆",
+  "wiki": {
+   "title": "锅贴豆腐",
+   "found": true,
+   "canonical": "锅贴豆腐",
+   "url": "",
+   "extract": "",
+   "image_file": "",
+   "image_thumb": ""
+  },
+  "relation": "exact",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "锅贴豆腐"
+  ]
+ },
+ {
+  "key": "jianpa_qingyu",
+  "name": "煎扒青鱼头尾",
+  "category": "名菜",
+  "where": "豫菜馆",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "煎扒青鱼头尾"
+  ]
+ },
+ {
+  "key": "hongshuni",
+  "name": "红薯泥",
+  "category": "甜品菜",
+  "where": "第一楼、老字号餐馆",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "红薯泥"
+  ]
+ },
+ {
+  "key": "zhazisurou",
+  "name": "炸紫酥肉",
+  "category": "名菜",
+  "where": "豫菜馆",
+  "wiki": {
+   "title": "酥肉",
+   "found": true,
+   "canonical": "酥肉",
+   "url": "https://zh.wikipedia.org/wiki/%E9%85%A5%E8%82%89",
+   "extract": "酥肉是一种小吃，流行于中国四川、山西、陕西、河南等地，通过油炸裹过淀粉的猪肉做成。\n在山西，小酥肉是晋式三蒸之一。河南的炸紫酥肉是当地名菜，浚县、淇县“八大碗”之一。酥肉是陕西的「九鬥碗」之一。闽南另有用醋腌制后再炸制的猪里脊肉，称“醋肉”。",
+   "image_file": "Xiaosurou_with_chili_powder_(20201121181723).jpg",
+   "image_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Xiaosurou_with_chili_powder_%2820201121181723%29.jpg/960px-Xiaosurou_with_chili_powder_%2820201121181723%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "artist": "N509FZ",
+   "image_desc_url": "https://commons.wikimedia.org/wiki/File:Xiaosurou_with_chili_powder_(20201121181723).jpg"
+  },
+  "relation": "exact",
+  "mentions": true,
+  "image": "dish_zhazisurou.jpg",
+  "tried": [
+   "炸紫酥肉",
+   "酥肉"
+  ]
+ },
+ {
+  "key": "siweicai",
+  "name": "四味菜",
+  "category": "汤羹",
+  "where": "东大寺门：赵家名吃、杨国强羊肉汤馆",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "四味菜"
+  ]
+ },
+ {
+  "key": "yangroutang",
+  "name": "羊肉汤",
+  "category": "汤羹",
+  "where": "东大寺门一带、老城早点",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "羊肉汤"
+  ]
+ },
+ {
+  "key": "luroutang",
+  "name": "驴肉汤",
+  "category": "汤羹",
+  "where": "化三驴肉汤、豪德驴肉鲜汤馆",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "驴肉汤",
+   "驴"
+  ]
+ },
+ {
+  "key": "hulaotang",
+  "name": "胡辣汤",
+  "category": "汤羹",
+  "where": "闪味胡辣汤、张记逍遥镇胡辣汤",
+  "wiki": {
+   "title": "胡辣汤",
+   "found": true,
+   "canonical": "胡辣汤",
+   "url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E8%BE%A3%E6%B1%A4",
+   "extract": "胡辣汤是一种流行于中华人民共和国河南省的特色小吃，通常由牛肉（或羊肉）、面筋、腐皮、胡椒、辣椒等食材制成，汤汁浓稠，口味咸鲜麻辣，常作为早餐。",
+   "image_file": "20240826_Hulatang_in_Xiaoyao_Town.jpg",
+   "image_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/20240826_Hulatang_in_Xiaoyao_Town.jpg/960px-20240826_Hulatang_in_Xiaoyao_Town.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "artist": "Windmemories",
+   "image_desc_url": "https://commons.wikimedia.org/wiki/File:20240826_Hulatang_in_Xiaoyao_Town.jpg"
+  },
+  "relation": "exact",
+  "mentions": true,
+  "image": "dish_hulaotang.jpg",
+  "tried": [
+   "胡辣汤"
+  ]
+ },
+ {
+  "key": "yangrou_huimo",
+  "name": "羊肉烩馍",
+  "category": "主食",
+  "where": "清真老店",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "烩馍",
+   "羊肉烩馍"
+  ]
+ },
+ {
+  "key": "huimian",
+  "name": "烩面",
+  "category": "主食",
+  "where": "街边面馆",
+  "wiki": {
+   "title": "烩面",
+   "found": true,
+   "canonical": "烩面",
+   "url": "https://zh.wikipedia.org/wiki/%E7%83%A9%E9%9D%A2",
+   "extract": "烩麵是指煮面时在锅内加入各种菜及调料，熟后连汤一起食用的面条（参见烩），是流行于中国河南省等地的一种特色面食。中国十大面条之一，河南招牌主食，属于汤、面、肉、菜一锅烩。",
+   "image_file": "Henan_braised_noodles.JPG",
+   "image_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Henan_braised_noodles.JPG/960px-Henan_braised_noodles.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 3.0",
+   "artist": "AddisWang",
+   "image_desc_url": "https://commons.wikimedia.org/wiki/File:Henan_braised_noodles.JPG"
+  },
+  "relation": "exact",
+  "mentions": false,
+  "image": "dish_huimian.jpg",
+  "tried": [
+   "烩面"
+  ]
+ },
+ {
+  "key": "dabaozi",
+  "name": "手工包子 / 扣碗",
+  "category": "面点",
+  "where": "大梁包子、大兴街扣碗包子馆",
+  "wiki": {
+   "title": "包子",
+   "found": true,
+   "canonical": "包子",
+   "url": "https://zh.wikipedia.org/wiki/%E5%8C%85%E5%AD%90",
+   "extract": "包子，在古代又称馒头，是中國的傳統食品，一般是用麵粉混和水後发酵過的麵團內餡蒸製而成，种类繁多，样式丰富。常用餡为各種肉類或各類蔬菜、芝麻、豆沙等等。現今出名的包子有天津狗不理包子、廣東叉燒包，小籠包，灌湯包，上海生煎包。",
+   "image_file": "Baozi_Chengdu.JPG",
+   "image_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Baozi_Chengdu.JPG/960px-Baozi_Chengdu.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC0",
+   "artist": "Popo le Chien",
+   "image_desc_url": "https://commons.wikimedia.org/wiki/File:Baozi_Chengdu.JPG"
+  },
+  "relation": "exact",
+  "mentions": true,
+  "image": "dish_dabaozi.jpg",
+  "tried": [
+   "包子"
+  ]
+ },
+ {
+  "key": "juanfen",
+  "name": "华侨卷粉",
+  "category": "小吃",
+  "where": "鼓楼夜市",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "卷粉"
+  ]
+ },
+ {
+  "key": "xigua",
+  "name": "汴梁西瓜",
+  "category": "特产",
+  "where": "夏季瓜市",
+  "wiki": null,
+  "relation": "",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "汴梁西瓜",
+   "开封西瓜"
+  ]
+ },
+ {
+  "key": "wuxiang_doufugan",
+  "name": "朱仙镇五香豆腐干",
+  "category": "特产",
+  "where": "朱仙镇、特产店",
+  "wiki": {
+   "title": "朱仙镇",
+   "found": true,
+   "canonical": "朱仙镇",
+   "url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E4%BB%99%E9%95%87",
+   "extract": "朱仙鎮，位于河南省开封市祥符区西南，贾鲁河穿镇而过，古时，水路转淮河可远达扬州，自唐代至民国时期，该镇乃為水陸交通要地，岳飛大敗金兵於郾城，進軍至此。清時與景德、漢口、佛山並稱四大名镇。2007年，被评为十大『中国最美村镇』之一。",
+   "image_file": "20100215_Temple_of_Yue_Fei_at_Zhuxian_Town_01.jpg",
+   "image_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/20100215_Temple_of_Yue_Fei_at_Zhuxian_Town_01.jpg/960px-20100215_Temple_of_Yue_Fei_at_Zhuxian_Town_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "artist": "Windmemories",
+   "image_desc_url": "https://commons.wikimedia.org/wiki/File:20100215_Temple_of_Yue_Fei_at_Zhuxian_Town_01.jpg"
+  },
+  "relation": "exact",
+  "mentions": false,
+  "image": "dish_wuxiang_doufugan.jpg",
+  "tried": [
+   "朱仙镇五香豆腐干",
+   "朱仙镇"
+  ]
+ },
+ {
+  "key": "chenliu_doufugun",
+  "name": "陈留豆腐棍",
+  "category": "特产",
+  "where": "陈留镇、特产店",
+  "wiki": {
+   "title": "陈留镇",
+   "found": true,
+   "canonical": "陈留镇",
+   "url": "https://zh.wikipedia.org/wiki/%E9%99%88%E7%95%99%E9%95%87",
+   "extract": "陈留镇，是中华人民共和国河南省開封市祥符区下辖的一个乡镇级行政单位。",
+   "image_file": "",
+   "image_thumb": ""
+  },
+  "relation": "alias",
+  "mentions": true,
+  "image": "",
+  "tried": [
+   "陈留豆腐棍",
+   "陈留镇"
+  ]
+ },
+ {
+  "key": "jianghongluobo",
+  "name": "汴京酱菜（酱红萝卜）",
+  "category": "特产",
+  "where": "老五美酱园等",
+  "wiki": {
+   "title": "酱菜",
+   "found": true,
+   "canonical": "酱菜",
+   "url": "https://zh.wikipedia.org/wiki/%E9%85%B1%E8%8F%9C",
+   "extract": "酱菜（又稱虀）是用酱腌製保存并调味的蔬菜，现代也有用酱油、虾油等腌製的。另外，在某些地区日常使用中，「酱菜」一詞经常与腌菜混用。\n现在亞洲北方所指的「酱菜」多是用酱油腌制。亞洲南方的酱菜使用豆瓣酱或者辣椒酱腌制，有时候还会加麻油。不过只有中國湖北地区使用「酱菜」一词作为此类腌制菜的统称。另外，中國南方除了湖北，一般不使用「醬菜」一詞。",
+   "image_file": "",
+   "image_thumb": ""
+  },
+  "relation": "exact",
+  "mentions": true,
+  "image": "",
+  "tried": [
+   "酱菜"
+  ]
+ },
+ {
+  "key": "qixian_dasuan",
+  "name": "杞县大蒜",
+  "category": "特产",
+  "where": "杞县",
+  "wiki": {
+   "title": "杞县",
+   "found": true,
+   "canonical": "杞县",
+   "url": "",
+   "extract": "",
+   "image_file": "",
+   "image_thumb": ""
+  },
+  "relation": "exact",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "杞县大蒜",
+   "杞县"
+  ]
+ },
+ {
+  "key": "lankao_migua",
+  "name": "兰考蜜瓜",
+  "category": "特产",
+  "where": "兰考县",
+  "wiki": {
+   "title": "兰考蜜瓜",
+   "found": true,
+   "canonical": "兰考蜜瓜",
+   "url": "",
+   "extract": "",
+   "image_file": "",
+   "image_thumb": ""
+  },
+  "relation": "exact",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "兰考蜜瓜"
+  ]
+ },
+ {
+  "key": "kaifeng_huasheng",
+  "name": "开封花生",
+  "category": "特产",
+  "where": "各县区（花生糕原料）",
+  "wiki": {
+   "title": "开封花生",
+   "found": true,
+   "canonical": "开封花生",
+   "url": "",
+   "extract": "",
+   "image_file": "",
+   "image_thumb": ""
+  },
+  "relation": "exact",
+  "mentions": false,
+  "image": "",
+  "tried": [
+   "开封花生"
+  ]
+ }
+]
