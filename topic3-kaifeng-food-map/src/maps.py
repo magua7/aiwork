@@ -100,7 +100,7 @@ def build_day_route_fixed(data: dict) -> dict:
     """作者选点的“示例一日五站”：寺门清真早点 → 鼓楼灌汤包 → 老城甜点 → 豫菜正餐 → 西司夜市。
     坐标与 OSRM 步行里程由程序计算；每一项都能在数据集里按 id 查到来源与核验等级。"""
     by_id = {s["id"]: s for s in data["stores"]}
-    picks = [("早餐", "C31569657"), ("午餐", "A000"), ("下午茶", "A017"), ("晚餐", "A008"), ("夜宵", "C10561031")]
+    picks = [("早餐", "C31569657"), ("午餐", "A000"), ("下午茶", "A017"), ("晚餐", "C20824704"), ("夜宵", "C10561031")]
     if not all(sid in by_id for _, sid in picks):
         return build_day_route(data)
     chosen = []
@@ -193,7 +193,7 @@ def poster(data: dict, route: dict) -> None:
     ax.set_ylim(img.height, 0)
     ax.set_xticks([])
     ax.set_yticks([])
-    ax.set_title("开封美食地图：58 家在册门店与“一日五站”示例路线", fontsize=15, weight="bold", pad=10)
+    ax.set_title(f"开封美食地图：{len(stores)} 家在册门店与“一日五站”示例路线", fontsize=15, weight="bold", pad=10)
     handles = [plt.Line2D([], [], marker="o", ls="", markerfacecolor=c, markeredgecolor="white", markersize=8, label=k) for k, c in colors.items()]
     handles.append(plt.Line2D([], [], color="#e74c3c", lw=2.2, label="步行路线"))
     ax.legend(handles=handles, loc="lower left", fontsize=8.5, framealpha=0.92, ncol=2)
@@ -245,7 +245,7 @@ def folium_map(data: dict, route: dict) -> None:
     fg_r.add_to(m)
     folium.LayerControl(collapsed=False).add_to(m)
     title_html = ('<div style="position:fixed;top:8px;left:50px;z-index:9999;background:rgba(255,255,255,.92);padding:6px 10px;border-radius:6px;font-size:14px">'
-                  '<b>开封美食地图</b>（58 家门店 · 一日五站路线）　<span style="font-size:11px;color:#666">点位来自携程 / 探店文章，坐标精度见弹窗；底图 © OSM contributors / CARTO</span></div>')
+                  f'<b>开封美食地图</b>（{len(stores)} 家门店 · 一日五站路线）　<span style="font-size:11px;color:#666">点位来自携程 / 探店文章，坐标精度见弹窗；底图 © OSM contributors / CARTO</span></div>')
     m.get_root().html.add_child(folium.Element(title_html))
     m.save(str(FIG / "food_map.html"))
     print("folium written")

@@ -56,11 +56,13 @@ def main() -> None:
             except ValueError:
                 pass
         if h["still_open"] == "是":
-            s["addr_grade"] = "H" if s["addr_grade"] in ("A", "B") else s["addr_grade"]
+            s["open_verified"] = True      # 人工确认“在营业”（只代表营业状态，不代表地址 / 价格）
+            s["human_open"] = "是"
         elif h["still_open"] == "否":
             s["closed"] = True
+            s["human_open"] = "否"
     ds_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("upgraded to H:", n)
+    print("human-open confirmed:", sum(1 for s in data["stores"] if s.get("open_verified")), "| closed:", sum(1 for s in data["stores"] if s.get("closed")))
 
 
 if __name__ == "__main__":

@@ -6,8 +6,8 @@
 \code{dishes.json}：\code{key}、\code{name}、\code{category}、\code{taste}、\code{meals}、\code{wiki_found} / \code{wiki_title} / \code{wiki_extract} / \code{wiki_url} / \code{wiki_license}、\code{image}、\code{serving}（在售门店）、\code{price_median}。
 
 \subsection{人工核验表}\label{app:verify}
-\code{data/verification/人工核验表.xlsx} 有 58 行（每家门店一行），前 11 列是来源字段（不要改），后 5 列是【请填】：是否还在营业、你了解的人均、地道程度（1--5）、本地人常去吗、备注。填完运行 \code{python -m src.apply_verification}：
-“还在营业 = 是”且填了人均的条目会被标为 \textbf{H 级（人工核验）}，人均写入 \code{price} 与区间，并在报告的核验统计里单列；填“否”的条目标记 \code{closed}，地图默认隐藏。
+\code{data/verification/人工核验表.xlsx} 有 55 行（在册门店每家一行），另有“已停业”工作表列着作者确认已停业的 3 家（李记五香豆沫、宋都禾源·灌汤包子(金祥路直营店)、又一新）。前 11 列是来源字段（不要改），后 5 列是【请填】：是否还在营业（作者已填“是”）、你了解的人均、地道程度（1--5）、本地人常去吗、备注。填完运行 \code{python -m src.apply_verification}：
+“还在营业 = 是”且填了人均的条目会把人均写入 \code{price} 与区间（价格等级记为 H 级）；“是否营业”一列的核验结果体现在 \code{open_verified}（在营业）与 \code{closed}（停业，已从地图与推荐中剔除）两个字段上。
 
 \subsection{合成画像}
 \begin{table}[htbp]\centering\zihao{6}

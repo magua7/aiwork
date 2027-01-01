@@ -131,7 +131,9 @@
    "doc": "黄家老店(西司店)，老字号，西司片区。人均约54元。招牌：猪肉灌汤小笼包子、锅贴豆腐、炒红薯泥、鲤鱼焙面、炸八块、小笼包子、虾仁包子、黄家酸辣汤、铁板凉粉、桶子鸡。口味：甜3、软糯3、汤水3、肉食3、甜点3、咸鲜2。标签：与第一楼齐名的老字号、老字号、老店。地址：西司门街16号。",
    "authenticity": 0.9,
    "scenic": 0.0,
-   "value": 0.5
+   "value": 0.5,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C78136321",
@@ -224,7 +226,9 @@
    "doc": "开封建业雅高铂尔曼酒店·露华轩中餐厅，正餐，龙亭片区。人均约176元。招牌：开封灌汤包、黄河鲤鱼焙面、石锅自制黑玉豆腐、露华轩黄河大鲤鱼、时令粉蒸、开封小酥肉、开封桶子鸡、招牌炒饭、炒凉粉、三狠汤。口味：甜3、咸鲜3、软糯3、汤水3、肉食3、油腻2。地址：龙亭北路16号。",
    "authenticity": 0.5,
    "scenic": 0.3,
-   "value": 0.09
+   "value": 0.09,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C26014211",
@@ -329,7 +333,9 @@
    "doc": "化三驴肉汤馆(总店)，老字号，城西片区。人均约32元。招牌：化三驴肉汤、驴肉夹馍、饼丝、油饼、凉拌藕、驴肉丸子、千层饼、五香驴蹄筋、滋补驴肉汤、牛肉汤。口味：汤水3、咸鲜2、肉食2、辣1、油腻1、面食1。标签：本地几十年老店。地址：金耀路首座时代（园林小区大门对面）。",
    "authenticity": 0.7,
    "scenic": 0.0,
-   "value": 0.66
+   "value": 0.66,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C129875427",
@@ -424,7 +430,9 @@
    "doc": "四代祖传老陈黄焖鱼(维中后街店)，正餐，开封片区。人均约23元。招牌：传统黄焖鱼四宝、黄焖茄子、葱油花卷、芝麻烧饼、杂面窝窝头、杂面花卷、油丝卷、蒸饺、煎蛋、老陈黄焖鱼。口味：甜3、酥脆3、汤水3、面食3、咸鲜2、油腻2。地址：内环东路中段125号。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.65
+   "value": 0.65,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C33211195",
@@ -536,7 +544,9 @@
    "doc": "西门郑羊双肠(大梁路店)，老字号，大梁门片区。人均约23元。招牌：羊双肠、外腰、牛鞭、锅盔、羊油辣子、乌江榨菜装、哈尔滨啤酒、有不少香菜、加羊油辣椒、奶白色原汤。口味：汤水3、咸鲜2、肉食2、辣1、油腻1、面食1。标签：老字号。地址：大梁路1号。",
    "authenticity": 0.9,
    "scenic": 0.0,
-   "value": 1.17
+   "value": 1.17,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C129872873",
@@ -639,7 +649,9 @@
    "doc": "宋园灌汤小笼包·央视报道品牌(黄河路店)，老字号，城西片区。人均约61元。招牌：蟹黄汤包、传统肉包子、酸汤酥肉、石锅凉粉、石烹牛柳、锅贴豆腐、传统包子、金牌蒜香鸡、招牌鲤鱼焙面、小米野菜生汆丸子。口味：甜3、软糯3、汤水3、肉食3、咸鲜2、油腻2。标签：老开封人口碑。地址：黄河大街星光天地对面。",
    "authenticity": 0.8,
    "scenic": 0.0,
-   "value": 0.39
+   "value": 0.39,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C15801180",
@@ -722,7 +734,9 @@
    "doc": "乡村酒馆(鼓楼店)，正餐，鼓楼片区。人均约48元。招牌：鱼香茄龙、酱烧鲤鱼、乡村口味鸡、毛血旺、上海酱排、小笼包子、松鼠鱼、鱼香肉丝、酸菜鱼、水煮肉片。口味：汤水3、咸鲜2、肉食2、面食2、油腻1、软糯1。地址：府前街与中山路北段交叉口向西130米路北。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.31
+   "value": 0.31,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C29954153",
@@ -845,98 +859,9 @@
    "doc": "邢家锅贴老店·非遗·开封菜(大梁门总店)，老字号，大梁门片区。人均约56元。招牌：鲜肉韭黄锅贴、什锦素馅锅贴、羊肉炕馍、锅贴豆腐、炸八块、开封灌汤包、炒凉粉、开封三狠汤、孜然肉带饼、虾仁小笼包。口味：甜3、油腻3、软糯3、汤水3、肉食3、甜点3。标签：开封人从小吃到大的‘国民美食’、本地人常去、老店、百年老店。地址：西门大街98号（大梁门东50米路北）。",
    "authenticity": 0.9,
    "scenic": 0.0,
-   "value": 0.48
-  },
-  {
-   "id": "C31569507",
-   "name": "李记五香豆沫",
-   "branch": "",
-   "address": "丁角街2号",
-   "price": 10.0,
-   "price_text": "",
-   "price_lo": 10.0,
-   "price_hi": 10.0,
-   "rating": 4,
-   "rating_count": 3,
-   "dishes": [
-    "胡辣汤",
-    "豆沫",
-    "油条灌鸡蛋",
-    "鸡蛋圈",
-    "绿豆糊",
-    "蒸饺",
-    "鲜肉灌汤包",
-    "焦油条",
-    "羊肉灌汤小笼包",
-    "绿豆糊涂",
-    "绿豆糊涂充蛋",
-    "茉香奶绿",
-    "薄荷奶绿",
-    "椰果奶茶",
-    "厚芋泥啵啵奶茶",
-    "杨梅啵啵",
-    "雨后青提",
-    "龙芽茉绿",
-    "满杯红柚",
-    "满杯百香果",
-    "豆类粥羹"
-   ],
-   "cuisines": [],
-   "signals": [],
-   "types": [
-    "早餐汤店"
-   ],
-   "lat": 34.795752,
-   "lon": 114.330804,
-   "coord_src": "",
-   "sources": [
-    "https://you.ctrip.com/restaurantlist/kaifeng165/p1.html",
-    "https://you.ctrip.com/food/kaifeng165/107296.html",
-    "https://you.ctrip.com/food/kaifeng165/16492835.html",
-    "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
-   ],
-   "evidence": [
-    {
-     "quote": "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。",
-     "source": "探店文章"
-    }
-   ],
-   "grade_note": {
-    "area": "西司",
-    "n_article_sources": 1
-   },
-   "area": "西司",
-   "coord_precision": "门牌",
-   "addr_grade": "A",
-   "price_grade": "B",
-   "dish_keys": [
-    "hulaotang",
-    "guantangbao"
-   ],
-   "category": "汤馆早餐",
-   "halal": false,
-   "data_source": "携程 + 文章",
-   "taste": {
-    "辣": 2,
-    "甜": 0,
-    "咸鲜": 2,
-    "酸": 1,
-    "麻": 1,
-    "油腻": 1,
-    "酥脆": 0,
-    "软糯": 1,
-    "筋道": 1,
-    "汤水": 3,
-    "肉食": 2,
-    "面食": 2,
-    "素食": 0,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "李记五香豆沫，汤馆早餐，西司片区。人均约10元。招牌：胡辣汤、豆沫、油条灌鸡蛋、鸡蛋圈、绿豆糊、蒸饺、鲜肉灌汤包、焦油条、羊肉灌汤小笼包、绿豆糊涂。口味：汤水3、辣2、咸鲜2、肉食2、面食2、酸1。地址：丁角街2号。",
-   "authenticity": 0.5,
-   "scenic": 0.0,
-   "value": 1.5
+   "value": 0.48,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C31570496",
@@ -1046,7 +971,9 @@
    "doc": "宋都禾源·灌汤包子(汉兴路直营店)，老字号，城西片区。人均约54元。招牌：传统灌汤包（小笼）、特色鲈鱼、荷塘月色、功夫茄条、蘸汁锅贴豆腐、口袋饼羊肉、虾仁灌汤包（小笼）、宋都禾源灌汤包、开封炒凉粉、筒子鸡。口味：甜3、软糯3、汤水3、甜点3、咸鲜2、油腻2。标签：老店。地址：黄河大街东段与汉兴路交叉口东北角。",
    "authenticity": 0.7,
    "scenic": 0.0,
-   "value": 0.39
+   "value": 0.39,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C144559420",
@@ -1131,7 +1058,9 @@
    "doc": "宋风雅宴·宋文化地标餐厅(双龙巷店)，汤馆早餐，鼓楼片区。人均约80元。招牌：东坡回赠肉、酱烧黄河鲤鱼、榴莲汴京烤鸭、虹桥羊排、清照酥茄子、汴京烤鸭灌汤包、芥辣肉丝带底、鲍鱼烤鸭、非遗汴京烤鸭、宋式酥酪。口味：汤水3、肉食3、咸鲜2、油腻2、酥脆2、面食2。地址：双龙巷历史文化步行街A7号院。",
    "authenticity": 0.5,
    "scenic": 0.3,
-   "value": 0.19
+   "value": 0.19,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C15801303",
@@ -1224,7 +1153,9 @@
    "doc": "张记逍遥胡辣汤(大坑沿街店)，老字号，西司片区。人均约11元。招牌：煎包、葱油饼、肉胡辣汤、牛肉优质胡辣汤、鸡蛋袋、豆腐脑、油条、手洗面筋素胡辣汤、外婆慢熬八宝粥、普通胡辣汤。口味：汤水3、辣2、咸鲜2、酸1、麻1、肉食1。标签：本地人私藏。地址：西司门街道大坑沿街80号(省府前街与大坑沿街交叉口向北150米路东)。",
    "authenticity": 0.8,
    "scenic": 0.0,
-   "value": 2.18
+   "value": 2.18,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C164411",
@@ -1327,7 +1258,9 @@
    "doc": "孙羊正店，老字号，龙亭片区。人均约59元。招牌：开封小笼包、花雕神仙鸡、鸡蛋灌饼、黄河鲤鱼焙面、涮牛肚、石锅炒凉粉、杏仁茶、红烧狮子头、西湖牛肉羹、孙羊烩面。口味：甜3、软糯3、汤水3、肉食3、面食3、甜点3。标签：老字号。地址：龙亭区内顺城路清明上河园内。",
    "authenticity": 0.9,
    "scenic": 0.3,
-   "value": 0.46
+   "value": 0.46,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C164732",
@@ -1412,7 +1345,9 @@
    "doc": "梅利汴京烤鸭•开封豫菜地标店(东司门店)，正餐，开封片区。人均约57元。招牌：汴京果木烤鸭、开封灌汤小笼包、鲤鱼焙面、炸八块、红烧大鲤鱼、特色炒凉粉、八宝杏仁茶、滋补老鸭汤、信阳豆腐、粉皮烧土鸡。口味：甜3、软糯3、汤水3、肉食3、甜点3、咸鲜2。地址：解放路与曹门大街交叉口东60米路南。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.26
+   "value": 0.26,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C37020005",
@@ -1516,7 +1451,9 @@
    "doc": "大兴街扣碗包子馆，老字号，龙亭片区。人均约38元。招牌：小笼包、素包子、肘子扣碗、烧猪皮、腐乳肉、芥菜肉、小酥肉扣碗、三狠汤、凉拌菜、黄焖鸡。口味：汤水3、咸鲜2、肉食2、面食2、油腻1、软糯1。标签：老开封市井烟火气、老开封烟火气。地址：大兴街道北仁义胡同2号(西门社区卫生服务站旁)。",
    "authenticity": 0.6,
    "scenic": 0.3,
-   "value": 0.47
+   "value": 0.47,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C20554653",
@@ -1622,7 +1559,9 @@
    "doc": "黄家老店·非遗灌汤包(晋安路店)，老字号，城西片区。人均约59元。招牌：灌汤包子、鲤鱼焙面、锅贴豆腐、汴京杏仁茶、桶子鸡、铁板凉粉、小笼包子、炒红薯泥、黄家酸辣汤、炸八块。口味：甜3、软糯3、汤水3、肉食3、甜点3、咸鲜2。标签：非遗。地址：城西街道晋安路中段宏泰怡园1号楼底商(武夷夜市南头)。",
    "authenticity": 0.9,
    "scenic": 0.0,
-   "value": 0.46
+   "value": 0.46,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C10561031",
@@ -1704,91 +1643,9 @@
    "doc": "西司广场夜市，夜市摊，包公祠片区。人均约37元。招牌：锡纸花甲粉、涮牛肚、灌汤包子、臭豆腐、杏仁茶、羊肉炕馍、炒凉粉、焖羊肉串、炒红薯泥、烤面筋。口味：甜3、油腻3、酥脆3、软糯3、汤水3、肉食3。地址：向阳路开封市第三十三中学对面。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.41
-  },
-  {
-   "id": "C57416401",
-   "name": "宋都禾源·灌汤包子(金祥路直营店)",
-   "branch": "",
-   "address": "金祥路金鼎立都北门西行20米路南",
-   "price": 54.0,
-   "price_text": "",
-   "price_lo": 54.0,
-   "price_hi": 54.0,
-   "rating": 4,
-   "rating_count": 5,
-   "dishes": [
-    "传统灌汤包（小笼）",
-    "功夫茄子",
-    "招牌茄汁鲈鱼",
-    "虾仁包子",
-    "蘸汁锅贴豆腐",
-    "桶子鸡",
-    "口袋饼羊肉",
-    "田七拌杏仁",
-    "酱焖鲤鱼",
-    "黑椒蹦蹦鸡",
-    "蒜香鸡",
-    "蟹黄豆腐",
-    "蟹黄灌汤包",
-    "传统三狠汤",
-    "口袋鲜羊肉",
-    "红薯泥",
-    "三色豆泥",
-    "湘味孜然扇子骨",
-    "禾源脆皮烧鸭",
-    "蓝莓芸豆泥"
-   ],
-   "cuisines": [],
-   "signals": [],
-   "types": [],
-   "lat": 34.805735,
-   "lon": 114.281843,
-   "coord_src": "",
-   "sources": [
-    "https://you.ctrip.com/fooditem/kaifeng165/7755973-p1.html"
-   ],
-   "evidence": [],
-   "grade_note": {
-    "area": "城西",
-    "n_article_sources": 0
-   },
-   "area": "城西",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "B",
-   "dish_keys": [
-    "guantangbao",
-    "dabaozi",
-    "guotie",
-    "guotie_doufu",
-    "tongziji",
-    "hongshuni"
-   ],
-   "category": "小吃快餐",
-   "halal": false,
-   "data_source": "携程",
-   "taste": {
-    "辣": 0,
-    "甜": 3,
-    "咸鲜": 2,
-    "酸": 0,
-    "麻": 0,
-    "油腻": 2,
-    "酥脆": 2,
-    "软糯": 3,
-    "筋道": 2,
-    "汤水": 3,
-    "肉食": 3,
-    "面食": 2,
-    "素食": 1,
-    "甜点": 3,
-    "冰凉": 0
-   },
-   "doc": "宋都禾源·灌汤包子(金祥路直营店)，小吃快餐，城西片区。人均约54元。招牌：传统灌汤包（小笼）、功夫茄子、招牌茄汁鲈鱼、虾仁包子、蘸汁锅贴豆腐、桶子鸡、口袋饼羊肉、田七拌杏仁、酱焖鲤鱼、黑椒蹦蹦鸡。口味：甜3、软糯3、汤水3、肉食3、甜点3、咸鲜2。地址：金祥路金鼎立都北门西行20米路南。",
-   "authenticity": 0.5,
-   "scenic": 0.0,
-   "value": 0.28
+   "value": 0.41,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C26287483",
@@ -1874,7 +1731,9 @@
    "doc": "马豫兴(宋都御街店)，老字号，龙亭片区。人均约42元。招牌：桶子鸡、马豫兴桶子鸡、百年白记花生糕、桶子鸡鸡爪、麻辣花生、芝麻片、兴盛德花生、烧鸡、大宋贡菊、鸡胗。口味：甜3、肉食3、甜点3、咸鲜2、酥脆2、筋道2。标签：老店。地址：龙亭区宋都御街开封东京宾馆隔壁。",
    "authenticity": 0.7,
    "scenic": 0.3,
-   "value": 0.5
+   "value": 0.5,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C10561080",
@@ -1954,7 +1813,9 @@
    "doc": "中兴楼(汴京路店)，正餐，铁塔片区。人均约76元。招牌：塌锅牛肉、鲤鱼焙面、炸八件、滋补烩面、三狠汤、炒红薯泥、菜心扒广肚、烩馍、羊肉串、烫面饺。口味：甜3、软糯3、汤水3、面食3、甜点3、咸鲜2。地址：顺河回族区汴京路43号(京公园旁西30米)。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.2
+   "value": 0.2,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C15800923",
@@ -2043,7 +1904,9 @@
    "doc": "楼中楼酒店(汴梁小宋城店)，汤馆早餐，大梁门片区。人均约61元。招牌：开封杏仁茶、铁板炒凉粉、红薯泥、鲤鱼焙面、羊肉炕馍、开封鸡血汤、邢记锅贴、葱爆肥牛、小笼包子、开封黄焖鱼。口味：甜3、油腻3、酥脆3、软糯3、汤水3、肉食3。地址：大梁路汴梁小宋城小吃城一楼擂台东侧6号7号直达电梯。",
    "authenticity": 0.5,
    "scenic": 0.3,
-   "value": 0.25
+   "value": 0.25,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C164655",
@@ -2135,7 +1998,9 @@
    "doc": "邢家锅贴老店(苹果园店)，小吃快餐，铁塔片区。人均约53元。招牌：猪肉韭黄馅锅贴、传统红烧鲤鱼、绿豆沙、鸡丝荞面、炒红薯泥、黑椒肉柳、鸡丝馄饨、鲤鱼焙面、炒凉粉、杏仁茶。口味：甜3、软糯3、汤水3、甜点3、咸鲜2、油腻2。地址：东环北路40号。",
    "authenticity": 0.7,
    "scenic": 0.0,
-   "value": 0.4
+   "value": 0.4,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C164535",
@@ -2219,7 +2084,9 @@
    "doc": "化三驴肉汤馆老店，汤馆早餐，禹王台片区。人均约32元。招牌：化三驴肉汤、饼丝、五香驴肉、特色驴肉火烧、板驴肠、白菜心、羊肉汤、油炸花生、调萝卜叶、木耳腐竹。口味：酥脆3、汤水3、面食3、咸鲜2、油腻2、肉食2。地址：河南省开封市禹王台区中州国控新城11号楼。",
    "authenticity": 0.7,
    "scenic": 0.0,
-   "value": 0.66
+   "value": 0.66,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C130234122",
@@ -2296,7 +2163,9 @@
    "doc": "老村寨·农家菜·灌汤包(鼓楼店)，正餐，鼓楼片区。人均约55元。招牌：老村寨酱焖鲤鱼、风铃茄子、老村寨酱焖鸡、锅巴香辣虾、干锅花菜、石磨豆腐、野菜窝窝、忆苦思甜、凉拌野菜、清蒸鲈鱼。口味：汤水3、肉食3、咸鲜2、油腻2、酥脆2、面食2。地址：鼓楼区解放路国家电网充电站对面南50米。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.27
+   "value": 0.27,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C30946934",
@@ -2382,7 +2251,9 @@
    "doc": "胖饺儿(徐府街店)，正餐，开封片区。人均约47元。招牌：桶子鸡、鲤鱼焙面、锅贴豆腐、汴梁炒凉粉、炸八块、地皮炒鸡蛋、苦菊馓子、灌汤包一笼、粉丝带底、糖醋里脊。口味：甜3、软糯3、汤水3、肉食3、咸鲜2、油腻2。地址：徐府街山陕甘会馆斜对面。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.32
+   "value": 0.32,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C31568381",
@@ -2454,7 +2325,9 @@
    "doc": "慈民斋桶子鸡老店(徐府街店)，小吃快餐，开封片区。人均约41元。招牌：鲜卤桶子鸡、鸡爪、鲜卤鸡肠、面涌花生米、粽子、鲜卤鸡翅、盐焗花生、鲜卤鸡胗、面涌生花米、麻辣生花米。口味：肉食3、咸鲜2、酥脆2、筋道2、素食2、甜1。地址：徐府街与中山路交叉口向东200米路南（山陕甘会馆对面）。",
    "authenticity": 0.7,
    "scenic": 0.0,
-   "value": 0.51
+   "value": 0.51,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C31569657",
@@ -2529,7 +2402,9 @@
    "doc": "赵家名吃四味烩菜(东大寺门食品街店)，汤馆早餐，寺门片区。人均约21元。招牌：锅盔、羊肉汤、面筋、四味烩菜、炖白肉、牛肉丸子、黄花菜、赵家精品四味烩菜、赵家名吃四味烩菜、爽口酸辣泡菜。口味：汤水3、咸鲜2、肉食2、辣1、油腻1、软糯1。地址：河南省开封市顺河回族区穆家桥六号楼东第一间门面房。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.71
+   "value": 0.71,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "C33271824",
@@ -2611,7 +2486,9 @@
    "doc": "化三驴肉汤老总店，汤馆早餐，城西片区。人均约31元。招牌：精品驴肉汤、纯手工饼丝、化三驴肉火烧、白菜心、五香驴板肠、驴皮火烧、驴肉大全、驴血、老味萝卜干、凉拌面筋。口味：酥脆3、汤水3、面食3、咸鲜2、油腻2、肉食2。地址：汉兴路与金明东街交口南100米格林公馆。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.48
+   "value": 0.48,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "A000",
@@ -2699,7 +2576,9 @@
    "doc": "第一楼（寺后街店），老字号，鼓楼片区。人均约56元。招牌：三狠汤、灌汤包、灌汤包（鲜猪肉馅）、特色套餐、鲤鱼焙面、小笼包。口味：甜3、汤水3、咸鲜2、油腻2、酥脆2、肉食2。标签：《舌尖上的中国》拍摄地、中华老字号。地址：鼓楼区寺后街8号; 寺后街中段，鼓楼广场附近，大门楼。",
    "authenticity": 0.9,
    "scenic": 0.0,
-   "value": 0.48
+   "value": 0.48,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "A001",
@@ -2775,7 +2654,9 @@
    "doc": "大梁包子馆，小吃快餐，书店街片区。招牌：稀饭、肉包子、蒸食类、酸菜包子。口味：咸鲜2、肉食2、面食2、油腻1、汤水1。地址：鼓楼往北一点的书店街。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.38
+   "value": 0.38,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "A002",
@@ -2853,7 +2734,9 @@
    "doc": "豪德驴肉汤，老字号，西司片区。招牌：凉拌驴板肠、凉拌驴肉、饼丝、驴肉汤。口味：汤水3、咸鲜2、肉食2、辣1、油腻1、面食1。标签：老店。地址：封鼓楼区西司门街道万善街6号楼。",
    "authenticity": 0.7,
    "scenic": 0.0,
-   "value": 0.52
+   "value": 0.52,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "A003",
@@ -2927,7 +2810,9 @@
    "doc": "赵家四味烩菜，汤馆早餐，西司片区。招牌：其他、酥肉、面筋、黄花菜和丸子。口味：汤水3、咸鲜2、肉食2、辣1、软糯1。地址：丁角街的青石板路两侧。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.38
+   "value": 0.38,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "A004",
@@ -2981,7 +2866,9 @@
    "doc": "马家焖烤鸡腿饼，夜市摊，鼓楼片区。招牌：焖烤鸡腿饼。地址：鼓楼广场西侧的徐府街。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.38
+   "value": 0.38,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "A005",
@@ -3055,7 +2942,9 @@
    "doc": "一品楼，正餐，鼓楼片区。招牌：桶子鸡、灌汤包（荤馅、素馅、虾仁馅）、炸八块、锅塌豆腐、鲤鱼焙面。口味：甜3、汤水3、肉食3、咸鲜2、油腻2、酥脆2。地址：鼓楼区观前街15号延庆观向西50米路南。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.38
+   "value": 0.38,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "A006",
@@ -3123,7 +3012,9 @@
    "doc": "利娜家杏仁茶，特产，大梁门片区。招牌：传统牛奶雪花酪、利娜家招牌杏仁茶。口味：甜3、汤水3、甜点3、软糯2、素食2。地址：龙亭区大梁路大梁门向西50米路。",
    "authenticity": 0.5,
    "scenic": 0.3,
-   "value": 0.38
+   "value": 0.38,
+   "open_verified": true,
+   "human_open": "是"
   },
   {
    "id": "A007",
@@ -3170,7 +3061,1562 @@
    "doc": "华阳春，正餐，开封片区。地址：一马路。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.38
+   "value": 0.38,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A009",
+   "name": "宋园灌汤包",
+   "branch": "",
+   "address": "晋安路",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "灌汤包（蟹黄汤包、黄酒冻）"
+   ],
+   "cuisines": [],
+   "signals": [
+    "央视报道"
+   ],
+   "types": [
+    "其他"
+   ],
+   "lat": 34.805737,
+   "lon": 114.281119,
+   "coord_src": "",
+   "sources": [
+    "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+   ],
+   "evidence": [
+    {
+     "quote": "蟹黄汤包里加了绍兴黄酒冻，上桌时插着吸管先喝汤",
+     "source": "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+    }
+   ],
+   "grade_note": {
+    "area": "城西",
+    "n_article_sources": 1
+   },
+   "area": "城西",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "guantangbao"
+   ],
+   "category": "老字号",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {
+    "辣": 0,
+    "甜": 0,
+    "咸鲜": 2,
+    "酸": 0,
+    "麻": 0,
+    "油腻": 1,
+    "酥脆": 0,
+    "软糯": 1,
+    "筋道": 1,
+    "汤水": 3,
+    "肉食": 2,
+    "面食": 2,
+    "素食": 0,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "宋园灌汤包，老字号，城西片区。招牌：灌汤包（蟹黄汤包、黄酒冻）。口味：汤水3、咸鲜2、肉食2、面食2、油腻1、软糯1。标签：央视报道。地址：晋安路。",
+   "authenticity": 0.8,
+   "scenic": 0.0,
+   "value": 0.6,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A010",
+   "name": "小墩州桥胡辣汤老店",
+   "branch": "",
+   "address": "州桥旁老巷",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "素水煎包",
+    "羊肉胡辣汤"
+   ],
+   "cuisines": [],
+   "signals": [
+    "本地人夜游后必来"
+   ],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.797682,
+   "lon": 114.308338,
+   "coord_src": "",
+   "sources": [
+    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+   ],
+   "evidence": [
+    {
+     "quote": "凌晨也能吃到热乎餐食，店面老式装修，桌椅拥挤。",
+     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+    }
+   ],
+   "grade_note": {
+    "area": "开封",
+    "n_article_sources": 1
+   },
+   "area": "开封",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "hulaotang"
+   ],
+   "category": "老字号",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {
+    "辣": 2,
+    "甜": 0,
+    "咸鲜": 2,
+    "酸": 1,
+    "麻": 1,
+    "油腻": 0,
+    "酥脆": 0,
+    "软糯": 0,
+    "筋道": 0,
+    "汤水": 3,
+    "肉食": 1,
+    "面食": 0,
+    "素食": 0,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "小墩州桥胡辣汤老店，老字号，开封片区。招牌：素水煎包、羊肉胡辣汤。口味：汤水3、辣2、咸鲜2、酸1、麻1、肉食1。标签：本地人夜游后必来。地址：州桥旁老巷。",
+   "authenticity": 0.8,
+   "scenic": 0.0,
+   "value": 0.6,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A011",
+   "name": "小有天饭庄",
+   "branch": "德化街",
+   "address": "德化街",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [],
+   "cuisines": [],
+   "signals": [],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.797,
+   "lon": 114.307548,
+   "coord_src": "",
+   "sources": [
+    "https://www.sohu.com/a/16278803_117941"
+   ],
+   "evidence": [
+    {
+     "quote": "小有天饭庄，原名别有天饭庄",
+     "source": "https://www.sohu.com/a/16278803_117941"
+    }
+   ],
+   "grade_note": {
+    "area": "鼓楼",
+    "n_article_sources": 1
+   },
+   "area": "鼓楼",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [],
+   "category": "正餐",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {},
+   "doc": "小有天饭庄，正餐，鼓楼片区。地址：德化街。",
+   "authenticity": 0.5,
+   "scenic": 0.0,
+   "value": 0.38,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A012",
+   "name": "常聚烩菜馆（四味菜）",
+   "branch": "",
+   "address": "内环东路铁娘娘庙街南羊小区",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "卤牛肉",
+    "酥肉丸子",
+    "面筋",
+    "黄花菜"
+   ],
+   "cuisines": [],
+   "signals": [
+    "本地几十年老店"
+   ],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.797164,
+   "lon": 114.307218,
+   "coord_src": "",
+   "sources": [
+    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+   ],
+   "evidence": [
+    {
+     "quote": "本地几十年老店，店面狭小。四味菜由卤牛肉、酥肉丸子、面筋、黄花菜组成，用滚烫羊汤冲开，鲜而不膻。",
+     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+    }
+   ],
+   "grade_note": {
+    "area": "开封",
+    "n_article_sources": 1
+   },
+   "area": "开封",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "siweicai"
+   ],
+   "category": "老字号",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {
+    "辣": 1,
+    "甜": 0,
+    "咸鲜": 2,
+    "酸": 0,
+    "麻": 0,
+    "油腻": 0,
+    "酥脆": 0,
+    "软糯": 1,
+    "筋道": 0,
+    "汤水": 3,
+    "肉食": 2,
+    "面食": 0,
+    "素食": 0,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "常聚烩菜馆（四味菜），老字号，开封片区。招牌：卤牛肉、酥肉丸子、面筋、黄花菜。口味：汤水3、咸鲜2、肉食2、辣1、软糯1。标签：本地几十年老店。地址：内环东路铁娘娘庙街南羊小区。",
+   "authenticity": 0.7,
+   "scenic": 0.0,
+   "value": 0.52,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A013",
+   "name": "朱仙镇苏文饭庄",
+   "branch": "",
+   "address": "朱仙镇主街",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "炖肉片",
+    "羊肉丸子",
+    "肚肺汤"
+   ],
+   "cuisines": [],
+   "signals": [
+    "非遗技艺"
+   ],
+   "types": [
+    "非遗传承店"
+   ],
+   "lat": 34.647628,
+   "lon": 114.299893,
+   "coord_src": "",
+   "sources": [
+    "https://chihe.sohu.com/a/868822418_121963337"
+   ],
+   "evidence": [
+    {
+     "quote": "苏家五代人坚守古法，连《味道》栏目都专程来拍。",
+     "source": "https://chihe.sohu.com/a/868822418_121963337"
+    }
+   ],
+   "grade_note": {
+    "area": "朱仙镇",
+    "n_article_sources": 1
+   },
+   "area": "朱仙镇",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [],
+   "category": "老字号",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {},
+   "doc": "朱仙镇苏文饭庄，老字号，朱仙镇片区。招牌：炖肉片、羊肉丸子、肚肺汤。标签：非遗技艺。地址：朱仙镇主街。",
+   "authenticity": 0.9,
+   "scenic": 0.0,
+   "value": 0.67,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A014",
+   "name": "李婶三轮车菜角",
+   "branch": "",
+   "address": "西司桥头",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "菜角（粉条、韭菜、鸡蛋碎）"
+   ],
+   "cuisines": [],
+   "signals": [],
+   "types": [
+    "夜市摊"
+   ],
+   "lat": 34.794862,
+   "lon": 114.337761,
+   "coord_src": "",
+   "sources": [
+    "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+   ],
+   "evidence": [
+    {
+     "quote": "现炸的月牙形面皮里塞满粉条、韭菜和鸡蛋碎",
+     "source": "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+    }
+   ],
+   "grade_note": {
+    "area": "西司",
+    "n_article_sources": 1
+   },
+   "area": "西司",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [],
+   "category": "夜市摊",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {},
+   "doc": "李婶三轮车菜角，夜市摊，西司片区。招牌：菜角（粉条、韭菜、鸡蛋碎）。地址：西司桥头。",
+   "authenticity": 0.5,
+   "scenic": 0.0,
+   "value": 0.38,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A015",
+   "name": "杨国强羊肉汤馆",
+   "branch": "",
+   "address": "清平街交叉口北100米（东大寺回民区）",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "羊肉包子",
+    "羊肉汤"
+   ],
+   "cuisines": [],
+   "signals": [],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.792994,
+   "lon": 114.363602,
+   "coord_src": "",
+   "sources": [
+    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+   ],
+   "evidence": [
+    {
+     "quote": "纯回民街边小店，空间逼仄，羊汤鲜浓，除汤品还能点羊肉包子，11点大概率卖完，建议早到。",
+     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+    }
+   ],
+   "grade_note": {
+    "area": "寺门",
+    "n_article_sources": 1
+   },
+   "area": "寺门",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "yangroutang",
+    "dabaozi"
+   ],
+   "category": "汤馆早餐",
+   "halal": true,
+   "data_source": "文章",
+   "taste": {
+    "辣": 1,
+    "甜": 0,
+    "咸鲜": 2,
+    "酸": 0,
+    "麻": 0,
+    "油腻": 1,
+    "酥脆": 0,
+    "软糯": 0,
+    "筋道": 0,
+    "汤水": 3,
+    "肉食": 2,
+    "面食": 2,
+    "素食": 0,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "杨国强羊肉汤馆，汤馆早餐，寺门片区。招牌：羊肉包子、羊肉汤。口味：汤水3、咸鲜2、肉食2、面食2、辣1、油腻1。地址：清平街交叉口北100米（东大寺回民区）。",
+   "authenticity": 0.5,
+   "scenic": 0.0,
+   "value": 0.38,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A016",
+   "name": "沙家包子（公园路店）",
+   "branch": "",
+   "address": "公园路1号",
+   "price": 12.5,
+   "price_text": "人均10–15元",
+   "price_lo": 10.0,
+   "price_hi": 15.0,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "羊肉包子",
+    "胡萝卜粉丝包"
+   ],
+   "cuisines": [],
+   "signals": [],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.797118,
+   "lon": 114.307631,
+   "coord_src": "",
+   "sources": [
+    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+   ],
+   "evidence": [
+    {
+     "quote": "客人自取盘子等蒸笼。招牌羊肉包子流油爆汁，不吃羊肉可以选胡萝卜粉丝包。",
+     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+    }
+   ],
+   "grade_note": {
+    "area": "开封",
+    "n_article_sources": 1
+   },
+   "area": "开封",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "B",
+   "dish_keys": [
+    "dabaozi"
+   ],
+   "category": "小吃快餐",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {
+    "辣": 0,
+    "甜": 0,
+    "咸鲜": 2,
+    "酸": 0,
+    "麻": 0,
+    "油腻": 1,
+    "酥脆": 0,
+    "软糯": 0,
+    "筋道": 0,
+    "汤水": 1,
+    "肉食": 2,
+    "面食": 2,
+    "素食": 0,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "沙家包子（公园路店），小吃快餐，开封片区。人均约12元。招牌：羊肉包子、胡萝卜粉丝包。口味：咸鲜2、肉食2、面食2、油腻1、汤水1。地址：公园路1号。",
+   "authenticity": 0.5,
+   "scenic": 0.0,
+   "value": 1.2,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A017",
+   "name": "海枣糕老店",
+   "branch": "",
+   "address": "顺河回族区维中前街41号",
+   "price": null,
+   "price_text": "5元一个",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "江米豆沙糕",
+    "玫瑰糖糕",
+    "黄米枣糕"
+   ],
+   "cuisines": [],
+   "signals": [
+    "老字号"
+   ],
+   "types": [
+    "特产店"
+   ],
+   "lat": 34.797432,
+   "lon": 114.308695,
+   "coord_src": "",
+   "sources": [
+    "https://news.qq.com/rain/a/20261031A04MKB00"
+   ],
+   "evidence": [
+    {
+     "quote": "一个老爷爷在卖，5元一个",
+     "source": "https://news.qq.com/rain/a/20261031A04MKB00"
+    }
+   ],
+   "grade_note": {
+    "area": "开封",
+    "n_article_sources": 1
+   },
+   "area": "开封",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "hongshuni"
+   ],
+   "category": "特产",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {
+    "辣": 0,
+    "甜": 3,
+    "咸鲜": 0,
+    "酸": 0,
+    "麻": 0,
+    "油腻": 1,
+    "酥脆": 0,
+    "软糯": 3,
+    "筋道": 0,
+    "汤水": 0,
+    "肉食": 0,
+    "面食": 0,
+    "素食": 1,
+    "甜点": 3,
+    "冰凉": 0
+   },
+   "doc": "海枣糕老店，特产，开封片区。招牌：江米豆沙糕、玫瑰糖糕、黄米枣糕。口味：甜3、软糯3、甜点3、油腻1、素食1。标签：老字号。地址：顺河回族区维中前街41号。",
+   "authenticity": 0.9,
+   "scenic": 0.0,
+   "value": 0.67,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A018",
+   "name": "白家老店",
+   "branch": "",
+   "address": "丁角街的青石板路两侧",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "五香羊脑",
+    "吊炉烧饼"
+   ],
+   "cuisines": [],
+   "signals": [],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.794969,
+   "lon": 114.336006,
+   "coord_src": "",
+   "sources": [
+    "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+   ],
+   "evidence": [
+    {
+     "quote": "凌晨四点现宰的山羊脑髓佐以二十余种香料",
+     "source": "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+    }
+   ],
+   "grade_note": {
+    "area": "西司",
+    "n_article_sources": 1
+   },
+   "area": "西司",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "shuangmahuoshao"
+   ],
+   "category": "正餐",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {
+    "辣": 0,
+    "甜": 1,
+    "咸鲜": 1,
+    "酸": 0,
+    "麻": 0,
+    "油腻": 2,
+    "酥脆": 3,
+    "软糯": 0,
+    "筋道": 0,
+    "汤水": 0,
+    "肉食": 0,
+    "面食": 3,
+    "素食": 0,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "白家老店，正餐，西司片区。招牌：五香羊脑、吊炉烧饼。口味：酥脆3、面食3、油腻2、甜1、咸鲜1。地址：丁角街的青石板路两侧。",
+   "authenticity": 0.7,
+   "scenic": 0.0,
+   "value": 0.52,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A019",
+   "name": "盖家羊肉炕馍清真",
+   "branch": "",
+   "address": "相国寺街道鼓楼北书店街77号",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "炸八块",
+    "羊肉炕馍",
+    "锅贴豆腐"
+   ],
+   "cuisines": [],
+   "signals": [
+    "苍蝇馆子"
+   ],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.801763,
+   "lon": 114.308194,
+   "coord_src": "",
+   "sources": [
+    "https://news.qq.com/rain/a/20261031A04MKB00"
+   ],
+   "evidence": [
+    {
+     "quote": "本地人更爱去鼓楼北书店街附近一家苍蝇小馆",
+     "source": "https://news.qq.com/rain/a/20261031A04MKB00"
+    }
+   ],
+   "grade_note": {
+    "area": "书店街",
+    "n_article_sources": 1
+   },
+   "area": "书店街",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "yangrou_kangmo",
+    "zhabakuai",
+    "guotie",
+    "guotie_doufu"
+   ],
+   "category": "老字号",
+   "halal": true,
+   "data_source": "文章",
+   "taste": {
+    "辣": 1,
+    "甜": 0,
+    "咸鲜": 2,
+    "酸": 0,
+    "麻": 0,
+    "油腻": 3,
+    "酥脆": 2,
+    "软糯": 1,
+    "筋道": 0,
+    "汤水": 1,
+    "肉食": 3,
+    "面食": 2,
+    "素食": 1,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "盖家羊肉炕馍清真，老字号，书店街片区。招牌：炸八块、羊肉炕馍、锅贴豆腐。口味：油腻3、肉食3、咸鲜2、酥脆2、面食2、辣1。标签：苍蝇馆子。地址：相国寺街道鼓楼北书店街77号。",
+   "authenticity": 0.7,
+   "scenic": 0.0,
+   "value": 0.52,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A020",
+   "name": "祥龍斋清真食府",
+   "branch": "",
+   "address": "鼓楼区清真美食街",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "桶子鸡",
+    "涮羊肉",
+    "酱焖黄河鲤鱼"
+   ],
+   "cuisines": [],
+   "signals": [
+    "央视报道其制作工艺"
+   ],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.797429,
+   "lon": 114.307487,
+   "coord_src": "",
+   "sources": [
+    "https://chihe.sohu.com/a/868822418_121963337"
+   ],
+   "evidence": [
+    {
+     "quote": "更绝的是酱焖黄河鲤鱼，酱香浓郁，鱼肉入口即化，连央视都曾报道其制作工艺。",
+     "source": "https://chihe.sohu.com/a/868822418_121963337"
+    }
+   ],
+   "grade_note": {
+    "area": "开封",
+    "n_article_sources": 1
+   },
+   "area": "开封",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "tongziji"
+   ],
+   "category": "老字号",
+   "halal": true,
+   "data_source": "文章",
+   "taste": {
+    "辣": 0,
+    "甜": 0,
+    "咸鲜": 2,
+    "酸": 0,
+    "麻": 0,
+    "油腻": 1,
+    "酥脆": 1,
+    "软糯": 0,
+    "筋道": 2,
+    "汤水": 0,
+    "肉食": 3,
+    "面食": 0,
+    "素食": 0,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "祥龍斋清真食府，老字号，开封片区。招牌：桶子鸡、涮羊肉、酱焖黄河鲤鱼。口味：肉食3、咸鲜2、筋道2、油腻1、酥脆1。标签：央视报道其制作工艺。地址：鼓楼区清真美食街。",
+   "authenticity": 0.8,
+   "scenic": 0.0,
+   "value": 0.6,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A021",
+   "name": "稻香居",
+   "branch": "开封马道街",
+   "address": "马道街",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "锅贴"
+   ],
+   "cuisines": [],
+   "signals": [
+    "老字号"
+   ],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.797874,
+   "lon": 114.307317,
+   "coord_src": "",
+   "sources": [
+    "https://www.sohu.com/a/16278803_117941"
+   ],
+   "evidence": [
+    {
+     "quote": "稻香居用锅贴智斗日军",
+     "source": "https://www.sohu.com/a/16278803_117941"
+    }
+   ],
+   "grade_note": {
+    "area": "鼓楼",
+    "n_article_sources": 1
+   },
+   "area": "鼓楼",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "guotie"
+   ],
+   "category": "老字号",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {
+    "辣": 0,
+    "甜": 0,
+    "咸鲜": 2,
+    "酸": 0,
+    "麻": 0,
+    "油腻": 2,
+    "酥脆": 2,
+    "软糯": 0,
+    "筋道": 0,
+    "汤水": 0,
+    "肉食": 2,
+    "面食": 2,
+    "素食": 0,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "稻香居，老字号，鼓楼片区。招牌：锅贴。口味：咸鲜2、油腻2、酥脆2、肉食2、面食2。标签：老字号。地址：马道街。",
+   "authenticity": 0.9,
+   "scenic": 0.0,
+   "value": 0.67,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A022",
+   "name": "粥王府",
+   "branch": "",
+   "address": "晋安路",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "玫瑰豆沙包",
+    "蟹黄汤包（含黄酒冻）"
+   ],
+   "cuisines": [],
+   "signals": [
+    "非遗预备名单"
+   ],
+   "types": [
+    "其他"
+   ],
+   "lat": 34.806736,
+   "lon": 114.282274,
+   "coord_src": "",
+   "sources": [
+    "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+   ],
+   "evidence": [
+    {
+     "quote": "用兰考沙地红薯熬豆沙掺玫瑰酱，面皮用酸奶发酵",
+     "source": "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
+    }
+   ],
+   "grade_note": {
+    "area": "城西",
+    "n_article_sources": 1
+   },
+   "area": "城西",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [],
+   "category": "老字号",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {},
+   "doc": "粥王府，老字号，城西片区。招牌：玫瑰豆沙包、蟹黄汤包（含黄酒冻）。标签：非遗预备名单。地址：晋安路。",
+   "authenticity": 0.9,
+   "scenic": 0.0,
+   "value": 0.67,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A023",
+   "name": "老五美",
+   "branch": "开封南京街老店",
+   "address": "南京街",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "酱馃"
+   ],
+   "cuisines": [],
+   "signals": [
+    "老字号"
+   ],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.797465,
+   "lon": 114.308657,
+   "coord_src": "",
+   "sources": [
+    "https://www.sohu.com/a/16278803_117941"
+   ],
+   "evidence": [
+    {
+     "quote": "把所有货品集于开封南京街老店后院",
+     "source": "https://www.sohu.com/a/16278803_117941"
+    }
+   ],
+   "grade_note": {
+    "area": "开封",
+    "n_article_sources": 1
+   },
+   "area": "开封",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [],
+   "category": "老字号",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {},
+   "doc": "老五美，老字号，开封片区。招牌：酱馃。标签：老字号。地址：南京街。",
+   "authenticity": 0.9,
+   "scenic": 0.0,
+   "value": 0.67,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A024",
+   "name": "老伊兴斋李新民花生糕",
+   "branch": "",
+   "address": "鼓楼区顺河南街9号",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "玫瑰饼",
+    "绿豆糕",
+    "花生糕"
+   ],
+   "cuisines": [],
+   "signals": [
+    "老店"
+   ],
+   "types": [
+    "特产店"
+   ],
+   "lat": 34.79787,
+   "lon": 114.308309,
+   "coord_src": "",
+   "sources": [
+    "https://news.qq.com/rain/a/20261031A04MKB00"
+   ],
+   "evidence": [
+    {
+     "quote": "花生糕确实是手工做的，隔着老远就能闻到花生香",
+     "source": "https://news.qq.com/rain/a/20261031A04MKB00"
+    }
+   ],
+   "grade_note": {
+    "area": "开封",
+    "n_article_sources": 1
+   },
+   "area": "开封",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "huashengao",
+    "kaifeng_huasheng"
+   ],
+   "category": "特产",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {
+    "辣": 0,
+    "甜": 3,
+    "咸鲜": 0,
+    "酸": 0,
+    "麻": 0,
+    "油腻": 0,
+    "酥脆": 2,
+    "软糯": 1,
+    "筋道": 0,
+    "汤水": 0,
+    "肉食": 0,
+    "面食": 0,
+    "素食": 2,
+    "甜点": 3,
+    "冰凉": 0
+   },
+   "doc": "老伊兴斋李新民花生糕，特产，开封片区。招牌：玫瑰饼、绿豆糕、花生糕。口味：甜3、甜点3、酥脆2、素食2、软糯1。标签：老店。地址：鼓楼区顺河南街9号。",
+   "authenticity": 0.7,
+   "scenic": 0.0,
+   "value": 0.52,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A025",
+   "name": "老宝泰",
+   "branch": "开封河道街总门市部",
+   "address": "河道街总门市部",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "五香大头菜",
+    "酱馃"
+   ],
+   "cuisines": [],
+   "signals": [
+    "老字号"
+   ],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.797715,
+   "lon": 114.308215,
+   "coord_src": "",
+   "sources": [
+    "https://www.sohu.com/a/16278803_117941"
+   ],
+   "evidence": [
+    {
+     "quote": "原开封河道街总门市部存有宝泰号历史遗物吊牌",
+     "source": "https://www.sohu.com/a/16278803_117941"
+    }
+   ],
+   "grade_note": {
+    "area": "开封",
+    "n_article_sources": 1
+   },
+   "area": "开封",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "jianghongluobo"
+   ],
+   "category": "老字号",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {
+    "辣": 0,
+    "甜": 1,
+    "咸鲜": 2,
+    "酸": 1,
+    "麻": 0,
+    "油腻": 0,
+    "酥脆": 1,
+    "软糯": 0,
+    "筋道": 0,
+    "汤水": 0,
+    "肉食": 0,
+    "面食": 0,
+    "素食": 2,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "老宝泰，老字号，开封片区。招牌：五香大头菜、酱馃。口味：咸鲜2、素食2、甜1、酸1、酥脆1。标签：老字号。地址：河道街总门市部。",
+   "authenticity": 0.9,
+   "scenic": 0.0,
+   "value": 0.67,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A026",
+   "name": "金杞楚记砂锅",
+   "branch": "",
+   "address": "开封龙亭区金耀路西段54号",
+   "price": 35.0,
+   "price_text": "人均30/40",
+   "price_lo": 30.0,
+   "price_hi": 40.0,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "素全锅",
+    "荤全锅",
+    "鸡蛋砂锅"
+   ],
+   "cuisines": [],
+   "signals": [
+    "老店"
+   ],
+   "types": [
+    "小吃店"
+   ],
+   "lat": 34.806388,
+   "lon": 114.28151,
+   "coord_src": "",
+   "sources": [
+    "https://news.qq.com/rain/a/20261031A04MKB00"
+   ],
+   "evidence": [
+    {
+     "quote": "价格比较实惠，人均30/40可以吃的饱饱的",
+     "source": "https://news.qq.com/rain/a/20261031A04MKB00"
+    }
+   ],
+   "grade_note": {
+    "area": "城西",
+    "n_article_sources": 1
+   },
+   "area": "城西",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "B",
+   "dish_keys": [],
+   "category": "老字号",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {},
+   "doc": "金杞楚记砂锅，老字号，城西片区。人均约35元。招牌：素全锅、荤全锅、鸡蛋砂锅。标签：老店。地址：开封龙亭区金耀路西段54号。",
+   "authenticity": 0.7,
+   "scenic": 0.3,
+   "value": 0.6,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A027",
+   "name": "铁全锅盔",
+   "branch": "",
+   "address": "中山路北段",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "高炉锅盔（牛肉馅）"
+   ],
+   "cuisines": [],
+   "signals": [
+    "30年老店"
+   ],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.796977,
+   "lon": 114.307808,
+   "coord_src": "",
+   "sources": [
+    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+   ],
+   "evidence": [
+    {
+     "quote": "30年老店，店面狭小。",
+     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+    }
+   ],
+   "grade_note": {
+    "area": "开封",
+    "n_article_sources": 1
+   },
+   "area": "开封",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [],
+   "category": "老字号",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {},
+   "doc": "铁全锅盔，老字号，开封片区。招牌：高炉锅盔（牛肉馅）。标签：30年老店。地址：中山路北段。",
+   "authenticity": 0.7,
+   "scenic": 0.0,
+   "value": 0.52,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A028",
+   "name": "闫家老婆胡辣汤",
+   "branch": "",
+   "address": "大相国寺旁生产后街28号小巷",
+   "price": 6.5,
+   "price_text": "人均5–8元",
+   "price_lo": 5.0,
+   "price_hi": 8.0,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "油馍头"
+   ],
+   "cuisines": [],
+   "signals": [],
+   "types": [
+    "老字号正餐"
+   ],
+   "lat": 34.798115,
+   "lon": 114.308306,
+   "coord_src": "",
+   "sources": [
+    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+   ],
+   "evidence": [
+    {
+     "quote": "游客极少，全是周边居民光顾。",
+     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
+    }
+   ],
+   "grade_note": {
+    "area": "鼓楼",
+    "n_article_sources": 1
+   },
+   "area": "鼓楼",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "B",
+   "dish_keys": [
+    "hulaotang"
+   ],
+   "category": "汤馆早餐",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {
+    "辣": 2,
+    "甜": 0,
+    "咸鲜": 2,
+    "酸": 1,
+    "麻": 1,
+    "油腻": 0,
+    "酥脆": 0,
+    "软糯": 0,
+    "筋道": 0,
+    "汤水": 3,
+    "肉食": 1,
+    "面食": 0,
+    "素食": 0,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "闫家老婆胡辣汤，汤馆早餐，鼓楼片区。人均约6元。招牌：油馍头。口味：汤水3、辣2、咸鲜2、酸1、麻1、肉食1。地址：大相国寺旁生产后街28号小巷。",
+   "authenticity": 0.5,
+   "scenic": 0.0,
+   "value": 1.88,
+   "open_verified": true,
+   "human_open": "是"
+  },
+  {
+   "id": "A029",
+   "name": "鲤鱼焙面馆",
+   "branch": "",
+   "address": "龙亭区宋文化主题街",
+   "price": null,
+   "price_text": "",
+   "price_lo": null,
+   "price_hi": null,
+   "rating": null,
+   "rating_count": null,
+   "dishes": [
+    "古法杏仁茶",
+    "鲤鱼焙面"
+   ],
+   "cuisines": [],
+   "signals": [],
+   "types": [
+    "其他"
+   ],
+   "lat": 34.797783,
+   "lon": 114.307412,
+   "coord_src": "",
+   "sources": [
+    "https://chihe.sohu.com/a/868822418_121963337"
+   ],
+   "evidence": [],
+   "grade_note": {
+    "area": "开封",
+    "n_article_sources": 1
+   },
+   "area": "开封",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "C",
+   "dish_keys": [
+    "liyu_peimian",
+    "xingrencha"
+   ],
+   "category": "正餐",
+   "halal": false,
+   "data_source": "文章",
+   "taste": {
+    "辣": 0,
+    "甜": 3,
+    "咸鲜": 2,
+    "酸": 1,
+    "麻": 0,
+    "油腻": 2,
+    "酥脆": 2,
+    "软糯": 2,
+    "筋道": 0,
+    "汤水": 3,
+    "肉食": 2,
+    "面食": 1,
+    "素食": 2,
+    "甜点": 3,
+    "冰凉": 0
+   },
+   "doc": "鲤鱼焙面馆，正餐，开封片区。招牌：古法杏仁茶、鲤鱼焙面。口味：甜3、汤水3、甜点3、咸鲜2、油腻2、酥脆2。地址：龙亭区宋文化主题街。",
+   "authenticity": 0.5,
+   "scenic": 0.3,
+   "value": 0.38,
+   "open_verified": true,
+   "human_open": "是"
+  }
+ ],
+ "closed": [
+  {
+   "id": "C31569507",
+   "name": "李记五香豆沫",
+   "branch": "",
+   "address": "丁角街2号",
+   "price": 10.0,
+   "price_text": "",
+   "price_lo": 10.0,
+   "price_hi": 10.0,
+   "rating": 4,
+   "rating_count": 3,
+   "dishes": [
+    "胡辣汤",
+    "豆沫",
+    "油条灌鸡蛋",
+    "鸡蛋圈",
+    "绿豆糊",
+    "蒸饺",
+    "鲜肉灌汤包",
+    "焦油条",
+    "羊肉灌汤小笼包",
+    "绿豆糊涂",
+    "绿豆糊涂充蛋",
+    "茉香奶绿",
+    "薄荷奶绿",
+    "椰果奶茶",
+    "厚芋泥啵啵奶茶",
+    "杨梅啵啵",
+    "雨后青提",
+    "龙芽茉绿",
+    "满杯红柚",
+    "满杯百香果",
+    "豆类粥羹"
+   ],
+   "cuisines": [],
+   "signals": [],
+   "types": [
+    "早餐汤店"
+   ],
+   "lat": 34.795752,
+   "lon": 114.330804,
+   "coord_src": "",
+   "sources": [
+    "https://you.ctrip.com/restaurantlist/kaifeng165/p1.html",
+    "https://you.ctrip.com/food/kaifeng165/107296.html",
+    "https://you.ctrip.com/food/kaifeng165/16492835.html",
+    "https://www.163.com/dy/article/JKLEA9530553344A.html?spss=dy_author"
+   ],
+   "evidence": [
+    {
+     "quote": "涌现出一批‘文化好、环境好、菜品好、服务好’的早餐名店。",
+     "source": "探店文章"
+    }
+   ],
+   "grade_note": {
+    "area": "西司",
+    "n_article_sources": 1
+   },
+   "area": "西司",
+   "coord_precision": "门牌",
+   "addr_grade": "A",
+   "price_grade": "B",
+   "dish_keys": [
+    "hulaotang",
+    "guantangbao"
+   ],
+   "category": "汤馆早餐",
+   "halal": false,
+   "data_source": "携程 + 文章",
+   "taste": {
+    "辣": 2,
+    "甜": 0,
+    "咸鲜": 2,
+    "酸": 1,
+    "麻": 1,
+    "油腻": 1,
+    "酥脆": 0,
+    "软糯": 1,
+    "筋道": 1,
+    "汤水": 3,
+    "肉食": 2,
+    "面食": 2,
+    "素食": 0,
+    "甜点": 0,
+    "冰凉": 0
+   },
+   "doc": "李记五香豆沫，汤馆早餐，西司片区。人均约10元。招牌：胡辣汤、豆沫、油条灌鸡蛋、鸡蛋圈、绿豆糊、蒸饺、鲜肉灌汤包、焦油条、羊肉灌汤小笼包、绿豆糊涂。口味：汤水3、辣2、咸鲜2、肉食2、面食2、酸1。地址：丁角街2号。",
+   "authenticity": 0.5,
+   "scenic": 0.0,
+   "value": 1.5,
+   "closed": true,
+   "human_open": "否"
+  },
+  {
+   "id": "C57416401",
+   "name": "宋都禾源·灌汤包子(金祥路直营店)",
+   "branch": "",
+   "address": "金祥路金鼎立都北门西行20米路南",
+   "price": 54.0,
+   "price_text": "",
+   "price_lo": 54.0,
+   "price_hi": 54.0,
+   "rating": 4,
+   "rating_count": 5,
+   "dishes": [
+    "传统灌汤包（小笼）",
+    "功夫茄子",
+    "招牌茄汁鲈鱼",
+    "虾仁包子",
+    "蘸汁锅贴豆腐",
+    "桶子鸡",
+    "口袋饼羊肉",
+    "田七拌杏仁",
+    "酱焖鲤鱼",
+    "黑椒蹦蹦鸡",
+    "蒜香鸡",
+    "蟹黄豆腐",
+    "蟹黄灌汤包",
+    "传统三狠汤",
+    "口袋鲜羊肉",
+    "红薯泥",
+    "三色豆泥",
+    "湘味孜然扇子骨",
+    "禾源脆皮烧鸭",
+    "蓝莓芸豆泥"
+   ],
+   "cuisines": [],
+   "signals": [],
+   "types": [],
+   "lat": 34.805735,
+   "lon": 114.281843,
+   "coord_src": "",
+   "sources": [
+    "https://you.ctrip.com/fooditem/kaifeng165/7755973-p1.html"
+   ],
+   "evidence": [],
+   "grade_note": {
+    "area": "城西",
+    "n_article_sources": 0
+   },
+   "area": "城西",
+   "coord_precision": "片区（约）",
+   "addr_grade": "C",
+   "price_grade": "B",
+   "dish_keys": [
+    "guantangbao",
+    "dabaozi",
+    "guotie",
+    "guotie_doufu",
+    "tongziji",
+    "hongshuni"
+   ],
+   "category": "小吃快餐",
+   "halal": false,
+   "data_source": "携程",
+   "taste": {
+    "辣": 0,
+    "甜": 3,
+    "咸鲜": 2,
+    "酸": 0,
+    "麻": 0,
+    "油腻": 2,
+    "酥脆": 2,
+    "软糯": 3,
+    "筋道": 2,
+    "汤水": 3,
+    "肉食": 3,
+    "面食": 2,
+    "素食": 1,
+    "甜点": 3,
+    "冰凉": 0
+   },
+   "doc": "宋都禾源·灌汤包子(金祥路直营店)，小吃快餐，城西片区。人均约54元。招牌：传统灌汤包（小笼）、功夫茄子、招牌茄汁鲈鱼、虾仁包子、蘸汁锅贴豆腐、桶子鸡、口袋饼羊肉、田七拌杏仁、酱焖鲤鱼、黑椒蹦蹦鸡。口味：甜3、软糯3、汤水3、肉食3、甜点3、咸鲜2。地址：金祥路金鼎立都北门西行20米路南。",
+   "authenticity": 0.5,
+   "scenic": 0.0,
+   "value": 0.28,
+   "closed": true,
+   "human_open": "否"
   },
   {
    "id": "A008",
@@ -3247,1337 +4693,9 @@
    "doc": "又一新，正餐，鼓楼片区。招牌：小笼包、扒广肚、炸八块、羊肉炕馍、锅贴豆腐、鲤鱼焙面。口味：甜3、油腻3、汤水3、肉食3、咸鲜2、酥脆2。地址：鼓楼区相国寺街道寺后街23号(汉庭酒店2楼)。",
    "authenticity": 0.5,
    "scenic": 0.0,
-   "value": 0.38
-  },
-  {
-   "id": "A009",
-   "name": "宋园灌汤包",
-   "branch": "",
-   "address": "晋安路",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "灌汤包（蟹黄汤包、黄酒冻）"
-   ],
-   "cuisines": [],
-   "signals": [
-    "央视报道"
-   ],
-   "types": [
-    "其他"
-   ],
-   "lat": 34.805737,
-   "lon": 114.281119,
-   "coord_src": "",
-   "sources": [
-    "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
-   ],
-   "evidence": [
-    {
-     "quote": "蟹黄汤包里加了绍兴黄酒冻，上桌时插着吸管先喝汤",
-     "source": "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
-    }
-   ],
-   "grade_note": {
-    "area": "城西",
-    "n_article_sources": 1
-   },
-   "area": "城西",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "guantangbao"
-   ],
-   "category": "老字号",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {
-    "辣": 0,
-    "甜": 0,
-    "咸鲜": 2,
-    "酸": 0,
-    "麻": 0,
-    "油腻": 1,
-    "酥脆": 0,
-    "软糯": 1,
-    "筋道": 1,
-    "汤水": 3,
-    "肉食": 2,
-    "面食": 2,
-    "素食": 0,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "宋园灌汤包，老字号，城西片区。招牌：灌汤包（蟹黄汤包、黄酒冻）。口味：汤水3、咸鲜2、肉食2、面食2、油腻1、软糯1。标签：央视报道。地址：晋安路。",
-   "authenticity": 0.8,
-   "scenic": 0.0,
-   "value": 0.6
-  },
-  {
-   "id": "A010",
-   "name": "小墩州桥胡辣汤老店",
-   "branch": "",
-   "address": "州桥旁老巷",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "素水煎包",
-    "羊肉胡辣汤"
-   ],
-   "cuisines": [],
-   "signals": [
-    "本地人夜游后必来"
-   ],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.797682,
-   "lon": 114.308338,
-   "coord_src": "",
-   "sources": [
-    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-   ],
-   "evidence": [
-    {
-     "quote": "凌晨也能吃到热乎餐食，店面老式装修，桌椅拥挤。",
-     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-    }
-   ],
-   "grade_note": {
-    "area": "开封",
-    "n_article_sources": 1
-   },
-   "area": "开封",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "hulaotang"
-   ],
-   "category": "老字号",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {
-    "辣": 2,
-    "甜": 0,
-    "咸鲜": 2,
-    "酸": 1,
-    "麻": 1,
-    "油腻": 0,
-    "酥脆": 0,
-    "软糯": 0,
-    "筋道": 0,
-    "汤水": 3,
-    "肉食": 1,
-    "面食": 0,
-    "素食": 0,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "小墩州桥胡辣汤老店，老字号，开封片区。招牌：素水煎包、羊肉胡辣汤。口味：汤水3、辣2、咸鲜2、酸1、麻1、肉食1。标签：本地人夜游后必来。地址：州桥旁老巷。",
-   "authenticity": 0.8,
-   "scenic": 0.0,
-   "value": 0.6
-  },
-  {
-   "id": "A011",
-   "name": "小有天饭庄",
-   "branch": "德化街",
-   "address": "德化街",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [],
-   "cuisines": [],
-   "signals": [],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.797,
-   "lon": 114.307548,
-   "coord_src": "",
-   "sources": [
-    "https://www.sohu.com/a/16278803_117941"
-   ],
-   "evidence": [
-    {
-     "quote": "小有天饭庄，原名别有天饭庄",
-     "source": "https://www.sohu.com/a/16278803_117941"
-    }
-   ],
-   "grade_note": {
-    "area": "鼓楼",
-    "n_article_sources": 1
-   },
-   "area": "鼓楼",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [],
-   "category": "正餐",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {},
-   "doc": "小有天饭庄，正餐，鼓楼片区。地址：德化街。",
-   "authenticity": 0.5,
-   "scenic": 0.0,
-   "value": 0.38
-  },
-  {
-   "id": "A012",
-   "name": "常聚烩菜馆（四味菜）",
-   "branch": "",
-   "address": "内环东路铁娘娘庙街南羊小区",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "卤牛肉",
-    "酥肉丸子",
-    "面筋",
-    "黄花菜"
-   ],
-   "cuisines": [],
-   "signals": [
-    "本地几十年老店"
-   ],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.797164,
-   "lon": 114.307218,
-   "coord_src": "",
-   "sources": [
-    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-   ],
-   "evidence": [
-    {
-     "quote": "本地几十年老店，店面狭小。四味菜由卤牛肉、酥肉丸子、面筋、黄花菜组成，用滚烫羊汤冲开，鲜而不膻。",
-     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-    }
-   ],
-   "grade_note": {
-    "area": "开封",
-    "n_article_sources": 1
-   },
-   "area": "开封",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "siweicai"
-   ],
-   "category": "老字号",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {
-    "辣": 1,
-    "甜": 0,
-    "咸鲜": 2,
-    "酸": 0,
-    "麻": 0,
-    "油腻": 0,
-    "酥脆": 0,
-    "软糯": 1,
-    "筋道": 0,
-    "汤水": 3,
-    "肉食": 2,
-    "面食": 0,
-    "素食": 0,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "常聚烩菜馆（四味菜），老字号，开封片区。招牌：卤牛肉、酥肉丸子、面筋、黄花菜。口味：汤水3、咸鲜2、肉食2、辣1、软糯1。标签：本地几十年老店。地址：内环东路铁娘娘庙街南羊小区。",
-   "authenticity": 0.7,
-   "scenic": 0.0,
-   "value": 0.52
-  },
-  {
-   "id": "A013",
-   "name": "朱仙镇苏文饭庄",
-   "branch": "",
-   "address": "朱仙镇主街",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "炖肉片",
-    "羊肉丸子",
-    "肚肺汤"
-   ],
-   "cuisines": [],
-   "signals": [
-    "非遗技艺"
-   ],
-   "types": [
-    "非遗传承店"
-   ],
-   "lat": 34.647628,
-   "lon": 114.299893,
-   "coord_src": "",
-   "sources": [
-    "https://chihe.sohu.com/a/868822418_121963337"
-   ],
-   "evidence": [
-    {
-     "quote": "苏家五代人坚守古法，连《味道》栏目都专程来拍。",
-     "source": "https://chihe.sohu.com/a/868822418_121963337"
-    }
-   ],
-   "grade_note": {
-    "area": "朱仙镇",
-    "n_article_sources": 1
-   },
-   "area": "朱仙镇",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [],
-   "category": "老字号",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {},
-   "doc": "朱仙镇苏文饭庄，老字号，朱仙镇片区。招牌：炖肉片、羊肉丸子、肚肺汤。标签：非遗技艺。地址：朱仙镇主街。",
-   "authenticity": 0.9,
-   "scenic": 0.0,
-   "value": 0.67
-  },
-  {
-   "id": "A014",
-   "name": "李婶三轮车菜角",
-   "branch": "",
-   "address": "西司桥头",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "菜角（粉条、韭菜、鸡蛋碎）"
-   ],
-   "cuisines": [],
-   "signals": [],
-   "types": [
-    "夜市摊"
-   ],
-   "lat": 34.794862,
-   "lon": 114.337761,
-   "coord_src": "",
-   "sources": [
-    "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
-   ],
-   "evidence": [
-    {
-     "quote": "现炸的月牙形面皮里塞满粉条、韭菜和鸡蛋碎",
-     "source": "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
-    }
-   ],
-   "grade_note": {
-    "area": "西司",
-    "n_article_sources": 1
-   },
-   "area": "西司",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [],
-   "category": "夜市摊",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {},
-   "doc": "李婶三轮车菜角，夜市摊，西司片区。招牌：菜角（粉条、韭菜、鸡蛋碎）。地址：西司桥头。",
-   "authenticity": 0.5,
-   "scenic": 0.0,
-   "value": 0.38
-  },
-  {
-   "id": "A015",
-   "name": "杨国强羊肉汤馆",
-   "branch": "",
-   "address": "清平街交叉口北100米（东大寺回民区）",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "羊肉包子",
-    "羊肉汤"
-   ],
-   "cuisines": [],
-   "signals": [],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.792994,
-   "lon": 114.363602,
-   "coord_src": "",
-   "sources": [
-    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-   ],
-   "evidence": [
-    {
-     "quote": "纯回民街边小店，空间逼仄，羊汤鲜浓，除汤品还能点羊肉包子，11点大概率卖完，建议早到。",
-     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-    }
-   ],
-   "grade_note": {
-    "area": "寺门",
-    "n_article_sources": 1
-   },
-   "area": "寺门",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "yangroutang",
-    "dabaozi"
-   ],
-   "category": "汤馆早餐",
-   "halal": true,
-   "data_source": "文章",
-   "taste": {
-    "辣": 1,
-    "甜": 0,
-    "咸鲜": 2,
-    "酸": 0,
-    "麻": 0,
-    "油腻": 1,
-    "酥脆": 0,
-    "软糯": 0,
-    "筋道": 0,
-    "汤水": 3,
-    "肉食": 2,
-    "面食": 2,
-    "素食": 0,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "杨国强羊肉汤馆，汤馆早餐，寺门片区。招牌：羊肉包子、羊肉汤。口味：汤水3、咸鲜2、肉食2、面食2、辣1、油腻1。地址：清平街交叉口北100米（东大寺回民区）。",
-   "authenticity": 0.5,
-   "scenic": 0.0,
-   "value": 0.38
-  },
-  {
-   "id": "A016",
-   "name": "沙家包子（公园路店）",
-   "branch": "",
-   "address": "公园路1号",
-   "price": 12.5,
-   "price_text": "人均10–15元",
-   "price_lo": 10.0,
-   "price_hi": 15.0,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "羊肉包子",
-    "胡萝卜粉丝包"
-   ],
-   "cuisines": [],
-   "signals": [],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.797118,
-   "lon": 114.307631,
-   "coord_src": "",
-   "sources": [
-    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-   ],
-   "evidence": [
-    {
-     "quote": "客人自取盘子等蒸笼。招牌羊肉包子流油爆汁，不吃羊肉可以选胡萝卜粉丝包。",
-     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-    }
-   ],
-   "grade_note": {
-    "area": "开封",
-    "n_article_sources": 1
-   },
-   "area": "开封",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "B",
-   "dish_keys": [
-    "dabaozi"
-   ],
-   "category": "小吃快餐",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {
-    "辣": 0,
-    "甜": 0,
-    "咸鲜": 2,
-    "酸": 0,
-    "麻": 0,
-    "油腻": 1,
-    "酥脆": 0,
-    "软糯": 0,
-    "筋道": 0,
-    "汤水": 1,
-    "肉食": 2,
-    "面食": 2,
-    "素食": 0,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "沙家包子（公园路店），小吃快餐，开封片区。人均约12元。招牌：羊肉包子、胡萝卜粉丝包。口味：咸鲜2、肉食2、面食2、油腻1、汤水1。地址：公园路1号。",
-   "authenticity": 0.5,
-   "scenic": 0.0,
-   "value": 1.2
-  },
-  {
-   "id": "A017",
-   "name": "海枣糕老店",
-   "branch": "",
-   "address": "顺河回族区维中前街41号",
-   "price": null,
-   "price_text": "5元一个",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "江米豆沙糕",
-    "玫瑰糖糕",
-    "黄米枣糕"
-   ],
-   "cuisines": [],
-   "signals": [
-    "老字号"
-   ],
-   "types": [
-    "特产店"
-   ],
-   "lat": 34.797432,
-   "lon": 114.308695,
-   "coord_src": "",
-   "sources": [
-    "https://news.qq.com/rain/a/20261031A04MKB00"
-   ],
-   "evidence": [
-    {
-     "quote": "一个老爷爷在卖，5元一个",
-     "source": "https://news.qq.com/rain/a/20261031A04MKB00"
-    }
-   ],
-   "grade_note": {
-    "area": "开封",
-    "n_article_sources": 1
-   },
-   "area": "开封",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "hongshuni"
-   ],
-   "category": "特产",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {
-    "辣": 0,
-    "甜": 3,
-    "咸鲜": 0,
-    "酸": 0,
-    "麻": 0,
-    "油腻": 1,
-    "酥脆": 0,
-    "软糯": 3,
-    "筋道": 0,
-    "汤水": 0,
-    "肉食": 0,
-    "面食": 0,
-    "素食": 1,
-    "甜点": 3,
-    "冰凉": 0
-   },
-   "doc": "海枣糕老店，特产，开封片区。招牌：江米豆沙糕、玫瑰糖糕、黄米枣糕。口味：甜3、软糯3、甜点3、油腻1、素食1。标签：老字号。地址：顺河回族区维中前街41号。",
-   "authenticity": 0.9,
-   "scenic": 0.0,
-   "value": 0.67
-  },
-  {
-   "id": "A018",
-   "name": "白家老店",
-   "branch": "",
-   "address": "丁角街的青石板路两侧",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "五香羊脑",
-    "吊炉烧饼"
-   ],
-   "cuisines": [],
-   "signals": [],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.794969,
-   "lon": 114.336006,
-   "coord_src": "",
-   "sources": [
-    "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
-   ],
-   "evidence": [
-    {
-     "quote": "凌晨四点现宰的山羊脑髓佐以二十余种香料",
-     "source": "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
-    }
-   ],
-   "grade_note": {
-    "area": "西司",
-    "n_article_sources": 1
-   },
-   "area": "西司",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "shuangmahuoshao"
-   ],
-   "category": "正餐",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {
-    "辣": 0,
-    "甜": 1,
-    "咸鲜": 1,
-    "酸": 0,
-    "麻": 0,
-    "油腻": 2,
-    "酥脆": 3,
-    "软糯": 0,
-    "筋道": 0,
-    "汤水": 0,
-    "肉食": 0,
-    "面食": 3,
-    "素食": 0,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "白家老店，正餐，西司片区。招牌：五香羊脑、吊炉烧饼。口味：酥脆3、面食3、油腻2、甜1、咸鲜1。地址：丁角街的青石板路两侧。",
-   "authenticity": 0.7,
-   "scenic": 0.0,
-   "value": 0.52
-  },
-  {
-   "id": "A019",
-   "name": "盖家羊肉炕馍清真",
-   "branch": "",
-   "address": "相国寺街道鼓楼北书店街77号",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "炸八块",
-    "羊肉炕馍",
-    "锅贴豆腐"
-   ],
-   "cuisines": [],
-   "signals": [
-    "苍蝇馆子"
-   ],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.801763,
-   "lon": 114.308194,
-   "coord_src": "",
-   "sources": [
-    "https://news.qq.com/rain/a/20261031A04MKB00"
-   ],
-   "evidence": [
-    {
-     "quote": "本地人更爱去鼓楼北书店街附近一家苍蝇小馆",
-     "source": "https://news.qq.com/rain/a/20261031A04MKB00"
-    }
-   ],
-   "grade_note": {
-    "area": "书店街",
-    "n_article_sources": 1
-   },
-   "area": "书店街",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "yangrou_kangmo",
-    "zhabakuai",
-    "guotie",
-    "guotie_doufu"
-   ],
-   "category": "老字号",
-   "halal": true,
-   "data_source": "文章",
-   "taste": {
-    "辣": 1,
-    "甜": 0,
-    "咸鲜": 2,
-    "酸": 0,
-    "麻": 0,
-    "油腻": 3,
-    "酥脆": 2,
-    "软糯": 1,
-    "筋道": 0,
-    "汤水": 1,
-    "肉食": 3,
-    "面食": 2,
-    "素食": 1,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "盖家羊肉炕馍清真，老字号，书店街片区。招牌：炸八块、羊肉炕馍、锅贴豆腐。口味：油腻3、肉食3、咸鲜2、酥脆2、面食2、辣1。标签：苍蝇馆子。地址：相国寺街道鼓楼北书店街77号。",
-   "authenticity": 0.7,
-   "scenic": 0.0,
-   "value": 0.52
-  },
-  {
-   "id": "A020",
-   "name": "祥龍斋清真食府",
-   "branch": "",
-   "address": "鼓楼区清真美食街",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "桶子鸡",
-    "涮羊肉",
-    "酱焖黄河鲤鱼"
-   ],
-   "cuisines": [],
-   "signals": [
-    "央视报道其制作工艺"
-   ],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.797429,
-   "lon": 114.307487,
-   "coord_src": "",
-   "sources": [
-    "https://chihe.sohu.com/a/868822418_121963337"
-   ],
-   "evidence": [
-    {
-     "quote": "更绝的是酱焖黄河鲤鱼，酱香浓郁，鱼肉入口即化，连央视都曾报道其制作工艺。",
-     "source": "https://chihe.sohu.com/a/868822418_121963337"
-    }
-   ],
-   "grade_note": {
-    "area": "开封",
-    "n_article_sources": 1
-   },
-   "area": "开封",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "tongziji"
-   ],
-   "category": "老字号",
-   "halal": true,
-   "data_source": "文章",
-   "taste": {
-    "辣": 0,
-    "甜": 0,
-    "咸鲜": 2,
-    "酸": 0,
-    "麻": 0,
-    "油腻": 1,
-    "酥脆": 1,
-    "软糯": 0,
-    "筋道": 2,
-    "汤水": 0,
-    "肉食": 3,
-    "面食": 0,
-    "素食": 0,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "祥龍斋清真食府，老字号，开封片区。招牌：桶子鸡、涮羊肉、酱焖黄河鲤鱼。口味：肉食3、咸鲜2、筋道2、油腻1、酥脆1。标签：央视报道其制作工艺。地址：鼓楼区清真美食街。",
-   "authenticity": 0.8,
-   "scenic": 0.0,
-   "value": 0.6
-  },
-  {
-   "id": "A021",
-   "name": "稻香居",
-   "branch": "开封马道街",
-   "address": "马道街",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "锅贴"
-   ],
-   "cuisines": [],
-   "signals": [
-    "老字号"
-   ],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.797874,
-   "lon": 114.307317,
-   "coord_src": "",
-   "sources": [
-    "https://www.sohu.com/a/16278803_117941"
-   ],
-   "evidence": [
-    {
-     "quote": "稻香居用锅贴智斗日军",
-     "source": "https://www.sohu.com/a/16278803_117941"
-    }
-   ],
-   "grade_note": {
-    "area": "鼓楼",
-    "n_article_sources": 1
-   },
-   "area": "鼓楼",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "guotie"
-   ],
-   "category": "老字号",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {
-    "辣": 0,
-    "甜": 0,
-    "咸鲜": 2,
-    "酸": 0,
-    "麻": 0,
-    "油腻": 2,
-    "酥脆": 2,
-    "软糯": 0,
-    "筋道": 0,
-    "汤水": 0,
-    "肉食": 2,
-    "面食": 2,
-    "素食": 0,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "稻香居，老字号，鼓楼片区。招牌：锅贴。口味：咸鲜2、油腻2、酥脆2、肉食2、面食2。标签：老字号。地址：马道街。",
-   "authenticity": 0.9,
-   "scenic": 0.0,
-   "value": 0.67
-  },
-  {
-   "id": "A022",
-   "name": "粥王府",
-   "branch": "",
-   "address": "晋安路",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "玫瑰豆沙包",
-    "蟹黄汤包（含黄酒冻）"
-   ],
-   "cuisines": [],
-   "signals": [
-    "非遗预备名单"
-   ],
-   "types": [
-    "其他"
-   ],
-   "lat": 34.806736,
-   "lon": 114.282274,
-   "coord_src": "",
-   "sources": [
-    "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
-   ],
-   "evidence": [
-    {
-     "quote": "用兰考沙地红薯熬豆沙掺玫瑰酱，面皮用酸奶发酵",
-     "source": "https://m.163.com/dy/article/KFL3NFP7052298JU.html?spss=adap_pc"
-    }
-   ],
-   "grade_note": {
-    "area": "城西",
-    "n_article_sources": 1
-   },
-   "area": "城西",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [],
-   "category": "老字号",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {},
-   "doc": "粥王府，老字号，城西片区。招牌：玫瑰豆沙包、蟹黄汤包（含黄酒冻）。标签：非遗预备名单。地址：晋安路。",
-   "authenticity": 0.9,
-   "scenic": 0.0,
-   "value": 0.67
-  },
-  {
-   "id": "A023",
-   "name": "老五美",
-   "branch": "开封南京街老店",
-   "address": "南京街",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "酱馃"
-   ],
-   "cuisines": [],
-   "signals": [
-    "老字号"
-   ],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.797465,
-   "lon": 114.308657,
-   "coord_src": "",
-   "sources": [
-    "https://www.sohu.com/a/16278803_117941"
-   ],
-   "evidence": [
-    {
-     "quote": "把所有货品集于开封南京街老店后院",
-     "source": "https://www.sohu.com/a/16278803_117941"
-    }
-   ],
-   "grade_note": {
-    "area": "开封",
-    "n_article_sources": 1
-   },
-   "area": "开封",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [],
-   "category": "老字号",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {},
-   "doc": "老五美，老字号，开封片区。招牌：酱馃。标签：老字号。地址：南京街。",
-   "authenticity": 0.9,
-   "scenic": 0.0,
-   "value": 0.67
-  },
-  {
-   "id": "A024",
-   "name": "老伊兴斋李新民花生糕",
-   "branch": "",
-   "address": "鼓楼区顺河南街9号",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "玫瑰饼",
-    "绿豆糕",
-    "花生糕"
-   ],
-   "cuisines": [],
-   "signals": [
-    "老店"
-   ],
-   "types": [
-    "特产店"
-   ],
-   "lat": 34.79787,
-   "lon": 114.308309,
-   "coord_src": "",
-   "sources": [
-    "https://news.qq.com/rain/a/20261031A04MKB00"
-   ],
-   "evidence": [
-    {
-     "quote": "花生糕确实是手工做的，隔着老远就能闻到花生香",
-     "source": "https://news.qq.com/rain/a/20261031A04MKB00"
-    }
-   ],
-   "grade_note": {
-    "area": "开封",
-    "n_article_sources": 1
-   },
-   "area": "开封",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "huashengao",
-    "kaifeng_huasheng"
-   ],
-   "category": "特产",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {
-    "辣": 0,
-    "甜": 3,
-    "咸鲜": 0,
-    "酸": 0,
-    "麻": 0,
-    "油腻": 0,
-    "酥脆": 2,
-    "软糯": 1,
-    "筋道": 0,
-    "汤水": 0,
-    "肉食": 0,
-    "面食": 0,
-    "素食": 2,
-    "甜点": 3,
-    "冰凉": 0
-   },
-   "doc": "老伊兴斋李新民花生糕，特产，开封片区。招牌：玫瑰饼、绿豆糕、花生糕。口味：甜3、甜点3、酥脆2、素食2、软糯1。标签：老店。地址：鼓楼区顺河南街9号。",
-   "authenticity": 0.7,
-   "scenic": 0.0,
-   "value": 0.52
-  },
-  {
-   "id": "A025",
-   "name": "老宝泰",
-   "branch": "开封河道街总门市部",
-   "address": "河道街总门市部",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "五香大头菜",
-    "酱馃"
-   ],
-   "cuisines": [],
-   "signals": [
-    "老字号"
-   ],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.797715,
-   "lon": 114.308215,
-   "coord_src": "",
-   "sources": [
-    "https://www.sohu.com/a/16278803_117941"
-   ],
-   "evidence": [
-    {
-     "quote": "原开封河道街总门市部存有宝泰号历史遗物吊牌",
-     "source": "https://www.sohu.com/a/16278803_117941"
-    }
-   ],
-   "grade_note": {
-    "area": "开封",
-    "n_article_sources": 1
-   },
-   "area": "开封",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "jianghongluobo"
-   ],
-   "category": "老字号",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {
-    "辣": 0,
-    "甜": 1,
-    "咸鲜": 2,
-    "酸": 1,
-    "麻": 0,
-    "油腻": 0,
-    "酥脆": 1,
-    "软糯": 0,
-    "筋道": 0,
-    "汤水": 0,
-    "肉食": 0,
-    "面食": 0,
-    "素食": 2,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "老宝泰，老字号，开封片区。招牌：五香大头菜、酱馃。口味：咸鲜2、素食2、甜1、酸1、酥脆1。标签：老字号。地址：河道街总门市部。",
-   "authenticity": 0.9,
-   "scenic": 0.0,
-   "value": 0.67
-  },
-  {
-   "id": "A026",
-   "name": "金杞楚记砂锅",
-   "branch": "",
-   "address": "开封龙亭区金耀路西段54号",
-   "price": 35.0,
-   "price_text": "人均30/40",
-   "price_lo": 30.0,
-   "price_hi": 40.0,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "素全锅",
-    "荤全锅",
-    "鸡蛋砂锅"
-   ],
-   "cuisines": [],
-   "signals": [
-    "老店"
-   ],
-   "types": [
-    "小吃店"
-   ],
-   "lat": 34.806388,
-   "lon": 114.28151,
-   "coord_src": "",
-   "sources": [
-    "https://news.qq.com/rain/a/20261031A04MKB00"
-   ],
-   "evidence": [
-    {
-     "quote": "价格比较实惠，人均30/40可以吃的饱饱的",
-     "source": "https://news.qq.com/rain/a/20261031A04MKB00"
-    }
-   ],
-   "grade_note": {
-    "area": "城西",
-    "n_article_sources": 1
-   },
-   "area": "城西",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "B",
-   "dish_keys": [],
-   "category": "老字号",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {},
-   "doc": "金杞楚记砂锅，老字号，城西片区。人均约35元。招牌：素全锅、荤全锅、鸡蛋砂锅。标签：老店。地址：开封龙亭区金耀路西段54号。",
-   "authenticity": 0.7,
-   "scenic": 0.3,
-   "value": 0.6
-  },
-  {
-   "id": "A027",
-   "name": "铁全锅盔",
-   "branch": "",
-   "address": "中山路北段",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "高炉锅盔（牛肉馅）"
-   ],
-   "cuisines": [],
-   "signals": [
-    "30年老店"
-   ],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.796977,
-   "lon": 114.307808,
-   "coord_src": "",
-   "sources": [
-    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-   ],
-   "evidence": [
-    {
-     "quote": "30年老店，店面狭小。",
-     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-    }
-   ],
-   "grade_note": {
-    "area": "开封",
-    "n_article_sources": 1
-   },
-   "area": "开封",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [],
-   "category": "老字号",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {},
-   "doc": "铁全锅盔，老字号，开封片区。招牌：高炉锅盔（牛肉馅）。标签：30年老店。地址：中山路北段。",
-   "authenticity": 0.7,
-   "scenic": 0.0,
-   "value": 0.52
-  },
-  {
-   "id": "A028",
-   "name": "闫家老婆胡辣汤",
-   "branch": "",
-   "address": "大相国寺旁生产后街28号小巷",
-   "price": 6.5,
-   "price_text": "人均5–8元",
-   "price_lo": 5.0,
-   "price_hi": 8.0,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "油馍头"
-   ],
-   "cuisines": [],
-   "signals": [],
-   "types": [
-    "老字号正餐"
-   ],
-   "lat": 34.798115,
-   "lon": 114.308306,
-   "coord_src": "",
-   "sources": [
-    "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-   ],
-   "evidence": [
-    {
-     "quote": "游客极少，全是周边居民光顾。",
-     "source": "https://k.sina.cn/article_7880068208_1d5b04c7006801hgn0.html"
-    }
-   ],
-   "grade_note": {
-    "area": "鼓楼",
-    "n_article_sources": 1
-   },
-   "area": "鼓楼",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "B",
-   "dish_keys": [
-    "hulaotang"
-   ],
-   "category": "汤馆早餐",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {
-    "辣": 2,
-    "甜": 0,
-    "咸鲜": 2,
-    "酸": 1,
-    "麻": 1,
-    "油腻": 0,
-    "酥脆": 0,
-    "软糯": 0,
-    "筋道": 0,
-    "汤水": 3,
-    "肉食": 1,
-    "面食": 0,
-    "素食": 0,
-    "甜点": 0,
-    "冰凉": 0
-   },
-   "doc": "闫家老婆胡辣汤，汤馆早餐，鼓楼片区。人均约6元。招牌：油馍头。口味：汤水3、辣2、咸鲜2、酸1、麻1、肉食1。地址：大相国寺旁生产后街28号小巷。",
-   "authenticity": 0.5,
-   "scenic": 0.0,
-   "value": 1.88
-  },
-  {
-   "id": "A029",
-   "name": "鲤鱼焙面馆",
-   "branch": "",
-   "address": "龙亭区宋文化主题街",
-   "price": null,
-   "price_text": "",
-   "price_lo": null,
-   "price_hi": null,
-   "rating": null,
-   "rating_count": null,
-   "dishes": [
-    "古法杏仁茶",
-    "鲤鱼焙面"
-   ],
-   "cuisines": [],
-   "signals": [],
-   "types": [
-    "其他"
-   ],
-   "lat": 34.797783,
-   "lon": 114.307412,
-   "coord_src": "",
-   "sources": [
-    "https://chihe.sohu.com/a/868822418_121963337"
-   ],
-   "evidence": [],
-   "grade_note": {
-    "area": "开封",
-    "n_article_sources": 1
-   },
-   "area": "开封",
-   "coord_precision": "片区（约）",
-   "addr_grade": "C",
-   "price_grade": "C",
-   "dish_keys": [
-    "liyu_peimian",
-    "xingrencha"
-   ],
-   "category": "正餐",
-   "halal": false,
-   "data_source": "文章",
-   "taste": {
-    "辣": 0,
-    "甜": 3,
-    "咸鲜": 2,
-    "酸": 1,
-    "麻": 0,
-    "油腻": 2,
-    "酥脆": 2,
-    "软糯": 2,
-    "筋道": 0,
-    "汤水": 3,
-    "肉食": 2,
-    "面食": 1,
-    "素食": 2,
-    "甜点": 3,
-    "冰凉": 0
-   },
-   "doc": "鲤鱼焙面馆，正餐，开封片区。招牌：古法杏仁茶、鲤鱼焙面。口味：甜3、汤水3、甜点3、咸鲜2、油腻2、酥脆2。地址：龙亭区宋文化主题街。",
-   "authenticity": 0.5,
-   "scenic": 0.3,
-   "value": 0.38
+   "value": 0.38,
+   "closed": true,
+   "human_open": "否"
   }
  ],
  "dishes": [
@@ -4615,7 +4733,6 @@
     "C129872873",
     "C15801180",
     "C29954153",
-    "C31569507",
     "C31570496",
     "C144559420",
     "C164411",
@@ -4623,17 +4740,15 @@
     "C37020005",
     "C20554653",
     "C10561031",
-    "C57416401",
     "C15800923",
     "C164655",
     "C130234122",
     "C30946934",
     "A000",
     "A005",
-    "A008",
     "A009"
    ],
-   "price_median": 55.0
+   "price_median": 56.0
   },
   {
    "key": "guotie",
@@ -4669,15 +4784,13 @@
     "C144559420",
     "C164411",
     "C20554653",
-    "C57416401",
     "C15800923",
     "C164655",
     "C30946934",
-    "A008",
     "A019",
     "A021"
    ],
-   "price_median": 56.0
+   "price_median": 59.0
   },
   {
    "key": "tongziji",
@@ -4712,7 +4825,6 @@
     "C29954153",
     "C164411",
     "C20554653",
-    "C57416401",
     "C26287483",
     "C30946934",
     "C31568381",
@@ -4750,7 +4862,6 @@
     "C29954153",
     "C10561031",
     "C15800923",
-    "A008",
     "A019"
    ],
    "price_median": 56.0
@@ -5046,7 +5157,6 @@
     "C30946934",
     "A000",
     "A005",
-    "A008",
     "A029"
    ],
    "price_median": 59.0
@@ -5141,7 +5251,6 @@
     "C20554653",
     "C30946934",
     "A005",
-    "A008",
     "A019"
    ],
    "price_median": 57.0
@@ -5208,10 +5317,8 @@
     "C144559420",
     "C164411",
     "C20554653",
-    "C57416401",
     "C164655",
     "C30946934",
-    "A008",
     "A019"
    ],
    "price_median": 56.0
@@ -5273,13 +5380,12 @@
     "C164411",
     "C20554653",
     "C10561031",
-    "C57416401",
     "C10561080",
     "C15800923",
     "C164655",
     "A017"
    ],
-   "price_median": 54.0
+   "price_median": 59.0
   },
   {
    "key": "zhazisurou",
@@ -5430,12 +5536,11 @@
    "mentions": true,
    "image": "dish_hulaotang.jpg",
    "serving": [
-    "C31569507",
     "C15801303",
     "A010",
     "A028"
    ],
-   "price_median": 10.0
+   "price_median": 11.0
   },
   {
    "key": "yangrou_huimo",
@@ -5527,7 +5632,6 @@
     "C37020005",
     "C20554653",
     "C10561031",
-    "C57416401",
     "C15800923",
     "A001",
     "A015",
@@ -5755,28 +5859,30 @@
   }
  ],
  "stats": {
-  "n_stores": 58,
+  "n_stores": 55,
+  "n_closed": 3,
+  "n_open_verified": 55,
   "n_dishes": 36,
-  "with_price": 32,
-  "with_rating": 27,
-  "ctrip": 28,
+  "with_price": 30,
+  "with_rating": 25,
+  "ctrip": 26,
   "with_ctrip_coord": 7,
   "wiki_found": 18,
   "cat": {
    "老字号": 25,
-   "正餐": 13,
-   "汤馆早餐": 9,
+   "正餐": 12,
+   "汤馆早餐": 8,
    "夜市摊": 3,
-   "小吃快餐": 5,
+   "小吃快餐": 4,
    "特产": 3
   },
   "area": {
-   "西司": 7,
+   "西司": 6,
    "龙亭": 4,
-   "城西": 9,
+   "城西": 8,
    "开封": 15,
    "大梁门": 4,
-   "鼓楼": 10,
+   "鼓楼": 9,
    "包公祠": 1,
    "铁塔": 2,
    "禹王台": 1,
@@ -5785,14 +5891,14 @@
    "朱仙镇": 1
   },
   "addr_grade": {
-   "A": 6,
-   "C": 45,
+   "A": 5,
+   "C": 43,
    "B": 7
   },
   "price_grade": {
-   "B": 30,
+   "B": 28,
    "A": 2,
-   "C": 26
+   "C": 25
   }
  }
 }

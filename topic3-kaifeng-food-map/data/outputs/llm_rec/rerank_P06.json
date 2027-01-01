@@ -1,0 +1,8 @@
+{
+ "key": "rerank_P06",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "temperature": 0.2,
+ "latency_s": 1431.64,
+ "ok": false,
+ "error": "ReadTimeout: HTTPSConnectionPool(host='api.siliconflow.cn', port=443): Read timed out. (read timeout=300)"
+}
