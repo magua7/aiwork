@@ -1,0 +1,17 @@
+detector,domain,auroc,n
+ngram_svm,baike,0.9967901234567901,90
+ngram_svm,medicine,1.0,16
+ngram_svm,open_qa,0.9990219092331768,72
+ngram_svm,psychology,1.0,32
+style_lr,baike,0.988641975308642,90
+style_lr,medicine,0.953125,16
+style_lr,open_qa,0.9798513302034428,72
+style_lr,psychology,1.0,32
+embed_lr,baike,0.9104938271604939,90
+embed_lr,medicine,0.8125,16
+embed_lr,open_qa,0.9628325508607198,72
+embed_lr,psychology,0.943359375,32
+judge36,baike,0.6075308641975309,90
+judge36,medicine,0.716796875,16
+judge36,open_qa,0.7902973395931142,72
+judge36,psychology,0.8056640625,32

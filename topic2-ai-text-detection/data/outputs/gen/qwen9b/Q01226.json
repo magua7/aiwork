@@ -1,0 +1,13 @@
+{
+ "key": "Q01226",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.39,
+ "ok": true,
+ "content": "我会蹲下来，温柔地看着 Kimi 的眼睛，告诉他：“爸爸爱你，但更希望看到你勇敢的样子。外面的世界很精彩，只有你自己去探索，才能发现更多惊喜。”\n\n我会给他一个大大的拥抱，然后轻轻放开手，退后一步，用鼓励的眼神注视他。不再替他扫清障碍，而是让他自己面对小挑战。当他犹豫时，我会站在不远处给予安全感，让他知道无论何时回头，爸爸都在。真正的爱，是放手让他独立飞翔，去构建属于自己的世界。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 88,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

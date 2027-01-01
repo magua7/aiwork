@@ -1,0 +1,13 @@
+{
+ "key": "Q00750_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.82,
+ "ok": true,
+ "content": "四国岛行程建议优先选择住宿，避开高价酒店，优先预订市区的青年旅舍床位或廉价商务连锁如东横宾馆，提前预订通常更优惠。饮食方面，午餐可去超市选购便当或饭团，既便宜又安全；晚餐推荐居酒屋或中华料理，性价比高且能体验当地生活。交通上，四国周游券（JR Shikoku Pass）是必备神器，无限次乘坐JR列车能省大钱。非JR路段可搭巴士，使用移动支付如PayPay或交通卡更为便捷。此外，利用市区免费巴士和骑行短途出行，也能有效削减预算，让穷游更自在。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 106,
+ "completion_tokens": 139,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

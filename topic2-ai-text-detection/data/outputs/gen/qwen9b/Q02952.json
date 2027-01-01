@@ -1,0 +1,13 @@
+{
+ "key": "Q02952",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.25,
+ "ok": true,
+ "content": "向量处理器是一种专用硬件，专为高效处理大规模连续数据而设计。它核心包含一个能同时操作多个数据元素（SIMD）的算术逻辑单元。与传统标量处理器逐条指令处理单个数据不同，向量处理器通过“向量寄存器”成批加载数据，一次性执行加、减、乘等运算。这种并行机制使其在处理科学计算、图形渲染、信号处理及深度学习等涉及海量数值迭代的任务时，拥有极高的吞吐量和能效比，显著加速了复杂算法的执行。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04019_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.89,
+ "ok": true,
+ "content": "电动助力转向系统（EPS）是一种利用电机直接提供转向助力作用的汽车转向系统。其通过扭矩传感器检测驾驶员施加在方向盘上的力矩，由电子控制单元根据车速、转向速度等参数计算出最佳助力值，并驱动电机提供相应助力。相比传统液压系统，EPS结构紧凑、能耗低且助力细腻，能显著提升车辆的燃油经济性与驾驶操控舒适性，是现代汽车广泛采用的核心技术之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

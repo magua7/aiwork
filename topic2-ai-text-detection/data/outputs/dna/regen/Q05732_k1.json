@@ -1,0 +1,13 @@
+{
+ "key": "Q05732_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.12,
+ "ok": true,
+ "content": "单凭“我这是心理出问题了吗”这一句无法下定论。情绪波动、焦虑或短暂的低落是人之常情，未必意味着心理疾病。关键在于这些感受是否持续存在、是否严重影响了你的睡眠、食欲及日常工作生活。若困扰超过两周且自我调节无效，建议记录具体症状，咨询专业心理咨询师或精神科医生进行科学评估。必要时寻求帮助并非软弱，而是对自己负责的勇敢表现。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

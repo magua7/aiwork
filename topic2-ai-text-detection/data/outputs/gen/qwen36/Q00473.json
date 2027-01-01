@@ -1,0 +1,13 @@
+{
+ "key": "Q00473",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.01,
+ "ok": true,
+ "content": "这两款游戏的难点截然不同，取决于你偏好的维度。LOL（英雄联盟）更考验个人操作与瞬时反应，对补刀、技能命中率及微操要求极高，且团队配合容错率低，一旦失误极易导致局势崩盘，心理压力较大。相比之下，《坦克世界》更侧重宏观战术、地图记忆与战场意识。它节奏较慢，强调走位、掩体利用及团队协同，个人操作上限虽高，但即时反应压力远小于LOL。简言之，LOL难在“手速与细节”，坦克世界难在“脑子与大局观”，前者更刺激，后者更硬核。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 131,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

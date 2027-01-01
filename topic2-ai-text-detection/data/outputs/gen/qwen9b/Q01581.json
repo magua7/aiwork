@@ -1,0 +1,13 @@
+{
+ "key": "Q01581",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.72,
+ "ok": true,
+ "content": "Wings 解散标志着 Dota2 黄金时代的落幕，这既是职业电竞残酷现实的缩影，也是战队辉煌成就的注脚。Ace 全员离队并非简单的“解散”，而是俱乐部运营策略调整的结果。Wings 曾以史无前例的统治力打破世界格局，其成员的个人天赋与团队默契已成传奇。然而，随着队员年龄增长、合同到期及外部资本变动，聚散终有时。Ace 的离开虽令老玩家遗憾，但队员们在后续赛场上的表现证明其实力犹存。Wings 的离去提醒我们，电竞荣耀虽璀璨，却难以永恒，唯有不断进化才能延续传奇。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 138,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

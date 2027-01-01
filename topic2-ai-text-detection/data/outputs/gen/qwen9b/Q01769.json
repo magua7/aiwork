@@ -1,0 +1,13 @@
+{
+ "key": "Q01769",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.27,
+ "ok": true,
+ "content": "美国德裔人口众多，主要源于两次大规模移民浪潮。首次是 17 世纪后期至 18 世纪的宗教难民，如闵派教徒为逃避迫害而抵达宾夕法尼亚。但真正形成庞大群体的契机是 1848 年欧洲革命失败后，大量德意志知识分子与中产阶级为躲避政治压迫，在 19 世纪中后期涌入美国。此后，因农业危机、工业化进程及贫困，数百万农民持续迁往美国中西部，故德裔成为美最大族裔之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 115,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

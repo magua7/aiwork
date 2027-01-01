@@ -1,0 +1,28 @@
+{
+ "rows": 11477,
+ "format_only": {
+  "qwen36": {
+   "auroc": 0.502283105022831,
+   "ai_markdown_rate": 0.0045662100456621,
+   "human_markdown_rate": 0.0
+  },
+  "qwen9b": {
+   "auroc": 0.5055555555555555,
+   "ai_markdown_rate": 0.011111111111111112,
+   "human_markdown_rate": 0.0
+  },
+  "glmz1": {
+   "auroc": 0.5704545454545454,
+   "ai_markdown_rate": 0.1409090909090909,
+   "human_markdown_rate": 0.0
+  },
+  "gpt2023": {
+   "auroc": 0.5,
+   "ai_markdown_rate": 0.0,
+   "human_markdown_rate": 0.0
+  }
+ },
+ "test_pairs_main": 220,
+ "auroc_fusion": 0.9992735574927356,
+ "tpr5_fusion": 0.9954337899543378
+}

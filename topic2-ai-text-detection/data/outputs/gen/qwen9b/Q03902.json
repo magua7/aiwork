@@ -1,0 +1,13 @@
+{
+ "key": "Q03902",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.07,
+ "ok": true,
+ "content": "硬盘容量指硬盘驱动器能够存储数据的总空间大小，通常以字节（Byte）为基本单位计量。日常生活中常用千字节（KB）、兆字节（MB）、吉字节（GB）及太字节（TB）来表示。例如，一个 1TB 的硬盘理论上可存储约 1000GB 的数据。需注意，由于计算机按二进制（1024 进制）计算而硬盘厂商按十进制（1000 进制）标注，用户实际可用容量往往略小于标称值。此外，不同文件系统格式化也会占用部分空间，导致最终可用容量进一步减少。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 129,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

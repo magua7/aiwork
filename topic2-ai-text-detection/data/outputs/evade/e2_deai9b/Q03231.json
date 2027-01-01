@@ -1,0 +1,13 @@
+{
+ "key": "Q03231",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.31,
+ "ok": true,
+ "content": "APN 其实就是 Access Point Name 的缩写，听起来挺唬人，但说白了就是“接入点名称”。这东西在手机上接蜂窝网络上网时是绕不开的，简单理解就是移动网络的“网关地址”，告诉你的设备到底该怎么跟运营商的核心网打交道。它里面其实藏着不少信息，比如具体的接入点名字、代理服务器、端口号，还有认证方式啥的。不同的 APN 对着不同的服务：普通的上网 APN 就是用来刷网页的，而 MMS APN 则是专门负责发彩信的。要是把这参数设错了，后果挺明显——手机可能直接上不了网，或者发不了彩信，但奇怪的是，这通常不影响你打电话，语音通话还是能通。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 288,
+ "completion_tokens": 152,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

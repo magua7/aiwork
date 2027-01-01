@@ -1,0 +1,13 @@
+{
+ "key": "Q03318",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.19,
+ "ok": true,
+ "content": "Caffe 是一个由伯克利视觉实验室（Berkeley Vision and Learning Center）开发的、基于 C++ 和 Python 的深度学习框架，全称为卷积架构用于特征嵌入（Convolutional Architecture for Fast Feature Embedding）。它专为图像识别和计算机视觉任务设计，以极高的运行速度和模块化结构著称。\n\nCaffe 采用分层设计，用户可像搭积木一样灵活组合层（如卷积层、池化层、全连接层），并支持自定义层。其前向传播速度极快，得益于高度优化的 C++ 底层和 GPU 加速支持。虽然 Caffe 在 2014 年发布后曾一度是学术界和工业界的热门选择，但由于其 Python 接口相对封闭，且对语音、自然语言处理等非视觉任务支持较弱，近年来逐渐被 TensorFlow 和 PyTorch 等更通用的框架取代。不过，在特定的图像分类和目标检测领域，它依然具有参考价值。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 198,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

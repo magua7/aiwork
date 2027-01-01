@@ -1,0 +1,13 @@
+{
+ "key": "Q04542",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.05,
+ "ok": true,
+ "content": "光传送体系是指利用光纤作为传输介质，通过光信号进行大容量、长距离信息传输的完整技术架构。其核心包括光发射机、光纤链路、光放大器（如 EDFA）、光交叉连接设备及光接收机等关键组件。该体系主要采用波分复用（WDM）和密集波分复用（DWDM）技术，能在单根光纤中同时传输数十至数百个不同波长的光信道，从而极大提升网络带宽。作为现代通信网络的骨干，它支撑着互联网、电信网及数据中心的高速互联，是实现全球信息高效流动的基础设施。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 123,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

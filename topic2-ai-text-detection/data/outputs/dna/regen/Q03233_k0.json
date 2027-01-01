@@ -1,0 +1,13 @@
+{
+ "key": "Q03233_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.51,
+ "ok": true,
+ "content": "BT种子其实是一个极小的文件，通常后缀为.torrent，它并不包含实际的媒体内容，而是存储了文件存储地址、文件结构及校验信息。当你下载这个文件后，需要使用BT客户端（如迅雷、BitComet等）打开它。客户端会读取其中的信息，连接到追踪服务器或通过网络上的其他用户（Peer-to-Peer）直接交换数据片段。这种去中心化的传输方式使得热门资源下载速度极快，因为下载者同时也成为上传者的一部分，实现了高效的资源共享与分发。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 108,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

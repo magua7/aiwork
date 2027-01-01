@@ -1,0 +1,13 @@
+{
+ "key": "Q02367",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.14,
+ "ok": true,
+ "content": "Windows Server 是微软推出的一系列专用服务器操作系统，专为网络、云计算及企业数据管理设计。它基于 Windows NT 内核，提供比桌面版 Windows 更强大的稳定性、安全性和管理功能。\n\n该系列支持多种部署模式，包括传统物理服务器、虚拟化环境（Hyper-V）以及混合云架构。核心功能涵盖 Active Directory 域服务，用于集中管理用户身份与权限；文件与打印共享服务；以及高性能的 Web 服务器和数据库支持。其图形化界面（Server Manager）让管理员能直观监控服务器状态、更新补丁及配置网络策略。此外，Windows Server 兼容广泛的商业软件（如 SQL Server、Exchange），是构建企业级 IT 基础设施的主流选择之一，适用于从中小型企业到大型机构的各类关键业务场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 161,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

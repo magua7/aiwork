@@ -1,0 +1,13 @@
+{
+ "key": "Q03936",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.96,
+ "ok": true,
+ "content": "在信息科学领域，Fossil 通常指由道格拉斯·C·克莱默（D. Richard Hipp）开发的一款分布式版本控制系统。它采用 SQLite 数据库后端，将所有代码仓库、问题追踪系统、Wiki 文档及新闻日志统一存储于单个文件中，极大简化了备份与管理流程。Fossil 的设计哲学强调完整性与自包含性，无需外部服务器或数据库即可运行，非常适合小型团队或个人项目。此外，它内置了 Web 界面，支持实时协作与历史回溯，是 CVS、SVN 和 Git 等系统的有力替代方案，尤其适合对数据一致性和部署简便性有高要求的场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 134,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

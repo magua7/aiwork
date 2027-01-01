@@ -1,0 +1,13 @@
+{
+ "key": "Q04092",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.22,
+ "ok": true,
+ "content": "HTTP 算是互联网里最老熟人了，毕竟咱们平时逛网页全靠它。简单说就是：你发消息给服务器，服务器回消息给你，这一来一回就是 HTTP 的核心逻辑。它工作在网络应用层，底层靠着 TCP/IP 撑腰。这协议有个挺明显的特征，就是“没记忆”且“用完就撤”，也就是所谓的无状态和无连接，虽然听着有点随意，但正因如此它实现起来特别简单，扩展性也强。不管是平时浏览网页，还是开发时调 API，用的都是这套机制。默认情况下它是不加密的，数据明文乱飞，所以后来大家结合 TLS/SSL 搞出了 HTTPS，现在基本都默认用这个，图的就是个安全和省心。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 293,
+ "completion_tokens": 152,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

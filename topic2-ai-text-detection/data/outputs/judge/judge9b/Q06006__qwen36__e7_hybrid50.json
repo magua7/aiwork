@@ -1,0 +1,13 @@
+{
+ "key": "Q06006__qwen36__e7_hybrid50",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 0.68,
+ "ok": true,
+ "content": "85",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 159,
+ "completion_tokens": 2,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "clean_7",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.54,
+ "ok": true,
+ "content": "这段文字似乎是由语音识别错误或乱码生成的，其中包含大量无意义的字符（如 [UNK]、[EOS]）和语义不通顺的片段。由于原文存在严重的逻辑断裂和内容缺失，无法在保持原意的前提下进行自然的改写。如果您能提供清晰的原始文本，我很乐意为您重新表述。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 127,
+ "completion_tokens": 65,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

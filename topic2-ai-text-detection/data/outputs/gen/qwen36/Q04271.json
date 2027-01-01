@@ -1,0 +1,13 @@
+{
+ "key": "Q04271",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.06,
+ "ok": true,
+ "content": "加权数据融合是一种通过赋予不同数据源或特征不同的权重，综合多源信息以优化决策结果的算法。它依据各数据源的可靠性、精度或重要性分配权重，权重越高则影响力越大。该方法能有效降低噪声干扰，弥补单一数据源的不足，显著提升系统的鲁棒性与准确性。广泛应用于传感器网络、图像处理及人工智能领域，旨在从异构数据中提取更精确、一致的高价值信息。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 84,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

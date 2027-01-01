@@ -1,0 +1,13 @@
+{
+ "key": "Q03198",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.98,
+ "ok": true,
+ "content": "触发器是数据库中的一种特殊存储过程，它不与具体事务绑定，而是与表关联。当表发生特定事件（如插入、更新或删除）时，系统会自动激活触发器执行预设操作。它主要用于实现复杂的数据完整性约束、审计日志记录或级联修改。触发器在数据库底层自动运行，无需应用程序显式调用，能有效保障数据一致性和业务逻辑的自动化处理，是数据库编程中重要的自动化机制。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

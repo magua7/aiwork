@@ -1,0 +1,13 @@
+{
+ "key": "Q03985",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.43,
+ "ok": true,
+ "content": "密码学是研究信息加密与鉴别的科学，旨在保障数据传输和存储过程中的机密性、完整性、身份认证及不可抵赖性。它通过复杂的数学算法将明文转化为密文，防止未授权者窃取或篡改信息，同时确保发送者身份真实可信。随着互联网的发展，密码学已成为网络安全、电子商务、数字签名等领域的基石，广泛应用于保护个人隐私、金融交易安全及国家机密，是构建可信数字社会的核心技术。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

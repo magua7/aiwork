@@ -1,0 +1,13 @@
+{
+ "key": "Q01870",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 152.85,
+ "ok": true,
+ "content": "狼人杀里的黑话确实挺多的，你问的“金水”其实就是预言家验出来的好人，跟它相反的叫“查杀”，就是实锤的狼人。还有“退水”这个词，一般是在选警长的时候有人不想当了，或者狼人装死骗人。“悍跳”就是狼人 pretending 自己是神职去竞选，“划水”就是发言没干货、混日子。要是两个人都说是预言家，那就是“对跳”，这时候大家就要看谁逻辑顺，选边站队，这就叫“站边”。其实不用死记硬背，多打几局，听老玩家怎么聊，慢慢就都懂了。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 304,
+ "completion_tokens": 139,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

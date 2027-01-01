@@ -1,0 +1,13 @@
+{
+ "key": "Q00038",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.68,
+ "ok": true,
+ "content": "认识十天就接吻完全正常且合适，这主要取决于双方的情感进展和舒适度。感情发展节奏因人而异，有人快速升温，有人则慢慢来。只要两人彼此尊重、愿意且感觉安全自然，接吻便是表达好感的良好方式。关键在于双方是否达成共识，不必受外界标准束缚，顺其自然发展关系即可。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 100,
+ "completion_tokens": 68,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03686_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.99,
+ "ok": true,
+ "content": "数字营销是指利用互联网、移动设备、社交媒体、搜索引擎等数字渠道，向目标受众传递产品或服务信息的营销方式。它涵盖搜索引擎优化、内容营销、电子邮件推广及社交广告等多种形式。与传统营销相比，数字营销具备精准定向、效果可量化及互动性强等特点，能帮助企业在低成本下实现高效触达用户，并根据实时数据反馈优化策略，从而提升品牌影响力与销售转化。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 83,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

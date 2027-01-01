@@ -1,0 +1,13 @@
+{
+ "key": "Q03839",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.65,
+ "ok": true,
+ "content": "响应式网页设计是一种让网页能自动适应不同屏幕尺寸（如手机、平板、电脑）的技术。它通过灵活布局、媒体查询和弹性单位，确保内容在各种设备上均能清晰展示，无需单独开发多个版本。这不仅提升了用户体验，还简化了开发维护成本，是现代网站构建的核心标准。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 66,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

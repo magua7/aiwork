@@ -1,0 +1,13 @@
+{
+ "key": "Q03993__human__e5_homoglyph",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.21,
+ "ok": true,
+ "content": "95",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 276,
+ "completion_tokens": 2,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04137",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 8.43,
+ "ok": true,
+ "content": "UMDF 全称为用户模式驱动程序框架（User-Mode Driver Framework），是微软为 Windows 操作系统设计的一套驱动程序开发架构。与传统的内核模式驱动不同，UMDF 允许驱动程序在用户模式下运行，从而显著提升了系统的稳定性和安全性。当用户模式驱动发生崩溃时，不会导致整个操作系统蓝屏死机，仅影响该驱动及其关联进程，系统可自动重启受影响的组件并恢复运行，极大地降低了系统宕机的风险。\n\nUMDF 主要适用于那些不需要直接访问核心系统资源、性能要求相对宽松的硬件设备驱动，如打印机、扫描仪及部分 USB 设备。通过采用对象模型和异步通信机制，UMDF 简化了驱动开发流程，减少了内存泄漏和权限违规等常见错误。它是构建现代 Windows 驱动程序的重要基石，旨在平衡驱动功能性与系统整体健壮性，是微软推荐用于非关键硬件驱动开发的标准框架。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 185,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

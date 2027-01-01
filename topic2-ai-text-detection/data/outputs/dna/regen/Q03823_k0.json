@@ -1,0 +1,13 @@
+{
+ "key": "Q03823_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.28,
+ "ok": true,
+ "content": "主频，即 CPU 的主时钟频率，通常以赫兹（Hz）为单位，常见的有千兆赫兹（GHz）级别。它代表了 CPU 在单位时间内发出的脉冲信号数量，直观上反映了处理器运算速度的快慢。主频越高，理论上 CPU 执行指令的速度就越快，处理能力越强。然而，主频并非衡量性能的唯一标准，CPU 的实际性能还受到架构设计、核心数量、缓存大小以及制造工艺等多种因素的综合影响。因此，在评估计算机性能时，需结合多方面指标，而不能仅凭主频高低来判断。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 119,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04407",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.35,
+ "ok": true,
+ "content": "C++11 加了个叫可变参数模板的玩意儿，真挺好用，能让模板接收任意多类型的参数或者值。核心就是那个“参数包”，你能写出那种带零个或多个参数的类或函数。再配上递归或者折叠表达式，处理不定长的参数列表就显得特别顺溜。这东西在泛型编程里到处都是，比如写个类型安全的打印函数、搞泛型容器，或者整点元编程工具，代码复用性一下子就上去了，写起来也更带感。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 246,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q00614",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.96,
+ "ok": true,
+ "content": "异国恋最核心的在于“信任”与“共担”。由于物理距离的阻隔，无法时刻陪伴和即时沟通，信任便成了维系关系的基石，需要双方给予对方充分的自由与安全感，避免无谓的猜忌。同时，必须共同承担孤独感与未来规划的不确定性，在时差和生活中坚持有效沟通，分享点滴并同步人生目标。唯有彼此坚定，将距离视为考验而非阻碍，才能跨越山海，修成正果。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 72,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

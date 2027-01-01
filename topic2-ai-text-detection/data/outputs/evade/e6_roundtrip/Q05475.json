@@ -1,0 +1,13 @@
+{
+ "key": "Q05475",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 24.89,
+ "ok": true,
+ "content": "\nThis phenomenon of \"increased self-consciousness through understanding\" is not uncommon in psychology, often arising from excessive self-examination of flaws or misapplying psychological knowledge as a criterion to judge others. First, recognize that psychology is a tool for understanding humanity and self-acceptance, not an instrument to制造焦虑. I recommend shifting reading strategies from \"analyzing others\" to \"caring for oneself.\" Stop labeling yourself with professional jargon, like avoiding phrases such as \"I have avoidant attachment\" and instead focus on exploring the root causes and psychological needs behind such patterns. Consciously guard against \"knowledge superiority,\" where genuine growth stems from aligning theory with practice, not accumulating intellectual capital. Shift your attention from \"What's wrong with me?\" to \"What small actionable changes can I make today?\" For instance, document three daily minor accomplishments to rebuild self-efficacy. If severe self-consciousness disrupts your life, consult professional心理治疗师 who can help address internal conflicts within a secure therapeutic relationship. Ultimately, embracing your imperfections marks the beginning of authentic confidence.",
+ "reasoning": "\n<think>\n好的，我现在需要帮用户把一段中文翻译成地道自然的英文。首先，我得仔细阅读原文，理解其核心意思。这段文字主要讲的是心理学中的“因了解而更自卑”现象，分析原因，并给出建议，比如调整阅读策略、避免标签化、警惕知识傲慢等，最后强调接纳自我是自信的起点。\n\n接下来，我要确保翻译准确传达每个要点。比如“因了解而更自卑”这个现象，可能需要用更专业的术语，比如“ self-awareness-enhanced inferiority”。然后，要注意保持原文的结构和逻辑，先解释现象，再分析原因，接着给出建议，最后总结。\n\n用户要求只输出译文，所以不需要翻译过程中的分析。但作为译者，我需要确保语言流畅自然，符合英语表达习惯。例如，“心理学是帮助理解人性、接纳自我的工具”可以译为“Psychology is a tool to help understand humanity and accept oneself”，这里“工具”用“tool”更贴切。\n\n还有“停止用专业术语给自己贴标签”这句话，要找到合适的英文表达，可能用“stop labeling yourself with professional jargon”比较准确。需要注意术语的准确性，比如“回避型依恋”是“avoidant attachment”，确保专业词汇正确。\n\n另外，用户提到最后要检查是否符合要求，比如是否只输出译文，有没有多余的解释。我需要确保翻译后的英文没有遗漏任何关键点，同时保持自然流畅，避免直译导致的生硬。\n\n可能会遇到的难点是如何将一些中文特有的表达转化为地道的英文。例如“知识傲慢”翻译成“knowledge superiority”是否准确？或者有没有更好的表达方式，比如“intellectual arrogance”？需要根据上下文判断，可能用户更倾向于直译，但也要确保自然。\n\n最后，检查语法和用词是否正确，确保译文专业且易于理解。比如“重建自我效能感”译为“rebuild self-efficacy”是否合适？是的，因为self-efficacy是心理学中的常见术语。整体结构是否连贯，有没有逻辑断层，都需要仔细检查。",
+ "finish_reason": "stop",
+ "prompt_tokens": 212,
+ "completion_tokens": 651,
+ "reasoning_tokens": 433,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

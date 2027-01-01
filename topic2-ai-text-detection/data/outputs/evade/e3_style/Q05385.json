@@ -1,0 +1,13 @@
+{
+ "key": "Q05385",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 9.29,
+ "ok": true,
+ "content": "精液常规检查显示，精子活动率低于或等于 40% 可诊断为弱精症，重度通常指活动率极低，甚至完全不动；轻度则稍高于重度但仍显著低于正常值，正常标准一般需大于 40%。此类疾病多无症状，常因不育就诊才发现，部分人可能伴性功能障碍或生殖道炎症。治疗需个体化，建议正规医院复查精液分析，遵医嘱用药，同时改善生活习惯，避免烟酒熬夜，保持规律作息。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 540,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

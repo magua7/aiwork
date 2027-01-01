@@ -1,0 +1,13 @@
+{
+ "key": "Q01148",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 12.85,
+ "ok": true,
+ "content": "\n\"Courage to Be Disliked\" completely transformed my understanding of interpersonal relationships. Adler's psychological insights reveal that all suffering stems from human connections while true liberation lies in embracing the courage to be disliked. This perspective freed me from the cycle of seeking others' approval, enabling me to practice课题分离 (课题承担问题分离) and avoid excessive self-doubt from external evaluations. \n\nMeanwhile, \"The Power of Habit\" provides empirical solutions from behavioral science. It taught me that monumental goals pale in comparison to the transformative power of tiny, consistent habits. Through daily improvements of 1%, I discovered that life doesn't require constant willpower battles but instead operates through automated systems. \n\nTogether these works function as yin and yang - one addresses inner peace through psychological liberation while the other establishes external discipline through habit formation, resulting in tangible self-awareness transformation.",
+ "reasoning": "\n<think>\n嗯，用户让我把一段中文翻译成地道自然的英文，而且只要输出译文。首先，我需要仔细阅读原文，理解其核心意思。原文提到了两本书，《被讨厌的勇气》和《原子习惯》，分别讲述了人际关系和习惯养成的重要性，以及带来的改变。\n\n接下来，我要确保翻译不仅准确，还要符合英文的表达习惯。比如，“彻底重构了我对人际关系的认知”这里，“彻底重构”可以用“completely transformed”或者“completely reshaped”更自然。“被讨厌的勇气”这个书名，之前已经确定过英文翻译是“Courage to Be Disliked”，要保持一致。\n\n然后看第二段，“课题分离”这个专业术语，在阿德勒心理学中的标准翻译是“separating the课题”，所以这里直接沿用。另外，“不再为他人的评价过度内耗”要处理成自然的英文，可能用“stop overanalyzing others’ opinions”或者类似的表达。\n\n第二本书《原子习惯》的英文是“The Power of Habit”，需要确认是否正确。用户可能希望书名用斜体或者引号，但根据之前的例子，可能不需要，直接翻译书名即可。\n\n“宏大的目标不如微小的习惯有力”这句，要找到合适的英文结构，可能用“Grand ambitions pale in comparison to the power of small habits”这样更地道。“每天进步1%”翻译成“improving by 1% each day”比较简洁。\n\n最后一句“一内一外，既安顿了内心，又规范了行动，带来了实质性的自觉改变。”这里需要处理成英文的并列结构，可能用“one addresses inner peace... the other establishes external discipline”这样的结构，然后总结“resulting in tangible self-awareness transformation”。\n\n还要注意整体句子的连贯性和专业性，同时保持口语化，避免过于书面化。检查是否有重复或冗余的地方，确保译文流畅自然。最后，确认没有遗漏任何信息，并且符合用户要求的只输出译文，不加其他内容。",
+ "finish_reason": "stop",
+ "prompt_tokens": 158,
+ "completion_tokens": 591,
+ "reasoning_tokens": 418,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

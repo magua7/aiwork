@@ -1,0 +1,13 @@
+{
+ "key": "Q00941_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.52,
+ "ok": true,
+ "content": "诺基亚 Lumia 1520 是微软收购前最后一款旗舰机型，其评价呈现鲜明的两极分化。作为全球首款 6 英寸大屏 Windows Phone 手机，它凭借顶级硬件参数和出色的单反级拍照体验，在当年备受瞩目。其工业设计简洁大气，屏幕色彩鲜艳，性能在发布时强劲过剩。然而，WPS 等缺失的主流中文办公应用以及相对贫瘠的第三方应用生态，严重限制了其在日常场景中的实用性。尽管它是硬件上的杰作，证明了移动设备的极限，但生态短板使其未能成为大众普及型的主流智能手机，更多成为了一款令人惋惜的经典“孤品”。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 132,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

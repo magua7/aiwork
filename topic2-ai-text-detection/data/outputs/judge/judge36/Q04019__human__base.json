@@ -1,0 +1,13 @@
+{
+ "key": "Q04019__human__base",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 0.65,
+ "ok": true,
+ "content": "85",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 130,
+ "completion_tokens": 2,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

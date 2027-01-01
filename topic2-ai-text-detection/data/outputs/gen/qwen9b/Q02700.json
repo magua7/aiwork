@@ -1,0 +1,13 @@
+{
+ "key": "Q02700",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.66,
+ "ok": true,
+ "content": "RAM 即随机存取存储器，是计算机的核心临时内存。它负责暂时存储 CPU 正在处理的程序指令和数据，确保系统高速运行。其特点是读写速度极快，但断电后数据会立即丢失。RAM 容量直接决定多任务处理能力：容量越大，同时打开的程序越多，系统切换越流畅。常见的 DDR4 和 DDR5 是主流类型，频率越高性能越强。它与硬盘不同，硬盘存储永久数据，而 RAM 如同工作台，数据在此被快速加工。选购时需根据电脑用途（如游戏、剪辑）选择合适容量，通常 16GB 为日常推荐，专业用户建议 32GB 以上。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 140,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q01372",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.32,
+ "ok": true,
+ "content": "汽车差速器安装在驱动桥内，核心作用是允许左右车轮以不同转速旋转。当车辆直线行驶时，行星齿轮不自转，仅公转，两轮转速相同；转弯时，外侧车轮需比内侧快，行星齿轮开始自转，将动力按分配给内外轮，避免轮胎打滑磨损。它通过齿轮组巧妙地将发动机传来的动力转化为差速输出，确保车辆平稳过弯，是保证行驶稳定性和操控性的关键部件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 96,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04217_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.83,
+ "ok": true,
+ "content": "“信串比”通常指信息科学或语音通信中的“信噪比”（Signal-to-Noise Ratio, SNR）。它是衡量信号质量的重要指标，定义为有效信号功率与背景噪声功率的比值。该比值越高，表示信号越清晰，受噪声干扰越小，数据传输或语音通话的质量越好。在电子工程、无线通信及音频处理领域，提升信噪比是保证信息准确传递的关键技术目标，直接影响了系统的稳定性和可靠性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

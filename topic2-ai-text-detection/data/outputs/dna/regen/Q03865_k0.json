@@ -1,0 +1,13 @@
+{
+ "key": "Q03865_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.47,
+ "ok": true,
+ "content": "80端口是TCP/IP协议中HTTP协议默认使用的监听端口。当用户在浏览器中输入网址并访问网站时，客户端会通过80端口与Web服务器建立链接，旨在请求HTML网页、图片或其他网络资源。作为互联网最通用的端口之一，它负责处理标准的超文本传输协议通信，确保数据在客户端与服务器之间的正常交换。值得注意的是，如今出于安全考虑，许多网站已全面转向443端口（HTTPS），采用加密传输以保障信息安全，但在尚未实施重定向或未加密的旧系统或简单HTTP请求中，80端口仍是不可或缺的核心通信通道。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 124,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

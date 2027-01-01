@@ -1,0 +1,13 @@
+{
+ "key": "Q04880",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.92,
+ "ok": true,
+ "content": "开通手机银行后，通常可以直接购买理财产品，但需满足几个前置条件。首先，必须完成风险承受能力评估，确保理财产品的风险等级与您的评估结果匹配。其次，部分银行要求首次购买理财产品前，需到柜台进行“面签”以确认身份及知晓风险，之后即可在手机上自助操作。此外，账户内需有充足资金，并建议提前了解产品的起购金额、期限及收益规则，谨慎选择适合自身风险偏好的理财项目。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

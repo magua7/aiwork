@@ -1,0 +1,13 @@
+{
+ "key": "Q01345",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.63,
+ "ok": true,
+ "content": "九华山自助游建议从池州市区乘车直达，门票含景区交通。最佳季节为春秋，需提前预约购票。行程可顺游化城寺、百岁宫，徒步或乘坐索道登顶。住宿方面，九华山 YHA 国际青年旅舍位于九华古镇，提供床位及独立房，设施完善且性价比高，适合背包客。建议傍晚入住，夜游禅寺氛围更佳。旅行前务必查看天气，备好登山鞋与雨具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 93,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03086__qwen36__e6_roundtrip",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.04,
+ "ok": true,
+ "content": "85",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 179,
+ "completion_tokens": 2,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

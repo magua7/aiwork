@@ -1,0 +1,13 @@
+{
+ "key": "Q02788",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.84,
+ "ok": true,
+ "content": "电子设备是指利用电子元件和电路来执行特定功能的设备，核心在于对电子信号的处理与控制。常见例子包括计算机、手机、电视、音响及各类家电。它们通常由电源、处理器、存储器及输入输出接口组成，广泛应用于通信、计算、娱乐及工业自动化等领域，是现代科技生活不可或缺的基础工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 66,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

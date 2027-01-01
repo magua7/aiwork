@@ -1,0 +1,13 @@
+{
+ "key": "Q03194_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.12,
+ "ok": true,
+ "content": "极限编程（Extreme Programming，简称XP）是一种轻量级、敏捷的软件开发方法论。其核心在于通过拥抱变化来提高软件质量与响应速度，特别适用于需求不明确或频繁变更的项目。\n\nXP倡导五大价值观：沟通、简单、反馈、勇气和宽容。它包含十二项最佳实践，如测试驱动开发、持续集成、结对编程、小版本发布以及整个团队的现场协作。这些实践旨在减少代码错误、提升开发效率，并促进团队成员间的紧密合作，从而快速交付高可靠性的软件产品。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 109,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

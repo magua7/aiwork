@@ -1,0 +1,13 @@
+{
+ "key": "Q00436_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.51,
+ "ok": true,
+ "content": "袁泉是中国演员中难得的“戏比天大”者。她出身话剧舞台，演技扎实且极具张力，擅长塑造内敛深沉、富有层次的女性形象。从《上海之恋》的独立女性到《中国机长》中冷静专业的乘务长，再到《我的前半生》里清醒理智的唐晶，她总能精准把控角色灵魂。气质清冷疏离却内心炽热，袁泉以实力证明了她不是流量明星，而是真正值得尊敬的艺术家，其表演往往安静却有千钧之力。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_11",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.69,
+ "ok": true,
+ "content": "这段文字存在大量乱码、错别字及逻辑断裂，无法识别其原本想表达的具体技术含义（如系统名称、发布时间、技术参数等）。因此，无法在保持原意的前提下进行准确的改写。\n\n建议您提供清晰、完整的原始文本，我将很乐意为您重新润色，使其表达更自然流畅。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 122,
+ "completion_tokens": 68,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

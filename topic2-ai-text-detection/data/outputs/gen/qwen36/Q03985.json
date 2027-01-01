@@ -1,0 +1,13 @@
+{
+ "key": "Q03985",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.45,
+ "ok": true,
+ "content": "密码学是研究如何保护信息安全的学科，核心在于通过数学算法对数据进行加密和解密，以确保机密性、完整性、身份认证及不可否认性。它广泛应用于网络通信、数据存储及数字签名等领域，防止未经授权的访问或篡改。主要技术包括对称加密（如AES）和非对称加密（如RSA），以及哈希函数和数字证书等。随着量子计算的发展，后量子密码学也成为研究热点。密码学不仅是互联网信任体系的基石，也是维护国家安全和隐私的重要技术手段。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q05147",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.66,
+ "ok": true,
+ "content": "早泄诱因多由心理压力、前列腺炎、甲状腺疾病或不良生活习惯引起。鹿血牡蛎片属于中成药，主要起补肾固精作用，对部分肾虚型早泄可能有效，但无法“救治”所有病因复杂的阳痿早泄，且需在医生指导下辨证使用。该产品需在正规药店或医院凭处方购买，切勿轻信网络夸大宣传的渠道，以免买到伪劣产品延误病情。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 91,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

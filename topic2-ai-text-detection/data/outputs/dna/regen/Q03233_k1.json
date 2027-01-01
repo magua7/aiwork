@@ -1,0 +1,13 @@
+{
+ "key": "Q03233_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.85,
+ "ok": true,
+ "content": "BT种子，全称为BitTorrent种子文件，是一种用于BitTorrent协议的文件索引格式。它本身极小，不包含实际数据，而是记录了对等网络中文件路径、哈希值及 Tracker服务器地址等元数据。用户通过客户端打开.seed文件后，即可连接到网络中的其他节点进行碎片化下载。这种P2P技术让数据分发效率高、带宽负载低，被广泛用于大规模软件、影音资源分发。不过，由于匿名性和去中心化特性，BT种子也常被关联到版权争议内容，使用时需注意法律法规风险。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 113,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

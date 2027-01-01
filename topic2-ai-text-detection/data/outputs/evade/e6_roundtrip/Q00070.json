@@ -1,0 +1,13 @@
+{
+ "key": "Q00070",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 54.85,
+ "ok": true,
+ "content": "\nCurrently, there is no definitive \"permanent cure\" for canker sores due to their complex etiology, which is often linked to immunity, genetics, stress, and nutritional deficiencies. Treatment focuses on alleviating pain, promoting healing, and reducing recurrence. I strongly recommend maintaining oral hygiene, using chlorhexidine mouthwash, supplementing vitamins B complex, zinc, and iron, avoiding spicy or irritating foods, ensuring adequate sleep, and managing stress. Should sores persist over two weeks or recur frequently, prompt medical consultation is necessary to rule out systemic conditions like Behçet's disease, and patients should not rely blindly on folk remedies.",
+ "reasoning": "\n<think>\n好的，用户让我把一段关于口腔溃疡的中文翻译成地道自然的英文，只输出译文。首先，我需要仔细阅读原文，理解每个部分的意思，特别是专业术语和医学建议。\n\n第一句提到“根治”的方法目前没有，病因复杂，涉及免疫、遗传、压力、营养缺乏。这里要注意“根治”翻译成“permanent cure”比较准确，而“病因复杂”可以用“complex etiology”或者类似表达。接下来治疗重点在缓解疼痛、促进愈合和减少复发，这些术语在医学翻译中比较固定，比如“alleviate pain”、“promote healing”、“reduce recurrence”。\n\n然后是建议部分，保持口腔卫生，使用含氯己定的漱口水。这里“氯己定”是chlorhexidine，要确认拼写正确。补充维生素B族、锌和铁，翻译时要注意维生素B族的正确表达，是“vitamin B complex”或者“vitamins B”。避免辛辣食物，保证睡眠，减轻压力。这些日常建议需要用自然的英语表达，比如“avoid spicy and刺激性食物”翻译成“spicy or otherwise刺激性 foods”，可能需要调整结构。\n\n最后提到如果溃疡超过两周未愈或频繁发作，要就医排查白塞病，不要依赖偏方。这里“白塞病”是Beckmann's disease，或者更常见的翻译是Beçet's disease，需要注意正确拼写。同时要强调不要盲目相信偏方，用“do not blindly rely on alternative remedies”。\n\n翻译过程中要注意保持专业性和可读性之间的平衡，确保术语准确，同时语句流畅自然。比如“切勿盲目依赖偏方”可以译为“Do not blindly rely on alternative remedies”，这样既准确又符合英语表达习惯。\n\n另外，用户要求只输出译文，不需要其他解释，所以必须确保翻译正确无误，没有添加任何额外内容。可能需要检查语法和用词，确保地道。例如“使用含氯己定漱口水”可以翻译为“use chlorhexidine mouthwash”，这样更简洁自然。\n\n最后通读一遍译文，检查是否准确传达原文的信息，同时保持语句自然流畅，符合英文医学文本的风格。比如“若溃疡超过两周未愈或频繁发作”处理成“If sores persist for over two weeks or recur frequently”，其中“sores”代替“ulcers”更常见，而“persist”和“recur”也是专业术语的正确使用。",
+ "finish_reason": "stop",
+ "prompt_tokens": 124,
+ "completion_tokens": 630,
+ "reasoning_tokens": 502,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

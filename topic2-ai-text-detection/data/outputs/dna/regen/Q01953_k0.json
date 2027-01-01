@@ -1,0 +1,13 @@
+{
+ "key": "Q01953_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.65,
+ "ok": true,
+ "content": "建议分三步走。首先，考取权威证书，如国职（国家职业资格）、CBBA或四大认证（ACE、NASM等），其中体适能基础国职是入门基石，国际认证能提升专业度与薪资上限。其次，深耕女性健身领域，掌握产后修复、塑形、体态矫正等热门细分课程，发挥女性教练在沟通与共情上的天然优势，更能精准捕捉会员需求。最后，选择正规健身房或工作室实习，积累带课经验并拍摄高质量案例展示内容，通过社交媒体打造个人IP，建立信任感，从而顺利入行并脱颖而出。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 90,
+ "completion_tokens": 125,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

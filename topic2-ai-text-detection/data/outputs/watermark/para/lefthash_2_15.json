@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_15",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.51,
+ "ok": true,
+ "content": "这段文字似乎包含大量无意义的字符、错别字及乱码（如“鸟后康甲”、“然经出了”等），导致其原始语义无法解析，因此无法在保持原意的基础上进行改写。建议您提供一段清晰、通顺的原文。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 61,
+ "completion_tokens": 57,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

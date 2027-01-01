@@ -1,0 +1,13 @@
+{
+ "key": "Q02882",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.95,
+ "ok": true,
+ "content": "在计算机领域，安全性是指保护信息系统及其数据免受未经授权的访问、使用、披露、破坏、修改或干扰的能力。其核心目标通常概括为CIA三要素：机密性确保信息仅对授权人员可见；完整性保证数据准确且未被篡改；可用性则确保授权用户能在需要时随时访问资源。此外，还包括认证、授权和不可否认性，共同构建起抵御网络攻击、保障业务连续性的坚实防线。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

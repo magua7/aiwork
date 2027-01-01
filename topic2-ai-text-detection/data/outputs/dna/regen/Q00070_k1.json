@@ -1,0 +1,13 @@
+{
+ "key": "Q00070_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.55,
+ "ok": true,
+ "content": "口腔溃疡目前尚无法彻底根治，但可通过科学护理减少复发。首先，保持口腔卫生，使用软毛牙刷，避免损伤黏膜。其次，调整饮食，多吃富含维生素B族、C及锌的食物，如蔬菜水果，忌辛辣、过热及过硬食物。保持规律作息，避免熬夜和压力过大，这对调节免疫力至关重要。若溃疡频发或超过两周未愈，建议及时就医，排除其他潜在疾病，并在医生指导下使用局部药物缓解症状。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 92,
+ "completion_tokens": 96,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

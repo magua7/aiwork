@@ -1,0 +1,13 @@
+{
+ "key": "Q03063_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.59,
+ "ok": true,
+ "content": "主板芯片组是计算机主板上的一块大规模集成电路，通常被称为主板的“神经中枢”。它主要由Northbridge（北桥）和Southbridge（南桥）两部分组成，现代主板常将两者功能整合至单芯片中，称为PCH。芯片组负责协调处理器、内存、显卡、硬盘及各类外设之间的数据流通，决定了主板的功能扩展能力和性能上限。\n\n具体而言，北桥以前负责连接高速部件如CPU、内存和显卡，而南桥则管理低速外设如USB、SATA和音频。芯片组直接影响了CPU支持的代数、内存类型与最大容量、PCI-E通道数量以及超频潜力。选购时，芯片组型号（如Intel的Z系列或AMD的X系列）往往代表了主板的定位，高端芯片组提供更多扩展接口和更强的稳定性，是构建电脑硬件平台的关键基石。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 177,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

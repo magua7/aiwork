@@ -1,0 +1,13 @@
+{
+ "key": "Q04590",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.79,
+ "ok": true,
+ "content": "梅尔倒谱（MFCC）是一种模拟人耳听觉特性的声学特征提取算法。它先将信号通过梅尔滤波器组进行频率加权，再对频谱取对数并进行离散余弦变换，最终得到梅尔倒谱系数。该特征能有效表征语音的短时频谱包络，去除声道影响，突出了发音器官的信息。因此，它被广泛用作语音识别、说话人鉴定及音频分析任务中的核心输入特征。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

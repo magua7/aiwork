@@ -1,0 +1,13 @@
+{
+ "key": "Q02280_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.1,
+ "ok": true,
+ "content": "自然语言是指人类在长期社会交往中自然形成并发展起来的语言，如汉语、英语等。它不同于计算机编程语言或形式化逻辑语言，具有鲜明的多义性、模糊性、歧义性以及丰富的文化语境特征。自然语言通过词汇、语法和语义规则构建意义，允许灵活表达情感与创新概念。在计算机科学领域，自然语言处理技术致力于让机器能够理解、生成和处理这类复杂的人类语言信号，从而实现人机之间的自然交互。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 96,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

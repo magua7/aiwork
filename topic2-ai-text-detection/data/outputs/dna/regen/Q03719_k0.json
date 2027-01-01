@@ -1,0 +1,13 @@
+{
+ "key": "Q03719_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.0,
+ "ok": true,
+ "content": "CAM（Chip Auto-Maintenance，芯片自动维护）通常指一种针对半导体存储器的自测试与自修复技术，旨在检测并隔离内存中的故障位。在实际应用中，CAM 更常被理解为 Content-Addressable Memory（内容寻址存储器），这是一种特殊类型的存储器，其核心特性是根据存储的内容而非地址来进行查找。当输入一个数据键时，CAM 能并行比对内部所有存储单元，并在极短时间内返回匹配项的地址。这种高速并行搜索能力使其广泛应用于网络路由查找表、高速缓存标签存储以及人工智能加速器等高性能计算场景，显著提升了数据检索效率。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 124,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

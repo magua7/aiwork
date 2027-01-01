@@ -1,0 +1,13 @@
+{
+ "key": "Q01678_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.61,
+ "ok": true,
+ "content": "深夜加班回家，路过老旧居民楼时，总觉得背后有脚步声，回头却空无一人。电梯门开，隔壁独居阿婆突然探出头问：“几楼？”我因刚加完班恍惚，下意识回了“楼下”。电梯下行，玻璃倒影里竟看到无数双脚悬空漂浮。冷汗瞬间浸透衬衫，直到冲出小区大门，回头那栋楼漆黑一片，只有窗外路灯忽明忽暗，让人脊背发凉。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q01731",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.39,
+ "ok": true,
+ "content": "该文章旨在为义和团运动提供历史语境，强调其反抗侵略的初衷及在极端落后条件下的局限性，而非简单否定。文章指出，面对列强瓜分危机，义和团以传统方式表达民族愤怒，虽手段原始且夹杂迷信，但反映了底层民众救亡图存的迫切愿望。评价历史事件应持辩证态度，既要看到其反帝爱国精神，也要承认其盲目排外与非理性行为带来的代价。理解历史需结合时代背景，避免以今律古。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 92,
+ "completion_tokens": 108,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

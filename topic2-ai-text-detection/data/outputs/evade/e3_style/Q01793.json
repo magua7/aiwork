@@ -1,0 +1,13 @@
+{
+ "key": "Q01793",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.72,
+ "ok": true,
+ "content": "这种行为纯属典型的伪道德表演。苹果官方明确标注这是为肢体不健全者设计的辅助工具，你却为了一个无关紧要的 Home 键损耗而占用公共资源，这本质上是对真正需要该功能人群的冒犯和讽刺。就像有人为了省几块钱电费而声称支持环保一样可笑且虚伪。很多用户只看到功能本身，却选择性忽视了其背后的伦理重量，这种自我感动式的“优化”，既浪费资源又伤害他人情感，实在让人痛心疾首。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 395,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

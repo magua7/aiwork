@@ -1,0 +1,13 @@
+{
+ "key": "Q04092",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.59,
+ "ok": true,
+ "content": "其实 HTTP 就是咱们平时上网用得最熟的那个协议，说白了它规定了咱们电脑（客户端）和网站（服务器）之间咋聊天、咋传数据。它属于应用层，底下还得靠 TCP/IP 撑腰，干活的模式特别直接：你发个请求，它就回个响应。这玩意儿有几个挺大的特点，就是无状态、无连接，而且特别简单快速，所以不管是写代码还是扩展功能都挺方便。像平时刷网页、调 API 接口，基本全靠它，支持的请求方式也多是 GET 和 POST 这类。不过它有个硬伤，数据是明着传的，不安全；现在大家用的 HTTPS，其实就是把 TLS/SSL 包上去，把数据加密了，这才成了现在做 Web 开发的标准配置。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 293,
+ "completion_tokens": 162,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

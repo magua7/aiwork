@@ -1,0 +1,13 @@
+{
+ "key": "Q02700_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.3,
+ "ok": true,
+ "content": "RAM，即随机存取存储器（Random Access Memory），是计算机系统中用于临时存储数据和程序指令的关键硬件组件。它充当CPU与长期存储设备（如硬盘）之间的高速缓冲区，能够存储操作系统、正在运行的应用程序以及处理中的数据。RAM的特点是读写速度极快，但其特性为易失性存储，意味着一旦切断电源，其中保存的所有信息都会立即丢失。因此，更大的RAM容量通常能让电脑在多任务处理时更加流畅，减少因频繁读写硬盘而产生的卡顿现象，是决定电脑整体响应速度的重要因素之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 113,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

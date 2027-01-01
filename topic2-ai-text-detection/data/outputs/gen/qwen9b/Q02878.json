@@ -1,0 +1,13 @@
+{
+ "key": "Q02878",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.93,
+ "ok": true,
+ "content": "Photoshop 是由 Adobe 公司开发的全球最著名图像处理软件，全称为 Adobe Photoshop。它主要用于照片修饰、数字绘画、图形设计以及网页素材制作。用户可通过其丰富的工具集，轻松实现图像裁剪、色彩调整、图层合成、特效添加及文字排版等功能。无论是专业摄影师后期修图，还是设计师创作海报，它都是行业标准工具。凭借强大的兼容性和不断更新的功能，Photoshop 已成为数字图像创作领域不可或缺的核心软件，深刻改变了视觉传播的方式。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

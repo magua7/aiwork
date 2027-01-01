@@ -1,0 +1,13 @@
+{
+ "key": "Q05940_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.89,
+ "ok": true,
+ "content": "这通常源于对成熟稳重与安全感的渴求。三十岁以上的男性往往经历了更多社会阅历的沉淀，心智更成熟，情绪控制能力更强，能提供稳定的情感支持。他们在事业和经济上相对独立，能给予伴侣更现实的生活保障。此外，他们更懂得包容与体谅，善于沟通而非固执己见，相处模式更为成熟理性。这种不急躁、不幼稚的相处氛围，让年轻女性感到安心与被珍视，从而在心理上产生强烈的依赖与 attraction。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

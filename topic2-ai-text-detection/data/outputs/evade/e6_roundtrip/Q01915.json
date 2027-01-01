@@ -1,0 +1,13 @@
+{
+ "key": "Q01915",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 19.23,
+ "ok": true,
+ "content": "\nThe wealth of \"coal tycoons\" experienced explosive growth, with some top executives amassing personal assets of hundreds of millions to even billions of yuan. Their lavish spending could purchase private jets, book entire hotels, and展现惊人的挥霍性. (truncated for brevity) This underscores the substantial regulatory gaps that existed in resource-based industries.",
+ "reasoning": "\n<think>\n好的，用户让我把一段关于中国煤炭行业腐败的中文翻译成地道自然的英文，而且只要输出译文。首先，我需要仔细阅读原文，理解每个细节和核心信息。原文主要讲“煤老板”财富的爆发式增长，高管灰色收入的情况，以及反腐后的变化。\n\n接下来，我要确定专业术语的准确翻译。比如“煤老板”这里应该是指私人煤矿企业主，可能翻译成“private coal industrialists”。“灰色收入”通常译为“ теневую прибыль”或者“gray income”，但考虑到读者是英文的，可能“gray income”更合适，但有些地区用“under-the-table income”更常见。需要根据上下文判断。\n\n然后，注意句子的结构和逻辑关系。中文有时候比较隐晦，英文需要更直接的表达。例如“部分头目个人资产可达数十亿甚至百亿人民币”中的“头目”可能是指高层管理人员，翻译成“top executives”更准确。而“奢华程度足以购买私人飞机、包下整座酒店”可以用“豪掷千金”来强调挥霍，比如“lavish spending”或者“excessive indulgence”。\n\n关于灰色收入的来源，“层层转包、虚增成本、违规关联交易及权力寻租”这些术语需要准确对应。比如“层层转包”是“layered subcontracting”，“虚增成本”是“inflated costs”，“违规关联交易”是“non-compliant related transactions”，“权力寻租”是“corruption through power seeking”。这些术语在经济学或法律英语中有固定表达，必须准确。\n\n另外，注意句子的连贯性，比如“虽无官方确切统计，但参考白培中案等典型腐败案件”可以翻译为“Despite the lack of official statistics, cases like... highlight...”。时要确保逻辑关系清晰，用连接词如“however”、“while”来衔接。\n\n然后要考虑用户的需求。用户可能是一位研究人员或记者，需要这份翻译用于学术或新闻报道，因此准确性和专业性很重要。同时，用户要求“地道、自然”，所以需要避免直译，使用流畅的英语表达。例如“反映出资源型行业监管曾存在的巨大漏洞”可以译为“underscores the substantial regulatory gaps that existed in resource-based industries”，其中“substantial”比“巨大”更自然。\n\n还要注意数字的表达，比如“数十亿甚至百亿人民币”应译为“hundreds of millions to even billions of yuan”。同时，注意货币单位的正确格式，比如“yuan”通常不需要大写，除非在特定场合。\n\n最后检查整体译文是否流畅，信息是否完整，有没有遗漏关键点。比如“历史遗留的巨额非法获利规模”要准确传达出遗留问题和规模之大，可能用“historically accumulated illicit gains on a massive scale”。而“已大幅收敛”可以用“has seen a significant reduction”。\n\n确保没有使用任何Markdown格式，只输出纯文本。同时，用户可能希望译文既专业又易懂，所以平衡术语和通俗表达很重要。例如“封闭利益链”翻译成“closed-loop利益链”可能不够自然，改成“closed-loop profit chains”更贴切。\n\n总结一下，翻译时要准确处理专业术语，保持句子结构清晰，符合英文表达习惯，同时确保所有关键信息不遗漏。最后通读一遍译文，确认自然流畅，没有语法错误。",
+ "finish_reason": "stop",
+ "prompt_tokens": 170,
+ "completion_tokens": 772,
+ "reasoning_tokens": 701,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

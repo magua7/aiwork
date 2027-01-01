@@ -1,0 +1,13 @@
+{
+ "key": "Q03525_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.11,
+ "ok": true,
+ "content": "MyEclipse 是一款功能强大的企业级 Java 集成开发环境（IDE），由 Genuitec 公司开发，建立在开源的 Eclipse 平台之上。它专为 Java EE 开发者设计，旨在提供比标准 Eclipse 更丰富、更集成的工具链。MyEclipse 支持广泛的 Java 技术标准，包括 Servlet、JSP、JSF、EJB、Spring、Hibernate 和 Struts 等主流框架，显著简化了企业应用的开发、调试和部署流程。凭借可视化的 Database Explorer、Spring Wizard 等专业工具，它能大幅提升开发效率，深受许多 Java 开发者的信赖与使用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 130,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

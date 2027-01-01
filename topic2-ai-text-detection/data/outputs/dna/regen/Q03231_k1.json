@@ -1,0 +1,13 @@
+{
+ "key": "Q03231_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.28,
+ "ok": true,
+ "content": "APN 全称为接入点名称（Access Point Name），是手机接入蜂窝网络以访问互联网或特定服务时的关键参数。简单来说，APN 就像是一个网络“通行证”或“地址标识”，它定义了移动设备通过运营商网络时所使用的网关 IP 地址、认证方式以及网络类型。\n\n当你在手机上配置 APN 时，设备才能正确连接到运营商的核心网，从而实现数据通信、网页浏览或应用下载等功能。通常情况下，运营商会在 SIM 卡中预置正确的 APN 信息，用户一般无需手动修改。如果出现无法上网的情况，检查或重置 APN 设置往往是有效的解决办法之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 132,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

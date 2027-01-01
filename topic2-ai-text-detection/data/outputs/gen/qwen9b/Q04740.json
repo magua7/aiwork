@@ -1,0 +1,13 @@
+{
+ "key": "Q04740",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.11,
+ "ok": true,
+ "content": "第二届大陆会议于 1776 年通过了《独立宣言》，正式宣布北美十三州脱离英国统治，确立美利坚合众国的诞生。会议还组建了大陆军，任命乔治·华盛顿为总司令，为独立战争奠定军事基础。此外，会议制定了《费城誓约》，协调各州关系，并授权大陆会议发行纸币以解决财政危机，这些举措共同推动了美国独立进程。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 89,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

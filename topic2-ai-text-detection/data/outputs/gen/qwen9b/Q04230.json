@@ -1,0 +1,13 @@
+{
+ "key": "Q04230",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.24,
+ "ok": true,
+ "content": "H.320 是国际电信联盟（ITU-T）制定的首个桌面会议电视系统标准，专为基于 ISDN（综合业务数字网）等数字传输网络设计。它定义了终端、网关、MCU 及协议栈等技术规范，支持视频、音频及数据会议功能，广泛应用于早期的电话网视频会议场景。随着互联网带宽提升，该标准逐渐被基于 IP 网络的 H.323 及后续的 H.320 替代版本所取代，但在特定 legacy 网络环境中仍有应用。其核心优势在于利用现有数字交换网络提供稳定、低延迟的实时通信体验。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 86,
+ "completion_tokens": 129,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

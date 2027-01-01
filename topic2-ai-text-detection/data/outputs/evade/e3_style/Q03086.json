@@ -1,0 +1,13 @@
+{
+ "key": "Q03086",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.29,
+ "ok": true,
+ "content": "5D 电影是一种将视觉影像与物理多感官体验深度融合的娱乐形式。它在传统 3D 或 4D 的基础上，进一步增加了前后、左右、上下六个维度的物理位移，使观众仿佛置身于剧情之中。通过座椅、风效、喷水、震动甚至气味装置，观众能感受到角色奔跑时的颠簸或风雨来袭时的冲击。这种技术打破了屏幕的界限，为信息科学在沉浸式交互领域提供了生动的实践案例。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 349,
+ "completion_tokens": 96,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

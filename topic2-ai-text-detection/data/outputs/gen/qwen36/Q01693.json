@@ -1,0 +1,13 @@
+{
+ "key": "Q01693",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.27,
+ "ok": true,
+ "content": "“其他”文件通常指系统无法直接识别格式的大文件，如虚拟机镜像、压缩包、数据库或缓存等。建议先使用专业工具（如 GrandPerspective 或 DaisyDisk）可视化扫描，精准定位大文件源头。常见“重灾区”包括：Docker 镜像、VMware 虚拟机磁盘、Adobe 缓存、以及微信/QQ 的自动下载文件。确认来源后，直接删除无用文件，而非仅移动至废纸篓。若为应用缓存，请在对应软件设置中清理。定期维护应用偏好设置，避免数据无序堆积，才能从根源解决空间占用问题。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 100,
+ "completion_tokens": 128,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q01340",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.85,
+ "ok": true,
+ "content": "交大们各具特色：上海交大侧重光电与金融，西安交大以工科见长，西南交大专注轨道交通，北京交大聚焦交通工程。国立交大并非中国高校，而是指英国剑桥、牛津等顶尖学府的统称，或误称。中国“交大”均源自南洋公学，虽地域不同，但秉承“求实创新”精神，在各自领域深耕，为中国科技与经济贡献卓越力量。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 87,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

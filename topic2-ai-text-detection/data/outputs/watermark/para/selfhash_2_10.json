@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_10",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.51,
+ "ok": true,
+ "content": "首先，我想聊聊心理学在日常生活中的应用。虽然它可能听起来有些抽象，甚至让人觉得难以理解，但我认为学习心理学能帮助我们更清晰地认识自我与他人。通过这门学科，我们能更好地理解人际互动中的情绪和反应，从而更有效地影响周围的人，甚至改善一些看似复杂的人际过程。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 113,
+ "completion_tokens": 60,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

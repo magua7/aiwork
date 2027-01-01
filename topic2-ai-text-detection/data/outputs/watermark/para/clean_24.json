@@ -1,0 +1,13 @@
+{
+ "key": "clean_24",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.95,
+ "ok": true,
+ "content": "这段话原文充满了乱码、错别字和逻辑断裂，导致其原始含义完全无法被准确识别。无论是尝试“保持原意”还是“换一种更自然的说法”，都无法在现有文本中还原出作者想要表达的真实信息。\n\n为了给您提供有价值的帮助，如果您能提供**原始清晰的文本**或说明您想表达的具体内容，我很乐意为您进行自然流畅的改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 108,
+ "completion_tokens": 82,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

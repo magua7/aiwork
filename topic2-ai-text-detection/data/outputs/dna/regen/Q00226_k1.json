@@ -1,0 +1,13 @@
+{
+ "key": "Q00226_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.75,
+ "ok": true,
+ "content": "提高语言组织能力需从输入、加工到输出全方位训练。首先，广泛阅读并深度拆解优质文稿，模仿其逻辑框架，积累精准词汇。其次，日常思考时强制使用“结论先行、金字塔原理”梳理思路，区分主次，构建因果链条。最后，坚持高频口头或书面练习，如进行三分钟即兴演讲或写作，录制复盘偏差。关键是在表达前先在脑中形成“骨架”，再用严密逻辑填充血肉，循序渐进，方能实现思想的清晰传达。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

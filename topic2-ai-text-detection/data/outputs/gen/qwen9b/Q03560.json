@@ -1,0 +1,13 @@
+{
+ "key": "Q03560",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.44,
+ "ok": true,
+ "content": "DVI（Digital Visual Interface）是一种高清数字视频传输接口标准，旨在取代传统的 VGA 接口。它采用纯数字信号传输，能够完美还原图像细节，避免模拟信号传输中的噪点和模糊问题。DVI 支持多种分辨率，最高可达 2560×1600，且具备高刷新率，非常适合显示器、投影仪等显示设备。常见的接口类型包括 DVI-D（仅数字）、DVI-A（仅模拟）和 DVI-I（数字加模拟兼容后者）。尽管近年来逐渐被 HDMI 和 DisplayPort 取代，但在部分专业领域和老旧设备中仍有应用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 131,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

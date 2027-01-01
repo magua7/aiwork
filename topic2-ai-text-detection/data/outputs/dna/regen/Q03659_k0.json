@@ -1,0 +1,13 @@
+{
+ "key": "Q03659_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.42,
+ "ok": true,
+ "content": "半双工是指数据传输可以双向进行，但不能在同一时刻同时传输。这是一种通信模式，允许数据在两个方向上交替流动，但在任一时刻，信号只能沿一个方向传播。例如，对讲机是半双工的典型应用，双方可以互相发送信息，但必须轮流使用频道，一方说话时另一方无法同时说话。与全双工不同，半双工要求设备具备切换方向的能力，适用于不需要实时双向并发的场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03746",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.64,
+ "ok": true,
+ "content": "DataSet（数据集）是信息科学与数据科学中的核心概念，指按照特定结构组织、存储和管理的原始数据集合。它通常以表格、图像、文本或向量等形式存在，包含用于训练算法、进行分析或验证假设的观察值。在机器学习中，数据集常被划分为训练集、验证集和测试集，以确保模型能有效学习并评估泛化能力。高质量的数据集具备完整性、一致性和代表性，是构建可靠数据驱动决策及智能系统的基石。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

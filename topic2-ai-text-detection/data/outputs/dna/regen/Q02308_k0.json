@@ -1,0 +1,13 @@
+{
+ "key": "Q02308_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.54,
+ "ok": true,
+ "content": "IA-64，即Intel Architecture 64-bit，是由英特尔与惠普共同开发的一款64位微处理器架构，最初代号为Itanium。它旨在超越传统的x86架构，通过明确指令与数据并行（EPIC）技术，显著提升高性能计算能力。尽管其设计初衷是征服服务器和工作站市场，但由于软件生态适配困难及执行效率问题，市场接受度远不及AMD推出的x86-64架构。随着技术发展，IA-64已逐步被更高效的64位x86替代品取代，目前仅存的旧系统也在持续向x86-64迁移，该技术已成为计算机历史上一次重要的但并非最成功的架构尝试。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 145,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

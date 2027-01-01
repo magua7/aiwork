@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_29",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.31,
+ "ok": true,
+ "content": "这段文字包含大量乱码和无法识别的字符，无法确定其原意，因此无法为您进行有意义的改写。建议您提供清晰、完整的原始文本。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 97,
+ "completion_tokens": 33,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

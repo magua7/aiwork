@@ -1,0 +1,13 @@
+{
+ "key": "Q01225",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.96,
+ "ok": true,
+ "content": "该说法存在事实偏差，阿里巴巴确实是世界500强企业。在《财富》世界500强榜单中，阿里凭借超千亿美元的营收长期位列其中，2023年排名约第190位左右。榜单依据是年度营收而非市值，且阿里属于民营企业，并非“国家企业”。其市值虽曾达3000亿美元，但市值会随市场波动，而营收相对稳定。因此，阿里不仅入选世界500强，而且排名靠前，问题前提并不成立。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 102,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

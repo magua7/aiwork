@@ -1,0 +1,13 @@
+{
+ "key": "Q04092",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.69,
+ "ok": true,
+ "content": "HTTP（超文本传输协议）是互联网上应用最为广泛的一种网络协议，它定义了客户端与服务器之间如何通信和传输数据。作为应用层协议，HTTP 基于 TCP/IP 协议栈工作，采用请求-响应模式：客户端发送请求，服务器返回响应。其核心特点包括无状态、无连接和简单快速，这使得它易于实现且扩展性强。HTTP 支持多种请求方法（如 GET、POST），并广泛应用于网页浏览、API 接口调用等场景。虽然 HTTP 本身不加密数据，但通过结合 TLS/SSL 协议形成的 HTTPS，能有效保障数据传输的安全性与完整性，成为现代 Web 开发的标准基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 137,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

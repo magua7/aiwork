@@ -1,0 +1,13 @@
+{
+ "key": "Q00070",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.24,
+ "ok": true,
+ "content": "口腔溃疡多因复发性阿弗他溃疡引起，目前医学界尚无绝对“根治”方法，但可显著减少复发。建议：1. 补充维生素 B12、铁、锌等微量元素；2. 保持口腔卫生，使用软毛牙刷；3. 避免辛辣、过热食物及熬夜；4. 若频繁发作（每月多次），需排查免疫或消化系统疾病。临床常用漱口水、贴片或激素类药膏缓解疼痛。若症状持续超两周未愈，务必就医排查癌变风险。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 92,
+ "completion_tokens": 113,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

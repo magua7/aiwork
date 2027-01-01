@@ -1,0 +1,13 @@
+{
+ "key": "Q02854",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.88,
+ "ok": true,
+ "content": "形式科学是研究抽象符号系统及其逻辑关系的学科，主要涵盖数学、逻辑学、理论计算机科学和统计学等。它不依赖经验观察或实验验证，而是通过公理化方法和演绎推理来构建知识体系，强调内部的一致性与必然性。形式科学关注结构、模式及证明过程，为自然科学和社会科学提供严谨的逻辑基础与分析工具，是探索真理与抽象现实的核心领域。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 83,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

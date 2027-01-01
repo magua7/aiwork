@@ -1,0 +1,13 @@
+{
+ "key": "Q02113",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.73,
+ "ok": true,
+ "content": "系统论是研究系统一般模式、规律和方法的学科。它将研究对象视为由若干相互联系、相互作用的要素组成的有机整体，强调从整体出发，综合分析要素间的结构与功能关系。其核心观点包括整体性、层次性、目的性和环境适应性，旨在通过把握系统的内部构造与外部环境互动，揭示复杂现象的本质规律，广泛应用于工程、管理、生物及社会科学等领域。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

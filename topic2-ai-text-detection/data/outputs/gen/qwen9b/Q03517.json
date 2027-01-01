@@ -1,0 +1,13 @@
+{
+ "key": "Q03517",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.84,
+ "ok": true,
+ "content": "MapReduce 是一种由 Google 提出的分布式计算框架，旨在解决海量数据的并行处理问题。其核心思想是将复杂的计算任务拆解为两个主要阶段：Map（映射）和 Reduce（归约）。\n\n在 Map 阶段，系统自动将大数据集切分成小块，并分发给集群中的不同节点进行并行处理，每个节点独立执行特定的筛选、转换或聚合操作。随后，Reduce 阶段收集 Map 阶段产生的中间结果，根据预设规则（如求和、计数等）进行全局汇总，最终生成输出结果。\n\n该框架屏蔽了底层分布式系统的复杂性，允许开发者只需关注业务逻辑，即可高效处理 TB 甚至 PB 级的数据，是 Hadoop 生态中实现离线批处理的核心组件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 155,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

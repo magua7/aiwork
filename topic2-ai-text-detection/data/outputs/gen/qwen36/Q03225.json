@@ -1,0 +1,13 @@
+{
+ "key": "Q03225",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 7.7,
+ "ok": true,
+ "content": "HBase 是一个构建在 Hadoop 文件系统（HDFS）之上的分布式、面向列的开源数据库。它专为海量数据的实时读写而设计，能够支持数十亿行和数百万列的数据存储，具有极高的扩展性和容错能力。\n\n其核心特性包括线性扩展能力，通过增加廉价服务器即可提升性能；支持稀疏数据表，不存在的单元格不占用存储空间；以及强一致性读取。HBase 采用大表结构，适合处理非结构化或半结构化数据，常用于需要快速随机访问大规模数据集的场景，如用户行为日志存储、社交网络关系图谱及物联网数据监控等。作为 Apache Hadoop 生态系统的重要组成部分，它与 MapReduce、Hive 等工具无缝集成，为大数据应用提供了坚实底层支撑。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 155,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

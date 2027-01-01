@@ -1,0 +1,13 @@
+{
+ "key": "Q02478",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.34,
+ "ok": true,
+ "content": "Java 是一种广泛使用的高级编程语言，由 Sun Microsystems 于 1995 年推出，现归 Oracle 公司所有。其核心理念是“一次编写，到处运行”，这得益于 Java 虚拟机（JVM）提供的跨平台能力，使得编译后的字节码能在任何支持 JVM 的设备上执行。Java 强调面向对象编程、安全性和稳定性，拥有庞大的标准库和生态系统。它广泛应用于企业级后端开发、Android 应用构建、大数据处理及云计算等领域，是目前全球最主流、最稳定的编程语言之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 113,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

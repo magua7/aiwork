@@ -1,0 +1,13 @@
+{
+ "key": "Q04585",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.65,
+ "ok": true,
+ "content": "简单说，IMS 就是一套基于 IP 网络的通信架构标准，核心目标就是用分组交换网来搞定语音、视频和数据那些事儿。它靠 SIP 协议来管用户注册、建会话还有路由，这样一来，传统电信网和互联网就能兼容在一起了。像 VoLTE、即时消息、开多方会议这些功能，IMS 都支持，而且还能保证服务质量和安全认证。现在它已经是移动通信网演进的关键基础了，基本上就是把固定网络和移动网络给打通融合，让两边统成了一体。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 237,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

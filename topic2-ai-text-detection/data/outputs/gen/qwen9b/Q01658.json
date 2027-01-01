@@ -1,0 +1,13 @@
+{
+ "key": "Q01658",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.96,
+ "ok": true,
+ "content": "2014 年第 6 回总选举见证了 AKB48 内部格局的重大洗牌。前田敦子虽未卫冕，但作为“神七”成员退出后，SKE48 的松井珠理奈凭借“2D3D\"概念强势登顶，标志着多团制运营的成熟。AKB 内部，板野友美、大岛优子等核心成员稳步前行，而新面孔如高野佑衣崭露头角。这场选举不仅是人气投票，更是各队伍实力与运营策略的博弈，确立了次年 Team B、Team 4 等重组后的新秩序，为 AKB 后续发展奠定了坚实基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 85,
+ "completion_tokens": 142,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

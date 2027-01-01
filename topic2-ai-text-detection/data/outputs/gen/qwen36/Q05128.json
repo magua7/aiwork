@@ -1,0 +1,13 @@
+{
+ "key": "Q05128",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.83,
+ "ok": true,
+ "content": "首先请放松心情，偶尔的勃起困难多由压力、疲劳或焦虑引起，并不一定代表严重的性功能障碍。建议你先调整作息，保证充足睡眠，适当运动以缓解工作压力。与妻子坦诚沟通，争取她的理解与支持，减轻心理负担，避免过度关注表现。若症状持续超过一个月或频繁出现，建议前往正规医院泌尿外科或男科就诊，排查潜在生理原因，切勿自行盲目用药。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 121,
+ "completion_tokens": 85,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

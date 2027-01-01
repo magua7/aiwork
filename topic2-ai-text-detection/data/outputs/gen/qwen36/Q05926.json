@@ -1,0 +1,13 @@
+{
+ "key": "Q05926",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.84,
+ "ok": true,
+ "content": "遭遇咨询师的严厉攻击，请务必重视你的感受，这违背了职业道德。首先，请优先保障自身安全，必要时暂停接触。其次，保留聊天记录、录音等证据，向所属机构或相关行业协会投诉维权。咨询师应具备专业边界与共情能力，任何带有羞辱、贬低性质的言行都是不可接受的。若感到心理创伤，建议寻求其他专业心理支持。你有权在尊重与安全的环境中接受帮助，切勿因对方的不当行为而自我怀疑。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 72,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

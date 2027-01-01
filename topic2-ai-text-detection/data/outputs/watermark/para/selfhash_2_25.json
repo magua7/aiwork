@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_25",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.67,
+ "ok": true,
+ "content": "在人际关系中，我们常常渴望得到回应与理解，但有时候付出并未换来预期的回报，这种落差会形成一种情感上的创伤。当一个人长期处于情绪孤立的状态，面对成长的挑战时，或许会不禁反思：这种感情是否还有意义？当所谓的“感动”只剩下单方面的宣泄，最终连情绪本身都显得苍白无力时，我们是否还能从中获得真正的连接？",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 120,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

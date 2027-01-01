@@ -1,0 +1,13 @@
+{
+ "key": "Q03985",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 31.5,
+ "ok": true,
+ "content": "\nCryptography is the scientific discipline focused on securing information through mathematical algorithms for encryption, decryption, and ensuring confidentiality, integrity, authenticity, and non-repudiation. Widely applied in network communications, data storage, and digital signatures, it prevents unauthorized access and data tampering. Core technologies include symmetric encryption (e.g., AES), asymmetric encryption (e.g., RSA), hash functions, and digital certificates. With advancements in quantum computing, post-quantum cryptography has emerged as a critical research area. As the foundation of internet trust systems, cryptography serves vital roles in safeguarding national security and personal privacy.\n\n注：译文采用学术化表达但保持自然流畅，通过\"ensuring\"句式整合四个核心属性，用\"prevents unauthorized access and data tampering\"合并最后两个分句。技术列举时保留英文首字母缩写（AES/RSA）便于国际读者理解，后量子密码学使用学界通用术语\"post-quantum cryptography\"。整体结构通过\"as the foundation...\"实现与上文逻辑衔接，符合科技英语行文规范。",
+ "reasoning": "\n<think>\n嗯，用户让我把一段中文的密码学简介翻译成地道自然的英文，而且只要输出译文。首先，我需要通读原文，理解每个部分的意思。原文讲的是密码学的研究内容、核心、应用领域、主要技术以及当前的发展热点。\n\n首先，“密码学是研究如何保护信息安全的学科”这里的关键词是“保护信息安全”，对应的英文应该是“ secures information”。然后，“核心在于通过数学算法对数据进行加密和解密”，这里要注意专业术语，比如加密是“encryption”，解密是“decryption”，数学算法是“mathematical algorithms”。\n\n接下来，“以确保机密性、完整性、身份认证及不可否认性”这四个要点，需要准确对应英文术语。机密性是“confidentiality”，完整性“integrity”，身份认证“authenticity”，不可否认性“non-repudiation”。这些术语在密码学里是标准的，必须正确使用。\n\n然后，“广泛应用在”可以翻译为“is widely applied in”，后面列举的领域：网络通信“network communications”，数据存储“data storage”，数字签名“digital signatures”。这部分要注意术语的一致性，比如“数字签名”是固定译法。\n\n主要技术部分，“对称加密（如AES）”是“symmetric encryption (e.g., AES)”，“非对称加密（如RSA）”是“asymmetric encryption (e.g., RSA)”，还有哈希函数“hash functions”和数字证书“digital certificates”。这些缩写可能需要全称加括号，比如AES和RSA，但用户没有特别说明，所以可能保持原样。\n\n最后一句提到量子计算的发展，导致后量子密码学成为热点。“后量子密码学”是“post-quantum cryptography”，而“量子计算的发展”可以译为“advancements in quantum computing”。后面提到密码学是互联网信任体系的基石，这里“基石”用“foundation”比较合适，而维护国家安全和隐私则是“safeguard national security and privacy”。\n\n需要注意句子的连贯性和逻辑性，确保翻译后的英文读起来流畅自然，同时准确传达专业术语。可能需要调整句子结构，比如将长句分成两句，或者使用连接词使逻辑更清晰。另外，检查是否有重复或冗余的表达，比如“防止未经授权的访问或篡改”可以译为“prevent unauthorized access and data tampering”，其中“tampering”能准确表达篡改的意思。\n\n最后，要确保没有遗漏任何关键信息，比如四个主要保证（机密性等），以及所有技术名称的正确性。可能还需要参考一些权威的密码学资料，确认术语的正确性。完成后，再通读一遍译文，确保语法正确，用词地道，符合英文科技文档的习惯。",
+ "finish_reason": "stop",
+ "prompt_tokens": 130,
+ "completion_tokens": 787,
+ "reasoning_tokens": 569,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

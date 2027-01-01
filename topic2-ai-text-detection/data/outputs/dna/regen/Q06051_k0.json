@@ -1,0 +1,13 @@
+{
+ "key": "Q06051_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.77,
+ "ok": true,
+ "content": "摆脱自卑与挫败感，首先要学会接纳不完美的自己。承认每个人都有短板，失败只是成长的反馈，而非对个人价值的否定。其次，设定微小且可 executed 的目标，通过一个个小的成功积累自信，重建自我效能感。同时，减少与他人无意义的社会比较，专注自身进步节奏。多关注自己的优势与已取得的成就，建立积极的自我对话。最后，保持行动力，用具体事务填充生活，避免陷入反复内耗的思维反刍中。时间与实践会慢慢治愈不安，让你找回内在的力量与从容。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 115,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

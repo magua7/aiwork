@@ -1,0 +1,13 @@
+{
+ "key": "Q06122",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 9.55,
+ "ok": true,
+ "content": "这种关系极具毒性，请立刻警惕。他既限制你的经济独立，又不提供物质支持，本质是试图将你囚禁在依赖他的牢笼中，以便更好地操控你。真正的伴侣会鼓励彼此成长，而非通过剥夺你的生存能力来建立虚假的安全感。请务必重视自己的经济权，这是人格独立的基石。建议你暗中规划退路，提升职业技能，一旦条件成熟，果断离开这段消耗型关系，重新掌握自己的人生主动权。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

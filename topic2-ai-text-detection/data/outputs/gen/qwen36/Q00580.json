@@ -1,0 +1,13 @@
+{
+ "key": "Q00580",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.71,
+ "ok": true,
+ "content": "我偏爱阿姆，不仅因他如机关枪般密集的Flow和令人惊叹的双关语技巧，更因为他音乐中那股不屈的生命力。他敢于直面内心的黑暗、创伤与挣扎，这种极致的真实感极具共鸣。若要选一首最爱，我会投给《Lose Yourself》。这首歌不仅是冠军单曲，更是人类意志力的赞歌。它捕捉了那种在千钧一发之际，抓住机会、不顾一切去拼搏的瞬间。那种“只能赢一次，不能输”的紧迫感，激励着每一个在困境中前行的人。阿姆用音乐证明，即使身处泥潭，灵魂依然可以高贵地战斗。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 116,
+ "completion_tokens": 131,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

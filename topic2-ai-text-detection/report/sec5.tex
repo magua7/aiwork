@@ -1,0 +1,70 @@
+\section{“去 AI 味”规避对照实验}\label{sec:evasion}
+
+\subsection{设置}
+对 test 集主生成器的每条有效回答施加表~\ref{tab:variants} 中的手段，再用与第 \ref{sec:base} 节\textbf{完全相同}的检测器和阈值（dev 上 FPR = 5\%）重新打分。
+衡量规避是否成功的指标是“仍被判为 AI 的比例”——越低说明规避越有效；同时记录分数相对原始文本的位移、与原文的语义相似度和长度比，用来衡量规避的代价。
+规则类手段（e4、e5、hmix）同样施加在人类回答上，观察误报率的变化。
+
+\subsection{对各检测器的影响}
+图~\ref{fig:evasion} 是全部检测器 × 手段的检出率热力图，表~\ref{tab:evasion} 给出数值以及括号内的平均分数位移。
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{fig_evasion.png}
+\caption{各手段处理后仍被判为 AI 的比例（\%，阈值取 dev 上 FPR = 5\%）。前 9 列是 AI 文本，越低说明规避越成功；后 2 列是以人类回答为主体的混合文本。}\label{fig:evasion}
+\end{figure}
+
+\begin{table}[htbp]\centering\zihao{6}
+\caption{主要检测器在各手段下的检出率（\%）与平均分数位移（括号内，改写后 − 原始）}\label{tab:evasion}
+\input{tables/evasion}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.8\textwidth]{fig_score_shift.png}
+\caption{模型改写类手段造成的分数位移。}\label{fig:shift}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{fig_scores_ngram_svm.png}
+\includegraphics[width=\textwidth]{fig_scores_judge9b.png}
+\caption{n-gram 检测器（上）与 LLM 判别器 judge9b（下）在人类文本、AI 原始文本及各手段处理后的分数分布；虚线为 dev 上 FPR = 5\% 的阈值。}\label{fig:scores}
+\end{figure}
+
+\input{sec5_results}
+
+\subsection{规避的代价}
+表~\ref{tab:evasion_cost} 是各手段处理后与原文的语义相似度和长度比。
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{规避手段对内容的影响（作用于主生成器的 AI 文本）}\label{tab:evasion_cost}
+\input{tables/evasion_cost}
+\end{table}
+\input{sec5_cost}
+
+\subsection{人机混合}
+“用 AI 写一部分、自己改一部分”是最现实的灰色用法。图~\ref{fig:evasion} 的最后四列给出四种混合比例下各检测器的“被判为 AI”比例。
+\input{sec5_hybrid}
+
+\subsection{隐形扰动与检测端的预处理}
+表~\ref{tab:defense} 比较了 e5\_homoglyph（同形字 + 零宽字符）在原始输入与预处理（NFKC + 去零宽字符）之后的判定。
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{检测端预处理对同形字攻击的化解效果（e5\_homoglyph 行，被判为 AI 的比例，\%）}\label{tab:defense}
+\end{table}
+\input{tables/defense}
+\input{sec5_defense}
+
+\subsection{对水印识别的影响}\label{sec:wm}
+表~\ref{tab:watermark} 与图~\ref{fig:watermark} 是在 MiniZH 上的水印实验结果。每个条件 60 条续写文本（约 110–150 字），
+检出率为 $z\ge4$ 的比例；无水印对照在两种方案的检测器下都是 0\%，说明阈值下没有误报。
+需要再次强调：生成模型只有 2.37M 参数，续写出来的中文只是局部通顺（例如无水印对照的开头“璃，可能被集成的大半件且使用兼容性能象重要组织的开始的复杂志”），
+这里验证的是\textbf{水印机制的鲁棒性与脆弱性}，不代表商用大模型水印的效果。
+
+\begin{table}[htbp]\centering\zihao{6}
+\caption{绿名单水印的检出率（\%，$z\ge4$）随扰动的变化，以及对文本质量指标的影响（bit/字 由 MiniZH-b 计算，越低越“可预测”；字符型例比为不同字符数 / 总字符数）}\label{tab:watermark}
+\resizebox{\textwidth}{!}{\input{tables/watermark}}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{fig_watermark.png}
+\caption{两种绿名单方案在不同 $\delta$ 下的检出率随扰动的变化。}\label{fig:watermark}
+\end{figure}
+
+\input{sec5_wm}

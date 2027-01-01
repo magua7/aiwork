@@ -1,0 +1,13 @@
+{
+ "key": "Q05385_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.6,
+ "ok": true,
+ "content": "弱精症主要依据精子前向运动活力（PR）分级。轻度通常指PR在25%-32%之间，重度则低于26%（或传统标准PR<32%且快速前向运动精子极少）。临床表现往往隐匿，多数患者无明显自觉症状，仅因不育经检查发现。部分重度患者可能伴有性欲减退、勃起障碍，或因精液液化异常出现阴囊潮湿、隐痛等。既然治疗有效，建议遵医嘱复查精液常规，根据具体数值调整方案，保持良好作息更利于提升活力。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 123,
+ "completion_tokens": 118,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

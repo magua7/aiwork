@@ -1,0 +1,13 @@
+{
+ "key": "Q04424",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.41,
+ "ok": true,
+ "content": "因特网控制消息协议（ICMP）是 TCP/IP 协议族中专门用于在 IP 主机与路由器之间传递控制消息的协议。它主要用于报告错误、诊断网络状况及进行连通性测试，例如常见的 Ping 命令和 Traceroute 工具均基于 ICMP 工作。ICMP 报文封装在 IP 数据报中传输，虽不保证可靠交付，但对网络故障排查、路径发现及错误报告至关重要，是互联网正常运行不可或缺的基础协议之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 85,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

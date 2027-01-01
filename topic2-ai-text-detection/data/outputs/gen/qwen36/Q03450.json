@@ -1,0 +1,13 @@
+{
+ "key": "Q03450",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.18,
+ "ok": true,
+ "content": "搜索引擎的核心原理主要包含三个步骤：抓取、索引和排序。首先，爬虫程序自动在互联网上浏览并下载网页内容，形成原始数据。接着，系统对这些数据进行清洗、分词和结构化处理，建立庞大的倒排索引，以便快速定位关键词对应的文档。最后，当用户输入查询时，搜索引擎根据相关性算法（如 PageRank、TF-IDF 等）对索引结果进行评分和排序，剔除低质内容，最终将最符合用户意图的网页按优先级展示在搜索结果页中，从而实现高效的信息检索。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 114,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02891",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.7,
+ "ok": true,
+ "content": "硬盘分区表，不管是老式的MBR还是新点的GPT，其实就是存在硬盘最开头的一块数据。你可以把它理解为磁盘的“地图”，它记着每个分区从哪儿开始、到哪儿结束、有多大，还有用的是什么文件系统。操作系统全靠这张“地图”来找到你的系统盘、数据盘或者恢复区。要是这张表坏了，电脑就懵了，根本认不出硬盘和里面的分区，数据也就打不开了。所以说这东西挺关键的，平时最好备份一下，装系统的时候也别瞎点，不然数据丢了挺麻烦的。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 285,
+ "completion_tokens": 117,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

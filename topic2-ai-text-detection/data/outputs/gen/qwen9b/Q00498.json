@@ -1,0 +1,13 @@
+{
+ "key": "Q00498",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.08,
+ "ok": true,
+ "content": "3 月 4 日播出的《Pandakill》第二季第六期亮点颇多。徐志胜因“大嘴”和夸张表情成为全场笑点担当，其纯碎吐槽与尴尬反应极具综艺感。杨迪依旧能控场，与嘉宾互动自然，化解了部分冷场。何广智作为新人，虽略显青涩，但其真诚和偶尔的“接不住梗”反而显得真实可爱。刘思远则凭借敏锐的观察力，精准点评并贡献了不少金句。整体而言，本期节奏紧凑，嘉宾化学反应良好，既有竞技的紧张感，又不失轻松搞笑的氛围，是一期合格的观察类综艺节目。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 137,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

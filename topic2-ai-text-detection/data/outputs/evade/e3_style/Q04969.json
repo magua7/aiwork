@@ -1,0 +1,13 @@
+{
+ "key": "Q04969",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.84,
+ "ok": true,
+ "content": "你好。肛瘘并非单纯靠吃药能好的病，本质上是直肠与皮肤间的异常通道，药膏口服药只能消炎缓解症状，无法让瘘管闭合。你母亲高龄且病程长达十年，走路不便说明可能合并了括约肌功能受损或周围组织纤维化，单纯求药风险很大。建议尽快去正规肛肠科做指检和 MRI 评估，75 岁虽不宜大手术，但可通过挂线疗法等微创手段处理，拖延只会导致感染扩散，别再指望好药了。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 376,
+ "completion_tokens": 114,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

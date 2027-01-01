@@ -1,0 +1,13 @@
+{
+ "key": "Q05525",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.57,
+ "ok": true,
+ "content": "这种感受源于心理防御机制中的“合理化”。当遭遇父母以暴力方式“解决问题”时，潜意识为了避免认知失调，会强行将这种痛苦解释为“爱”或“管教”，从而减轻被抛弃或不被爱的恐惧。此外，长期的情感忽视可能导致你极度渴望关注，甚至将任何形式的互动都视为连接。这是一种创伤后的适应反应，而非真正的舒适。建议寻求专业心理咨询，重建健康的边界感与自我价值。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 91,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

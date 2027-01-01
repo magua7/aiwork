@@ -1,0 +1,13 @@
+{
+ "key": "Q04280",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.55,
+ "ok": true,
+ "content": "发射光纤是指专门用于将光信号高效耦合进入光纤传输系统的光源组件或光纤端面结构。它通常与激光器或 LED 等光源配合，通过精确的光学设计（如透镜聚焦或锥形光纤扩束），将光能集中并准直地注入接收端光纤，以最大化耦合效率并减少光损耗。在光纤通信、传感及医疗内窥镜等领域，高质量的发射光纤是确保信号传输距离与稳定性的关键基础部件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 96,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

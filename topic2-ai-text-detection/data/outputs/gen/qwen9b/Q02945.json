@@ -1,0 +1,13 @@
+{
+ "key": "Q02945",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.93,
+ "ok": true,
+ "content": "对象关系映射（ORM）是一种技术，旨在解决面向对象编程与关系数据库之间的数据映射问题。它允许开发者直接使用代码中的对象（如类、属性）来对应数据库中的表、行和列，从而避免直接编写繁琐的 SQL 语句。通过 ORM 框架，开发者能更专注于业务逻辑，提高开发效率，同时保持数据库操作的独立性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 76,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

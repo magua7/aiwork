@@ -1,0 +1,13 @@
+{
+ "key": "Q05849_back",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 24.81,
+ "ok": true,
+ "content": "\n完成任务后的松懈心理源于大脑对即时满足的本能追求。我建议采用\"微启动策略\"：把重大任务拆成比原子还小的碎片，降低行动起点的心理门槛。用严格定时的5分钟休息间隔保持节奏，配合倒计时器维持纪律性，避免甩锅式拖延。同时用进度本来记录每个小胜利，把被动摸鱼换成主动的正向激励，让大脑从躲避压力转向享受掌握感，逐步重建可持续的工作节奏。",
+ "reasoning": "\n<think>\n好的，用户让我把一段英文翻译成自然、口语化的中文，只要输出译文。首先，我需要仔细阅读原文，确保理解每个术语和概念。比如“relief after completion”翻译成“完成任务后的松懈心理”，这里“psychological inertia”可能是指心理上的惯性或惰性，所以结合上下文，选择“松懈心理”比较合适。\n\n接下来是“Micro-Launch Strategy”，用户可能希望一个容易记住的名字，所以翻译成“微启动策略”比较简洁。然后“atomically tiny steps”需要找到口语化的表达，比如“拆成比原子还小的碎片”，这样既形象又易懂。\n\n“enforced rest zones”这里指的是强制休息区，但可能用户想表达的是严格安排的休息时间，所以翻译成“严格定时的5分钟休息间隔”更准确。用“倒计时器”来强调工具的使用，保持纪律性，避免拖延。\n\n“track micro-achievements”翻译成“用进度本记录每个小胜利”，用“小胜利”更生动，比“成就”更口语化。“主动的正向激励”代替“passive relaxation”，这里要传达的是积极行动而非被动休息，所以用“主动的正向激励”更贴切。\n\n最后一句，“shifts the brain's focus from pressure avoidance to mastery enjoyments”需要自然表达，可能翻译成“让大脑从躲避压力转向享受掌握感”更符合中文习惯。整体要保持流畅，避免直译，确保读者容易理解和接受。\n\n检查一下有没有术语不一致或生硬的地方，比如“graceless滑向procrastination”中的“graceless”可能是指不体面的、突然的，所以翻译成“甩锅式拖延”比较生动，符合口语化要求。最后通读一遍译文，确保自然流畅，没有语法错误，符合用户要求的只输出译文。",
+ "finish_reason": "stop",
+ "prompt_tokens": 141,
+ "completion_tokens": 495,
+ "reasoning_tokens": 394,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

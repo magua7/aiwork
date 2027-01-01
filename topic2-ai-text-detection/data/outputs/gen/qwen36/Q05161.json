@@ -1,0 +1,13 @@
+{
+ "key": "Q05161",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.91,
+ "ok": true,
+ "content": "中老年人心动过速需先明确病因。若为突发且伴胸痛、呼吸困难或晕厥，应立即拨打急救电话或前往急诊，排除心肌梗死等危急情况。若为慢性或偶发，建议及时就医进行心电图、动态心电图及心脏超声检查，明确是窦性心动过速还是心律失常。日常生活中，应遵医嘱服药，避免咖啡、浓茶及过度劳累，保持情绪稳定。切勿自行用药，以免掩盖病情或引发不良反应，定期随访至关重要。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

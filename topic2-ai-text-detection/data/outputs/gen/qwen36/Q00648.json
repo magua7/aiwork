@@ -1,0 +1,13 @@
+{
+ "key": "Q00648",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.59,
+ "ok": true,
+ "content": "推荐折叠战术刀或高硬度迷你直刀。折叠刀收纳后体积小，可轻松放入口袋或挂于腰间，使用时展开迅速，兼具切割与防身功能，是实用之选。若追求极致便携，可考虑钛合金迷你直刀或EDK（Every Day Knife），虽刃长有限，但锋利度极高，适合应急。此外，带锯齿的生存笔或金属工兵铲也是隐蔽性较好的选择。需注意，选购前务必了解当地法律法规，确保携带合规，避免惹上法律麻烦。日常使用重在保养刀锋，保持其随时可用状态。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 75,
+ "completion_tokens": 125,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

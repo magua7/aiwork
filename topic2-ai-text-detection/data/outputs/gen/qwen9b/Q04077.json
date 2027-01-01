@@ -1,0 +1,13 @@
+{
+ "key": "Q04077",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.59,
+ "ok": true,
+ "content": "屏幕刷新频率是指显示器每秒更新图像画面的次数，单位为赫兹（Hz）。它决定了屏幕画面的流畅程度：频率越高，画面切换越平滑，动态内容（如游戏、视频）的拖影和卡顿感越少。常见的刷新率有 60Hz、144Hz 甚至更高。高刷新率能显著提升视觉体验，减少 motion sickness，尤其在竞技游戏中尤为重要。不过，要发挥高刷新率的优势，显卡性能必须足够强大以输出相应帧率，否则画面仍会显得不流畅。此外，高刷屏通常意味着更高的功耗和发热，选购时需结合实际需求权衡。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 127,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

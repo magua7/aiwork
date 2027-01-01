@@ -1,0 +1,25 @@
+从图~\ref{fig:evasion} 和表~\ref{tab:evasion} 可以读出五点。
+
+\textbf{（1）“去 AI 味”提示词改写对监督式分类器是决定性的。}用主生成器按五条要求改写（e2\_deai）后，n-gram 检测器的检出率从 \FlagNgramSvmBase\% 跌到 \FlagNgramSvmETwoDeai\%，
+风格特征从 \FlagStyleLrBase\% 跌到 \FlagStyleLrETwoDeai\%，句向量从 \FlagEmbedLrBase\% 跌到 \FlagEmbedLrETwoDeai\%，需要调用生成器的重生成比对也只剩 \FlagDnaNgramETwoDeai\%。
+改写者的强弱关系不大：换用便宜的 Qwen3.5-9B 做同样的改写（e2\_deai9b），三项分别为 \FlagNgramSvmETwoDeaiNineB\%、\FlagStyleLrETwoDeaiNineB\%、\FlagEmbedLrETwoDeaiNineB\%，与主模型改写相差无几。
+这说明监督式分类器确实只学到了语域与用字习惯：一旦文本换成口语化、句长错落的写法，这些特征就不在了。 Krishna 等报告的同义改写攻击效果与此一致\cite{krishna2023paraphrase}。
+
+\textbf{（2）通用同义改写不一定有效，甚至适得其反。}由 GLM-Z1 完成的“保持原意、换一种说法”（e1\_para）之后，n-gram 检测器的检出率反而升到 \FlagNgramSvmEOnePara\%，
+风格特征为 \FlagStyleLrEOnePara\%，句向量为 \FlagEmbedLrEOnePara\%。看改写样本就能理解原因：这个推理模型把“少吃盐、多吃蔬菜水果”改成了“优先选择深色叶菜、浆果类水果和复合碳水主食……形成综合干预机制”，
+比原文更像公文。改写能否规避，取决于改写后的语域是否离开训练时的分布，而不是“改了没有”。
+
+\textbf{（3）风格迁移与回译只能部分规避。}给两条人类回答当范例、让 Qwen3.5-9B 模仿口吻重新回答（e3\_style），n-gram 检出率降到 \FlagNgramSvmEThreeStyle\%，句向量降到 \FlagEmbedLrEThreeStyle\%，但风格特征仍有 \FlagStyleLrEThreeStyle\%；
+中→英→中回译（e6\_roundtrip，GLM-Z1）后三项为 \FlagNgramSvmESixRoundtrip\%、\FlagStyleLrESixRoundtrip\%、\FlagEmbedLrESixRoundtrip\%。
+这两种手段的共同问题是内容漂移（见下文代价表）：风格迁移为了“像人”牺牲了准确性。
+
+\textbf{（4）规则扰动的影响因检测器而异。}把约 2\% 的字换成同音 / 形近字、漏掉几个字、删掉一些逗号并插入三处口语词（e4\_typo），对 n-gram 检测器几乎没有影响（\FlagNgramSvmEFourTypo\%），
+但风格特征降到 \FlagStyleLrEFourTypo\%，句向量降到 \FlagEmbedLrEFourTypo\%：风格特征里有不少依赖字符统计的量（字符型例比、重复率、口语词密度），笔误和口语插入正好搅动它们；
+句向量对局部改动也更敏感。同形字 + 零宽字符（e5\_homoglyph）的效果类似（\FlagNgramSvmEFiveHomoglyph\% / \FlagStyleLrEFiveHomoglyph\% / \FlagEmbedLrEFiveHomoglyph\%），
+重生成比对受影响更大（dna\_ngram 只剩 \FlagDnaNgramEFiveHomoglyph\%），因为字符二元组被同形字打乱了。e5 与 e4 有本质区别——它是隐形扰动，见下文的预处理实验。
+
+\textbf{（5）LLM 判别器给出的“规避效果”没有意义。}judge9b 在各手段下的检出率在 \FlagJudgeNineBEOnePara\% 到 \FlagJudgeNineBETwoDeaiNineB\% 之间波动，
+但它在原始人类文本上的误报率本来就有 \FprHumanJudgeNineB\%，分数下降只说明它对任何文本都更倾向说“像人写”；对 LLM 判别器不能像对分类器那样解读规避实验。
+
+把各检测器综合起来，多信号融合（第 \ref{sec:defects} 节）在 e2\_deai 之后也只剩 \FlagFusionETwoDeai\%：\textbf{对一份经过认真“去 AI 味”改写的文本，本作业实现的任何检测器都没有可靠的办法}。
+这正是教师端流程不把检测分数当结论的根本原因。

@@ -1,0 +1,13 @@
+{
+ "key": "Q04436",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.86,
+ "ok": true,
+ "content": "批规范化是一种用于加速深度学习模型训练的技术。它通过在每一层神经网络的输出上应用归一化操作，将数据分布调整为零均值和单位方差，从而缓解内部协变量偏移问题。该方法通常包含缩放和平移两个可学习参数，以保留网络的表达能力。批规范化不仅有助于提升训练稳定性，还能允许使用更大的学习率，显著缩短收敛时间，并具有一定的正则化效果，防止过拟合。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

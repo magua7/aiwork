@@ -1,0 +1,13 @@
+{
+ "key": "Q04041",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.25,
+ "ok": true,
+ "content": "USB Type-C 是一种由 USB-IF 联盟制定的新型物理接口标准，旨在取代传统的 USB-A 和 Micro-USB 接口。其最显著的外观特征是椭圆形的对称接口设计，正反皆可插入，彻底解决了用户以往插拔方向错误的困扰。\n\n在性能上，Type-C 支持极高的数据传输速率，从 USB 2.0 一路演进至 USB 3.2、USB4 甚至 Thunderbolt（雷电）协议，带宽可达数十 Gbps，能轻松应对 4K/8K 视频传输和大文件高速读写。同时，它具备强大的供电能力，最高支持 240W 功率，可作为通用的电源输入端，满足笔记本电脑、手机及平板设备的充电需求。\n\n此外，Type-C 支持双向供电和多协议复用，一条线缆即可同时传输数据、视频信号和电力。随着全球各大厂商的普及，它已成为现代电子设备的通用连接标准，极大地简化了用户的线缆管理，提升了移动设备的互操作性与使用体验。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 209,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

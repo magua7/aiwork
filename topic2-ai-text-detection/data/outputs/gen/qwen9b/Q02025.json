@@ -1,0 +1,13 @@
+{
+ "key": "Q02025",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.73,
+ "ok": true,
+ "content": "唐玄宗李隆基是唐朝由盛转衰的关键人物。前期他励精图治，开创“开元盛世”，使大唐国力达到鼎盛，经济文化空前繁荣，被后世誉为明君。然而后期他沉溺享乐，宠信杨贵妃及奸臣李林甫、杨国忠，导致朝纲败坏。最终引发“安史之乱”，唐朝由此由盛转衰，进入藩镇割据的衰落期。他的一生极具戏剧性，既是盛世缔造者，也是乱世开启者，其功过在历史上评价复杂而深刻。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 72,
+ "completion_tokens": 121,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

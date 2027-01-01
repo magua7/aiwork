@@ -1,0 +1,13 @@
+{
+ "key": "Q05113",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.09,
+ "ok": true,
+ "content": "早泄的治疗需综合施策，建议首先前往正规医院男科就诊，排除前列腺炎等器质性病变。行为疗法如动停训练、挤压法可帮助延长潜伏期；必要时在医生指导下使用达泊西汀等药物。关于阴茎大小，多数焦虑源于认知偏差，只要功能正常且能满足伴侣，通常无需过度担忧。保持良好心态、规律作息及加强盆底肌锻炼，往往能显著改善状况，切勿轻信偏方或盲目手术。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 95,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

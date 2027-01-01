@@ -1,0 +1,8 @@
+表~\ref{tab:defense} 给出了答案：同形字 + 零宽字符在原始输入下把风格特征的检出率从 \FlagStyleLrBase\% 压到 \FlagStyleLrEFiveHomoglyph\%，句向量从 \FlagEmbedLrBase\% 压到 \FlagEmbedLrEFiveHomoglyph\%，
+对 n-gram 检测器影响很小（\FlagNgramSvmEFiveHomoglyph\%）；但只要在打分前做一次 NFKC 规范化并删除零宽 / 控制字符，三项检出率全部恢复到与原始 AI 文本相同的水平
+（\FlagDefNgramSvmQwenThirtySix\% / \FlagDefStyleLrQwenThirtySix\% / \FlagDefEmbedLrQwenThirtySix\%），人类文本的误报率也回到原始水平（\FlagDefNgramSvmHuman\% / \FlagDefStyleLrHuman\% / \FlagDefEmbedLrHuman\%）。
+原因是 NFKC 把 CJK 兼容区的同形字映射回规范字，零宽字符被直接删除——攻击所依赖的“码点不同、字形相同”，在规范化之后不复存在。
+
+这条实验的意义有两层。对检测端：\textbf{任何严肃的检测流程都应当以 Unicode 规范化为第一步}，否则会把最廉价的攻击当成“检测器失效”；
+对“去 AI 味”工具：隐形扰动对人类读者零价值、对检测器一键可破，把它做进写作工具没有任何正当用途——这正是第 \ref{sec:tool} 节的工具不提供它的原因。
+模拟笔误（e4）则不能靠预处理化解，因为那是真实的字符改动；它对风格特征的影响（\FlagStyleLrBase\% → \FlagStyleLrEFourTypo\%）说明风格类检测器对噪声脆弱，而 n-gram 分类器对此稳健（\FlagNgramSvmEFourTypo\%）。

@@ -1,0 +1,13 @@
+{
+ "key": "Q05386_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.88,
+ "ok": true,
+ "content": "判断宝宝眼距是否宽，最直观的方法是观察两眼内眦间的距离。若该距离明显超过单只眼睛的水平宽度，通常提示眼距增宽。此外，21-三体综合征患儿常伴有鼻梁低平、眼裂小且上斜、通贯掌等特征，但这些并非确诊依据。鉴于医生已建议检查，建议尽快带宝宝至医院儿科或遗传科，通过面部特征评估及染色体核型分析进行确诊，切勿仅凭面相自行猜测，以免延误干预时机。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 124,
+ "completion_tokens": 109,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

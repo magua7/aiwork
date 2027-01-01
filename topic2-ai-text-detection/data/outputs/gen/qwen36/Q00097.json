@@ -1,0 +1,13 @@
+{
+ "key": "Q00097",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.03,
+ "ok": true,
+ "content": "将PDF转换为TXT主要有两种高效途径。首先是使用在线转换工具，如Smallpdf或I Love PDF，上传文件后一键下载，适合内容简单、无需本地安装的临时需求，但需注意隐私保护。其次推荐使用专业软件，如Adobe Acrobat Pro或WPS，通过“另存为”或“导出”功能直接选择纯文本格式，能较好保留排版结构。若涉及扫描版图片型PDF，需先借助OCR（光学字符识别）技术进行文字提取，推荐使用ABBYY FineReader或百度AI开放平台的OCR服务，确保文字识别准确率，最后保存为.txt即可。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 126,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

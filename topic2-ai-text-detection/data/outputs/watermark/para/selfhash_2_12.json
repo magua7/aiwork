@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_12",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.43,
+ "ok": true,
+ "content": "原文内容存在大量语序混乱、用词不当及逻辑断层，无法还原出清晰的原始语义。因此，无法在保持原意的前提下进行改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 122,
+ "completion_tokens": 33,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

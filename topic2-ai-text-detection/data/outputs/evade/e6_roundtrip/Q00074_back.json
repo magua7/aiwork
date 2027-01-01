@@ -1,0 +1,13 @@
+{
+ "key": "Q00074_back",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 16.49,
+ "ok": true,
+ "content": "\n要离婚得先准备好材料，比如书面申请、身份证、结婚证，还有能证明你们确实无法继续过下去的证据。把这些材料交给有管辖权的基层法院——也就是离被告家近或者被告常住地的法院。法院审查通过后就会受理申请，先安排你们调解试试。要是调解不成，法院确认你们感情确实破裂了，就会开庭审理财产分割和子女抚养等问题。法院根据证据和法律法规做出判决。如果哪一方不服第一次判决，要在收到判决书15天内向上一级法院申诉。二审判决就是最终结论了，判决下来就生效了。整个流程必须严格按照法律规定的程序走，才能切实保护大家的合法权益。",
+ "reasoning": "\n<think>\n好的，用户让我把一段关于离婚程序的英文翻译成自然、口语化的中文，而且只要输出译文，不需要其他内容。首先，我需要仔细阅读原文，确保理解每个步骤和术语。\n\n原文讲的是离婚的流程，需要准备的材料包括诉状、身份证、结婚证，以及证明婚姻关系破裂的证据。然后提交到有管辖权的基层法院，经过审查后受理并调解，调解失败则进入审判，涉及财产分割和子女抚养。最后是上诉程序。\n\n接下来，我要考虑如何口语化。比如，“file for divorce”可以直接说“离婚”，“complaint”翻译成“诉状”可能不够口语，可以换成“离婚申请材料”或者“书面申请”。然后，“ Submit these documents to the basic-level people's court with jurisdiction over the defendant's residence...”这里“with jurisdiction over”可能需要简化，比如“有管辖权的法院”或者“被告常住地或常居地的基层法院”。\n\n要注意法律术语的准确性，但又要让语言自然。比如“irreparable breakdown”可以译为“确实无法继续下去”或者“婚姻关系彻底破裂”。“ mediation proceedings”是调解程序，可以简化为“调解阶段”或者“调解委员会”。\n\n然后，流程部分需要清晰，比如第一步准备材料，第二步提交法院，第三步法院审查受理并调解，调解不成则审判，最后上诉。要确保步骤连贯，不遗漏关键信息。\n\n还要注意时间限制，比如“within fifteen days”要准确翻译为“15天内”，并确认是否需要用“内”还是“天内”。另外，“second-instance judgment shall be final”要表达清楚终审判决的效力。\n\n可能会遇到的难点是如何将正式的法律术语转化为口语，同时保持准确。例如“basic-level people's court”翻译成“基层人民法院”比较准确，但可能需要加上“有管辖权的”来明确，或者根据上下文处理。\n\n检查是否有重复或冗余的信息，确保译文流畅。比如“Strict adherence to statutory procedures throughout this process is required”可以简化为“整个流程必须严格遵守法定程序”。\n\n最后，通读译文，确保符合口语化要求，同时信息准确无误，没有遗漏关键步骤或术语。",
+ "finish_reason": "stop",
+ "prompt_tokens": 213,
+ "completion_tokens": 595,
+ "reasoning_tokens": 457,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

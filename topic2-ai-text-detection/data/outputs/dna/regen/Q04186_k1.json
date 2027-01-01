@@ -1,0 +1,13 @@
+{
+ "key": "Q04186_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.06,
+ "ok": true,
+ "content": "通用个人号码并非标准术语，您可能指的是日本医保的“个人号码卡”或韩国“居民登记号码”。在日本，“个人编号”是分配给每位居民的唯一12位数字，用于税务、社保等行政手续。韩国“居民登记号码”则是13位数字，用于身份认证、金融交易及日常政务办理。两者均为各国为了提升行政效率、防止欺诈而建立的唯一身份标识系统，与个人隐私保护密切相关，需注意妥善保管以防信息泄露。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

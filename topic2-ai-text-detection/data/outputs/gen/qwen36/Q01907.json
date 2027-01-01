@@ -1,0 +1,13 @@
+{
+ "key": "Q01907",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 13.62,
+ "ok": true,
+ "content": "作为南大公管本科生，你已具备扎实基础。MPA留学回国发展未必绝对优于国内顶尖高校（如清北复交），因体制内更看重国内校友网与实习经历。但若目标在外企、国际组织或咨询行业，海外名校MPA的国际化视野与人脉优势显著。鉴于家境一般，需慎重考量高昂学费及机会成本，建议优先申请奖学金丰富的院校或选择英美两年制以争取工签。只要职业规划清晰，非盲目跟风，留学仍是提升竞争力的有效途径。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 113,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

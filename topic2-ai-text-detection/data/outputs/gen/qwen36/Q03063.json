@@ -1,0 +1,13 @@
+{
+ "key": "Q03063",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 7.54,
+ "ok": true,
+ "content": "主板芯片组是主板上的一块大规模集成电路，通常被称为计算机系统的“中枢神经”。它负责协调 CPU、内存、硬盘、显卡及各类外设之间的数据通信与指令传输，决定了主板的功能上限和扩展能力。\n\n芯片组通常分为北桥和南桥两部分（现代架构已多将北桥功能集成至 CPU 内部）。北桥主要掌管高速设备，如内存和显卡接口，直接决定系统对内存类型和显卡带宽的支持；南桥则负责低速 I/O 接口，包括 USB、SATA、PCIe 以及音频和网络控制。选择芯片组时，需确保其与 CPU 插槽兼容，并关注其支持的内存规格、PCIe 通道数量及接口丰富度，这直接关系到整机的性能表现和升级潜力。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 160,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

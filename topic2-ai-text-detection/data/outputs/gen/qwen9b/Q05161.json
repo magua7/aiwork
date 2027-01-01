@@ -1,0 +1,13 @@
+{
+ "key": "Q05161",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.65,
+ "ok": true,
+ "content": "中老年人心动过速需先明确病因。若由心慌、胸闷等不适引起，应立即静坐休息，保持情绪平稳。若伴胸痛、晕厥或持续不缓解，须即刻就医。常见原因包括高血压、冠心病、甲亢或药物副作用。确诊后，医生可能开具β受体阻滞剂等药物控制心率，或进行射频消融术。平时应低盐低脂饮食，戒烟限酒，避免过度劳累及浓茶咖啡刺激，并定期监测血压与心率。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

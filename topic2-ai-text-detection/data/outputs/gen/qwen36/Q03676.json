@@ -1,0 +1,13 @@
+{
+ "key": "Q03676",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.24,
+ "ok": true,
+ "content": "API函数即应用程序编程接口函数，是操作系统或软件库中预先定义好的功能模块。它像一道标准接口，让开发者无需了解底层复杂代码，只需按规范调用即可实现特定功能，如文件读写、网络请求或界面绘制。通过API，不同程序间能高效交互，极大简化开发流程，提升代码复用性，是构建现代软件系统、实现模块化解耦的核心技术基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

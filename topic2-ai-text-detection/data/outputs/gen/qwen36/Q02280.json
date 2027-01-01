@@ -1,0 +1,13 @@
+{
+ "key": "Q02280",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.68,
+ "ok": true,
+ "content": "自然语言是指人类在日常社会交往中自然形成的语言体系，如汉语、英语等，区别于计算机专用的编程语言或形式逻辑语言。它具备模糊性、多义性和语境依赖性，语法结构相对灵活，允许省略或倒装。自然语言通过词汇、句法承载丰富的语义和情感，不仅能传递客观信息，还能表达主观意图与文化内涵。尽管其结构不如人工语言严谨，但因其符合人类思维习惯，成为人机交互中最自然、最直观的信息载体。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04910_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.72,
+ "ok": true,
+ "content": "平安普惠的“氧气贷”确实属于小额贷款范畴。它是平安普惠面向个人消费者推出的信用贷款产品，无需抵押担保人，主要依据用户信用状况核定额度。其特点在于纯线上操作、审批快捷，单笔借款金额通常较小，适合短期资金周转需求。用户申请时需满足一定年龄及信用条件，具体利率和额度以官方实时审核为准，旨在提供便捷灵活的小额融资服务。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

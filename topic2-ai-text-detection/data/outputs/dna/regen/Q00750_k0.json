@@ -1,0 +1,13 @@
+{
+ "key": "Q00750_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.89,
+ "ok": true,
+ "content": "住宿首选青年旅舍或胶囊旅馆，451号公路附近多为风景胶囊房，性价比较高；也可尝试民宿或overnight巴士省下一晚房费。饮食上选择当地超市购买便当、饭团，或寻找食堂类居酒屋，避开景区高价餐厅，午餐吃定食往往更划算。交通方面，务必购买“四国铁路周游券”，覆盖大部分JR线路，还能搭乘部分地方私铁搭配巴士。景点多免费自然风光，如祖谷溪、大步危，合理规划行程，避免频繁打车，即可大幅降低开销。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 106,
+ "completion_tokens": 119,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04322",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.59,
+ "ok": true,
+ "content": "Diffie-Hellman密钥协议是一种允许双方在不安全信道上安全协商共享秘密密钥的公钥密码学算法。其核心原理基于离散对数问题的计算困难性：通信双方各自生成私钥并计算公钥，交换公钥后，利用各自的私钥和对方的公钥独立计算出相同的共享密钥。即使第三方截获所有交换数据，也难以推导出该共享密钥。该算法本身仅用于密钥协商，不直接加密数据，但为后续的对称加密通信提供了安全基础，是现代网络安全协议如TLS/SSL的重要组成部分。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 86,
+ "completion_tokens": 115,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02116",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.82,
+ "ok": true,
+ "content": "Intel 处理器是美国英特尔公司生产的中央处理器（CPU），广泛用于个人电脑、服务器和移动设备。它采用先进的硅基芯片技术，通过执行指令控制计算机运算。Intel 处理器以 x86 架构闻名，提供从低功耗的 Atom 到高性能的 Core i9 等系列产品，凭借强大的多核性能和兼容性，成为全球 PC 市场的主导者，是计算机系统的核心“大脑”。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 84,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

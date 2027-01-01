@@ -1,0 +1,13 @@
+{
+ "key": "Q01092",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 184.08,
+ "ok": true,
+ "content": "其实哪有什么特别轰动的瞬间啊，就是些琐碎事儿堆出来的。有次加班到半夜回去，累得直掉眼泪，一进门就闻见厨房飘着粥香。TA也没多说什么，就轻轻搁下一碗热粥，说句“趁热喝，早点睡”，那一刻真的觉得心里特别踏实。还有前阵子我生病，TA笨手笨脚地照顾我，虽然没啥浪漫情节，但那种满眼都是我的劲儿，真的让人安心。结婚真不是脑子一热，而是看清了日子有多鸡零狗碎，还是想跟这个人过下去。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 264,
+ "completion_tokens": 126,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

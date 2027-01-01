@@ -1,0 +1,13 @@
+{
+ "key": "Q02150",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 15.4,
+ "ok": true,
+ "content": "Spring 是一个轻量级的 Java 开发框架，最初由 Rod Johnson 创建，旨在解决企业级应用中对象之间过度耦合的问题。如今，它已成为 Java 生态系统中最主流、应用最广泛的开源框架之一，其核心设计理念是“依赖注入”（DI）和“面向切面编程”（AOP）。\n\nSpring 的核心容器负责管理对象的生命周期和配置，通过依赖注入机制，它将对象之间的依赖关系从代码中剥离出来，交由容器在运行时进行装配。这种设计大大降低了组件间的耦合度，使得代码更易于测试、维护和扩展。同时，Spring 提供的 AOP 功能允许开发者将日志记录、事务管理、安全验证等横切关注点与业务逻辑分离，进一步提升了代码的整洁性和复用性。\n\n除了核心功能，Spring 还拥有一个庞大且丰富的项目家族。其中，Spring Boot 极大地简化了新 Spring 应用的初始搭建和开发过程，通过“约定优于配置”的理念，实现了开箱即用的体验，成为微服务架构的首选基础。Spring MVC 则提供了构建 Web 应用程序的全功能 MVC 实现，而 Spring Data、Spring Security 等模块分别在数据访问层和安全性方面提供了强大的支持。\n\n总的来说，Spring 不仅是一个框架，更是一套完整的解决方案，它通过模块化设计让 Java 开发者能够灵活地选择所需组件，高效地构建高性能、高可靠性的企业级应用程序。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 289,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q06318",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 7.02,
+ "ok": true,
+ "content": "经济压力确实是婚姻的试金石，但并非不可逾越。建议先暂停指责，找个冷静时机，坦诚列出家庭收支明细，共同制定切实可行的理财计划。明确分工，一人主外增收，一人主内节流，让彼此看到改变的希望。同时，关注情感连接，多些鼓励而非抱怨。若矛盾已深入骨髓，不妨寻求专业婚姻咨询介入。记住，夫妻是合伙人，唯有同心协力，才能在困境中重建信任，找到破局之道。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

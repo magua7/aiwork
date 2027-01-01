@@ -1,0 +1,13 @@
+{
+ "key": "Q04502",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.31,
+ "ok": true,
+ "content": "授权凭证是信息系统中用于验证用户或系统身份并授予特定访问权限的安全令牌。它通常由受信任的认证中心签发，包含主体标识、权限范围及有效期等关键信息。在访问受保护资源时，客户端需出示该凭证，服务端通过验签确认真实性与合法性，从而决定是否允许操作。常见的授权凭证包括 OAuth 2.0 的 Access Token、JWT 以及传统的 API Key。其核心作用在于实现最小权限原则，确保只有经过合法授权的实体才能访问相应数据或执行特定功能，是保障数字资产安全与隐私的重要机制。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 125,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_2",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 21.0,
+ "ok": true,
+ "content": "请提供需要改写的文字内容，我将在此基础上为您进行自然流畅的改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 38,
+ "completion_tokens": 17,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

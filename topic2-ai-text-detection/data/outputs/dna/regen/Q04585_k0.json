@@ -1,0 +1,13 @@
+{
+ "key": "Q04585_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.47,
+ "ok": true,
+ "content": "IMS（IP多媒体子系统）是3GPP制定的基于IP网络的核心架构标准，旨在支持语音、视频等多媒体服务。它通过分离控制与承载层，实现了电信级网络与互联网的融合。IMS应用主要指基于该架构开发的通信服务，如VoLTE高清语音、VoVM视频留言及多媒体消息等。其核心价值在于提供统一认证、移动性管理及跨网互通能力，让传统电信网络能高效承载现代IP化多媒体业务，提升用户体验并降低运营复杂度。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

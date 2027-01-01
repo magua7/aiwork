@@ -1,0 +1,13 @@
+{
+ "key": "Q00582",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.49,
+ "ok": true,
+ "content": "您好。若要将“常州”按欧美奇幻风转译，核心在于提取“常”与“江”的意象。“常”取永恒、不变之意，对应\"Perpetual\"或\"Eternal\"；“常”亦有寻常、日常之意，或可引申为\"Common\"或\"Ordinary\"，但奇幻语境下前者更佳。“江”直译为\"River\"，亦可音译\"Jiang\"并赋予古意。综合考量，推荐译为\"Perpetual River\"，既保留了原名的发音近似（Per-petual 与 Chang 的头韵），又赋予了“永恒之河”的史诗感。若追求音意结合，\"Eternal Jiang\"亦不失为一种选择，但需注意\"Jiang\"在西方读者眼中可能略显抽象，需辅以世界观设定方能立住。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 330,
+ "completion_tokens": 175,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

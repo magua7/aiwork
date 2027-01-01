@@ -1,0 +1,13 @@
+{
+ "key": "Q00837",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.0,
+ "ok": true,
+ "content": "这是打破常规的教育行为。老师并非偏爱，而是试图用非语言的符号传递信号。积木不是玩具，是具象化的知识点，暗示你不必死啃课本，动手也能理解逻辑。平时成绩靠末，标签贴久了容易自暴自弃。老师单独买，就是要把你从“差生”的笼子里拉出来，给你一次重新定义自我的机会。别把这份心意当成施舍，那是成年人对少年的托举。与其纠结排名，不如珍惜这份被“看见”的体面。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 387,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

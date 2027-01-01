@@ -1,0 +1,13 @@
+{
+ "key": "Q02803",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.16,
+ "ok": true,
+ "content": "PDF 全称是便携式文档格式（Portable Document Format），由 Adobe 公司开发。它最核心的优势在于“跨平台一致性”，无论用户用何种操作系统或软件打开，文件中的文字、图片、排版和字体都能保持原样，不会出现错乱。这使得它成为交换合同、论文、报表等正式文档的理想选择。\n\nPDF 支持加密、数字签名和表单填写等功能，既保障了安全性，又兼顾了交互性。如今，它已成为互联网上应用最广泛的文档标准之一，完美解决了不同设备间文档显示不一致的痛点。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 117,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

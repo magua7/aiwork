@@ -1,0 +1,13 @@
+{
+ "key": "Q04585_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.07,
+ "ok": true,
+ "content": "IMS即IP多媒体子系统，是3GPP制定的基于IP网络的下一代网络核心架构。它通过控制与承载分离的设计，能在传统电信网之上提供实时多媒体服务，如语音、视频通话及即时消息。IMS作为核心，使运营商能够基于标准IP协议开展融合通信业务，实现固定移动网络融合及跨平台互通，是构建现代全IP通信网络的关键基础设施。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 82,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

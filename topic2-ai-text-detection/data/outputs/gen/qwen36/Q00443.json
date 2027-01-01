@@ -1,0 +1,13 @@
+{
+ "key": "Q00443",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 8.42,
+ "ok": true,
+ "content": "金某在疑似感染MERS后仍入境中国的行为，反映出其个人防控意识的极度缺失，更暴露了当时跨国传染病防控机制的漏洞。MERS具有较强传染性，其入境不仅将自身健康置于风险之中，更给中国公共卫生安全带来严峻挑战。这一事件警示我们，在全球化背景下，个别人员的侥幸心理可能引发重大公共卫生危机。因此，必须强化国际旅行者的健康监测与法律责任，完善边境检疫流程，确保疫情信息透明共享，以坚决阻断跨境传播链条，维护公众健康与社会稳定。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 88,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

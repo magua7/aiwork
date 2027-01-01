@@ -1,0 +1,13 @@
+{
+ "key": "Q01942",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.13,
+ "ok": true,
+ "content": "推荐两款极具质感的小众品牌。首先是日本品牌\"Kinto\"，其设计简约温润，玻璃与金属结合得恰到好处，尤其是那款\"304\"玻璃杯，握感极佳，是提升日常饮水仪式感的绝佳选择，价格亲民却毫不廉价。其次是意大利香氛品牌\"Aesop\"，虽不算极度冷门，但其独特的植物学美学与清冷木质调，在喧嚣都市中总能带来片刻宁静。它们不追逐快时尚潮流，而是专注于材质本身带来的触觉与嗅觉体验，值得慢慢品味。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 113,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

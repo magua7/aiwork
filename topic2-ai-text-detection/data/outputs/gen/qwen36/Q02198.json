@@ -1,0 +1,13 @@
+{
+ "key": "Q02198",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.6,
+ "ok": true,
+ "content": "网络电话，通常被称为VoIP（Voice over Internet Protocol），是一种利用互联网而非传统电话线路进行语音通信的技术。它通过将模拟语音信号转化为数字数据包，经由网络传输至接收方，再还原为声音，从而实现通话。这种技术打破了地域限制，使得用户只需连接互联网即可进行低成本甚至免费的全球通话。相比传统电话，网络电话资费更低、功能更丰富，支持视频通话及多方会议，广泛应用于个人社交和企业通讯领域，是现代通信技术的重要革新。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

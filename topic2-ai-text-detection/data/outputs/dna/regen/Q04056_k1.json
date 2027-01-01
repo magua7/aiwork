@@ -1,0 +1,13 @@
+{
+ "key": "Q04056_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.56,
+ "ok": true,
+ "content": "RUP（Rational Unified Process，统一软件开发过程）是一种以架构为中心、面向对象的迭代式软件开发生命周期模型。它由 Rational 公司在 90 年代中期提出，旨在整合的最佳实践，帮助团队更有效地构建高质量的软件系统。\n\nRUP 将整个开发过程划分为四个主要阶段：初始、细化、构造和移交。每个阶段都包含一系列工作流，如业务建模、需求、分析与设计、实现、测试和部署等。其核心特征在于强调迭代开发、风险管理以及持续的用户反馈，确保软件架构的稳健性，并适应需求变化，从而显著降低项目复杂度与失败风险。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 134,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

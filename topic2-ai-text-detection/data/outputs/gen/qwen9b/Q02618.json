@@ -1,0 +1,13 @@
+{
+ "key": "Q02618",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.25,
+ "ok": true,
+ "content": "寄存器是 CPU 内部的高速存储单元，用于暂时存放指令、数据或地址。它是计算机运算的核心部件，直接决定了处理器的运算速度。寄存器分为通用寄存器（如累加器、基址寄存器）、段寄存器、指针寄存器及状态寄存器等多种类型。与内存相比，寄存器容量极小，但读写速度最快，无需访问外部总线。程序运行时，CPU 频繁调用寄存器完成数据暂存、算术逻辑运算及地址寻址，是连接指令流与数据流的桥梁，对提升系统整体性能至关重要。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 112,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q06318_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.76,
+ "ok": true,
+ "content": "面对因经济引发的婚姻危机，先按下情绪暂停键，避免在焦虑中互相指责。建议择机坦诚沟通，全面梳理家庭收支，制定切实可行的共同理财规划，如削减非必要开支或开辟副业。若矛盾已深至信任崩塌，可尝试寻求专业婚姻咨询，通过第三方视角重塑沟通机制。记住，修复关系需双向奔赴，若对方拒绝努力或存在原则性过错，也要为自己保留底线，理性评估去留，优先保障自身与孩子的心理及物质安全。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

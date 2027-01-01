@@ -1,0 +1,13 @@
+{
+ "key": "Q03886",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.88,
+ "ok": true,
+ "content": "光纤接入是指利用光导纤维作为传输介质，将用户连接到互联网或其他网络的技术。它通过光信号传输数据，具备带宽大、抗干扰强、传输距离远等优势。常见的接入方式包括 FTTH（光纤到户）、FTTB（光纤到楼）等。相比传统铜线接入，光纤接入能提供更高的下载和上传速度，是构建现代高速宽带网络的核心技术，广泛应用于家庭、企业及数据中心场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

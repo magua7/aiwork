@@ -1,0 +1,13 @@
+{
+ "key": "Q05940_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.11,
+ "ok": true,
+ "content": "偏好年长约三十岁的伴侣，往往源于对情绪稳定与成熟度的向往。这个阶段的男性通常经历过职场沉淀与生活磨砺，性格更为包容，处理矛盾时少了几分冲动，多了几分从容与责任感。他们在经济基础和人生阅历上相对丰富，能提供实质性的安全感与切实可行的生活指引。这种成熟并非老气，而是一种懂得珍惜、善于倾听的智慧，能让关系在相处中更显轻松和谐，减少无谓的内耗，带来更深层次的情感滋养。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

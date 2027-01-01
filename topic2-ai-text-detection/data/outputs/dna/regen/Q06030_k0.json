@@ -1,0 +1,13 @@
+{
+ "key": "Q06030_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 184.19,
+ "ok": true,
+ "content": "建议先冷静复盘，梳理具体细节，区分是情绪内耗还是客观事实。若确被利用，保留工作证据，尝试通过正式沟通表达边界与诉求；若对方敷衍或无改变，则果断止损。同时更新简历拓展机会，别因负面消耗自我价值。职场中你的感受很重要，但当下一份更尊重你的平台，往往比沉溺痛苦更能找回掌控感。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 84,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

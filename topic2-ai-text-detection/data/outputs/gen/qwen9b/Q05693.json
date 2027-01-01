@@ -1,0 +1,13 @@
+{
+ "key": "Q05693",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.32,
+ "ok": true,
+ "content": "先坦诚沟通她的消费背后的原因，是追求生活品质、社交压力还是情绪补偿？再盘点双方收入，制定合理的共同预算。若差距过大，需明确底线：是否愿意调整储蓄计划，或她能否适度降低开销？爱不是无底线的妥协，而是彼此尊重。若长期无法达成共识，需反思这段关系是否可持续，避免一方过度牺牲导致怨气累积。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

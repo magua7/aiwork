@@ -1,0 +1,13 @@
+{
+ "key": "Q05018",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.76,
+ "ok": true,
+ "content": "您描述的发作症状及脑部软化灶，符合癫痫诊断。虽然发作频率低，但规范服药旨在预防复发及潜在脑损伤，擅自停药风险极大，切勿自行减量或停药。正确护理包括：保证充足睡眠，避免熬夜和过度疲劳；远离烟酒、咖啡等兴奋性物质；保持情绪稳定；避免独自游泳、高空作业等危险活动。建议定期复诊，与医生沟通评估后续方案，切勿因副作用自行停药，需权衡利弊后由专业医生决定。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 145,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

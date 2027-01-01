@@ -1,0 +1,13 @@
+{
+ "key": "Q00403",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.63,
+ "ok": true,
+ "content": "一般情况下，经期可以跑步。只要身体无明显不适，如剧烈腹痛、大量出血或严重头晕，适度跑步反而能促进血液循环，缓解痛经和焦虑。建议降低跑量与速度，选择平坦路面，并注意保暖，避免受凉。若出现经量突然增多或极度疲劳，应立即停止运动并休息。此外，保持充足水分和均衡饮食至关重要。每个人体质不同，若经期反应强烈或伴有其他症状，最好先咨询医生意见，切勿勉强。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 72,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02145",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.18,
+ "ok": true,
+ "content": "电子工程是一门研究电子元件、电路及电子系统的学科，核心在于利用电学原理处理信息。它涵盖模拟与数字电路设计、信号处理、电磁场理论、微电子制造及射频通信等多个领域。工程师通过设计放大器、滤波器、微处理器等组件，构建出从智能手机到卫星通信的复杂设备。该学科与计算机科学紧密交织，是现代社会信息技术发展的基石，直接推动了互联网、人工智能及物联网等技术的革新与应用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 93,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03137",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.26,
+ "ok": true,
+ "content": "YAML（英语：YAML Ain't Markup Language，全称为“因为这不是标记语言\"）是一种以数据为核心的标记性语言，其设计初衷在于满足人类阅读与写作的便捷性。在文件结构中，它完全摒弃了复杂的标签系统，转而利用缩进层级来构建数据结构，这使得代码呈现出极高的可读性，宛如排列整齐的文本段落。作为一种通用的数据序列化标准，它既能独立存在，也能无缝嵌入 XML、JSON 及 HTML 等主流格式之中，从而在数据交换时提供清晰的上下文环境。与 JSON 相比，YAML 最大的特征在于其简洁直观，无需转义特殊字符，且支持注释功能，极大提升了配置文件的维护效率。它广泛适用于各种数据配置场景，并在 Ruby、Python、Perl、PHP 及 Java 等主流编程语言中均有一席之地。目前，YAML 已发展出 1.0、1.1 及 1.2 等多个版本，并在业界形成了统一的解析规则与扩展标准，成为现代软件工程与自动化运维中不可或缺的基础组件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 327,
+ "completion_tokens": 220,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

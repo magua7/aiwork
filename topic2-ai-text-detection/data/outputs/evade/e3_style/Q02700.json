@@ -1,0 +1,13 @@
+{
+ "key": "Q02700",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.43,
+ "ok": true,
+ "content": "随机存取存储器是计算机系统中一种关键的主存储器，主要负责临时存储运行中的程序和数据。由于 CPU 访问速度远快于磁盘，因此 RAM 具有极高的读写速率，为处理器提供即时数据支持。RAM 在计算机启动时加载操作系统和应用软件，向上层提供快速的读写服务。与只读存储器不同，RAM 中的数据是易失性的，一旦断电所有信息便会丢失。现代计算机通常将 RAM 分为 DRAM 和 SRAM 两类，前者容量大成本低，后者速度快但容量小。这种分层设计旨在平衡性能与成本，确保系统在处理大量数据时仍能保持高效流畅的读写性能。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 375,
+ "completion_tokens": 133,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q06268",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.07,
+ "ok": true,
+ "content": "管理情绪的关键在于觉察与接纳。首先，当情绪来袭时，试着暂停并深呼吸，识别自己当下的感受，不评判、不压抑。其次，通过运动、写作或倾诉等方式合理宣泄，避免情绪积压。此外，培养正念习惯，关注当下，减少无谓的焦虑。最后，建立规律作息与健康饮食，良好的生理状态是情绪稳定的基石。记住，情绪是信使而非敌人，学会与之共处，方能掌控生活。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

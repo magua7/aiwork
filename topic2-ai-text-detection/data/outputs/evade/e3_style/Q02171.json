@@ -1,0 +1,13 @@
+{
+ "key": "Q02171",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.88,
+ "ok": true,
+ "content": "量子（Quantum）是物理学的基本单位，源于拉丁语“量”。在量子力学中，它描述了微观粒子能量的最小不可分单元，如光子、电子能级跃迁等。不同于经典物理的连续性，量子世界具有波粒二象性，遵循概率规律而非确定轨迹。当前该词常被引申至“量子计算”与“量子通信”等前沿领域，代表利用量子叠加与纠缠特性突破传统算力瓶颈的技术，是信息科学未来变革的核心驱动力。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 350,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

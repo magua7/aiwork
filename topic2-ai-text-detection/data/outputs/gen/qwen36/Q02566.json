@@ -1,0 +1,13 @@
+{
+ "key": "Q02566",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.85,
+ "ok": true,
+ "content": "模拟电子计算机是一种利用连续变化的物理量（如电压、电流）来模拟求解数学问题的设备。它通过电路中的电阻、电容、运算放大器等元件，建立与实际问题相对应的数学模型，直接对模拟信号进行加、减、乘、除及微积分运算。其特点是运算速度快、并行处理能力强，但精度相对较低且通用性较差，主要用于工程控制、信号处理等特定领域，现已逐渐被高性能数字计算机取代。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04910",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 143.55,
+ "ok": true,
+ "content": "平安普惠那个氧气贷，说白了就是个小贷。主要是平安普惠搞的，针对的是那些有固定收入或者交着社保公积金的人。不用你拿房子车子抵押，纯靠信用，额度通常也就几万块，主打一个快和方便，申请下来放款也快。一般就是用来应付平时花销或者临时周转一下，属于比较典型的小额信贷产品。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 229,
+ "completion_tokens": 78,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

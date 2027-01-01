@@ -1,0 +1,13 @@
+{
+ "key": "Q04980",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 194.98,
+ "ok": true,
+ "content": "输卵管堵塞是女性不孕的常见原因，建议尽快前往正规医院生殖科就诊。首先需通过造影等检查明确堵塞部位与程度。若为轻度粘连，可尝试腹腔镜手术疏通；若堵塞严重或伴有积水，医生可能建议直接进行试管婴儿（IVF）助孕。期间保持良好心态，配合医生制定个性化方案，多数患者仍能顺利孕育。切勿轻信偏方，以免延误治疗时机。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 98,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

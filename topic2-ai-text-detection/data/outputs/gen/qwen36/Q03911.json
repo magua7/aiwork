@@ -1,0 +1,13 @@
+{
+ "key": "Q03911",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 194.97,
+ "ok": true,
+ "content": "观察者模式是一种行为设计模式，定义了对象间的一对多依赖关系。当主题对象（被观察者）状态发生改变时，会自动通知所有注册的观察者对象，使它们能够更新自身状态。该模式实现了目标与观察者之间的松耦合，便于系统扩展。只要新增或移除观察者，无需修改主题代码，符合开闭原则。广泛应用于事件处理系统、发布-订阅机制及 GUI 框架中，提升代码的可维护性和灵活性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

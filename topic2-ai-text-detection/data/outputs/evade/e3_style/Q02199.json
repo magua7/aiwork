@@ -1,0 +1,13 @@
+{
+ "key": "Q02199",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 8.27,
+ "ok": true,
+ "content": "数据采集器（Data Collector），又称手持终端或 PDA，是指用于自动采集、存储和传输数据的电子设备。 它通常集成有条码扫描、RFID 识别、键盘及通信模块。 数据采集器概念的核心在于将物理世界的信息数字化并实时上传至后台系统。 这类设备广泛应用于零售、仓储物流及生产制造领域，用于替代人工记录，提高数据录入效率与准确性，确保业务流程中信息流的快速流转。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 439,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

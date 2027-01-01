@@ -1,0 +1,13 @@
+{
+ "key": "Q04654_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.71,
+ "ok": true,
+ "content": "随机服务系统是研究随机到达的服务请求与有限服务资源之间交互的数学模型，广泛应用于排队论、通信网络和制造系统。其核心要素包括到达过程、服务时间分布、服务台数量及排队规则。系统通过分析顾客等待时间、队列长度等指标，评估服务效率与资源利用率。由于到达和服务具有随机性，该模型借助概率统计方法，优化资源配置，平衡服务成本与客户体验，解决现实中的拥堵与延迟问题。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

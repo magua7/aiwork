@@ -1,0 +1,13 @@
+{
+ "key": "Q01540_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.07,
+ "ok": true,
+ "content": "战争中完全杜绝诈降极难，日军主要靠多重手段甄别。战时往往先收缴武器并将其与主力隔离，装入“装甲监狱”或严密看管的驻地，切断与原部队的联络，再逐步审查忠诚度。长期来看，日军通过经济收买、高官厚禄及种族优越感洗脑来固化伪军依附心理。虽有个别倒戈案例，但多发生在抗战后期日军败局已定时；在此之前，严密的控制体系极大限制了伪军的背叛可能。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 112,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

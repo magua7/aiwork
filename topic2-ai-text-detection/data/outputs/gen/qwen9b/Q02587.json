@@ -1,0 +1,13 @@
+{
+ "key": "Q02587",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.36,
+ "ok": true,
+ "content": "A12 Bionic 是苹果公司于 2019 年推出的首款完全自主研发的 64 位移动处理器，搭载于 iPhone 11 系列。它拥有 6 核 CPU（2 个性能核心 + 4 个能效核心）和 4 核 GPU，采用台积电 7 纳米制程，能效表现卓越。该芯片内置 Neural Engine 神经网络引擎，大幅提升人工智能运算速度，支持超广角镜头、人像模式和实时翻译等功能。A12 Bionic 标志着苹果在移动芯片领域全面摆脱对高通等第三方厂商的依赖，为后续多款机型奠定性能基础，至今仍是能效比极高的经典之作。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 141,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02454",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.82,
+ "ok": true,
+ "content": "虚拟内存是一种内存管理技术，它利用硬盘空间扩展物理内存容量，使程序仿佛拥有比实际物理内存更大的地址空间。系统通过将暂时不用的数据移至磁盘，释放物理内存供当前活跃程序使用，从而实现内存的高效复用。这不仅避免了因物理内存不足导致的程序崩溃，还简化了编程模型，让开发者无需手动管理内存分配，提升了系统的稳定性和多任务处理能力。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 82,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

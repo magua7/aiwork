@@ -1,0 +1,13 @@
+{
+ "key": "Q04437_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 8.24,
+ "ok": true,
+ "content": "单向数据流是前端架构中的一种设计模式，核心原则是数据仅沿单一方向流动，通常是从顶层组件向底层组件传递。这意味着视图直接反映状态，而状态的变化必须通过明确表示的动作（如事件或指令）来触发，严禁在视图中直接修改数据或子组件直接更新父组件状态。这种机制消除了数据变更的不可预测性，使得状态变更过程易于追踪和调试，极大提升了代码的可维护性。典型代表包括React的Redux和Vue的Vuex，它们通过集中化状态管理，确保了应用逻辑的清晰与稳定，避免了复杂项目中常见的状态混乱问题。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 128,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q00724_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.41,
+ "ok": true,
+ "content": "《新白娘子传奇》集神话、爱情与传统美德于一身，情节曲折动人，超越了时代局限。赵雅芝与叶童的极致演绎，塑造了深入人心的经典形象，尤其是女扮男装的巧妙处理，成为影视史上的奇迹。加上罗大佑、吴静娴等创作的优美插曲，旋律朗朗上口，极易引发情感共鸣。这种视听结合的艺术魅力，让几代观众在反复回味中，重温那份纯真与感动，故而历久弥新。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 85,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04056",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.84,
+ "ok": true,
+ "content": "RUP 全称为统一软件开发过程（Rational Unified Process），是一种面向对象的软件开发生命周期模型。它由 Rational 公司开发，后被 IBM 收购，现通常被称为 IBM RUP。RUP 并非简单的过程框架，而是一个完整的软件开发流程，强调以架构为中心、用例驱动，并支持迭代和增量式的开发模式。\n\n其核心特点在于将软件开发划分为四个阶段：初始、细化、构建和转换，每个阶段包含若干迭代。RUP 定义了九个核心工作流，涵盖业务建模、需求、分析与设计、实现、测试、部署、配置管理、项目管理和环境管理。它灵活且可裁剪，适用于各种规模和复杂度的软件项目，旨在提高软件质量并降低开发风险。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 153,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04722_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.62,
+ "ok": true,
+ "content": "罗格斯大学（Rutgers University）拥有众多杰出校友。政界方面，前美国副总统阿格纽、加州州长加文·纽森以及多位国会议员均毕业于此。商界领域，互联网巨头 eBay 的联合创始人皮埃尔·奥米迪亚便是该校计算机专业的毕业生。学术界与艺术界同样群星璀璨，诺贝尔物理学奖得主杰弗里·辛顿（Geoffrey Hinton）曾在此执教并拥有学术背景；此外，著名演员理查德·德莱福斯、作家菲利普·罗斯以及作曲家格什温也曾就读于此。罗格斯大学在科技、政治及人文领域持续产生着深远影响，培养了大量行业领军人物。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 75,
+ "completion_tokens": 144,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

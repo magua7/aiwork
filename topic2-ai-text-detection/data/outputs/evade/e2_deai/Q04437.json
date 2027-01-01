@@ -1,0 +1,13 @@
+{
+ "key": "Q04437",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.29,
+ "ok": true,
+ "content": "跟你说个事儿，单向数据流这玩意儿，说白了就是数据只能顺着一条道走，通常是从父组件传给子组件，绝对不允许子组件反过来直接改父级的数据。这就好比数据都集中在顶层或者那个中央仓库里，子组件就是个“看客”，只负责把数据展示出来，真要改数据，得通过发个动作（Action）让管理器去统一处理，然后再反馈回来更新界面。这么做的好处就是系统没那么乱，耦合度低了，数据流向特别清晰，出了bug也好找，毕竟每一步都明明白白。现在像React、Vuex这些主流框架，骨子里都是这么设计的。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 273,
+ "completion_tokens": 132,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

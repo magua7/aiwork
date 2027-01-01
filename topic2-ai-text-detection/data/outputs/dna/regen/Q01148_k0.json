@@ -1,0 +1,13 @@
+{
+ "key": "Q01148_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.73,
+ "ok": true,
+ "content": "《认知觉醒》让我意识到，真正的成长源于对大脑机制的理解与接纳。它教会我慢下来，用元认知审视情绪与行为，从而摆脱焦虑，建立清晰的长期目标。而《置身事内》则彻底改变了我的世界观，让我看懂了地方财政与中国经济运行的底层逻辑，使我在日常决策中多了一份理性与宏观视野。这两本书一内一外，前者重塑了内心的秩序，后者拓展了认知的边界，让我不再盲从，而是带着自觉去生活与工作。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

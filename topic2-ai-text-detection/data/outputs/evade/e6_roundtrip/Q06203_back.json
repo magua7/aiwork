@@ -1,0 +1,13 @@
+{
+ "key": "Q06203_back",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 47.03,
+ "ok": true,
+ "content": "\n这种状态常常源于\"情感疏离\"或\"依恋创伤\"。长期以来对爱的漠然无响应，会在潜意识里阻断你感受爱的通道——你以为这样可以避免失望，实际上却把拥抱爱的能力关在了门外。可能还因为不熟悉健康的互动模式，或是害怕暴露脆弱就会被伤害。\n\n先从培养自我关怀开始，练习觉察并标记当下的情绪。多留意身边人们自然流露的善意。用写日记或与人倾诉的方式，梳理原生家庭带来的影响。承认自己现在不会去爱，本身就是一种和解。当你逐渐重建安全感时，心门自然会打开。",
+ "reasoning": "\n<think>\n嗯，用户让我把一段英文翻译成自然、口语化的中文，只输出译文。首先，我需要仔细阅读原文，理解每个句子的意思，特别是那些专业术语或者比较复杂的句子结构。比如，“emotional detachment”翻译成“情感剥离”可能不够口语化，应该换成更常见的说法，比如“情感疏离”或者直接说“情绪上 detach 的感觉”。不过用户希望口语化，所以可能更倾向于用日常用语。\n\n接下来，“attachment trauma”这里指的是依恋创伤，可能需要查证一下专业术语的常见译法，比如是否应该译为“依恋创伤”或者“情感创伤”。考虑到读者可能不熟悉专业术语，或许用“情感创伤”更合适，但需要保持准确性。可能需要在两者之间找到平衡，既准确又口语。\n\n然后，“long-term lack of responsiveness may subconsciously block your pathways to receiving love”这句话有点长，翻译时要拆分成更自然的中文，比如“长期以来对爱的漠然无回应，可能会潜意识里阻断你感受爱的通道”。这里要注意“subconsciously”翻译成“潜意识里”是否准确，或者是否需要更口语化的表达，比如“可能在不知不觉中”。\n\n接下来，“you think it prevents disappointment while actually shutting out the ability to embrace affection.” 这里需要传达出表面上的保护其实适得其反，所以可以译为“你以为这样可以避免失望，实际上却把拥抱爱的能力关在了门外。”\n\n然后看第二部分，“The inability to express love might also arise from unfamiliarity with healthy interaction patterns or fear that exposing vulnerability could lead to injury.” 这里可以处理为“也可能因为不熟悉健康的互动模式，或者害怕暴露脆弱会被伤害。”\n\n后面的建议部分，“Start small by cultivating self-care practices,练习识别并标注即时情绪。”需要注意用户要求只输出译文，所以可能需要调整标点，把“练习识别并标注即时情绪”整合进去，比如“先从培养自我关怀开始，练习觉察并标记当下的情绪。”\n\n“Observe how others naturally express kindness in your environment.” 可以翻译为“多留意身边人们自然流露的善意。”\n\n“Use journaling or talk therapy to process the influence of your original family dynamics.” 这里“original family dynamics”指的是原生家庭的影响，所以可以译为“用写日记或与人倾诉的方式，梳理原生家庭带来的影响。”\n\n最后，“Accepting 'I’m not skilled at loving' as a current reality is itself reconciling.” 这里“reconciling”可能需要意译，比如“承认自己现在不会去爱，本身就是一种和解。”\n\n最后一句，“As your sense of security gradually rebuilds, the door to your heart will naturally open.” 可以译为“当你逐渐重建安全感时，心门自然会打开。”\n\n整体需要注意保持口语化，避免过于书面化的表达，同时确保信息准确传达。可能需要多读几遍，调整语句的流畅度，比如使用更自然的连接词，把长句拆成短句，让译文更符合日常说话的习惯。\n\n另外，用户强调只输出译文，不需要其他内容，所以确保没有添加任何解释或额外信息。最后检查一下有没有专业术语需要进一步解释，或者有没有更贴切的表达方式。比如“情感剥离”是否比“情感疏离”更口语，可能需要根据常用程度调整。\n\n总结下来，翻译时要保持自然流畅，同时准确传达原意，避免使用生硬的专业术语，用更易懂的口语表达替代，同时确保逻辑连贯，结构清晰。",
+ "finish_reason": "stop",
+ "prompt_tokens": 170,
+ "completion_tokens": 843,
+ "reasoning_tokens": 721,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

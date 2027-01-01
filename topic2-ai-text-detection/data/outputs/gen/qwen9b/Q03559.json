@@ -1,0 +1,13 @@
+{
+ "key": "Q03559",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.25,
+ "ok": true,
+ "content": "Ruby 是一门动态、解释型的编程语言，以其优雅简洁的语法著称，常被誉为“程序员最快乐的语言”。它由日本 programmer 松本行弘（Matz）于 1995 年创建，核心设计哲学强调代码的可读性与开发效率。Ruby 拥有强大的标准库和丰富的开源生态系统，特别是其 Web 框架 Ruby on Rails，极大地简化了 Web 应用开发流程。凭借灵活的面向对象特性、元编程能力以及与 C、Java 等语言的互操作性，Ruby 在快速原型开发、自动化运维及脚本编写等领域广泛应用，深受开发者喜爱。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 123,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

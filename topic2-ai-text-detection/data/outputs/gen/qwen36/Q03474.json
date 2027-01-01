@@ -1,0 +1,13 @@
+{
+ "key": "Q03474",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.35,
+ "ok": true,
+ "content": "SPI（Serial Peripheral Interface）是一种高速、全双工、同步的串行通信总线协议，主要用于嵌入式系统中微控制器与外围设备之间的短距离通信。它通常由四根信号线组成：串行时钟线（SCLK）、主机输出从机输入线（MOSI）、主机输入从机输出线（MISO）以及片选线（CS/SS）。SPI 采用主从架构，通过片选信号选择特定的从设备进行通信，无需地址寻址，因此配置简单且数据传输速率高。由于其硬件开销少、速度快的特点，SPI 广泛应用于闪存、ADC、LCD 显示屏及各类传感器与主控芯片的数据交互场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 138,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

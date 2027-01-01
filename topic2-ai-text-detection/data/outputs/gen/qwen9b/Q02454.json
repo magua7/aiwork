@@ -1,0 +1,13 @@
+{
+ "key": "Q02454",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.47,
+ "ok": true,
+ "content": "虚拟内存是操作系统利用硬盘空间模拟扩展物理内存的技术。它允许程序使用超出实际物理 RAM 容量的地址空间，将不常用的数据暂时交换到硬盘上的“页面文件”中，仅在需要时再调入内存。这既缓解了物理内存不足的限制，又实现了多任务并发执行，让系统能运行比硬件容量更大的程序，同时通过地址映射机制隔离各进程空间，提升安全性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

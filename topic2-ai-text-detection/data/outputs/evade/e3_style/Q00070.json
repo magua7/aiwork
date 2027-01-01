@@ -1,0 +1,13 @@
+{
+ "key": "Q00070",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.62,
+ "ok": true,
+ "content": "这个问题很扎心，我也要参合一脚。让我们想想，“根治”的标准是什么？在我们说“根治口腔溃疡”，可能包含以下内容：时间。毫无疑问，时间越久的老毛病越难彻底断根。偶尔发作的浅表性溃疡通常一周自愈，那反复发作的复发性阿弗他溃疡呢？21 世纪以后的免疫疗法呢？现代医学能像保罗·巴奇加卢皮笔下的主角那样，彻底消灭体内的异常免疫反应吗？目前看来，我们只能学会和它共存。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 382,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

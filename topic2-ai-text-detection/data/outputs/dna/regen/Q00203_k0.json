@@ -1,0 +1,13 @@
+{
+ "key": "Q00203_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.4,
+ "ok": true,
+ "content": "该UP主的言论存在明显的逻辑谬误与情绪化倾向。首先，“入正门槛高”是个伪命题，宝可梦系列作品丰富，从经典GBA版到入门级《Let's Go!皮卡丘/伊布》，价格亲民且易上手。将“喜欢氪金抽卡手游”等同于“尊重正版”，是典型的偷换概念，混淆了商业消费与知识产权保护的界限。其次，刻意制造主机玩家与手游玩家的对立，通过贬低小众群体来博取眼球，严重缺乏客观性。这种制造焦虑、煽动对立的内容，不仅无助于推广IP，反而损害了玩家群体间的和谐信任。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 89,
+ "completion_tokens": 136,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

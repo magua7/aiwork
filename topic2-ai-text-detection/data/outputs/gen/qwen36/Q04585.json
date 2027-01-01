@@ -1,0 +1,13 @@
+{
+ "key": "Q04585",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 10.93,
+ "ok": true,
+ "content": "IMS（IP多媒体子系统）是一种基于IP网络的多媒体通信架构标准，旨在通过分组交换网络提供语音、视频和数据服务。它利用SIP协议实现用户注册、会话建立及路由，兼容传统电信网络与互联网。IMS支持VoLTE、即时消息和多方会议等功能，确保服务质量与安全认证，是现代移动通信网络演进的核心基础，实现了固定与移动网络的融合统一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

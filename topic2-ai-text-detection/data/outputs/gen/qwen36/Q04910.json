@@ -1,0 +1,13 @@
+{
+ "key": "Q04910",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 184.14,
+ "ok": true,
+ "content": "平安普惠氧气贷属于小额贷款产品。它由平安普惠提供，主要面向有稳定收入或社保公积金缴纳记录的个人用户，提供小额、短期的信用借款服务。该产品通常无需抵押担保，额度一般在数万元以内，具有申请便捷、放款速度快等特点，旨在满足用户日常消费或临时资金周转需求，是典型的小额信贷业务。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 73,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03086",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.47,
+ "ok": true,
+ "content": "5D 电影是在 3D 立体视觉的基础上，增加了动感座椅的机械运动、环境特效（如风、雨、雾、雪花、气味）以及震动、喷水等物理反馈，从而营造出全方位的沉浸式体验。观众不仅能看到立体影像，身体还会随着剧情起伏而晃动，甚至感受到天气变化或爆炸冲击。这种技术打破了银幕与现实的界限，让观影者身临其境地参与故事，广泛应用于主题公园游乐设施和高端商业影院，极大地提升了娱乐的互动性与逼真度。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

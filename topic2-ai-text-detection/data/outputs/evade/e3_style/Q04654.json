@@ -1,0 +1,13 @@
+{
+ "key": "Q04654",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 185.4,
+ "ok": true,
+ "content": "随机服务系统，是指服务时间或到达时间中包含随机变量的系统。与之相对的是定长服务系统，后者处理时间和间隔是固定且可预测的。随机服务系统广泛存在于现实世界，如银行排队、电话交换和计算机网络流量控制等场景。这类系统的分析通常需要借助概率论和排队论，因为随机波动会导致系统拥堵或性能波动，难以用确定性公式直接求解。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 323,
+ "completion_tokens": 83,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

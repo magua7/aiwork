@@ -1,0 +1,31 @@
+.env
+*.key
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.gguf
+*.safetensors
+*.bin
+# 模型目录：只保留几个很小的检测器权重，小模型 MiniZH 与向量缓存不入库（可按附录重训 / 重建）
+models/*
+!models/ngram_svm.pkl
+!models/style_lr.pkl
+!models/embed_lr.pkl
+!models/style_stats.json
+.cache/
+*.log
+*.err
+*.tmp
+.DS_Store
+Thumbs.db
+# HC3 原始下载文件（21.7 MB）不入库，用 python -m src.data_hc3 重新下载；整理后的配对数据在 data/processed
+data/raw/*.jsonl
+# 报告自查用的页面渲染图
+report/_pages/
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+*.xdv

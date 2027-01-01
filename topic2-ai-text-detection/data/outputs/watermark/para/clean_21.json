@@ -1,0 +1,13 @@
+{
+ "key": "clean_21",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.76,
+ "ok": true,
+ "content": "脑部健康可适当借助精神调节辅助，或针对某些疾病表现进行干预，无需盲目依赖特定药物或过度指向治疗方案。通过合理的生活调理、早期发现与定期检查，有助于缓解症状并避免病情恶化。保持良好心态、注意防晒、减少压力，同时关注身体发出的信号，及时就医评估。若出现明显不适或功能异常，建议尽早寻求专业医生指导，选择合适的治疗方式。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 140,
+ "completion_tokens": 83,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

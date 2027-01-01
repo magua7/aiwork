@@ -1,0 +1,13 @@
+{
+ "key": "Q03663",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.21,
+ "ok": true,
+ "content": "802.1X 是一种基于端口的网络接入控制协议，主要用于在局域网中提供安全的用户认证机制。它通过客户端、接入设备（如交换机或无线接入点）和认证服务器（通常为 RADIUS 服务器）三者协作，确保只有授权用户才能访问网络资源。在认证通过前，端口仅允许认证流量通过，阻止其他数据交互；一旦认证成功，端口即开放正常通信。该协议广泛应用于企业 Wi-Fi 和有线网络，有效防止非法接入，保障网络安全，是构建零信任网络架构的重要基础技术之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 85,
+ "completion_tokens": 118,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

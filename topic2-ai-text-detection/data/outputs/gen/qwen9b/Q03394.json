@@ -1,0 +1,13 @@
+{
+ "key": "Q03394",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.17,
+ "ok": true,
+ "content": "无线针孔摄像头是一种体积极小、外观伪装性强（常伪装成插座、路由器或日常用品）的无线监控设备。它利用微型镜头和内置无线模块，无需连接网线即可传输视频信号，通常支持 WiFi 或蓝牙连接手机 APP 实时查看。因其隐蔽性高、取证难度大，常被用于非法偷拍，属于严重侵犯隐私的违禁物品，个人购买或使用均属违法行为。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

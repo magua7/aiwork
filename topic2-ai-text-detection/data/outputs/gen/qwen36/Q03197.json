@@ -1,0 +1,13 @@
+{
+ "key": "Q03197",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.77,
+ "ok": true,
+ "content": "LVDS（低压差分信号）是一种高速数据传输技术，主要用于减少电磁干扰并降低功耗。它通过两根导线传输差分信号，利用较小的电压摆幅（约350mV）实现高速率通信，具有抗噪能力强、功耗低、布线简单等优势。LVDS广泛应用于显示器接口、数据中心、汽车电子及医疗设备等领域，是连接显示面板与控制器、实现高速数据传输的关键技术。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 85,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

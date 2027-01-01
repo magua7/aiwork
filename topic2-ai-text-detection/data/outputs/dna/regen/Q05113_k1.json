@@ -1,0 +1,13 @@
+{
+ "key": "Q05113_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.04,
+ "ok": true,
+ "content": "治疗早泄需先明确病因，建议前往正规医院男科或泌尿外科就诊。目前主流方法包括：一是行为疗法，如动停训练；二是药物治疗，常用选择性5-羟色胺再摄取抑制剂（如达泊西汀），需在医生指导下使用；三是心理疏导，缓解焦虑。关于阴茎尺寸，多数情况下属正常范围，无需过度担忧，通过自信建立和技巧提升可改善性生活质量。切勿盲目相信偏方或服用不明药物，以免延误病情或损伤健康。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 95,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

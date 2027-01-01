@@ -1,0 +1,13 @@
+{
+ "key": "Q03269",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.3,
+ "ok": true,
+ "content": "App 开发是指利用编程语言和工具创建应用程序的全过程。它涵盖从需求分析、界面设计、后端逻辑编写到测试部署的多个环节。开发者需掌握如 Java、Swift 或 Kotlin 等语言，构建功能各异的手机或平板软件。这不仅涉及代码编写，还需考虑用户体验、性能优化及跨平台兼容性，最终将创意转化为可在应用商店发布的实用工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

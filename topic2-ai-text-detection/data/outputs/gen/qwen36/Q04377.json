@@ -1,0 +1,13 @@
+{
+ "key": "Q04377",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.17,
+ "ok": true,
+ "content": "不可用性指系统或服务在需要时无法提供预期功能或性能的状态。它通常由硬件故障、软件缺陷、网络中断或恶意攻击导致，表现为服务中断、响应延迟或数据不可访问。在信息科学中，不可用性是衡量系统可靠性的关键反面指标，直接关联到可用性。降低不可用性需通过冗余设计、容错机制及快速恢复策略，以确保业务连续性和用户体验。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 88,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

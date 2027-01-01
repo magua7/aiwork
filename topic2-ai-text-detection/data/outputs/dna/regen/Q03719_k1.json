@@ -1,0 +1,13 @@
+{
+ "key": "Q03719_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.26,
+ "ok": true,
+ "content": "CAM（Class Activation Mapping，类激活映射）是一种用于可视化深度卷积神经网络决策依据的技术。它通过在特征图上定位对特定分类结果贡献最大的区域，生成热力图以高亮图像中的关键识别部分。在模型解释性方面，CAM帮助研究人员理解网络“关注”何处，从而验证模型是否依据正确的语义特征进行分类，而非依赖虚假的相关性。尽管早期CAM对网络结构有特定要求，后续衍生的Grad-CAM等方法放宽了这一限制，使其成为可解释人工智能领域的重要工具，广泛用于辅助医疗影像诊断、自动驾驶感知验证等对安全性要求极高的场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 123,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

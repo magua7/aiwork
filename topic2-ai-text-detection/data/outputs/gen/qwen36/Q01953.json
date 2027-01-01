@@ -1,0 +1,13 @@
+{
+ "key": "Q01953",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.67,
+ "ok": true,
+ "content": "女生入行健身教练，首推考取权威证书，如国职（NSCA、ACE等国际认证含金量更高），这是入行的硬门槛。建议先系统学习运动解剖、生理及营养学基础，弥补理论短板。鉴于女性优势，可侧重普拉提、瑜伽或女性专项塑形领域，这些细分赛道市场需求大且竞争相对较小。初期建议在大型连锁健身房积累经验，积累会员资源并打磨授课技巧。同时，利用社交媒体展示专业形象与个人蜕变，打造个人IP，这将极大提升你的职业竞争力和获客能力。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 90,
+ "completion_tokens": 115,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

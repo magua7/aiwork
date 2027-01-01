@@ -1,0 +1,13 @@
+{
+ "key": "Q05922",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.7,
+ "ok": true,
+ "content": "心理咨询确实能显著改善生活质量，但它不是魔法，而是一场自我成长的旅程。通过专业引导，你能更清晰地觉察情绪根源，打破重复的负面行为模式，学会健康的沟通与应对压力技巧。这种改变并非一蹴而就，需要咨询师的协助与你的主动实践。当内心冲突得以化解，自我认知更加完整时，你便能在关系、职业及日常生活中重获掌控感，从而构建更充实、和谐的人生。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

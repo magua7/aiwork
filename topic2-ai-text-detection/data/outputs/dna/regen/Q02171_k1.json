@@ -1,0 +1,13 @@
+{
+ "key": "Q02171_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.28,
+ "ok": true,
+ "content": "Quantum通常译为“量子”，指微观物理系统中能量的最小不可分割单位。在计算机领域，它对应量子力学原理，量子计算机利用量子比特（Qubit）的叠加态和纠缠态，实现并行计算。相较于传统经典计算机的二进制逻辑，量子计算能高效解决特定复杂问题，如药物分子模拟、密码破译及优化决策，代表着未来计算技术的突破性发展方向。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 83,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

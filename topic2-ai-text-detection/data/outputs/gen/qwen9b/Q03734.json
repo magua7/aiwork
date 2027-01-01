@@ -1,0 +1,13 @@
+{
+ "key": "Q03734",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.56,
+ "ok": true,
+ "content": "下载软件是指将互联网上的应用程序从服务器传输到本地计算机的过程。用户通过浏览器或专用工具点击链接，获取安装包文件（如.exe或.apk）。下载完成后，需运行该文件并按照提示安装，即可在设备上使用软件的功能。此过程是获取数字资源的基础步骤，广泛应用于办公、娱乐及学习等场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 70,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

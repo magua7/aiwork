@@ -1,0 +1,13 @@
+{
+ "key": "Q03269",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.97,
+ "ok": true,
+ "content": "App开发，即应用程序开发，是指利用编程语言和开发工具，为智能手机、平板等移动设备创建软件的过程。它主要分为原生开发（针对特定系统如iOS或Android）和跨平台开发（一套代码适配多系统）。开发者需经过需求分析、UI设计、编程实现及测试发布等阶段，最终产出用户可安装使用的移动应用，以满足特定功能需求或商业目标。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 83,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "clean_9",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.28,
+ "ok": true,
+ "content": "通过电子邮件发送数据包时，系统会由分布式计算机自动识别并路由，逐步推动数据抵达接收端。在这一过程中，各节点不断交换线路信息，从而确保传输的稳定性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 84,
+ "completion_tokens": 39,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

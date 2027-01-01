@@ -1,0 +1,13 @@
+{
+ "key": "Q04981_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.44,
+ "ok": true,
+ "content": "月经周期在21至35天之间波动，如25天、28天或30天，均属于正常的生理范围，并非闭经或更年期的先兆。只要周期相对规律且伴有正常排卵，就说明卵巢功能良好。更年期的早晚主要受遗传、营养、健康状况等因素影响，与正常范围内的周期长短无直接关联。因此，无需因周期在正常区间内变动而过度焦虑，保持健康生活方式即可。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 121,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

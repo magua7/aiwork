@@ -1,0 +1,13 @@
+{
+ "key": "Q00022",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.92,
+ "ok": true,
+ "content": "这种情况通常并非特定疾病，而是常见的生理现象或卫生问题。最可能是包皮垢，由皮脂腺分泌物和脱落细胞积聚形成，多见于包皮过长者。若伴有红肿、瘙痒或疼痛，可能是念珠菌性龟头炎或细菌感染。此外，珍珠状阴茎丘疹也是良性的白色小突起，无需治疗。建议保持局部清洁干燥，若症状持续或加重，应及时就医确诊，切勿自行用药。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 89,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

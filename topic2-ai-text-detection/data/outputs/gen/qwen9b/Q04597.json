@@ -1,0 +1,13 @@
+{
+ "key": "Q04597",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.51,
+ "ok": true,
+ "content": "算法逻辑图是利用图形符号直观描述算法执行流程的图表。它通过起止框、处理框、判断框等标准符号，清晰展现数据的输入、处理、判断及输出过程。这种图形化表达将抽象的逻辑步骤转化为可视化的路径，便于开发者理解程序结构、发现逻辑漏洞，是编写代码前进行设计验证的重要工具，能显著提高算法设计的准确性与效率。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

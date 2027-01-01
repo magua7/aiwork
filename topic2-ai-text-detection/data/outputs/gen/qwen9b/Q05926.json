@@ -1,0 +1,13 @@
+{
+ "key": "Q05926",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.86,
+ "ok": true,
+ "content": "这种体验令人痛苦且困惑。严厉的攻击可能源于咨询师试图通过强烈冲击打破你的防御，但这极易造成二次伤害。建议你暂时停止咨询，优先照顾自己的情绪安全。可以联系该机构的督导或负责人，客观描述当时的情况并寻求第三方评估。若该行为持续或造成严重创伤，考虑更换一位风格更温和、以建立信任为优先的咨询师，你的感受与舒适度才是治疗的基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 72,
+ "completion_tokens": 85,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

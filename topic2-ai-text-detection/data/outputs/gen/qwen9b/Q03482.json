@@ -1,0 +1,13 @@
+{
+ "key": "Q03482",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.95,
+ "ok": true,
+ "content": "子网掩码是用于标识 IP 地址中网络部分和主机部分的二进制数值。它由连续的 1（代表网络位）和连续的 0（代表主机位）组成，通常用点分十进制表示，如 255.255.255.0。通过子网掩码，网络设备能判断目标 IP 是否在同一局域网内，从而决定是直接通信还是请求路由器转发，是实现网络分段和高效寻址的关键工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

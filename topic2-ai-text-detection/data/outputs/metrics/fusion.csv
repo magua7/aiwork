@@ -1,0 +1,2 @@
+model,auroc,n,tpr5,weights
+逻辑回归融合,0.9992735574927356,439,0.9954337899543378,"{""ngram_svm"": 1.456, ""style_lr"": 1.212, ""embed_lr"": 0.242, ""ppl_bits"": -0.612, ""burst"": 0.003, ""binoculars"": -0.024, ""judge9b"": -0.04, ""dna_ngram"": 1.185, ""dna_embed"": 0.647}"

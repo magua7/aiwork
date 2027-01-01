@@ -1,0 +1,13 @@
+{
+ "key": "Q02116_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.85,
+ "ok": true,
+ "content": "Intel处理器，即英特尔公司设计的中央处理器（CPU），是全球最广泛使用的微处理器之一。它基于x86架构，广泛应用于个人电脑、服务器及数据中心，提供强大的计算能力和极高的稳定性。其常见系列包括Core（酷睿）、Xeon（至强）和Pentium（奔腾）等。凭借先进的制造工艺和持续的技术创新，Intel处理器在性能、能效和兼容性方面始终处于行业领先地位，是构建现代数字生态的核心硬件基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03194",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.93,
+ "ok": true,
+ "content": "极限编程（Extreme Programming，简称 XP）是一种轻量级的软件开发方法论，属于敏捷开发的代表实践之一。它由肯特·贝克等人提出，核心在于通过高频反馈和持续改进来应对需求变化。XP 强调五项核心价值观：沟通、简单、反馈、勇气和尊重。其关键实践包括结对编程、测试驱动开发、持续集成、重构和小版本发布。这种方法旨在提高代码质量，降低维护成本，并快速响应客户需求，特别适合需求不明确或变化频繁的项目场景，帮助团队在压力下高效交付高质量软件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 111,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

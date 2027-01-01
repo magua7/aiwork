@@ -1,0 +1,13 @@
+{
+ "key": "Q03272",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.66,
+ "ok": true,
+ "content": "443端口是TCP/IP网络中用于HTTPS（Hyper Text Transfer Protocol Secure）服务的默认端口。它通过SSL/TLS协议对HTTP通信进行加密，确保数据在客户端与服务器之间传输时的机密性和完整性，防止窃听或篡改。相比未加密的80端口，443端口广泛应用于安全性要求较高的场景，如在线银行、电商购物及隐私敏感的数据交互，是现代互联网安全通信的重要基石。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

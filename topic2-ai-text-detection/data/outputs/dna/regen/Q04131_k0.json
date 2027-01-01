@@ -1,0 +1,13 @@
+{
+ "key": "Q04131_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.33,
+ "ok": true,
+ "content": "超长指令字（VLIW）是一种并行处理架构，其核心在于将指令并行性的发现交由编译器而非硬件完成。在 VLIW 架构中，指令字由多个独立的短指令紧凑拼接而成，每条短指令可控制不同的执行单元。这种设计简化了硬件结构，减少了控制逻辑开销，从而提高处理效率。但它严重依赖编译器的优化能力，要求编译器能在编译阶段静态地调度指令，并解决依赖关系和数据冲突，以确保并行执行的正确性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

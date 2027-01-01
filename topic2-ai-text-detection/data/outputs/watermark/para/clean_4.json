@@ -1,0 +1,13 @@
+{
+ "key": "clean_4",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 0.62,
+ "ok": true,
+ "content": "。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 39,
+ "completion_tokens": 1,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04740",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.02,
+ "ok": true,
+ "content": "第二届大陆会议于1776年通过了具有划时代意义的《独立宣言》，正式宣告北美十三个殖民地脱离英国统治，成立独立的美利坚合众国。此外，会议还通过了《邦联条例》，确立了初期松散的国家联盟体制，并决定组建大陆军，任命乔治·华盛顿为总司令，以领导反抗英国殖民统治的独立战争。这些决议奠定了美国建国及独立战争胜利的基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 89,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

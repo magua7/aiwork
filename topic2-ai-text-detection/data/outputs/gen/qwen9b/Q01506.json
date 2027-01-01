@@ -1,0 +1,13 @@
+{
+ "key": "Q01506",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.86,
+ "ok": true,
+ "content": "LiquidPiston 方案通过物理分离油气、引入多孔介质和独立点火系统，确实从原理上规避了传统转子发动机油耗高、排放差及机油污染燃烧室的顽疾。其分层燃烧技术能显著降低氮氧化物，而循环油浴润滑则避免了传统旁通系统的复杂性。然而，这更多是一种针对转子特性的“针对性改良”，而非根本性重构。它保留了转子结构紧凑、平顺性好的优势，但并未改变其热力学效率上限。因此，它更适合作为高性能或特殊用途的补充方案，而非彻底颠覆内燃机格局的终极解法。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 126,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

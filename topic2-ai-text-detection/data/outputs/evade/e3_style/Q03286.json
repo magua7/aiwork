@@ -1,0 +1,13 @@
+{
+ "key": "Q03286",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.11,
+ "ok": true,
+ "content": "电子元件（Electronic Component）是用以构成电子电路、实现特定功能的基本物理器件。在电路构建上，它依据半导体、导体或绝缘体等材料的物理特性，利用电流、电压、磁场等控制信号来执行放大、开关、滤波、振荡或存储数据等操作：它具有现代电子技术的通用模块特征，每种器件有其特定的伏安特性曲线，每个引脚承担固定的电连接功能，具备明确的额定参数及封装形式等。同时还具有对电信号进行线性或非线性处理功能、及适应高频、高温、高湿等极端环境变化等特点。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 355,
+ "completion_tokens": 120,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

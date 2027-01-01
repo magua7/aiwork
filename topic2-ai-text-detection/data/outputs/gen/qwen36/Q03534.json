@@ -1,0 +1,13 @@
+{
+ "key": "Q03534",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.5,
+ "ok": true,
+ "content": "Modem，中文称为调制解调器，俗称“猫”，是一种用于在数字信号与模拟信号之间进行相互转换的通信设备。在数据传输过程中，计算机产生的数字信号无法直接在传统的电话线等模拟信道中传输，Modem 负责将这些数字信号“调制”为模拟信号以便发送；接收端则通过“解调”将模拟信号还原为数字信号供计算机处理。它是早期互联网接入的关键硬件，随着技术发展，如今宽带接入常使用光猫或集成在网络接口中的调制功能，但其核心转换原理依然沿用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 116,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

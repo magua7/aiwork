@@ -1,0 +1,13 @@
+{
+ "key": "Q03035",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.82,
+ "ok": true,
+ "content": "多线程是指在一个程序内部同时运行多个执行线程的技术。它共享同一进程的内存空间，通过 CPU 的时间片轮转或硬件多核并行，让程序的各个任务看起来是“同时”进行的。相比单线程，多线程能显著提高 CPU 利用率，尤其在处理网络请求、文件读写等 I/O 密集型任务时，能让程序在等待数据时继续处理其他逻辑。常见于 Web 服务器、游戏引擎及图形界面软件中，但需注意处理线程间的数据竞争与同步问题，以避免程序崩溃或数据错误。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 112,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

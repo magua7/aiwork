@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_14",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.61,
+ "ok": true,
+ "content": "文中介绍了通过同步来实现该项目标准所具备的初始特性，并设定了在不同速率下均能达到的速度上限。其同行中包含了由三流终端提供的多种示例，这些终端能够完成程序协议、数据结构的传输，并负责数据的发送与接收，确保流能顺畅运行，最终达成 R3% 的速率标准。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 92,
+ "completion_tokens": 72,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

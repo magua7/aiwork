@@ -1,0 +1,13 @@
+{
+ "key": "Q04363",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.85,
+ "ok": true,
+ "content": "亚洲蜂窝卫星系统是指专为亚洲及太平洋地区设计的移动通信卫星网络，旨在提供与地面蜂窝网络无缝衔接的宽带服务。它通过低地球轨道卫星星座，覆盖偏远地区及海空区域，解决地面基站难以触及的信号盲区问题。该系统支持高速数据传输、语音通信及物联网应用，是填补全球数字鸿沟、提升区域通信基础设施韧性的重要技术方案。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 78,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

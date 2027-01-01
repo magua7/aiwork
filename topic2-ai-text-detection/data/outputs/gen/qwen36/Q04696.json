@@ -1,0 +1,13 @@
+{
+ "key": "Q04696",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.02,
+ "ok": true,
+ "content": "刘军并非特指某一位全球知名的单一公众人物，因此其毕业院校需根据具体身份确定。在常见语境下，若指代某位特定领域的专家或公众人物，信息可能有所不同。例如，若指某位特定学者或艺人，需结合其公开简历确认。由于“刘军”为常见姓名，若无更多背景信息（如职业、地区或成就），无法准确判断所指何人。建议提供更详细的身份描述，以便获取精确的毕业院校信息。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

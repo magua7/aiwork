@@ -1,0 +1,13 @@
+{
+ "key": "Q05385_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.61,
+ "ok": true,
+ "content": "根据世界卫生组织（WHO）第五版标准，弱精症主要看前向运动精子（PR）比例。轻度弱精指PR在25%-32%之间，重度则低于25%（或总活力低于40%）。通常情况下，精子活力低下往往没有明显外在症状，患者多无明显不适感，常因长期未避孕且未受孕，经精液常规检查才发现。治疗期间需定期复查，改善生活习惯，如戒烟酒、避免久坐和高温环境，配合药物调理以促进精子活力恢复。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 123,
+ "completion_tokens": 112,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

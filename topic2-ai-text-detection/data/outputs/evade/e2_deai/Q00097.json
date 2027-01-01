@@ -1,0 +1,13 @@
+{
+ "key": "Q00097",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.71,
+ "ok": true,
+ "content": "把PDF转成TXT这事儿，看你想图省事还是图靠谱。要是文件不敏感、字数也不多，直接上Smallpdf或者I Love PDF这种在线工具最方便，上传完等个几秒就能下载，不用安装任何软件。不过得提醒一句，如果是私密文件，别随便往网上传，小心泄露。要是想稳妥点，手头有Adobe Acrobat Pro或者WPS的话，直接用它们的导出功能选纯文本，排版保留得比在线工具好不少。特别要注意那种扫描版PDF，里面其实是图片，这时候得先搞OCR识别，不然转出来就是空的或者乱码。推荐用ABBYY FineReader，识别准；或者懒得装软件的话，百度AI开放平台也有免费的OCR接口，跑完文字提取出来，最后存成.txt就搞定了。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 282,
+ "completion_tokens": 167,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

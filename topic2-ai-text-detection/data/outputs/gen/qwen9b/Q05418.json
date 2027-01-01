@@ -1,0 +1,13 @@
+{
+ "key": "Q05418",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.36,
+ "ok": true,
+ "content": "补钙能促进骨骼和牙齿发育，增强骨密度，预防佝偻病及骨质疏松，还能维持神经肌肉正常兴奋性，缓解抽筋。但孩子哭闹、厌食未必是缺钙，更常见原因包括缺锌、积食、出牙不适或情绪问题。盲目补钙不仅无益，还可能引起便秘、厌食。建议先观察孩子睡眠、出汗及囟门闭合情况，必要时去医院检测微量元素，遵医嘱补充，切勿自行盲目用药。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 85,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

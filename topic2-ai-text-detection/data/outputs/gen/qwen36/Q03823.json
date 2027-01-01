@@ -1,0 +1,13 @@
+{
+ "key": "Q03823",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.44,
+ "ok": true,
+ "content": "主频，即时钟频率，是衡量CPU运算速度的重要指标，指CPU内核工作的时钟频率，单位通常为赫兹（Hz）或吉赫兹（GHz）。它代表CPU在每秒钟内发出的脉冲信号数量。理论上，主频越高，CPU每秒能执行的指令周期越多，运行速度越快。然而，主频并非决定性能的唯一因素，架构设计、缓存大小、核心数量及制造工艺等同样关键。例如，不同架构的处理器即使主频相同，实际性能也可能差异巨大。因此，评价CPU性能需综合考量多项指标，而不能仅凭主频高低判断。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 127,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

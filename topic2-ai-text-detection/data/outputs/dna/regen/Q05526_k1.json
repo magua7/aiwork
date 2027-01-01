@@ -1,0 +1,13 @@
+{
+ "key": "Q05526_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.0,
+ "ok": true,
+ "content": "感情虽无罪，但婚姻有契约。他虽不幸福，但这并非你介入的理由，更不应是你牺牲原则的借口。此时的“同情”容易掩盖风险，一旦越界，你不仅难获真正尊重，更可能陷入更复杂的道德困境与情感漩涡。请保持清醒，将这份好感转化为默默的祝福或拉开距离的努力。真正的爱包含克制与成全，爱护自己的名声与未来，远比一段充满隐患的纠缠更有价值。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 77,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

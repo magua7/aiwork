@@ -1,0 +1,13 @@
+{
+ "key": "Q01806",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.25,
+ "ok": true,
+ "content": "CBD商铺还可引入精品咖啡与轻食吧，满足白领高效社交与休憩需求；健身工作室或瑜伽馆契合职场人士健康管理；精品书店或文创集合店提供精神慰藉与礼品选择；干洗店、自助洗衣房解决商务人士衣物护理痛点；美容美甲店及快剪理发店满足日常形象打理；此外，宠物寄养或宠物友好空间也能吸引携带宠物的年轻从业者。这些业态精准填补办公场景下的生活与服务缺口，形成互补生态。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 91,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

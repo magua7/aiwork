@@ -1,0 +1,13 @@
+{
+ "key": "Q05385",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 67.14,
+ "ok": true,
+ "content": "\nAsthenospermia is primarily classified based on sperm forward motility (PR) and total motility (PR + NP). Mild cases are defined by PR between 10-25%, while severe cases involve PR below 10%. Clinically, patients typically remain asymptomatic, often discovering their condition during infertility evaluations. Some may exhibit associated symptoms such as diminished libido, erectile dysfunction, testicular discomfort, or dragging sensations. Given significant individual variability, symptom-based self-assessment of病情 severity is inappropriate. We strongly recommend regular semen analysis combined with clinical follow-ups, and that treatment adjustments should only be made under medical supervision. Discontinuing medications independently without professional guidance remains strictly discouraged.",
+ "reasoning": "\n<think>\n好的，我需要把这段关于弱精症的中文翻译成地道自然的英文。首先，通读一遍原文，理解整体内容和专业术语。原文主要讲弱精症的分型依据、临床表现和诊疗建议。\n\n首先，确定专业术语的准确翻译。\"弱精症\"通常译为 \"asthenospermia\"，这是医学上的标准术语。接下来，\"精子前向运动能力（PR）\" 是 \"精子前向运动能力\"对应的英文是 \"forward motility of spermatozoa (PR)\"。\"总活力（PR+NP）\"这里的NP可能指非前向运动，所以翻译成 \"total motility (PR + NP)\" 是合适的。\n\n接下来是分型：轻度弱精指PR在10%-25%之间，这里需要注意英文中百分比的表达方式，通常用 \"10-25%\"。而重度则低于10%，翻译为 \"severe asthenospermia is characterized by PR <10%\".\n\n然后描述临床表现，患者多无明显自觉症状，常因不育就诊。这里的“无明显自觉症状”可以译为 \"often asymptomatic with no noticeable self-reported symptoms\"，而“因不育就诊”用 \"presented for evaluation of infertility\" 更自然。\n\n部分患者可能有性欲减退、勃起功能障碍或睾丸隐痛、坠胀感。这里需要注意术语的准确性：\"性欲减退\"是 \"reduced libido\"，\"勃起功能障碍\"是 \"erectile dysfunction (ED)\"，\"睾丸隐痛、坠胀感\"可以译为 \"testicular discomfort or a dragging sensation\"。需要确保这些医学术语正确，同时保持句子流畅。\n\n最后一段是建议，提到个体差异大，不能仅凭感觉判断病情，建议定期复查精液常规，结合医生指导调整方案，切勿自行停药。这里要注意建议部分的语气，用 \"it is imperative\" 强调必要性，\"regular semen analysis\" 指定期精液检查，\"adjust treatment plans under medical supervision\" 是在医生指导下调整方案，\"self-medication\" 自行停药或滥用药物。\n\n整体结构要保持逻辑清晰，先分型，再症状，最后建议。需要注意句子的连接和流畅性，避免直译导致生硬。比如“临床上，患者多无明显自觉症状”可以处理成 \"Clinically, patients often experience no noticeable symptoms\"，这样更符合英文表达习惯。\n\n另外，检查是否有重复或冗余的信息，比如“弱精症主要依据”和“划分”在英文中可以用 \"is primarily classified based on...\" 来简洁表达。还有“切勿自行停药”中的“自行停药”可能需要更准确的翻译，如 \"discontinuing medication on their own\" 会更明确。\n\n最后，通读译文确保专业术语准确，语句通顺自然，没有语法错误。比如确认“PR”和“NP”在上下文中是否需要全称，但根据医学惯例，首次出现时可能需要全称加括号缩写，但原文中已经给出，所以可以直接使用缩写。例如，\"sperm forward motility (PR)\" 和 \"non-random motility (NP)\" 是否需要进一步解释，但考虑到目标读者可能是医学专业人士，可能不需要展开。\n\n总结一下，翻译时要保持专业性的同时，让英文读起来流畅自然，注意术语准确性和句子结构的调整。",
+ "finish_reason": "stop",
+ "prompt_tokens": 125,
+ "completion_tokens": 832,
+ "reasoning_tokens": 695,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q06030",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 41.91,
+ "ok": true,
+ "content": "\nFeeling exploited can be tormenting, but please hold off on self-rejection first. Negative emotions tend to amplify distorted perceptions when work dissatisfaction arises.冷静梳理试试这两步：If it's unclear job boundaries issue, communicate formally to establish clear expectations; if it involves supervisors' unfair treatment, evaluate how this experience could potentially strengthen your resume's value proposition. If constant self-doubt and burnout persist without resolution, updating your resume and exploring new opportunities might be more pragmatic. Ultimately, remember your职业 worth isn't confined to one position, and nurturing professional passion remains equally vital.",
+ "reasoning": "\n<think>\n嗯，用户让我把一段中文翻译成地道自然的英文，而且只输出译文。首先，我需要仔细理解原文的意思。原文主要讲的是当一个人感到被利用时，如何处理情绪，分析问题，以及可能的解决方案。里面提到了几个关键点：煎熬的感觉、不要否定自己、情绪放大负面认知、区分职责不清和领导不公、沟通或评估简历价值、考虑离职、以及保护职业热情的重要性。\n\n接下来，我要确保翻译准确传达这些信息。要注意“被利用的感觉”这里可能翻译成“feeling of being taken advantage of”比较合适。“煎熬”可以用“tormenting”或者“stressful”，但“tormenting”更贴切。“负面认知”可能需要译为“negative perceptions”或者“negative beliefs”，这里选后者更自然。“职责边界不清”可以翻译为“unclear job boundaries”，而“领导不公”可能用“unfair treatment by supervisors”更准确。\n\n然后，结构方面，原文分几个步骤，翻译时要保持逻辑清晰。可能需要用连接词如“First, avoid self-criticism... Then, objectively assess... If... consider... Finally, remember...”。这样分步骤的翻译会更符合英文习惯。\n\n还要注意用词的地道性和正式程度。用户可能希望译文适用于职场或自我反思的场景，所以用词要专业但不生硬。例如“内耗”翻译成“constant self-doubt and burnout”比较合适，既表达了内心的消耗，又提到了 burnout 这个常见术语。\n\n另外，用户强调只输出译文，所以不需要额外解释。要确保译文没有语法错误，流畅自然。比如最后一句“保护好自己的职业热情同样重要”可以译为“it's equally crucial to safeguard your professional enthusiasm”，其中“safeguard”比“protect”更正式，适合职场语境。\n\n最后检查一下整体结构，确保每个建议点都分开，用连接词衔接，保持逻辑连贯。比如用“If the situation persists without improvement”来引导下一个建议，用“Finally, remember”来总结关键点。这样译文既准确又符合英文表达习惯。",
+ "finish_reason": "stop",
+ "prompt_tokens": 121,
+ "completion_tokens": 563,
+ "reasoning_tokens": 445,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

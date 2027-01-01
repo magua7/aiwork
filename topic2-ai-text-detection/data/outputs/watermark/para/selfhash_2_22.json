@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_22",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.09,
+ "ok": true,
+ "content": "这段文字存在大量错别字、语序混乱和逻辑断裂，导致核心信息完全无法辨识（例如将“咨询师”误写为“男主”，将“成人”与“产生”的因果关系表述不清）。在无法准确还原其原始含义的前提下，**无法进行“保持原意”的改写**。\n\n如果您能提供原文的清晰版本，或者告知这段话具体想表达的核心观点，我很乐意为您重新组织语言。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 114,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

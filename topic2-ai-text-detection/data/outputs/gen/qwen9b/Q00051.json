@@ -1,0 +1,13 @@
+{
+ "key": "Q00051",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.54,
+ "ok": true,
+ "content": "面部提升费用差异较大，传统大拉皮手术通常需 3 万至 8 万元，而微创面部提升（如线雕）价格相对亲民，一般在 0.8 万至 2.5 万元之间。具体费用取决于所选线材品牌（如 PDO、PPDO、倒钩线等）、提升面积大小、医生资历及医院等级。一线城市知名专家操作费用会更高。此外，术前检查、术后护理产品等也可能产生额外开销。建议面诊时让医生根据面部松弛程度制定个性化方案，并确认报价是否包含所有项目，避免隐形消费。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 77,
+ "completion_tokens": 128,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

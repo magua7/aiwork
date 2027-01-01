@@ -1,0 +1,13 @@
+{
+ "key": "Q00097",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.05,
+ "ok": true,
+ "content": "1 不要死磕 PDF 自带功能，当年我也试过，格式乱得一塌糊涂，根本没法用。其实直接找个转换工具更稳妥，像 WPS 或者在线的 converter，导入导出两步就能搞定。2 把“转存”和“阅读”分开，如果只是存文本，PDF 本身没必要保留排版，直接提取纯文字对以后搜索整理都有帮助。以前我处理资料也是这个思路，先把格式统一，后面查资料才不会抓瞎。简单点，别让工具卡住你的效率，选个靠谱的插件最省事。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 446,
+ "completion_tokens": 118,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

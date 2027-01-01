@@ -1,0 +1,13 @@
+{
+ "key": "Q04550",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.18,
+ "ok": true,
+ "content": "苹果系统本身并未内置名为“RAID恢复技术”的独立功能，而是通过macOS中的磁盘工具与时间机器（Time Machine）协同实现RAID数据保护与恢复。当配置Apple RAID时，系统利用HFS+或APFS文件系统管理冗余阵列。若发生磁盘故障，用户需先更换硬件并重建阵列，随后通过时间机器备份进行数据回滚。对于更专业的需求，可借助第三方数据恢复软件扫描RAID卷以提取丢失文件。关键在于定期备份，因为RAID主要提供冗余而非完整的数据备份，真正的“恢复”依赖于事后从备份介质中还原数据或修复阵列结构。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 85,
+ "completion_tokens": 134,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q01806",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.9,
+ "ok": true,
+ "content": "CBD 商铺除基础配套外，可引入高净值人群青睐的精品买手店、高端珠宝腕表及设计师服饰店，满足商务形象需求。连锁连锁健身中心、高端瑜伽馆或共享办公空间能完善白领生活方式。特色精品咖啡馆、轻食餐厅及商务宴请包厢，提供高效社交场景。此外，进口食品超市、专业书店、宠物精品店及高端美容美发沙龙亦具潜力。这些业态紧扣商务节奏，兼顾效率与品质，能显著提升区域商业活力与客群粘性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 91,
+ "completion_tokens": 109,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

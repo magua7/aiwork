@@ -1,0 +1,13 @@
+{
+ "key": "Q04692",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.18,
+ "ok": true,
+ "content": "新界乡议局元朗区中学管委会由区议会、乡议局及教育局代表组成，负责统筹元朗区内非牟利中学的管理与资源分配。现任管委会成员包括元朗区议会主席、新界乡议局元朗区代表及教育局辖下中学教育主任等，具体名单需查阅乡议局最新公告。该机构旨在促进区内学校发展，协调教育政策落实，确保教育资源公平分配，推动元朗区教育整体提升。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

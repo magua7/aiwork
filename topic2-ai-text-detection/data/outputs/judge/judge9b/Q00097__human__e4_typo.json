@@ -1,0 +1,13 @@
+{
+ "key": "Q00097__human__e4_typo",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 0.86,
+ "ok": true,
+ "content": "95",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 154,
+ "completion_tokens": 2,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

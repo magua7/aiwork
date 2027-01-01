@@ -1,0 +1,13 @@
+{
+ "key": "Q01967",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 26.82,
+ "ok": true,
+ "content": "\nPlease remain quiet during performances and keep your phone on silent or vibrate mode to avoid screen distractions that may interfere with both the audience's experience and the actors' deliveries. Latecomers must follow staff directions and enter during intermission breaks. Avoid wandering freely in the theater. While watching, refrain from talking, photography, or recording to preserve the immersive experience and protect copyrights. If bringing food or drinks, ensure they produce little to no noise or strong odor. Respect both the stage and performers by clapping only at designated intervals or after complete curtain calls. Remove personal belongings and maintain cleanliness upon exiting. These fundamental etiquette standards not only reflect your personal refinement but are equally vital in fostering a unified and respectful观赏环境 for all patrons.",
+ "reasoning": "\n<think>\n嗯，用户让我把一段中文的观剧礼仪翻译成地道的英文，而且只要输出译文。首先，我需要仔细阅读原文，确保理解每一个要点的含义。原文提到了保持安静、调手机静音、迟到者的处理、禁止交谈拍照、携带食物饮料的注意事项、鼓掌时机以及离场带走垃圾等。\n\n接下来，我要考虑如何将这些内容准确且自然地转换成英文。比如“保持安静”用“Please remain quiet”比较合适，而“手机务必调至静音或振动模式”可能需要更自然的表达，比如“keep your phone on silent or vibrate mode”。要注意用词的专业性，比如“幕间休息”应该是“intermission”，而“沉浸感”可以译为“immersive experience”。\n\n然后，要确保句子的结构符合英文习惯，避免直译导致的生硬。例如，“避免屏幕亮光干扰他人及演员表演”可以处理成“to avoid distractions from screens affecting both the audience and performers”，这样更连贯。另外，版权问题要准确，可能需要用“infringe on copyrights”来强调法律层面。\n\n还要注意礼貌和正式程度，因为是剧场礼仪，用词需要正式但易懂。比如“尊重舞台与演员”翻译成“respect the stage and performers”比较直接，但可能需要调整结构使其更流畅。结尾部分提到礼仪的重要性，可以用“not only reflect personal etiquette but also ensure a shared and respectful experience for all patrons”来传达双重要求。\n\n最后，检查整体译文是否自然，有没有遗漏或误译。比如“切勿随意走动”翻译成“do not walk around freely”是否准确，或者是否有更地道的表达，比如“please avoid wandering freely”。还要确保术语的一致性，比如“段落明确时”可能指的是剧情转折或大段落结束后，用“at designated intervals”比较合适。\n\n完成这些步骤后，再通读一遍译文，确保流畅且符合英语表达习惯，没有语法错误或生硬的地方。这样用户的需求就能被满足，得到一个既准确又自然的地道英文版本。",
+ "finish_reason": "stop",
+ "prompt_tokens": 154,
+ "completion_tokens": 584,
+ "reasoning_tokens": 438,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

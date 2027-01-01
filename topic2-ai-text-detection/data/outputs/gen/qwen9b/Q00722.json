@@ -1,0 +1,13 @@
+{
+ "key": "Q00722",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.0,
+ "ok": true,
+ "content": "辣根是十字花科植物，常用根茎磨成酱，味道浓烈辛辣且无余味，最廉价；山葵（Wasabi）为蓼科多年生草本，取鲜根捣碎，气味清新带海洋感，有独特清香，极其昂贵且难保存；芥末多指芥菜籽或黄芥末粉，主要产辛辣感，价格适中。国内寿司店常因山葵产量低、价格高，用廉价的辣根粉加色素香精冒充，或混合使用，导致消费者难以品尝到正宗山葵的细腻风味与独特香气。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 110,
+ "completion_tokens": 127,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

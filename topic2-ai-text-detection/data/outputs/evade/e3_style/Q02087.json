@@ -1,0 +1,13 @@
+{
+ "key": "Q02087",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.57,
+ "ok": true,
+ "content": "对称多处理器，简称 SMP，是一种采用多个处理器的计算机系统结构。这些处理器共享同一套内存和 I/O 资源，并由统一的操作系统管理。在这种架构下，所有处理器地位平等，均可访问全部资源。操作系统会将任务动态调度到空闲处理器上执行。当某个处理器遇到突发状况或需要等待 I/O 时，其他处理器能立即接管其工作，避免系统停滞。这种设计显著提升了系统的并行处理能力和资源利用率，是构建高性能计算平台的基础方案之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 628,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

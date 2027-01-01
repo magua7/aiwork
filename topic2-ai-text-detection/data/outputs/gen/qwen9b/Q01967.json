@@ -1,0 +1,13 @@
+{
+ "key": "Q01967",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.95,
+ "ok": true,
+ "content": "观剧前请准时入场，入座后尽快调暗灯光并关闭手机或调至静音模式，切勿在演出中接打电话。场内保持安静，禁止交谈、咳嗽或制造声响，以免干扰他人。非吸烟区严禁吸烟，不要随意走动或倚靠座椅。\n\n散场时请有序离场，避免拥挤推搡。拍照录像前务必确认是否允许，大多数演出禁止拍摄。遵守剧场规定，尊重演员与观众，共同维护良好的观演环境，让艺术欣赏更美好。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

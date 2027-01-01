@@ -1,0 +1,76 @@
+\section{开源文本 AI 检测器：原理与相关工作}\label{sec:related}
+
+机器生成文本检测从 GPT-2 时代就有系统研究。Zellers 等在做 GROVER 时同时训练了生成器与判别器\cite{zellers2019grover}，
+Solaiman 等则从“释放策略”的角度讨论了模型能力、检测能力与滥用风险之间的关系\cite{solaiman2019}。
+Ippolito 等的结论直到今天仍然成立：自动检测器只在“人也骗不过”的文本上近乎完美，随着生成模型质量提高，可检测性下降\cite{ippolito2020}。
+下面按原理把常见路线分成五类，再讨论规避攻击与教育场景下的经验。综述可参考 Yang 等\cite{yang2023survey}。
+
+\subsection{基于概率统计的零样本方法}
+模型生成的文本对语言模型来说更“顺”——每个 token 在给定上文下的概率偏高。于是可以直接用语言模型给文本打分，不需要任何 AI 样本训练：
+
+\begin{itemize}
+  \item \textbf{对数似然 / 困惑度（perplexity）}：$\mathrm{PPL}(x)=\exp\!\big(-\frac{1}{T}\sum_t \log p_\theta(x_t\mid x_{<t})\big)$。AI 文本的困惑度通常更低。
+  GLTR 把这一思想做成了可视化工具：用一个小语言模型标出每个 token 在上文的 top-$k$ 排名，让人一眼看出“太顺”的段落\cite{gltr2019}。
+  \item \textbf{突发性（burstiness）}：人类写作的句子之间困惑度起伏大，模型更均匀；GPTZero 把它和困惑度一起作为主要特征\cite{gptzero}。
+  \item \textbf{概率曲率}：DetectGPT 发现模型生成的文本处在模型对数概率函数的负曲率区域——对原文本做小扰动后，重写文本的概率反而比原文低\cite{mitchell2023detectgpt}；
+  Fast-DetectGPT 用条件概率曲率把它变成一次前向就能算的量，并显著更准\cite{bao2024fastdetectgpt}。两者都需要访问模型的 token 概率。
+  \item \textbf{Binoculars}：用两个相关模型（“观察者”和“表演者”）的比值 $\log \mathrm{PPL}_{M_1}(x)\big/\big(-\frac{1}{T}\sum_t\sum_v p_{M_1}(v\mid x_{<t})\log p_{M_2}(v\mid x_{<t})\big)$，
+  不用任何 AI 样本、也不用知道生成器是谁，跨领域与跨生成器都较稳健\cite{hans2024binoculars}。
+\end{itemize}
+
+这类方法的共同前提是\textbf{能拿到像样的语言模型的概率}。商用聊天接口多数不返回 logprob，只能退而求其次用小模型打分，而小模型的困惑度与真正的大模型相差很远，这一点在第 \ref{sec:base} 节的实验里表现得很明显。
+
+\subsection{监督式分类器}
+把人类文本和 AI 文本当作两个类别，在标注数据上训练分类器。HC3 的作者用 RoBERTa 微调得到当时的 ChatGPT 检测器\cite{guo2023hc3}；
+M4 基准把多个生成器、领域和语言放在一起评估，发现分类器一旦离开训练时见过的生成器或领域，性能明显下降\cite{wang2024m4}。
+针对鲁棒性，RADAR 在训练中引入一个改写器与检测器对抗\cite{hu2023radar}，ConDA 用对比学习做领域自适应\cite{bhattacharjee2023conda}。
+最轻量的做法是用词面特征（字符或词 n-gram、连接词、句长分布、标点）训练线性分类器——可解释、训练几秒钟，
+GLTR 一类的可视化和面向“AI 腔套话”的词表本质上也是这类特征\cite{gltr2019,yang2023survey}。本作业复现了 n-gram、风格计量特征和句向量三种监督式分类器。
+
+\subsection{直接让大模型判断}
+把文本交给一个通用大模型，让它判断是人写还是 AI 写，是零成本上线的常见做法。
+OUTFOX 发现，在提示里加入对抗性生成的示例（in-context learning）能提高判断质量\cite{koike2024outfox}；
+Pröhl 等比较了“提示通用大模型”与“专门分类器”两条路线，前者明显不如后者\cite{proehl2024benchmark}。
+另一条思路不需要训练也不需要 logprob：DNA-GPT 把待测文本截断，让生成模型重新生成后半段，看重生成结果与原文的发散程度——同一个模型写出来的东西彼此更像\cite{yang2023dnagpt}；代价是必须知道并能调用生成器。
+
+\subsection{水印}
+与其事后检测，不如生成时就留下痕迹。AWT 用对抗训练让生成器在文本中嵌入可追溯的 watermark\cite{abdelnabi2021awt}；
+Kirchenbauer 等提出“软水印”：每一步按上一个 token 的种子把词表分成红绿名单，给绿名单的 logit 加 $\delta$，检测时统计绿名单 token 的比例并用 $z$ 分数判定，对少量编辑稳健\cite{kirchenbauer2023}。
+后续工作研究了它的可靠性边界——被改写后信号大幅衰减\cite{kirchenbauer2024reliability}；Unigram 水印改用全局固定的绿名单，给出了可证明的鲁棒性\cite{zhao2024unigram}；
+Kuditipudi 等提出了不改变输出分布的“无失真”水印\cite{kuditipudi2024}；Google 的 SynthID-Text 则把水印部署到了大规模服务中\cite{dathathri2024}。
+水印只能覆盖“愿意加水印的生成器”，对开源模型自己部署、或经过二次改写的文本无能为力，这也是第 \ref{sec:evasion} 节要验证的内容。
+
+\subsection{规避攻击}
+Sadasivan 等指出，随着生成模型逼近人类文本分布，任何检测器都只能更差，并且简单的同义改写（paraphrasing）就能让检测器失效\cite{sadasivan2023}；
+Krishna 等系统评估了改写攻击，发现它同时打败了监督分类器和零样本方法，并提出用检索改写模型输出来防御\cite{krishna2023paraphrase}。
+另一类攻击针对输入表示：Boucher 等证明同形字（homoglyph）替换等对人不显眼的扰动能大幅降低模型性能\cite{boucher2022bad}，
+在检测场景里就是把汉字换成 CJK 兼容区里的同形字、插入零宽字符。第三类是“人机混合”：人写一部分、AI 写一部分，让文本在统计上落在两类之间。
+本作业把这些手段分成模型改写、规则扰动、回译和混合四类逐一对照（表~\ref{tab:variants}）。
+
+\subsection{教育场景里的经验}
+Weber-Wulff 等测试了十余种检测工具，结论是准确率普遍低于厂商宣称，而且会把人写的文本误判为 AI\cite{weberwulff2023}。
+Liang 等发现主流检测器对非母语写作者存在系统性偏见，因为他们的用词更“可预测”\cite{liang2023biased}。
+这两点直接说明：检测结果不能作为认定作弊的唯一依据。Liang 等对 PubMed 摘要的估算还显示，2024 年已有相当比例的论文摘要在用 LLM 起草\cite{liang2024mapping}，检测的现实需求仍在增长。
+
+\subsection{小结}
+表~\ref{tab:tools} 汇总了各类开源或部分开源检测器需要的条件，以及本作业是否复现。
+可以看到：效果最好的监督式分类器依赖“训练时的生成器”，最稳健的零样本方法依赖“大模型的 logprob”，水印依赖“生成器配合”，
+没有任何一种方法同时满足“不训练、不接触模型、跨生成器、抗改写”四个条件。这正是教师端需要多信号综合研判的原因。
+
+\begin{table}[htbp]\centering\zihao{6}
+\caption{常见检测器与它们的依赖条件（“复现”指本作业是否在自己的样本上实现并评估）}\label{tab:tools}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}p{1.4cm}@{}}
+\toprule 方法 / 工具 & 原理 & 需要什么 & 开源情况 & 复现 \\
+\midrule
+GLTR\cite{gltr2019} & token 的 top-$k$ 排名可视化 & 一个语言模型的概率 & 论文附开源实现 & 部分（困惑度） \\
+GPTZero\cite{gptzero} & 困惑度 + 突发性（据其官网） & 自有模型 & 闭源在线服务 & 思路复现 \\
+DetectGPT\cite{mitchell2023detectgpt} & 对数概率曲率，扰动后比较 & 生成模型的 logprob & 论文附开源实现 & 否（接口无 logprob） \\
+Fast-DetectGPT\cite{bao2024fastdetectgpt} & 条件概率曲率 & 同上 & 论文附开源实现 & 否（同上） \\
+Binoculars\cite{hans2024binoculars} & 两个模型的困惑度之比 & 两个大语言模型 & 论文附开源实现 & 是（小模型版） \\
+RoBERTa 分类器\cite{guo2023hc3} & 监督微调 & 同生成器的 AI 样本 & 模型权重公开 & 轻量版（SVM / LR） \\
+LLM 判别\cite{koike2024outfox,proehl2024benchmark} & 提示通用大模型 & 一个大模型 & 不需训练 & 是 \\
+DNA-GPT\cite{yang2023dnagpt} & 重生成发散度 & 能调用生成器 & 论文附开源实现 & 是 \\
+软水印\cite{kirchenbauer2023} & 红绿名单 & 生成器配合 & 论文附开源实现 & 是（Transformers 内置） \\
+\bottomrule
+\end{tabular}
+\end{table}

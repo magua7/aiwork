@@ -1,0 +1,13 @@
+{
+ "key": "Q03791",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.34,
+ "ok": true,
+ "content": "strcat 是 C 语言标准库字符串函数，全称为 string concatenate，用于将两个字符串连接。其函数原型为 `char *strcat(char *dest, const char *src)`，它将源字符串 src 追加到目标字符串 dest 末尾。注意执行前必须确保 dest 有足够的空间容纳合并后的结果，否则会引发缓冲区溢出。该函数返回指向 dest 的指针，常用于文本处理等场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 89,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

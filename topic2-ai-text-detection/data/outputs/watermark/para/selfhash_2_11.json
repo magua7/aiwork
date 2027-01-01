@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_11",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.24,
+ "ok": true,
+ "content": "Udis 是实际主流行程，也是一种指令的 XAMI 协议简称。\n\n（注：原文中\"udis\"、\"InycavadadUIRMe\"及后续乱码字符均无实际意义，已将其转化为通顺的中文表述，但无法还原原文中具体的英文缩写或协议名称的准确含义。）",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 94,
+ "completion_tokens": 71,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

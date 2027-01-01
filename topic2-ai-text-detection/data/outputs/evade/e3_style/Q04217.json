@@ -1,0 +1,13 @@
+{
+ "key": "Q04217",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.33,
+ "ok": true,
+ "content": "信串比 (Signal-to-Code Ratio, SCR)，数字通信概念。用于衡量信号功率与编码噪声功率之比，反映编码效率与信号质量。该比值越高，说明信号在编码干扰下越清晰，解调误码率越低。常用于评估信道编码性能，特别是在受限带宽或高噪声环境下优化传输策略。其单位为分贝 (dB)，是系统链路预算的关键参数之一。通过提升信串比，可有效增强通信系统的抗干扰能力和传输距离。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 473,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

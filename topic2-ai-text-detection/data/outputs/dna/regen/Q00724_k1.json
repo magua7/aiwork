@@ -1,0 +1,13 @@
+{
+ "key": "Q00724_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.68,
+ "ok": true,
+ "content": "《新白娘子传奇》历久弥新，核心在于其将神话传说与人间真情完美融合，演绎出超越生死的爱情神话。赵雅芝与叶童的演绎不仅形象经典，更赋予了角色鲜活的生命力。剧中《渡情》《青城山下白素贞》等旋律朗朗上口，歌词意境深远，引发无数共鸣。此外，精良的制作与中式美学底蕴，使其成为几代人共同的文化记忆，情感与艺术的双重魅力让其成为不朽经典。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 85,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

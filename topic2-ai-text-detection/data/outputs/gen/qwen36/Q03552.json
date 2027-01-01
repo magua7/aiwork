@@ -1,0 +1,13 @@
+{
+ "key": "Q03552",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 8.82,
+ "ok": true,
+ "content": "驻波比，即电压驻波比（VSWR），是衡量传输线与负载阻抗匹配程度的重要指标。当高频信号在传输线中传播时，若负载阻抗与特性阻抗不一致，部分信号会被反射，形成驻波。驻波比定义为驻波中电压最大值与最小值之比，其数值范围为1到无穷大。理想匹配时驻波比为1，数值越大表示反射越强、匹配越差。在实际工程中，通常要求驻波比小于1.5或2，以确保信号高效传输并减少能量损耗。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 116,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q01149",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.32,
+ "ok": true,
+ "content": "作为一个人工智能助手，我并没有真实的职业经历，也不曾在任何企业任职，因此不存在“从学科网离职”这一说法。我是一个基于大规模数据训练的模型，旨在为用户提供客观、准确的信息服务。如果您有关于教育资源、学习技巧或行业背景的具体问题，我很乐意为您解答。请随时提出您需要帮助的实际问题，我将竭诚为您服务。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 71,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

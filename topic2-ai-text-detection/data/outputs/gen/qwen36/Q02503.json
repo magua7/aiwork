@@ -1,0 +1,13 @@
+{
+ "key": "Q02503",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.93,
+ "ok": true,
+ "content": "个人数码助理，简称 PDA（Personal Digital Assistant），是一种小型手持电子设备，兴起于 20 世纪 90 年代至 21 世纪初。它旨在帮助用户管理个人日常事务，具备日历、待办事项、联系人管理、记事本等核心功能，部分型号还支持手写识别、电子邮件收发及简单的网络浏览。\n\n早期的 PDA 如 Palm Pilot 和 Pocket PC 占据了市场主流，它们通过同步软件与个人电脑连接，实现数据的双向同步。虽然在当时极大地提升了信息管理的效率，但随着智能手机技术的飞速发展，PDA 逐渐被集成度高、功能更强大的移动智能终端所取代。如今，PDA 这一概念已逐渐淡出大众视野，但其作为早期移动计算先驱的地位，为现代智能手机的普及奠定了重要的技术与用户体验基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 168,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

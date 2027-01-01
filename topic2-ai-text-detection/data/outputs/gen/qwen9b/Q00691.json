@@ -1,0 +1,13 @@
+{
+ "key": "Q00691",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.79,
+ "ok": true,
+ "content": "Four Loko 曾以“一罐断片”的营销闻名，其核心在于极高的酒精浓度。在 2010 年禁令实施前，其上市版本酒精度高达 9% 至 11%，远超普通啤酒（约 4-5%）和大多数烈酒鸡尾酒。这意味着饮用一罐 12 盎司的 Four Loko，相当于饮用了近两到三罐普通啤酒，极易导致短时间内酒精摄入量超标，引发剧烈醉酒甚至昏迷。\n\n正因如此，美国部分州及加拿大魁北克省曾禁止其销售，迫使品牌将酒精度降至 6% 以下。如今市面上合规的 Four Loko 已不再具有当年的“断片”威力，更多被视为高酒精度的混合饮料，但仍需警惕其带来的健康风险。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 86,
+ "completion_tokens": 172,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

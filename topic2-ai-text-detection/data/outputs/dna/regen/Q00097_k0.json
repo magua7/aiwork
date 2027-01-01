@@ -1,0 +1,13 @@
+{
+ "key": "Q00097_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.79,
+ "ok": true,
+ "content": "要将PDF内容转换为TXT，首选使用Adobe Acrobat或WPS Professional等办公软件，打开文件后选择“导出”或“另存为”，格式选 TXT 即可保留版面结构。若只需提取纯文本，可使用在线转换工具如 Smallpdf 或 ILovePDF，上传文件后一键下载，适合临时轻量处理。对于扫描版PDF，需借助带OCR识别功能的专业软件（如ABBYY FineReader）先进行文字识别，再转换为TXT，以确保内容准确可读。注意，复杂排版的PDF直接转换可能会丢失空格或换行格式，转换后建议人工核对校对，修正明显的排版错误。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 131,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

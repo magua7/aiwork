@@ -1,0 +1,13 @@
+{
+ "key": "Q04190",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.21,
+ "ok": true,
+ "content": "导行波传输是指电磁波在具有明确几何边界或导电结构的介质中传播的现象，与自由空间传播不同。它依靠波导管、同轴电缆或微带线等导波结构来约束电磁场，使能量沿特定路径定向传输。常见的导行波包括TE波、TM波及TEM波，其传播特性受结构尺寸和介质参数影响，存在截止频率等特有现象。该技术广泛应用于微波工程、通信系统及雷达领域，能有效减少能量辐射损耗，实现高频信号的高效、稳定传输，是现代电子信息系统不可或缺的基础技术。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 118,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

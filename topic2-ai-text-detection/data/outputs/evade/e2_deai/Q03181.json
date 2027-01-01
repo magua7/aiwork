@@ -1,0 +1,13 @@
+{
+ "key": "Q03181",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.47,
+ "ok": true,
+ "content": "int函数说白了就是把其他数字类型强行变成整数。在Python里，你要是传个浮点数进去，它可不是四舍五入，而是直接砍掉小数部分，只留整数。要是传字符串，那必须得是合法的整数格式，不然直接报错。另外像C++这种语言，int本身是个关键字，但写成int()的时候就是个构造函数，专门用来做类型转换。这东西最常用的场景就是数据处理时统一类型或者取整，算是编程里特别基础且常用的工具了。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 272,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

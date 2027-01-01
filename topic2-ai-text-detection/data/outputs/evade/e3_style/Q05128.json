@@ -1,0 +1,13 @@
+{
+ "key": "Q05128",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.28,
+ "ok": true,
+ "content": "性功能障碍临床表现主要为勃起异常，症状可分成动脉性、神经性和心理性三类；心理性症状为紧张焦虑，表现欲低，勃起不坚或早泄，症状可因劳累，压力大及缺乏信任等诱发，及时调整是可以减低复发，如果不及时调节会影响到夫妻关系。日常生活中要规律作息，缓解压力，多与伴侣沟通，必要时寻求专业帮助。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 386,
+ "completion_tokens": 77,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

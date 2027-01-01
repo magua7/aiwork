@@ -1,0 +1,17 @@
+表~\ref{tab:cross} 里最值得注意的是三点。
+
+\textbf{同一时代的模型彼此“像”。}只在主生成器上训练的三个监督式分类器，用在 Qwen3.5-9B 上几乎没有损失（n-gram \XAurocNgramSvmQwenNineB{}、风格 \XAurocStyleLrQwenNineB{}、句向量 \XAurocEmbedLrQwenNineB{}；TPR@5\% 分别为 \XTprNgramSvmQwenNineB\%、\XTprStyleLrQwenNineB\%、\XTprEmbedLrQwenNineB\%），
+用在另一家族的 GLM-Z1 上也还在 0.94 以上（\XAurocNgramSvmGlmzOne{} / \XAurocStyleLrGlmzOne{} / \XAurocEmbedLrGlmzOne{}）。
+这与 M4 基准里“换生成器就明显退化”的结论\cite{wang2024m4}不完全一致，原因可能在于本作业的三个开源模型都是 2025–2026 年的新一代模型，
+它们的“默认答题腔调”彼此相近（书面、结构工整、用“与 / 或 / 若 / 核心”），分类器学到的语域恰好是它们共有的。这也意味着“换一个模型就躲开检测器”在新模型之间并不成立。
+
+\textbf{对 2023 年的 ChatGPT 则基本失效。}同一套分类器对 HC3 自带的 ChatGPT 回答只有 \XAurocNgramSvmGptTwoZeroTwoThree{}、\XAurocStyleLrGptTwoZeroTwoThree{}、\XAurocEmbedLrGptTwoZeroTwoThree{}，TPR@5\% 跌到 \XTprNgramSvmGptTwoZeroTwoThree\% / \XTprStyleLrGptTwoZeroTwoThree\% / \XTprEmbedLrGptTwoZeroTwoThree\%。
+ChatGPT（2023 年初）的回答篇幅与人类相当（test 上平均 242 字，人类 233 字），但用字更集中、重复更多：二元组重复率 0.23，高于人类的 0.16，更远高于 Qwen3.6 的 0.08；
+字符熵 6.24 bit，比人类还低。分类器据以判断的两个统计量（字符熵、重复率）在它身上落在了人类一侧，于是它被当成了人类。
+这是“检测器只认识训练时那种腔调”的最直接证据，也是实际使用中最危险的一点：\textbf{模型一旦升级，旧检测器就可能失效，而且是以“漏报”的方式失效}。
+
+\textbf{重生成比对依赖“知道生成器是谁”。}dna\_ngram 对主生成器为 \XAurocDnaNgramQwenThirtySix{}，对同家族的 Qwen3.5-9B 仍有 \XAurocDnaNgramQwenNineB{}，对 GLM-Z1 与 ChatGPT 降到 \XAurocDnaNgramGlmzOne{} 与 \XAurocDnaNgramGptTwoZeroTwoThree{}——
+它比对的是“像不像 Qwen3.6 写的”，换家族就不再准。
+
+零样本方法在跨生成器表里呈现出另一个方向的信息：困惑度（按文献方向）只在 ChatGPT-2023 上成立（\XAurocPplBitsGptTwoZeroTwoThree{}），对新一代模型全部反向（AUROC 0.3 左右）。
+也就是说，“AI 文本困惑度低”这条经验规律对早期的 ChatGPT 是对的，对在 2025–2026 年数据上训练的新模型、在一个只见过人类口语的小模型里就不对了。LLM 判别器则在所有生成器上都在 0.5–0.75 之间，没有实用价值。

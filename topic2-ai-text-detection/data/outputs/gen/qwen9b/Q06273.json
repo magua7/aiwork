@@ -1,0 +1,13 @@
+{
+ "key": "Q06273",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.36,
+ "ok": true,
+ "content": "内向性格并非缺陷，每个孩子花期不同。家长不必强求孩子立刻变“活泼”，可先从家庭氛围入手，多倾听少说教，鼓励他表达内心想法。日常多创造低压社交机会，如邀请性格温和的小朋友来玩，或安排简单的集体活动。同时，挖掘孩子擅长领域，如绘画、阅读，在自信中自然提升胆量。耐心陪伴与正向反馈，比急于改变更重要，静待花开。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 93,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

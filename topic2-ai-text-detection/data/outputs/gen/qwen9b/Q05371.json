@@ -1,0 +1,13 @@
+{
+ "key": "Q05371",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.13,
+ "ok": true,
+ "content": "46 岁出现停经、心慌、乏力及睡眠障碍，极可能是围绝经期（更年期）表现，属正常生理阶段。中医调理效果显著，建议前往正规三甲医院中医妇科就诊，如北京广安门医院、上海龙华医院或当地省级中医院。医生会根据体质辨证施治，通过中药、针灸改善症状。请保持平和心态，避免过度焦虑，必要时配合心理疏导，科学度过这一过渡期。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 130,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

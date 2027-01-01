@@ -1,0 +1,13 @@
+{
+ "key": "Q03697",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.82,
+ "ok": true,
+ "content": "手机软件，简称“APP”，是指专门设计用于在智能手机等移动设备上运行的应用程序。它们依托Android、iOS等移动操作系统，利用手机的硬件资源（如摄像头、GPS、触摸屏）提供多样化服务。从社交娱乐、办公效率到金融服务、健康监测，手机软件极大地拓展了移动设备的功能边界，改变了人们获取信息、沟通协作及日常生活的方式。随着技术进步，手机软件正朝着智能化、轻量化及跨平台协同方向发展，成为现代数字生活中不可或缺的核心组件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

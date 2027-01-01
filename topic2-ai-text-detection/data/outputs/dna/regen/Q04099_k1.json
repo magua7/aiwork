@@ -1,0 +1,13 @@
+{
+ "key": "Q04099_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.61,
+ "ok": true,
+ "content": "回归分析是一种统计学方法，旨在探究自变量与因变量之间的定量关系。通过建立数学模型，它能够描述数据变化的趋势，并用于预测未来值。常见类型包括线性回归和非线性回归等。该方法广泛应用于经济、医学及工程领域，帮助研究者识别关键影响因素，量化变量间的作用强度，从而为决策提供科学依据和价值预测。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 74,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

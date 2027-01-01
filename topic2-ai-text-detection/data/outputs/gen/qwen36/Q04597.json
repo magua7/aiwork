@@ -1,0 +1,13 @@
+{
+ "key": "Q04597",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.84,
+ "ok": true,
+ "content": "算法逻辑图是一种用图形化方式描述算法执行流程的工具，旨在直观展现程序的控制逻辑。它通常由起止框、处理框、判断框及流程线等标准符号组成，清晰指示步骤的顺序、分支与循环结构。相比代码，它能降低理解复杂度，帮助开发者在编码前梳理思路、发现逻辑漏洞，是系统分析与设计阶段进行沟通、文档化及调试的重要辅助手段。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04110_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.89,
+ "ok": true,
+ "content": "个人识别模块是生物特征识别系统中的核心组件，负责采集并分析个体的生理或行为特征，如指纹、人脸、虹膜等。它通过预处理、特征提取和模式匹配等步骤，将采集到的数据与数据库中的模板进行比对，从而确认用户身份。该模块广泛应用于安防门禁、金融支付及身份认证等领域，旨在提供高效、安全的身份验证手段，有效防止身份冒用和欺诈行为。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 89,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

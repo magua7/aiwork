@@ -1,0 +1,13 @@
+{
+ "key": "Q04581_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.62,
+ "ok": true,
+ "content": "SONET/SDH上的多路接入协议主要指同步数字体系中的复用结构，其核心在于将低速信号时分复用进高速帧结构。通过字节交织复用技术，多个STM-1信号可级联复用为STM-4、STM-16等更高级别信号，实现同步复用与交叉连接。此外，虚容器（VC）作为独立传输通道，支持不同速率业务的灵活映射与解映射。这种层次化复用机制确保了网络具备强大的自愈能力和高效的带宽管理，是传统电信网实现多业务承载的关键基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 88,
+ "completion_tokens": 117,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

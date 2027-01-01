@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_26",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.43,
+ "ok": true,
+ "content": "这是一种指令式的控制方式，过度地将情绪投射到生活中，导致你被情绪裹挟而失去了自我。例如，当你产生某种感觉时，往往会将其误读，进而引发一系列错误解读。这种模式并不能真正帮助他人成长，反而可能偏离生命的本真。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 57,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

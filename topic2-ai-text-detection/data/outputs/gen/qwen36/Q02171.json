@@ -1,0 +1,13 @@
+{
+ "key": "Q02171",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.59,
+ "ok": true,
+ "content": "Quantum 通常指量子计算或量子技术。它基于量子力学原理，利用量子比特（Qubit）进行信息处理。与经典比特不同，量子比特能同时处于0和1的叠加态，并可通过纠缠态实现高速并行计算。这使得量子计算机在处理特定复杂问题，如大数分解、药物模拟和优化算法时，具有超越传统超级计算机的巨大潜力，是未来信息技术的重要发展方向。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

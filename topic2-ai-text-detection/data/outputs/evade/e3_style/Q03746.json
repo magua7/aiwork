@@ -1,0 +1,13 @@
+{
+ "key": "Q03746",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.46,
+ "ok": true,
+ "content": "DataSet 是数据挖掘中的一个核心概念，通常指包含一组相关数据样本的集合。在机器学习和统计建模中，它由特征向量（Input Features）和目标变量（Target Labels）两部分构成。这个术语源自数据库理论，意为“数据集合”或“数据集”，用于描述存储于计算机中的结构化或非结构化数据块。它不仅是算法训练的基础素材，也是模型评估与预测的关键依据。现代大数据环境下，DataSet 的规模日益庞大，其质量直接决定了分析结果的可靠性，常被视作连接原始数据与智能决策的桥梁。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 410,
+ "completion_tokens": 113,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

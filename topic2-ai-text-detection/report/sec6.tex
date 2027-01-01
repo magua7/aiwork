@@ -1,0 +1,34 @@
+\section{检测工具的缺陷分析}\label{sec:defects}
+
+\subsection{误报：哪些人类文本会被当成 AI}
+表~\ref{tab:fp} 列出 n-gram 检测器在 FPR = 5\% 阈值下误判得分最高的三条人类回答。
+\begin{table}[htbp]\centering\zihao{6}
+\caption{误报与漏报的实例（test，n-gram 检测器，dev 上 FPR = 5\% 阈值）}\label{tab:fp}
+\input{tables/error_examples}
+\end{table}
+\input{sec6_fp}
+
+\subsection{漏报：哪些 AI 文本会被放过}
+\input{sec6_fn}
+
+\subsection{易被绕过}
+\input{sec6_evade}
+
+\subsection{基础率谬误}
+检测器是在“AI 与人类各半”的样本上评估的，真实课堂远不是这样。表~\ref{tab:base_rate} 按公式
+$\mathrm{PPV}=\mathrm{TPR}\cdot\pi\,/\,(\mathrm{TPR}\cdot\pi+\mathrm{FPR}\cdot(1-\pi))$ 计算不同真实使用比例 $\pi$ 下被标记者中真正用了 AI 的比例。
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{不同基础率下的阳性预测值（\%，FPR 固定为 5\%）}\label{tab:base_rate}
+\input{tables/base_rate}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.7\textwidth]{fig_base_rate.png}
+\caption{阳性预测值随基础率的变化。}\label{fig:base_rate}
+\end{figure}
+\input{sec6_base_rate}
+
+\subsection{多信号融合能走多远}
+把全部检测器的分数用 dev 上训练的逻辑回归融合后，在 test 原始文本上的 AUROC 为 \AurocFusion{}、TPR@FPR=5\% 为 \TprFiveFusion\%；
+它在各规避手段下的表现见图~\ref{fig:evasion} 的最后一行。
+\input{sec6_fusion}

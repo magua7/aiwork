@@ -1,0 +1,13 @@
+{
+ "key": "Q00492",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.7,
+ "ok": true,
+ "content": "刘诗诗是极具代表性的古装剧女王，凭借《步步惊心》中的若曦一角深入人心，其清丽脱俗的颜值与温婉大气的气质完美契合角色。她演艺事业稳健，在《醉玲珑》《流金岁月》等不同年代剧中展现了多面演技，戏路宽广且无黑历史。私下里她低调谦逊，极少炒作，是圈内难得的“清流”女星，深受观众喜爱与尊重。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 89,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

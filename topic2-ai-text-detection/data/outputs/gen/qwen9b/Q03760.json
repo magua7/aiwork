@@ -1,0 +1,13 @@
+{
+ "key": "Q03760",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.78,
+ "ok": true,
+ "content": "OLE 即对象链接与嵌入（Object Linking and Embedding），是微软推出的一项技术，旨在解决不同应用程序间的数据共享与复用问题。它允许用户在一个文档中嵌入或链接来自其他程序的独立对象（如 Excel 图表、Word 报告）。\n\n与简单的复制粘贴不同，OLE 分为两种模式：链接模式会保持源文件关联，源数据更新后目标对象自动同步；嵌入模式则将对象永久存储于当前文档中，独立于源文件。这项技术在早期信息科学中极大提升了跨软件协作效率，是组件对象模型（COM）的具体应用之一，虽随云计算和现代 API 普及而减少，但其核心思想仍深刻影响着当前的数据集成架构。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 148,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q00097",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.24,
+ "ok": true,
+ "content": "将 PDF 转为 TXT 最简便的方法是借助在线转换工具。只需访问如 Smallpdf 或 iLovePDF 等网站，上传您的 PDF 文件，系统会自动提取文字内容并生成 TXT 文件，最后点击下载即可，无需安装软件。若需本地处理，可下载 Adobe Acrobat Reader，用其“导出”功能选择“文本”格式保存。对于扫描版 PDF（图片型），需先用 OCR 软件（如ABBYY FineReader）识别文字后再转换。注意：处理敏感文件时，建议使用本地软件或离线工具，避免隐私泄露。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 120,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

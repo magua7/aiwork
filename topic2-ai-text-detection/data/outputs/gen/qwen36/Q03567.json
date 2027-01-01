@@ -1,0 +1,13 @@
+{
+ "key": "Q03567",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 12.65,
+ "ok": true,
+ "content": "Elasticsearch 是一个基于 Apache Lucene 构建的开源、分布式、RESTful 风格的搜索引擎和数据分析引擎。它具备近乎实时的搜索能力，能够以极高的速度处理海量数据，广泛应用于日志收集、全文检索、复杂数据分析以及应用搜索等场景。\n\n其核心优势在于横向扩展能力。通过简单的集群配置，Elasticsearch 可以无缝扩展至数百甚至数千个节点，轻松应对 PB 级别的数据存储与查询需求。它采用 JSON 格式进行数据交互，支持多种编程语言客户端，使得集成变得极为便捷。在数据结构上，它天然支持非结构化或半结构化数据，无需预先定义严格的 Schema，这为处理复杂业务数据提供了极大灵活性。\n\n此外，Elasticsearch 常与 Logstash 和 Kibana 组成著名的 ELK 栈。Logstash 负责数据的采集与预处理，Kibana 提供强大的数据可视化界面，而 Elasticsearch 则作为核心的存储与计算引擎。这种组合使得企业能够轻松实现集中式的日志管理、实时监控以及基于数据的智能决策。凭借其高性能、高可用性和易用性，Elasticsearch 已成为大数据时代不可或缺的基础设施组件，深受全球开发者和企业的青睐。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 246,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

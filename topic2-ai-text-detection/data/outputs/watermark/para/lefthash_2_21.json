@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_21",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.71,
+ "ok": true,
+ "content": "这段文字似乎存在严重的识别错误或乱码，导致语义完全破碎且逻辑不通（例如“洗脑的人脑”、“生素”、“情全部外科治疗”等短语无法构成合理的医学或生活建议）。因此，无法在保持原意的基础上进行自然的改写。\n\n如果您能提供**清晰、准确的原始文本**，我很乐意为您提供流畅自然的改写版本。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 133,
+ "completion_tokens": 75,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

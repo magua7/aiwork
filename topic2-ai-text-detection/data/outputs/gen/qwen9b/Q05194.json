@@ -1,0 +1,13 @@
+{
+ "key": "Q05194",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.14,
+ "ok": true,
+ "content": "首先需区分勃起功能障碍与早泄，两者常伴发。建议及时就医，排查心理或器质性原因。药物治疗方面，可遵医嘱使用 PDE5 抑制剂改善勃起，配合达泊西汀等延长射精时间。行为疗法如“动 - 停法”有助于提升控制力。同时，夫妻沟通、减轻焦虑及规律作息至关重要。切勿自行购药，专业诊疗才是根本解决之道。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 110,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

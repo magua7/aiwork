@@ -1,0 +1,13 @@
+{
+ "key": "Q00470",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.17,
+ "ok": true,
+ "content": "推荐《The Physics of Radiation Therapy》（Khan 著），其理论体系严谨，涵盖基础物理与临床实践，是国内外公认的经典教材。对于进阶学习，可研读《Radiation Oncology: A Practical Guide for Physicians and Other Health Professionals》中的物理章节。\n\n若侧重科研，建议查阅 AAPM（美国医学物理学家协会）发布的任务组报告（TG 系列），如 TG-51、TG-142 等，这些文档定义了临床剂量学标准与质控规范。此外，IPEM（英国医学物理与工程研究所）及 ESTRO 发布的报告在特定技术（如 IMRT、SBRT）上极具参考价值。这些资源能系统构建从基础理论到临床应用的知识框架。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 77,
+ "completion_tokens": 156,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03478",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.89,
+ "ok": true,
+ "content": "驻波是由两列频率、振幅相同但传播方向相反的波叠加形成的。其特点是波形在空间上固定不动，不随时间平移。波节处振幅始终为零，波腹处振幅最大。驻波常见于弦乐器、管道声学及电磁场中，是能量在介质内振荡而非传输的典型现象，广泛应用于共振原理及信号处理领域。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 77,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

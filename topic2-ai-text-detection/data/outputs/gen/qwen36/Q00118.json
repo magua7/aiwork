@@ -1,0 +1,13 @@
+{
+ "key": "Q00118",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 9.99,
+ "ok": true,
+ "content": "接纳自责是改变的第一步，需明白自责源于高责任感，而非软弱。试着像安慰好友一样对待自己，用“我下次可以改进”替代“我真糟糕”。记录小成就，重建自信，让自我对话从批判转向支持。同时，设定合理期望，允许犯错，视其为成长契机而非失败。若自责严重干扰生活，寻求专业心理咨询，通过认知行为疗法重塑思维模式，逐步培养自我慈悲，学会与不完美的自己和解。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

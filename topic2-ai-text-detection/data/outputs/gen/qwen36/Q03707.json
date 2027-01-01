@@ -1,0 +1,13 @@
+{
+ "key": "Q03707",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 9.02,
+ "ok": true,
+ "content": "PostgreSQL，简称 Postgres，是一款功能强大、开源且高度可扩展的关系型数据库管理系统（RDBMS）。它起源于加州大学伯克利分校的 POSTGRES 项目，旨在提供比传统 SQL 数据库更先进的数据存储与处理能力。PostgreSQL 以遵循严格 SQL 标准、支持复杂查询优化以及卓越的稳定性著称。\n\n其核心优势在于对数据完整性的极致追求，支持 ACID 事务处理，确保数据在并发操作下的一致性。同时，它具备高度的可扩展性，不仅支持标准的关系表结构，还允许用户定义自定义数据类型、操作符甚至索引方法。此外，PostgreSQL 对非关系型数据格式（如 JSON、JSONB）提供了优秀的原生支持，使其能够灵活应对半结构化数据场景。凭借庞大的生态系统、活跃的社区贡献以及对插件机制的开放态度，PostgreSQL 被广泛应用于从初创公司到大型企业的各类场景中，是构建可靠、高性能后端服务的首选数据库之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 195,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

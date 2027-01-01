@@ -1,0 +1,13 @@
+{
+ "key": "Q04281_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.27,
+ "ok": true,
+ "content": "平方求幂是一种计算大整数幂的高效算法，核心思想是利用二进制分解指数。它将指数视为二进制数，通过反复平方底数并依据二进制位是否为1进行累乘，从而将时间复杂度从线性的 O(n) 降低至对数级的 O(log n)。这种方法大幅减少了乘法运算次数，广泛应用于密码学、计算机图形学及大数运算领域，是处理指数级规模计算的基础技术之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 89,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03262",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.01,
+ "ok": true,
+ "content": "putchar 是 C 语言标准库 `<stdio.h>` 中用于向标准输出流（通常为终端）写入单个字符的函数。其原型为 `int putchar(int char)`，接收一个整数参数表示字符编码。执行成功后返回写入的字符值，若发生错误则返回 EOF。与 printf 相比，putchar 更轻量高效，适合逐字符处理。使用时需包含头文件，常配合 getchar 实现简单的字符输入输出交互，是基础编程中处理文本流的重要工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

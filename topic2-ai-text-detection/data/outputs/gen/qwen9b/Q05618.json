@@ -1,0 +1,13 @@
+{
+ "key": "Q05618",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.29,
+ "ok": true,
+ "content": "爱不是通过事后补救来衡量的。他拒绝全程戴套却事后买药，说明他更关注自己的便利，而将避孕责任转嫁给你，这极不负责任。真正的爱包含尊重与保护，会主动采取最安全的措施（如坚持戴套）来共同规避风险，而不是让你独自承担意外怀孕的焦虑和身体伤害。这种以自我为中心的行为模式，往往暗示着他并不真正珍视你的健康与安全感。建议你重新审视这段关系，设立底线，优先保护自己的权益。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

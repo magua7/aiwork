@@ -1,0 +1,13 @@
+{
+ "key": "Q04564",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.34,
+ "ok": true,
+ "content": "故障遮掩（Fault Masking），又称故障隐藏，指在容错系统中，当某个组件发生故障时，系统通过冗余机制或错误检测手段，自动掩盖该故障，使系统对外表现如同正常运行，而不影响整体功能。常见于高可靠系统如航空航天、金融交易等领域。例如，在三模块冗余架构中，若主模块出错，备用模块可无缝接管，用户无感知。其核心在于确保单一故障不导致系统失效，从而提升系统鲁棒性与可用性，是构建高可用信息系统的关键技术之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 112,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

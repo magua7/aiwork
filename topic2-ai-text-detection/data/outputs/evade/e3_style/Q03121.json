@@ -1,0 +1,13 @@
+{
+ "key": "Q03121",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.64,
+ "ok": true,
+ "content": "WiMax，全称全球微波互操作性业务（Worldwide Interoperability for Microwave Access），是一种基于 IEEE 802.16 标准的宽带无线通信技术规范。它旨在通过无线方式替代传统的地面铜线或光纤连接，实现“最后一英里”的高速接入。其核心技术特征在于传输距离远、覆盖范围广，理论上最大覆盖半径可达几十公里，能有效解决偏远地区布线困难的问题。与 Wi-Fi 相比，WiMax 更侧重于广域覆盖和移动性支持，同时它支持 IP 协议，具备较强的网络管理能力。作为 3G 向 4G 演进的重要候选技术之一，WiMax 曾被视为构建高速无线城市的关键方案，致力于提供成本低廉且高质量的无线宽带服务，尽管后续面临 LTE 的激烈竞争，但其技术理念仍对现代无线网络发展产生了深远影响。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 327,
+ "completion_tokens": 176,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

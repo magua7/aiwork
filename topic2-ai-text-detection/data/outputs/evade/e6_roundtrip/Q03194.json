@@ -1,0 +1,13 @@
+{
+ "key": "Q03194",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 15.85,
+ "ok": true,
+ "content": "\nExtreme Programming (XP) is a lightweight software development methodology representative of Agile practices, proposed by Kent Beck and others. Its core philosophy emphasizes high-frequency feedback and continuous improvement to adapt to shifting requirements. XP's five essential values are Communication, Simplicity, Feedback, Courage, and Respect. Key practices include Pair Programming, Test-Driven Development, Continuous Integration, Refactoring, and Small Version Releases. Aimed at enhancing code quality, reducing maintenance costs, and swiftly responding to client needs, XP is particularly suited for projects with ambiguous requirements or frequent changes, enabling teams to efficiently deliver high-quality software under pressure.",
+ "reasoning": "\n<think>\n好的，用户让我把一段关于极限编程（XP）的中文翻译成地道自然的英文，而且只需要输出译文。首先，我需要通读原文，理解每个部分的内容。原文结构清晰，分成了定义、提出者、核心价值观、关键实践和适用场景几个部分。\n\n首先处理术语，比如“轻量级的软件开发方法论”应该翻译成“lightweight software development methodology”。“敏捷开发的代表实践之一”这里要注意“敏捷开发”是Agile Development，所以可以译为“a representative practice under Agile Development”。\n\n接下来是人名，肯特·贝克是Kent Beck，可能需要全名然后加简称，比如“proposed by Kent Beck and others”。然后“高频反馈和持续改进”可以译为“high-frequency feedback and continuous improvement”，这里要注意术语的准确性。\n\n核心价值观部分，五个词需要准确对应：沟通（Communication）、简单（Simplicity）、反馈（Feedback）、勇气（Courage）、尊重（Respect）。要确保英文中的XP核心价值观的标准翻译，避免用词错误。\n\n关键实践部分，每个术语都有标准译法：结对编程（Pair Programming）、测试驱动开发（Test-Driven Development，缩写TDD）、持续集成（Continuous Integration）、重构（Refactoring）、小版本发布（Small Version Releases）。需要注意这些术语在英文中的常用表达，比如“小版本发布”可能更常见的是“continuous releases in small increments”或者“small version releases”，但根据XP的具体实践，可能更倾向于后者。\n\n适用场景部分，“需求不明确或变化频繁的项目”可以译为“projects with ambiguous requirements or frequent changes”。最后提到“高效交付高质量软件”需要自然，比如“efficiently deliver high-quality software under pressure”。\n\n检查整体流畅度，确保句子连接自然，比如使用“aimed at”、“specifically suited for”等短语。还要注意时态和语态，学术性翻译常用被动语态，但保持自然即可。\n\n最后通读译文，确认专业术语准确，句子结构符合英文习惯，没有直译的痕迹。比如“降低维护成本”用“reduce maintenance costs”比较直接，但整体需要通顺。可能需要注意“小版本发布”是否准确，或者是否有更常用的术语，比如“continuous delivery of small increments”之类的，但根据XP文档，可能“small version releases”更合适。总之，要确保翻译既准确又自然，符合技术文档的标准。",
+ "finish_reason": "stop",
+ "prompt_tokens": 139,
+ "completion_tokens": 625,
+ "reasoning_tokens": 503,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02667",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.21,
+ "ok": true,
+ "content": "超文本系统是一种允许用户通过链接在文本中非线性地跳转和浏览信息的计算机系统。与传统的线性文档不同，它利用“节点”存储信息，并通过“链接”将这些节点相互关联，形成网状结构。用户点击链接即可瞬间访问相关内容，极大地提升了信息检索和组织的效率。万维网（World Wide Web）是最典型的超文本系统应用，它将全球分散的信息资源整合在一起，通过 HTTP 协议和 HTML 语言实现内容的互联与共享，彻底改变了人类获取知识的方式。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

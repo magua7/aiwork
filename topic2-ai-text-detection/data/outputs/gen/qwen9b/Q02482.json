@@ -1,0 +1,13 @@
+{
+ "key": "Q02482",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.17,
+ "ok": true,
+ "content": "图形输出是指计算机将内部处理的数据转换为人类可识别的视觉图像，并通过显示器等外部设备呈现的过程。这一过程通常由显卡（GPU）负责，它接收来自 CPU 的计算指令，将数字信号转化为模拟信号或数字视频信号，驱动屏幕上的像素点发光，最终形成文字、图片、视频或三维场景等丰富多彩的视觉内容。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 75,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

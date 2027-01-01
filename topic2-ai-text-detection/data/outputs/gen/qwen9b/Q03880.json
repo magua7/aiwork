@@ -1,0 +1,13 @@
+{
+ "key": "Q03880",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.35,
+ "ok": true,
+ "content": "电话交换机是通信系统的核心枢纽，负责自动完成通话连接与断开。当用户拨号时，交换机根据呼叫信息在通话双方线路间建立临时通路，实现语音数据双向传输。通话结束后，它负责切断连接并释放资源供他人使用。无论是早期的机电式还是现代的程控数字交换机，其根本作用都是高效管理海量呼叫，确保通信畅通无阻，是现代电话网络运行的基石。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

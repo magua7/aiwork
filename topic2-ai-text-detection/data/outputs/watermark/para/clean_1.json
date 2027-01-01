@@ -1,0 +1,13 @@
+{
+ "key": "clean_1",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.52,
+ "ok": true,
+ "content": "这段文字包含大量无意义的字符、乱码以及逻辑断裂的句子，无法还原为通顺的中文。其中出现的\"0char.m\"、\"PrInetwinonecthog\"、\"Wiveve\"、\"5015 产品治理”、\"15864858-Wing\"等词汇并非标准术语，语句结构也完全混乱（例如“先要有车从比如说一个都有很多欧洲和好”），导致原意无法确定。\n\n由于原文存在严重的乱码和语义缺失，无法在保持原意的前提下进行自然的改写。建议您提供清晰、正确的原始文本，以便我为您重新润色。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 116,
+ "completion_tokens": 137,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03823",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.19,
+ "ok": true,
+ "content": "主频，也就是大家常说的时钟频率，其实就是CPU内核工作的节奏，单位通常是GHz。简单说，它代表了CPU每秒能发出多少脉冲信号。理论上，主频越高，CPU每秒跑的指令周期就越多，速度自然越快。但别被这个数字忽悠了，它真不是决定性能的唯一标准。架构设计、缓存大小、核心数量，还有制造工艺，这些同样关键。举个例吧，就算两个CPU主频一样，如果架构不同，实际跑起来性能可能差得远了。所以，看CPU性能得综合考量，光盯着主频高低看是不靠谱的。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 283,
+ "completion_tokens": 123,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

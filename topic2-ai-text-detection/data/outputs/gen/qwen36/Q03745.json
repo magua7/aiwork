@@ -1,0 +1,13 @@
+{
+ "key": "Q03745",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.97,
+ "ok": true,
+ "content": "LoadRunner 是惠普（现 Micro Focus）推出的一款企业级性能测试工具，广泛应用于软件开发生命周期中，用于评估应用程序的性能和稳定性。它通过模拟成千上万的用户并发操作，对服务器、网络、数据库等系统进行负载测试，从而发现潜在的性能瓶颈和错误。\n\n该工具主要由三个核心组件组成：VuGen（用于录制和生成脚本）、Controller（用于配置、控制和管理测试场景）以及 Analysis（用于收集、分析和展示测试结果数据）。LoadRunner 支持多种协议，能够全面支持 Web、数据库、中间件及各类企业应用的测试需求，是业界公认的专业性能测试解决方案。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 131,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

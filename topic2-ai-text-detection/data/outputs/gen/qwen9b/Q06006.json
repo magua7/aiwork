@@ -1,0 +1,13 @@
+{
+ "key": "Q06006",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.11,
+ "ok": true,
+ "content": "听到你正经历这些痛苦，真的很想给你一个拥抱。精神分裂症是场漫长的旅程，但请相信，你并不孤单。四级诊断意味着病情需要持续管理，这不代表你不够好。请一定严格遵医嘱服药，这是康复的基石。同时，尝试寻求心理治疗或加入互助小组，与懂你的人倾诉能极大缓解压力。每天记录小进步，哪怕只是好好吃了一顿饭。给自己多一点耐心和温柔，康复的速度因人而异，慢慢来，一切都会好起来的。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

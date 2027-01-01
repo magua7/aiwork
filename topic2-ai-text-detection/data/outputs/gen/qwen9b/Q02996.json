@@ -1,0 +1,13 @@
+{
+ "key": "Q02996",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.61,
+ "ok": true,
+ "content": "数据传输速率是指单位时间内成功传输的数据量，通常用比特每秒（bps）作为单位。它反映了通信信道或存储设备在传输信息时的快慢程度。常见的倍数单位包括 kbps、Mbps 和 Gbps。该速率受多种因素影响，如信号质量、编码方式及硬件性能。需注意区分“比特率”与“波特率”：前者指每秒传输的比特数，后者指每秒信号变化的次数。在实际应用中，有效传输速率往往低于理论最大值，需扣除协议开销与噪声干扰。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

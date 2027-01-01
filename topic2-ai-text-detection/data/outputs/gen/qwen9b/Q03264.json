@@ -1,0 +1,13 @@
+{
+ "key": "Q03264",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.87,
+ "ok": true,
+ "content": "CIP 是联合目录（Consortium of Information Programs）的缩写，但在信息科学领域更常指国际标准化组织定义的主题规范控制工具——RDA（资源描述与检索）中的 CIP 数据，即出版前编目（Cataloging in Publication）。它允许在图书印刷前完成编目数据制作并印在版权页，便于图书馆快速编目上架。CIP 数据通常由专业机构提供，包含作者、题名、主题词等核心元数据，极大提高了文献检索效率，是现代出版与图书馆协作的重要机制。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 118,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

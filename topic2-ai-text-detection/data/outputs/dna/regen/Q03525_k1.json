@@ -1,0 +1,13 @@
+{
+ "key": "Q03525_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.49,
+ "ok": true,
+ "content": "MyEclipse 是一款功能强大的企业级 Java 开发集成开发环境（IDE），基于 Eclipse 平台构建。它专为 Java EE 开发者设计，提供了从编写代码、调试、测试到部署的完整开发工作流程支持。MyEclipse 内置了丰富的功能模块，包括顶尖的 Web 开发工具、图形化数据库管理、Spring 框架集成以及应用服务器支持（如 Tomcat、WebLogic 等）。相比原生 Eclipse，它拥有更友好的界面和更高效的特性，能显著减少配置时间，帮助开发者专注于业务逻辑实现，是许多传统企业项目首选的高效开发利器。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 126,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

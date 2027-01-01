@@ -1,0 +1,13 @@
+{
+ "key": "Q04581",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.43,
+ "ok": true,
+ "content": "SONET 和 SDH 里的多路接入，说白了就是靠时分复用来把一堆低速信号拼成高速流。具体怎么弄呢？比如那些 E1、T1 这种常见的低速信号，先被打包进虚容器（VC）里，然后再塞进管理单元（AU）或者组（AUG），最后就汇聚成了咱们常见的高速 STM-N 帧。最妙的是它这种同步复用劲儿，不需要像以前那样一层层往上拆、往下插，光靠指针调整就能灵活地干脏活，直接从高速流里抽出低速信号，或者把新的塞进去。这招让网络管理灵活多了，传输效率也上去了，所以到现在还是电信骨干网离不开的核心协议。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 284,
+ "completion_tokens": 152,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

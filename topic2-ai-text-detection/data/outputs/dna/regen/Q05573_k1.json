@@ -1,0 +1,13 @@
+{
+ "key": "Q05573_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.01,
+ "ok": true,
+ "content": "迷茫常源于理论与实践的落差，但请相信，酒店管理绝非“端盘子”。你所学的统筹规划、危机处理、跨文化沟通及财务分析能力，是职场通用的核心软实力。不要只看一线操作的琐碎，要关注其背后的管理逻辑。建议先从基层轮岗快速积累场景经验，同时考取相关证书或学习数据分析技能，明确细分方向如酒店营销、收益管理或奢华品牌运营。行动是治愈焦虑的良药，迈出第一步，路自然清晰。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

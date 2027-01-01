@@ -1,0 +1,13 @@
+{
+ "key": "Q02308_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.7,
+ "ok": true,
+ "content": "IA-64，即 Intel Architecture 64 位，是英特尔与惠普共同开发的一种全新 64 位处理器架构，旨在超越传统的 x86 指令集体系结构。它采用非对称指令块（EBB）设计和显式并行指令计算（EPIC）技术，通过编译器在编译时确定指令并行性，从而减少处理器时钟周期，提升运算效率。IA-64 标志着从 32 位向 64 位计算的重要过渡，主要应用于高端服务器和工作站领域，虽然后续被更兼容的 x86_64 架构逐渐取代，但其在高性能计算发展史上具有里程碑意义。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 142,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

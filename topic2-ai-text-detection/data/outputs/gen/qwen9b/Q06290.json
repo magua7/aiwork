@@ -1,0 +1,13 @@
+{
+ "key": "Q06290",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.98,
+ "ok": true,
+ "content": "依赖侧重于行为上的依附，指个体因缺乏独立能力或资源，必须依靠他人才能生存或完成日常任务，常伴随无条件的顺从。依恋则属于情感层面的连接，表现为对特定对象的深厚情感纽带，即便具备独立能力，仍渴望获得对方的关注与安全感。简言之，依赖是“不得不靠”，关乎功能；依恋是“想靠近你”，关乎内心。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 82,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

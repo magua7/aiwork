@@ -1,0 +1,13 @@
+{
+ "key": "Q03686",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.89,
+ "ok": true,
+ "content": "数字营销（Digital Marketing），又称网络数字营销，是指企业利用互联网及数字媒介进行推广的一系列营销活动。其核心在于通过社交媒体、搜索引擎、电子邮件等渠道，精准触达目标受众。与传统广告不同，数字营销具备可量化、可追踪、互动性强及成本低廉等优势，能够实时反馈效果并灵活调整策略，是现代商业不可或缺的关键环节。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 311,
+ "completion_tokens": 76,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

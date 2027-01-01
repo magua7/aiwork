@@ -1,0 +1,13 @@
+{
+ "key": "Q00436",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.54,
+ "ok": true,
+ "content": "袁泉真的挺难得的。她是科班出身，演戏那种细腻劲儿，看着特别自然，不炫技但很抓人。像《中国机长》里她在万米高空上的那种冷静，还有《我的前半生》里唐晶那种干练，到现在想起来都觉得很有说服力。而且她本人跟戏里戏外反差挺大的，特别低调，从来不炒作什么绯闻，就是闷头搞话剧、过好自己的日子。在这个浮躁的圈子里，她对艺术那份敬畏心，还有那种从容淡定，真的挺让人尊重的。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 268,
+ "completion_tokens": 114,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

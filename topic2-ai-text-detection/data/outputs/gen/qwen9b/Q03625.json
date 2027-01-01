@@ -1,0 +1,13 @@
+{
+ "key": "Q03625",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.15,
+ "ok": true,
+ "content": "4G（第四代移动通信技术）是继 3G 之后的全球主流无线通信标准，以高速率、低时延和广覆盖为特点。它支持传输速率从几十 Mbps 到上百 Mbps，能够流畅承载高清视频、在线游戏等大数据量应用。主流技术包括 LTE 和 WiMAX，其核心采用了 OFDMA 和 MIMO 技术以提升频谱效率和系统容量。4G 的普及彻底改变了人们的通信方式，推动了移动互联网、物联网及智能设备的爆发式增长，为后续 5G 的发展奠定了坚实基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 117,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

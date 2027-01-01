@@ -1,0 +1,13 @@
+{
+ "key": "Q03264",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.89,
+ "ok": true,
+ "content": "CIP通常指图书在版编目（Cataloging in Publication）。这是一种由出版单位在图书出版前，向官方机构申请获取标准编目数据的服务。通过CIP，图书可获得统一的分类号和主题词，便于图书馆收录及读者检索。该制度旨在提高编目效率，规范书目信息，促进图书资源的共享与管理，是出版流程中重要的标准化环节。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 80,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

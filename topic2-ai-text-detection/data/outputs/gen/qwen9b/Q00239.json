@@ -1,0 +1,13 @@
+{
+ "key": "Q00239",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.85,
+ "ok": true,
+ "content": "走在路上会收获无数羡慕和回头率，仿佛自带“主角光环”。偶尔素颜出门，朋友也会夸气色好，连镜子都显得更温柔。虽然常被误认为是“高富帅”标配，但更珍贵的是，这份帅气成了自信的底气，让他在人群中格外耀眼。不过，真正让我骄傲的，是他眼里的光，以及那份由内而外散发的温暖与善良，比五官更让人心动。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

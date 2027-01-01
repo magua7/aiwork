@@ -1,0 +1,13 @@
+{
+ "key": "Q04969_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.05,
+ "ok": true,
+ "content": "肛瘘一旦形成，药物无法根治，手术是唯一有效的治疗方式。考虑到您母亲75岁且病史长达十年，拖延可能导致瘘管复杂化，增加手术难度和风险。建议尽快带孩子前往正规医院肛肠科就诊，评估全身状况。虽然年龄较大，但现代麻醉及手术技术成熟，多数高龄患者可耐受手术。请务必就医，以免病情加重影响生活质量。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 102,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

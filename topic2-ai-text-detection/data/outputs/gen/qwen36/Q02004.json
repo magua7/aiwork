@@ -1,0 +1,13 @@
+{
+ "key": "Q02004",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.97,
+ "ok": true,
+ "content": "2016款ThinkPad X1 Carbon与X1 Yoga的核心差异在于形态。X1 Carbon极致轻薄（约1.13kg），适合商务差旅；X1 Yoga重约1.4kg，略厚，但支持360度翻转。关于平板模式，虽然官方支持，但实际用户反馈显示，因屏幕较大且屏幕材质偏硬朗，长时间手持体验不佳，主要场景仍局限在会议演示或偶尔的笔记记录，鲜有人将其作为主力平板使用。Yoga系列用户也普遍反映，平板模式更多是“锦上添花”而非“核心需求”。若你追求极致便携和键盘手感，选X1 Carbon；若偶尔需要触控演示，再考虑Yoga，否则性价比不高。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 110,
+ "completion_tokens": 155,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03736",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.82,
+ "ok": true,
+ "content": "安卓模拟器是一种在PC或其他非Android硬件平台上模拟Android操作系统环境的软件。它通过虚拟化技术，在宿主系统中创建一个虚拟的Android运行环境，使用户能够无需真机即可安装、运行Android应用和游戏。这对于开发者进行软件测试、游戏玩家体验手游或需要在电脑上操作安卓应用的用户来说，提供了极大的便利和兼容性支持。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 70,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

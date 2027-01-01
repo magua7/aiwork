@@ -1,0 +1,13 @@
+{
+ "key": "Q02331",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.2,
+ "ok": true,
+ "content": "交叉开关（Crossbar Switch）是一种多路交换结构，由输入线、输出线和连接矩阵组成。任意一条输入线可与任意一条输出线直接连通，形成全连接网络。它常用于高性能路由器、并行计算机互连及光交换系统，能同时支持多对数据传输，显著提升带宽利用率。不过，其硬件成本随端口数平方级增长，因此在大规模端口场景中需权衡效率与成本。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

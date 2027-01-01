@@ -1,0 +1,13 @@
+{
+ "key": "Q01540",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.17,
+ "ok": true,
+ "content": "日军主要通过审讯细节、观察言行及设置“陷阱”来甄别。国军倒戈者常表现出对家乡亲人的牵挂或对日军暴行的恐惧，而真降者多目光坚定。为防止伪军倒戈，日军采取“分而治之”策略，将伪军调离原部队，使其失去原有指挥链；同时频繁更换指挥官，并派遣便衣特务混入监视，一旦察觉异动立即镇压，以此瓦解其反抗意志。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 112,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

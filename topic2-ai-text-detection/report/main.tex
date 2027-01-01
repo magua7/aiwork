@@ -1,0 +1,89 @@
+% 面向 AI 写作场景“去 AI 味”：文本 AI 检测、去 AI 特征攻防研究 —— 课程大作业报告（题目 2）
+% 编译：在 report 目录下运行 tectonic main.tex（需要能访问 ../figures/ 与 tables/）
+\documentclass[UTF8,a4paper,zihao=-4,fontset=none]{ctexart}
+\newif\ifwinfonts
+\IfFontExistsTF{SimSun}{\winfontstrue}{}
+\ifwinfonts
+  \setCJKmainfont[BoldFont=SimHei,ItalicFont=KaiTi]{SimSun}
+  \setCJKsansfont{Microsoft YaHei}
+  \setCJKmonofont{FangSong}
+  \newcommand{\songti}{\CJKfamily{rm}}
+  \newcommand{\heiti}{\CJKfamily{sf}}
+  \newcommand{\fangsong}{\CJKfamily{tt}}
+  \newcommand{\kaishu}{\CJKfamily{it}}
+  \songti
+\else
+  \setCJKmainfont[BoldFont=Noto Serif CJK SC Bold]{Noto Serif CJK SC}
+  \setCJKsansfont{Noto Sans CJK SC}
+  \setCJKmonofont{Noto Sans Mono CJK SC}
+  \newcommand{\songti}{\CJKfamily{rm}}
+  \newcommand{\heiti}{\CJKfamily{sf}}
+  \newcommand{\fangsong}{\CJKfamily{tt}}
+  \newcommand{\kaishu}{\CJKfamily{rm}}
+\fi
+% ①②③④、≠ ≤ ≥ 不在默认的拉丁字体里，不交给中文字体排版就会被静默丢掉
+\xeCJKDeclareCharClass{CJK}{"2260, "2264, "2265, "2460 -> "2473}
+
+\usepackage[top=2.5cm,bottom=2.5cm,left=2.6cm,right=2.6cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,multirow,makecell,array,longtable}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{verbatim}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric,arrows.meta,positioning,fit,backgrounds}
+\usepackage[hidelinks]{hyperref}
+\usepackage{gbt7714}   % GB/T 7714 参考文献（默认数字式、上标引用；样式由宏包自动选择）
+\hypersetup{pdftitle={面向 AI 写作场景“去 AI 味”：文本 AI 检测、去 AI 特征攻防研究},pdfauthor={陈陆洋}}
+
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+\setlist{nosep,leftmargin=2em}
+\setlength{\parskip}{2pt}
+\linespread{1.25}
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.7}
+\renewcommand{\textfraction}{0.08}\renewcommand{\floatpagefraction}{0.85}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\emergencystretch}{2em}
+\graphicspath{{../figures/}}
+\pagestyle{fancy}\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}
+
+\input{macros}   % 由 src/report_tables.py 从实验输出生成的关键数字
+
+\begin{document}
+
+\begin{center}
+  {\zihao{3}\heiti 面向 AI 写作场景“去 AI 味”：\\文本 AI 检测、去 AI 特征攻防研究}\\[10pt]
+  {\zihao{-4} 《开源人工智能》课程大作业报告（题目 2）}\\[10pt]
+  {\zihao{4} 陈陆洋\quad 长沙理工大学 计算机与通信工程学院 网安2401班}\\[4pt]
+  {\zihao{4} 学号 202408060105}\\[10pt]
+  {\zihao{-5} 2026 年 12 月}
+\end{center}
+
+\begin{abstract}
+\noindent
+\input{abstract}
+\vspace{4pt}\noindent{\heiti 关键词：}AI 生成文本检测；去 AI 味；规避攻击；水印；误报与漏报；学术诚信；教师端研判
+\end{abstract}
+
+{\zihao{-5}\linespread{1.15}\selectfont
+\tableofcontents\par}
+\newpage
+
+\input{sec1}
+\input{sec2}
+\input{sec3}
+\input{sec4}
+\input{sec5}
+\input{sec6}
+\input{sec7}
+\input{sec8}
+\input{sec9}
+\input{sec10}
+\input{secA}
+
+\bibliography{refs}
+
+\end{document}

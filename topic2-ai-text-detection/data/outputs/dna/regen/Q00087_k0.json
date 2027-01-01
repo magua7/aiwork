@@ -1,0 +1,13 @@
+{
+ "key": "Q00087_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.08,
+ "ok": true,
+ "content": "中国股市最早的公开交易始于1990年12月19日。当天，上海证券交易所正式开业并集中交易，这通常被视为沪深两市乃至中国现代证券市场的开端。虽然深圳证券交易所稍晚两个月（1991年7月3日）开始集中交易，但在历史记载中，1990年12月19日上海证券交易所的开盘标志着中国资本市场从无到有的关键里程碑，此后沪深两市共同构成了中国大陆的核心证券交易市场。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 91,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

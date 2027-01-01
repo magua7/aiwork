@@ -1,0 +1,13 @@
+{
+ "key": "Q03719",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.59,
+ "ok": true,
+ "content": "CAM（Content Addressable Memory），即内容寻址存储器，是一种特殊的存储器类型。与常规RAM通过地址访问数据不同，CAM通过直接比对存储内容来查找匹配项。当输入一个键值时，CAM内部并行比较所有存储单元，瞬间返回匹配数据的地址。这种机制具有极高的检索速度，特别适用于需要高速数据查找的场景，如网络路由器的转发表查找、网卡MAC地址表以及数据库索引加速等。尽管其成本较高且功耗较大，但在对延迟敏感的关键路径中，CAM仍是不可或缺的核心组件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 114,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

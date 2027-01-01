@@ -1,0 +1,13 @@
+{
+ "key": "Q03732",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.57,
+ "ok": true,
+ "content": "MUD 即“多用户地牢”（Multi-User Dungeon）的缩写，是早期互联网上一种基于文本的实时多人互动游戏。它起源于 1978 年的《Maze War》，并在 80 年代末至 90 年代初由 Phantasmal 等开发者在 BBS 和 Usenet 上广泛传播。玩家通过终端机登录系统，利用键盘指令控制角色在虚拟世界中移动、战斗、探索迷宫或进行社交活动。游戏界面仅由文字描述构成，强调想象力和文本处理能力，因此也被视为现代 MMORPG（大型多人在线角色扮演游戏）的雏形。\n\n随着图形技术的进步，MUD 逐渐演变为图形化的 MUSH（多用户共享幻觉空间）或 MOO（对象导引 MUD），但其核心的文本交互与社群构建理念仍被保留。如今，MUD 作为小众文化存在，部分服务器仍活跃运行，吸引怀旧玩家与研究者。它不仅是一种娱乐形式，更是计算机科学与网络社区发展史上的重要里程碑，见证了从命令行交互到图形界面的技术变革。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 228,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

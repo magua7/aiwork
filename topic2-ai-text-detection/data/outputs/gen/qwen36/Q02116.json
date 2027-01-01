@@ -1,0 +1,13 @@
+{
+ "key": "Q02116",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 163.36,
+ "ok": true,
+ "content": "Intel处理器是英特尔公司设计制造的中央处理器，是全球个人电脑和服务器领域的主流芯片之一。其产品线丰富，涵盖从低功耗的Core系列到高性能的Xeon至强系列，广泛应用于台式机、笔记本及数据中心。凭借先进的制程工艺和多核架构技术，Intel处理器在计算性能、能效比及兼容性方面表现优异，深刻推动了现代计算机技术的普及与发展，是构建数字世界的核心动力源。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 85,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

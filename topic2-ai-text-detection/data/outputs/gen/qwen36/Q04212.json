@@ -1,0 +1,13 @@
+{
+ "key": "Q04212",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.68,
+ "ok": true,
+ "content": "邮件客户端软件是安装于个人电脑、智能手机等设备上的应用程序，旨在帮助用户接收、发送、管理和组织电子邮件。它通过POP3、IMAP或Exchange等协议与邮件服务器进行交互，实现本地存储与同步。相比网页邮箱，客户端软件通常具备离线访问、自定义规则、加密安全及批量处理等优势，能显著提升邮件管理效率。主流产品包括Outlook、Thunderbird、Apple Mail及Foxmail等，它们提供直观的用户界面，支持附件管理、联系人集成及多账户切换，是现代数字通信不可或缺的工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 113,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_28",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.2,
+ "ok": true,
+ "content": "这段文字似乎包含大量语音识别错误或乱码，导致语义完全断裂且无法逻辑自洽（例如“本意思想出几天我对象里还没想的想想象”等句子在中文语境下无法成立）。由于原文中缺失了核心的事实信息、人物关系及事件背景，无法在保持原意的前提下进行自然改写。\n\n如果您能提供清晰、正确的原文内容，我很乐意立即为您重新润色。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 116,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

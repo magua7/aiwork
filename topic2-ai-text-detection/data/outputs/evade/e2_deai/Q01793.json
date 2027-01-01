@@ -1,0 +1,13 @@
+{
+ "key": "Q01793",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.78,
+ "ok": true,
+ "content": "说实话，用 AssistiveTouch 来代替 Home 键，我觉得有点本末倒置了。这功能本来就是为了照顾肢体不便的朋友设计的，操作逻辑跟真按键不太一样，用久了反而觉得麻烦。现在的 iPhone 没那么娇气，Home 键没那么容易坏，就算真坏了，换个配件也就几十块钱的事。为了防那点微小的损耗去开辅助功能，既违背了设计初衷，自己也多了一道操作。真想省点事，贴个好点的膜，或者电池不行了就换块电池，别把系统工具当万能药用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 263,
+ "completion_tokens": 118,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

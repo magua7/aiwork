@@ -1,0 +1,13 @@
+{
+ "key": "clean_17",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.65,
+ "ok": true,
+ "content": "我进了一家苹果店，虽然不知道具体说了什么，但感觉那里的苹果树确实很结实。比如这款 A 系列芯片，能快速解决更多问题（能处理 170 块的问题吧？）。它还挺治愈的，看了一个小时的孩子，感觉都挺好。至于房价，多少才能买得起房呢？",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 94,
+ "completion_tokens": 68,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

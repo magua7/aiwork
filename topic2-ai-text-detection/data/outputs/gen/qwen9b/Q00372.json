@@ -1,0 +1,13 @@
+{
+ "key": "Q00372",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.48,
+ "ok": true,
+ "content": "冬季正装首选深灰或藏蓝羊毛混纺大衣，内搭挺括白衬衫与黑色西装裤，保暖又干练。学生预算有限可关注优衣库或无印良品，800 元能购得优质套装。面试奔波时，选带防风层的长款风衣替代厚重羽绒服，内穿加绒打底保持体温。携带折叠围巾，既修饰颈部线条又能抵御寒风。避免过分装饰，简洁利落最显专业，让面试官聚焦你的能力而非穿搭。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 108,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

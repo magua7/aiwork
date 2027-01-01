@@ -1,0 +1,13 @@
+{
+ "key": "Q02655",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.73,
+ "ok": true,
+ "content": "系统文件是操作系统运行所必需的核心数据，通常存储在 C 盘等系统分区。它们包含引导程序、内核组件、驱动程序及关键配置信息，直接决定电脑的启动、稳定与基本功能。一旦这些文件损坏或丢失，系统极易出现蓝屏、无法启动或功能异常。用户应尽量避免随意修改或误删原系统文件，以防破坏系统完整性，建议通过官方工具修复或重装系统来恢复。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

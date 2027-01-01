@@ -1,0 +1,13 @@
+{
+ "key": "Q02748",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.12,
+ "ok": true,
+ "content": "协议栈是指将网络通信协议分层组织后形成的软件集合。在计算机网络中，为了实现复杂的数据传输，通常采用分层架构（如 TCP/IP 或 OSI 模型）。每一层负责特定的功能，例如物理层处理信号传输，网络层负责路由选择，传输层确保数据可靠送达，应用层则处理用户接口。这些分层协议相互协作，上层依赖下层提供的服务，下层为上层提供支撑。这种模块化设计不仅简化了网络开发和维护，还保证了不同系统间的兼容性，是互联网通信得以实现的核心基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 113,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

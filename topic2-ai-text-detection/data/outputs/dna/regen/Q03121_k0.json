@@ -1,0 +1,13 @@
+{
+ "key": "Q03121_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.57,
+ "ok": true,
+ "content": "WiMAX，全称为Worldwide Interoperability for Microwave Access（全球微波接入互操作性），是一种基于IEEE 802.16标准的无线宽带接入技术。它旨在为最后一段接入提供高速数据传输，通常被视为有线宽带和Wi-Fi的补充，或者4G移动通信的前身。\n\nWiMAX技术的最大特点在于其覆盖范围远大于传统的Wi-Fi网络，单基站覆盖半径可达50公里，适合城市级或乡村区域的宽带覆盖。它提供非视距（NLOS）传输能力，能够在不直接视线连接的情况下实现稳定通信。虽然早期WiMAX主要作为固定无线接入方案，但后来也发展出了移动WiMAX（Mobile WiMAX）标准，支持用户在移动中保持高速连接。尽管因4G LTE标准的崛起，WiMAX的市场份额逐渐缩小，但它在特定场景下仍以其高性价比和广覆盖能力占据一席之地，是现代无线网络演进历史中的重要一环。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 192,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

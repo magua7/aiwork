@@ -1,0 +1,13 @@
+{
+ "key": "Q04189",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.27,
+ "ok": true,
+ "content": "非同步网其实就是各节点不靠统一的时钟信号同步，而是靠数据帧里的起始位和停止位来区分字符或数据块的边界。接收端得靠本地时钟或者恢复出来的时钟去识别数据，所以是允许有一点时间偏差的。这么搞最大的好处就是硬件同步没那么麻烦，像UART接口就常用这种机制，虽然对实时同步要求不高，但胜在连接灵活。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 242,
+ "completion_tokens": 84,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q00348",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.31,
+ "ok": true,
+ "content": "全球知名红灯区包括巴黎红磨坊区、伦敦苏荷区、阿姆斯特丹性博物馆周边及曼谷爱侣湾。它们多以历史悠久的建筑、丰富夜生活闻名，法律监管相对完善。避免被坑需警惕高价陷阱、隐形消费及欺诈骗局。建议提前了解当地法规，选择正规场所，避免轻信街头拉客，支付时保留凭证，必要时寻求警方帮助。保持清醒判断，尊重文化差异，安全第一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 93,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

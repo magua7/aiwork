@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_8",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.14,
+ "ok": true,
+ "content": "这段文字存在严重的乱码、逻辑断裂及语义不明的问题（如\"W.1894320 月”、“防磷血管”等词汇在常规语境下无法构成通顺含义），导致无法准确提取其核心原意。因此，无法在保持原意的前提下进行自然改写。若这是一段需要修正的草稿，请提供更多背景信息或清晰的原文，以便我协助您重新梳理。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 138,
+ "completion_tokens": 88,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

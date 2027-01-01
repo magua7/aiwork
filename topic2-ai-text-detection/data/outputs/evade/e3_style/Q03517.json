@@ -1,0 +1,13 @@
+{
+ "key": "Q03517",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 7.82,
+ "ok": true,
+ "content": "MapReduce 是 Google 提出的一种用于大规模数据集的并行计算模型，旨在简化分布式系统的编程与部署。它由两个核心函数组成：Map 和 Reduce。Map 函数负责将输入数据分割并转换为键值对，Reduce 函数则对这些键值对进行汇总处理。该模型将分布式并行编程模型转化为一个简单的编程接口，使得开发者无需关注底层的数据分发、故障恢复等复杂细节。其优势在于极高的可扩展性和容错能力，能够高效处理海量数据，广泛应用于大数据处理领域，如 Hadoop 生态系统中便是其最典型的实现。通过 MapReduce，复杂的迭代计算任务也能被分解为简单的串行操作，极大地提升了数据处理效率。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 383,
+ "completion_tokens": 142,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

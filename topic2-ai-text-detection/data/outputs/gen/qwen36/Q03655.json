@@ -1,0 +1,13 @@
+{
+ "key": "Q03655",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.38,
+ "ok": true,
+ "content": "PTN 即分组传送网（Packet Transport Network），是一种基于 MPLS-TP 等技术构建的面向连接的分组传输网络。它主要应用于电信运营商的城域接入和汇聚层，旨在解决传统 SDH 网络在承载 IP 数据业务时效率低、成本高的问题。PTN 具备硬管道隔离、低时延、高可靠性及完善的 OAM 运维功能，能够高效承载 2G/3G/4G 移动回传及以太网专线业务。通过统计复用技术，它能大幅提升带宽利用率，实现 TDM 业务与分组业务的融合承载，是构建全 IP 化现代通信网络的关键基础设施。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 138,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

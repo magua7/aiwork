@@ -1,0 +1,13 @@
+{
+ "key": "Q05016",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.12,
+ "ok": true,
+ "content": "术后胀痛属正常反应，可口服止痛药缓解。少量渗血多因包扎过紧或活动摩擦，建议立即用无菌纱布按压止血 10-15 分钟，并抬高阴茎减轻充血。切勿自行拆除包扎或随意换药，以免感染。若出血呈鲜红色且持续不止，或伴有剧烈肿胀、发热，请立即返回医院复查。保持伤口干燥清洁，穿宽松内裤，避免剧烈运动，按时服药观察。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 113,
+ "completion_tokens": 96,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

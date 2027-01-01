@@ -1,0 +1,13 @@
+{
+ "key": "Q06006_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.53,
+ "ok": true,
+ "content": "听到你这么说，真的很心疼你的处境。四级通常指中度功能损害，但这绝非定局。请记得，药物治疗需严格遵医嘱，切勿自行停药，它是对抗症状最有力的盾牌。同时，尝试正念呼吸或轻度运动，帮助情绪着陆。你并不孤单，许多病友通过规范治疗重建了生活。若痛苦难忍，请立刻联系医生调整方案，或拨打心理援助热线。给自己多一点耐心，这份难受会随治疗逐渐缓解，请相信康复的可能。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

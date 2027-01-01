@@ -1,0 +1,13 @@
+{
+ "key": "Q05386",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 123.25,
+ "ok": true,
+ "content": "\nTo assess whether a baby's eye spacing is wide, the simplest method involves measuring the distance between the inner corners of the eyes and dividing it by the total distance between the outer corners. If the ratio exceeds 0.5, it typically suggests wide eye spacing. Additionally, Down syndrome (21三体综合征) is often accompanied by other features such as a flattened nasal bridge, narrow and upward-slanting eyelid fissures, a single transverse palmar crease, and low muscle tone. However, wide eye spacing alone is insufficient for diagnosis, as mild facial swelling during colds may affect measurements. Please strictly follow medical advice to visit a pediatric department or genetic division for chromosomal karyotyping analysis, the definitive diagnostic gold standard. Self-diagnosis is strongly discouraged to prevent unnecessary anxiety.",
+ "reasoning": "\n<think>\n好的，用户让我把一段中文翻译成地道自然的英文，只输出译文。首先，我需要仔细阅读原文，理解每个部分的意思，然后考虑如何准确传达这些信息。\n\n原文讲的是判断宝宝眼距是否过宽的方法，还提到其他可能的特征和确诊的重要性。首先，我需要确保专业术语的正确翻译，比如“内眼角”、“外眼角”、“21三体综合征”等。同时，要保留原文的结构，先讲方法，再讲伴随症状，最后强调不能自行诊断，必须就医。\n\n接下来，注意数字和比例的正确表达。“超过0.5”应该是“exceeds 0.5”。然后，“鼻梁低平”翻译成“flattened nasal bridge”比较合适。“眼裂小且外上斜”这里“眼裂”是“eyelid spacing”，而“外上斜”可能是指向外上方倾斜，所以用“eyelid fissures that are narrow and slant upward externally”比较准确。\n\n关于“通贯掌”，这是一个医学专有名词，通常翻译为“single transverse palmar crease”或者“simian crease”，但后者可能不太常见，所以用前者更稳妥。“肌张力低下”是“low muscle tone”。\n\n然后，用户提到感冒期间的面部肿胀可能影响判断，这里要注意时态和被动语态的使用，比如“mild facial swelling during colds”比较自然。最后强调必须进行染色体核型分析，这是确诊的唯一标准，这里“gold standard”是常用的术语，确保用户理解其重要性。\n\n还要注意整体句子的流畅性，避免直译导致生硬。比如“切勿自行猜测以免焦虑”可以翻译成“Please refrain from self-diagnosis to avoid unnecessary anxiety”，这样更符合英语表达习惯。\n\n最后检查一遍专业术语和数据的准确性，确保翻译既忠实原文又符合英文医学文献的规范。同时，保持段落清晰，分点说明方法和注意事项，让读者容易理解。",
+ "finish_reason": "stop",
+ "prompt_tokens": 143,
+ "completion_tokens": 576,
+ "reasoning_tokens": 415,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

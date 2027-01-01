@@ -1,0 +1,13 @@
+{
+ "key": "Q05244",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.57,
+ "ok": true,
+ "content": "北京协和医院、上海瑞金医院及各地三甲医院的内分泌科在甲减诊治方面经验丰富。甲减主要依赖左甲状腺素钠片终身替代治疗，关键在于规范用药和定期复查甲功。建议前往具备完善甲功检测能力的正规医院，由资深内分泌专家制定个体化方案，切勿自行停药或调整剂量，以维持甲状腺功能稳定。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 72,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03850",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.69,
+ "ok": true,
+ "content": "计算机网络体系结构是指计算机网络及其组成部件功能的精确定义，以及这些功能实现方式所遵循的协议的集合。它采用层次化模型设计，最著名的代表是 TCP/IP 模型和 OSI 参考模型。每一层负责特定的通信任务，如物理传输、数据封装或路由选择，层与层之间通过接口交互。这种分层结构将复杂的通信过程模块化，提高了系统的可扩展性、互操作性及维护效率，是不同厂商设备实现互联互通的基础标准。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03063",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 107.48,
+ "ok": true,
+ "content": "主板芯片组说白了就是主板上的那个“大管家”，相当于整台电脑的中枢神经。它主要管着 CPU 跟内存、硬盘、显卡这些硬件之间怎么互通数据。以前的老架构分北桥和南桥，北桥管内存和显卡这种高速部件，南桥管 USB、SATA 这些慢速接口，不过现在的新 CPU 性能强了，北桥的功能基本都塞进 CPU 里了，南桥也主要负责那些外围接口。所以选主板的时候，别光看牌子，得确认芯片组能不能匹配你的 CPU 插槽，再看看它支持什么样的内存频率、有多少个 PCIe 通道和接口，毕竟这直接决定了你以后加硬件方不方便，电脑整体能跑多快。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 316,
+ "completion_tokens": 155,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

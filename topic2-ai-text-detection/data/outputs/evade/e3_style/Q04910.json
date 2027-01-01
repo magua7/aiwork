@@ -1,0 +1,13 @@
+{
+ "key": "Q04910",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 6.23,
+ "ok": true,
+ "content": "若贷款金额在#万以上，若您所在地有我司，可通过线下网点尝试申请。由于各产品条件及资料要求不同，目前支持个人消费及生意周转等多种用途。您可在 8:30-18:00 致电 9#### 人工服务，告知用途及城市以获取详细清单。申请结果以分支机构综合审核为准。若您仅需试算月供，请点击下方链接：使用当前利率试算月供。（可查看月供、本金、利息、余额及总额等详情）。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 435,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

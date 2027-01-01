@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_27",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.71,
+ "ok": true,
+ "content": "您提供的这段文字包含大量无意义字符、乱码以及破碎的短语，语义完全不通顺，无法进行逻辑梳理或准确改写。因此，我无法在保持原意的基础上为您生成通顺自然的正文。\n\n如果您能提供一段清晰、完整的原始信息，我很乐意立即为您进行润色和改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 121,
+ "completion_tokens": 65,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02089__qwen36__e3_style",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.0,
+ "ok": true,
+ "content": "85",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 286,
+ "completion_tokens": 2,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

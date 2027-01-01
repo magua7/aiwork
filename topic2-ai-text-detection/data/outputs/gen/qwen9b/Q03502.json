@@ -1,0 +1,13 @@
+{
+ "key": "Q03502",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.31,
+ "ok": true,
+ "content": "二级域名是在主域名（一级域名）之前添加的、用于进一步细分网站用途或功能的子域名。它通常位于顶级域名和主域名之间，格式为“子域名.主域名。顶级域名”。例如，在 `mail.bjtu.edu.cn` 中，`bjtu.edu.cn` 是一级域名，而 `mail` 就是二级域名。\n\n企业或组织常利用二级域名来区分不同部门、服务或用途，如 `www` 代表官网，`blog` 代表博客，`api` 代表接口服务。这种结构不仅增强了网站管理的灵活性，还能有效隔离流量，提升安全性和组织效率。通过合理设置二级域名，管理员可以针对不同业务板块提供定制化访问入口，同时保持主品牌的一致性。它是构建复杂网络架构和实现精细化运营的重要手段。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 170,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

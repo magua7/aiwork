@@ -1,0 +1,13 @@
+{
+ "key": "Q02171",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.58,
+ "ok": true,
+ "content": "Quantum 即“量子”，是物理学基本单位，也是计算机领域的核心概念。在计算机中，它指代“量子计算”技术。传统计算机使用二进制位（0 或 1）处理信息，而量子计算机利用量子比特的叠加态和纠缠态，能同时处理海量数据运算。这种特性使其在药物研发、密码破译及复杂模拟等特定领域，拥有远超经典计算机的算力潜力，是下一代计算技术的革命性方向。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

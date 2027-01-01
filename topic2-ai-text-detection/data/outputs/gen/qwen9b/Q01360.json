@@ -1,0 +1,13 @@
+{
+ "key": "Q01360",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.13,
+ "ok": true,
+ "content": "伪娘穿安全裤是兼顾美观与实用的必要选择。一方面，安全裤能有效防止走光，保护隐私，这是穿裙装的基本礼仪；另一方面，它能避免大腿内侧的尴尬摩擦，提升行动舒适度。至于凉爽感，安全裤通常由轻薄透气的面料制成，且紧贴肌肤，几乎不增加体感负担，其厚度远小于裙摆。因此，加穿安全裤并非为了保暖，而是为了在保持裙装飘逸美感的同时，确保得体与自在，这是一种成熟的着装智慧。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 98,
+ "completion_tokens": 108,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

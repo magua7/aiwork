@@ -1,0 +1,13 @@
+{
+ "key": "Q05270",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.29,
+ "ok": true,
+ "content": "右肺上叶切除术主要用于治疗肺癌、良性肿瘤或严重感染，是胸外科常规手术，整体效果良好。随着微创技术如胸腔镜的普及，创伤小、恢复快，多数患者术后生活质量影响较小。但效果取决于病情阶段及个体差异。你朋友胸痛原因多样，绝非仅靠手术能解决，盲目期待手术反而延误诊治。请务必劝他尽快就医查明病因，切勿因恐惧而拒绝检查，早期干预才是关键。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 96,
+ "completion_tokens": 96,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

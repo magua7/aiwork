@@ -1,0 +1,13 @@
+{
+ "key": "Q03193",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.95,
+ "ok": true,
+ "content": "Spring Boot 是 Spring 框架的延伸，旨在简化基于 Spring 应用的初始搭建和开发过程。它采用“约定优于配置”的理念，通过自动配置机制，让开发者无需繁琐的 XML 配置即可快速构建独立运行、生产级的 Spring 应用。其内置 Tomcat 等容器，支持一键启动，大幅降低了微服务架构下的开发复杂度，是现代 Java 后端开发的主流选择。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 85,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

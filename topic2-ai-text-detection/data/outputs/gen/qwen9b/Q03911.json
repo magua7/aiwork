@@ -1,0 +1,13 @@
+{
+ "key": "Q03911",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.07,
+ "ok": true,
+ "content": "观察者模式定义了一种对象间的一对多依赖关系，当一个对象的状态改变时，所有依赖它的对象都会自动收到通知并更新。该模式由“主题”和“观察者”两个角色构成：主题维护观察者列表，管理添加与移除；观察者实现统一接口，响应主题变化。它常用于事件驱动、用户界面更新及数据同步等场景，能有效解耦发送者与接收者，提升系统灵活性与可维护性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 91,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q05336",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.48,
+ "ok": true,
+ "content": "您好，理解您的焦急。癫痫多年且近期加重，建议尽快前往正规三甲医院神经内科就诊，完善脑电图及核磁共振检查，评估是否需调整药物或考虑手术、生酮饮食等综合方案。关于预约我本人，作为通用助手无法提供私人医生排期。请您立即通过医院官方挂号平台或电话查询我的门诊时间进行预约，切勿轻信网络偏方，以免延误病情。祝早日控制发作。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 101,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

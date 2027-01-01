@@ -1,0 +1,13 @@
+{
+ "key": "clean_2",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.15,
+ "ok": true,
+ "content": "Cravo 协议的核心在于其可用系统：在 C 语言等固定规则的计算环境中，数据通常以固定字节数表示，或针对特定应用（如 Cilintintxpanex）进行优化。通过删除无用的子模块并采用更高效的运算方式，这些数据可被复制到 Gabaxant 系统中，进而通过转换和 datsetofaceneraskiemed 协议进行整合处理，最终形成 KaonExdimpxysicirin 这一结果。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 108,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04377",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.0,
+ "ok": true,
+ "content": "不可用性指系统无法响应合法请求或执行预定功能的程度，常作为衡量可靠性的核心指标。在信息科学中，它通常以停机时间或故障频率量化，与可用性互为补数。高不可用性意味着服务频繁中断或性能严重下降，直接影响用户体验与业务连续性。降低不可用性需通过冗余设计、故障转移及容错机制来提升系统韧性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 82,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

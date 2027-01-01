@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_23",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.62,
+ "ok": true,
+ "content": "这段文字包含大量乱码、错别字及无意义字符（如 [UNK]、[EOS]、[雪了过天死] 等），导致其语义完全断裂，无法识别原始含义。因此，无法在保持原意的基础上进行改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 127,
+ "completion_tokens": 56,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

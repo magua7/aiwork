@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_20",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.01,
+ "ok": true,
+ "content": "您关注的 30 元消费金、6 万元日还款额度（适用于 100 万以下月还款额）、约 60 天综合授信周期等湖南地区贷款信息如下：若您的个人贷款账户出现欠款，可能会影响后续授信额度的获取。请注意，具体利息（含服务费）及最低还款额需以银行实际显示为准。如您近期有还款计划，建议留意系统提示，避免逾期产生额外费用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 133,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

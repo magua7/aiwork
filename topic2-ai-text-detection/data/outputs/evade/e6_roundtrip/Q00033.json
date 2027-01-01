@@ -1,0 +1,13 @@
+{
+ "key": "Q00033",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 18.59,
+ "ok": true,
+ "content": "\nHypotension (diastolic blood pressure) exceeding 100 mmHg typically indicates increased peripheral vascular resistance or elevated heart rate. Dietary adjustments should prioritize low-sodium, high-potassium, and magnesium-rich foods. First, strict sodium control is crucial—limit daily salt intake to under 5 grams to avoid excessive-sodium foods like pickled vegetables and processed meats. Second, incorporate fresh vegetables (such as spinach and celery), fruits (bananas and kiwi), and whole grains to replenish potassium and magnesium, which help dilate blood vessels. Additionally, adopt the DASH diet framework with moderate low-fat dairy products, nuts, and deep-sea fish (e.g., salmon, tuna) for balanced nutrient intake. Concurrently, quit smoking and limit alcohol, avoid excessive coffee and tea consumption, while combining these measures with regular aerobic exercise to achieve more effective blood pressure control.",
+ "reasoning": "\n<think>\n嗯，用户让我把一段中文翻译成地道自然的英文，而且只要输出译文。首先，我需要仔细阅读原文，确保理解每个要点。原文讲的是低压高的情况，也就是舒张压超过100mmHg，然后给出饮食调理的建议。\n\n首先，要确定专业术语的正确翻译。比如“低压（舒张压）高达100mmHg”中的“舒张压”是diastolic blood pressure，要准确对应。接下来的内容提到外周血管阻力和心率，这些医学词汇需要正确翻译，比如“外周血管阻力”应该是peripheral vascular resistance，“心率偏快”是tachycardia。\n\n然后是饮食调理的部分。用户强调要低钠、高钾、镁。这里要注意单位的正确转换，比如“每日食盐摄入量应低于5克”应该是“under 5 grams of salt per day”。同时，要列出具体的食物建议，比如咸菜是pickled vegetables，加工肉类是processed meats，新鲜蔬菜如菠菜和芹菜是spinach and celery，水果如香蕉和猕猴桃是bananas and kiwi，全谷物是whole grains。\n\n还要注意提到的DASH饮食模式，全称是Dietary Approaches to Stop Hypertension，通常缩写为DASH diet，所以这里要正确展开并翻译。低脂奶制品是low-fat dairy products，坚果是nuts，深海鱼是深海鱼类如 salmon 或 tuna，可能需要具体说明。\n\n另外，用户特别提到要戒烟限酒，避免咖啡浓茶。这里“限酒”可以翻译为moderate alcohol consumption，而“咖啡浓茶”可能需要处理成coffee and strong tea，或者更自然的说法如“avoid excessive coffee and tea consumption”。\n\n最后，用户希望译文地道自然，所以要注意句子的流畅性和用词的习惯。比如“配合规律有氧运动”可以翻译为“combined with regular aerobic exercise”，这样更符合英语表达习惯。同时，要确保整体结构清晰，逻辑连贯，分点说明但不需要用编号，而是用连接词衔接。\n\n需要检查是否有遗漏的信息，比如“有助于扩张血管”翻译成“help dilate blood vessels”是否准确。另外，确认所有医学术语和日常用语都正确无误，比如“低脂奶制品”是正确的表达，而“深海鱼”可以译为deep-sea fish，但更常见的是“深海鱼类”如 salmon, tuna, etc.，可能需要补充例子。\n\n时间上，用户要求只输出译文，不需要其他内容，所以必须确保没有加入额外信息或格式。最后再通读一遍译文，确保自然流畅，没有语法错误，术语准确，符合英语医学或健康类文本的风格。",
+ "finish_reason": "stop",
+ "prompt_tokens": 165,
+ "completion_tokens": 743,
+ "reasoning_tokens": 562,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

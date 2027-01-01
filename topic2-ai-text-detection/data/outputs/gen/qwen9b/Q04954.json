@@ -1,0 +1,13 @@
+{
+ "key": "Q04954",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.85,
+ "ok": true,
+ "content": "高血压患者并非完全不能食用羊肉，但需严格限量。羊肉性温热，胆固醇和脂肪含量较高，过量摄入易引起血压波动或加重心脏负担，尤其是不宜在血压未控制稳定时食用。建议仅在血压平稳期少量品尝，并务必搭配清淡蔬菜以平衡营养。同时，请严格遵医嘱规律服药、低盐饮食并监测血压，切勿因饮食而擅自调整治疗方案。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 122,
+ "completion_tokens": 85,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

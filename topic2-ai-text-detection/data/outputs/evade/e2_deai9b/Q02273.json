@@ -1,0 +1,13 @@
+{
+ "key": "Q02273",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.78,
+ "ok": true,
+ "content": "简单来说，源程序就是程序员用 C、Java 或者 Python 这些语言写出来的原始代码，别人能直接看懂，也能理解它到底是要干啥的。但电脑可不懂这些，它没法直接跑这些代码，得靠编译器或者解释器把它翻译成机器能认的二进制目标代码或字节码才行。说到底，源程序是搞开发的核心，不仅方便改 bug、做维护，还算是咱们人类想法跟机器执行之间最重要的那座桥。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 245,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

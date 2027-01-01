@@ -1,0 +1,13 @@
+{
+ "key": "Q05315_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.8,
+ "ok": true,
+ "content": "新生儿发黄多为生理性或病理性黄疸，因胆红素代谢不成熟导致。并非所有发黄都是病理性黄疸，但都需警惕。诊断不仅看皮肤，更需经皮测胆红素或抽血化验，以排除溶血、感染等病因。治疗上，生理性黄疸多晒太阳、勤喂奶即可缓解；若胆红素值高，则需光疗，严重时可能需换血。家长发现宝宝黄染加重或精神差，应立即就医，切勿自行用药。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 90,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

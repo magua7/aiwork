@@ -1,0 +1,829 @@
+{
+ "doi": {
+  "gltr2019": {
+   "source": "https://api.crossref.org/works/10.18653/v1/P19-3019",
+   "doi": "10.18653/v1/P19-3019",
+   "doi_ok": true,
+   "title": "GLTR: Statistical Detection and Visualization of Generated Text",
+   "authors": [
+    [
+     "Gehrmann",
+     "Sebastian"
+    ],
+    [
+     "Strobelt",
+     "Hendrik"
+    ],
+    [
+     "Rush",
+     "Alexander"
+    ]
+   ],
+   "year": 2019,
+   "container": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics: System Demonstrations",
+   "volume": null,
+   "issue": null,
+   "page": "111-116",
+   "publisher": "Association for Computational Linguistics",
+   "type": "proceedings-article"
+  },
+  "ippolito2020": {
+   "source": "https://api.crossref.org/works/10.18653/v1/2020.acl-main.164",
+   "doi": "10.18653/v1/2020.acl-main.164",
+   "doi_ok": true,
+   "title": "Automatic Detection of Generated Text is Easiest when Humans are Fooled",
+   "authors": [
+    [
+     "Ippolito",
+     "Daphne"
+    ],
+    [
+     "Duckworth",
+     "Daniel"
+    ],
+    [
+     "Callison-Burch",
+     "Chris"
+    ],
+    [
+     "Eck",
+     "Douglas"
+    ]
+   ],
+   "year": 2020,
+   "container": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+   "volume": null,
+   "issue": null,
+   "page": "1808-1822",
+   "publisher": "Association for Computational Linguistics",
+   "type": "proceedings-article"
+  },
+  "liang2023biased": {
+   "source": "https://api.crossref.org/works/10.1016/j.patter.2023.100779",
+   "doi": "10.1016/j.patter.2023.100779",
+   "doi_ok": true,
+   "title": "GPT detectors are biased against non-native English writers",
+   "authors": [
+    [
+     "Liang",
+     "Weixin"
+    ],
+    [
+     "Yuksekgonul",
+     "Mert"
+    ],
+    [
+     "Mao",
+     "Yining"
+    ],
+    [
+     "Wu",
+     "Eric"
+    ],
+    [
+     "Zou",
+     "James"
+    ]
+   ],
+   "year": 2023,
+   "container": "Patterns",
+   "volume": "4",
+   "issue": "7",
+   "page": "100779",
+   "publisher": "Elsevier BV",
+   "type": "journal-article"
+  },
+  "weberwulff2023": {
+   "source": "https://api.crossref.org/works/10.1007/s40979-023-00146-z",
+   "doi": "10.1007/s40979-023-00146-z",
+   "doi_ok": true,
+   "title": "Testing of detection tools for AI-generated text",
+   "authors": [
+    [
+     "Weber-Wulff",
+     "Debora"
+    ],
+    [
+     "Anohina-Naumeca",
+     "Alla"
+    ],
+    [
+     "Bjelobaba",
+     "Sonja"
+    ],
+    [
+     "Foltýnek",
+     "Tomáš"
+    ],
+    [
+     "Guerrero-Dib",
+     "Jean"
+    ],
+    [
+     "Popoola",
+     "Olumide"
+    ],
+    [
+     "Šigut",
+     "Petr"
+    ],
+    [
+     "Waddington",
+     "Lorna"
+    ]
+   ],
+   "year": 2023,
+   "container": "International Journal for Educational Integrity",
+   "volume": "19",
+   "issue": "1",
+   "page": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "type": "journal-article"
+  },
+  "dathathri2024": {
+   "source": "https://api.crossref.org/works/10.1038/s41586-024-08025-4",
+   "doi": "10.1038/s41586-024-08025-4",
+   "doi_ok": true,
+   "title": "Scalable watermarking for identifying large language model outputs",
+   "authors": [
+    [
+     "Dathathri",
+     "Sumanth"
+    ],
+    [
+     "See",
+     "Abigail"
+    ],
+    [
+     "Ghaisas",
+     "Sumedh"
+    ],
+    [
+     "Huang",
+     "Po-Sen"
+    ],
+    [
+     "McAdam",
+     "Rob"
+    ],
+    [
+     "Welbl",
+     "Johannes"
+    ],
+    [
+     "Bachani",
+     "Vandana"
+    ],
+    [
+     "Kaskasoli",
+     "Alex"
+    ],
+    [
+     "Stanforth",
+     "Robert"
+    ],
+    [
+     "Matejovicova",
+     "Tatiana"
+    ],
+    [
+     "Hayes",
+     "Jamie"
+    ],
+    [
+     "Vyas",
+     "Nidhi"
+    ],
+    [
+     "Merey",
+     "Majd Al"
+    ],
+    [
+     "Brown-Cohen",
+     "Jonah"
+    ],
+    [
+     "Bunel",
+     "Rudy"
+    ],
+    [
+     "Balle",
+     "Borja"
+    ],
+    [
+     "Cemgil",
+     "Taylan"
+    ],
+    [
+     "Ahmed",
+     "Zahra"
+    ],
+    [
+     "Stacpoole",
+     "Kitty"
+    ],
+    [
+     "Shumailov",
+     "Ilia"
+    ],
+    [
+     "Baetu",
+     "Ciprian"
+    ],
+    [
+     "Gowal",
+     "Sven"
+    ],
+    [
+     "Hassabis",
+     "Demis"
+    ],
+    [
+     "Kohli",
+     "Pushmeet"
+    ]
+   ],
+   "year": 2024,
+   "container": "Nature",
+   "volume": "634",
+   "issue": "8035",
+   "page": "818-823",
+   "publisher": "Springer Science and Business Media LLC",
+   "type": "journal-article"
+  },
+  "boucher2022bad": {
+   "source": "https://api.crossref.org/works/10.1109/SP46214.2022.9833641",
+   "doi": "10.1109/SP46214.2022.9833641",
+   "doi_ok": true,
+   "title": "Bad Characters: Imperceptible NLP Attacks",
+   "authors": [
+    [
+     "Boucher",
+     "Nicholas"
+    ],
+    [
+     "Shumailov",
+     "Ilia"
+    ],
+    [
+     "Anderson",
+     "Ross"
+    ],
+    [
+     "Papernot",
+     "Nicolas"
+    ]
+   ],
+   "year": 2022,
+   "container": "2022 IEEE Symposium on Security and Privacy (SP)",
+   "volume": null,
+   "issue": null,
+   "page": "1987-2004",
+   "publisher": "IEEE",
+   "type": "proceedings-article"
+  },
+  "chen2024m3": {
+   "source": "https://api.crossref.org/works/10.18653/v1/2024.findings-acl.137",
+   "doi": "10.18653/v1/2024.findings-acl.137",
+   "doi_ok": true,
+   "title": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+   "authors": [
+    [
+     "Chen",
+     "Jianlyu"
+    ],
+    [
+     "Xiao",
+     "Shitao"
+    ],
+    [
+     "Zhang",
+     "Peitian"
+    ],
+    [
+     "Luo",
+     "Kun"
+    ],
+    [
+     "Lian",
+     "Defu"
+    ],
+    [
+     "Liu",
+     "Zheng"
+    ]
+   ],
+   "year": 2024,
+   "container": "Findings of the Association for Computational Linguistics ACL 2024",
+   "volume": null,
+   "issue": null,
+   "page": "2318-2335",
+   "publisher": "Association for Computational Linguistics",
+   "type": "proceedings-article"
+  },
+  "abdelnabi2021awt": {
+   "source": "https://api.crossref.org/works/10.1109/sp40001.2021.00083",
+   "doi": "10.1109/sp40001.2021.00083",
+   "doi_ok": true,
+   "title": "Adversarial Watermarking Transformer: Towards Tracing Text Provenance with Data Hiding",
+   "authors": [
+    [
+     "Abdelnabi",
+     "Sahar"
+    ],
+    [
+     "Fritz",
+     "Mario"
+    ]
+   ],
+   "year": 2021,
+   "container": "2021 IEEE Symposium on Security and Privacy (SP)",
+   "volume": null,
+   "issue": null,
+   "page": "121-140",
+   "publisher": "IEEE",
+   "type": "proceedings-article"
+  },
+  "verma2024ghostbuster": {
+   "source": "https://api.crossref.org/works/10.18653/v1/2024.naacl-long.95",
+   "doi": "10.18653/v1/2024.naacl-long.95",
+   "doi_ok": true,
+   "title": "Ghostbuster: Detecting Text Ghostwritten by Large Language Models",
+   "authors": [
+    [
+     "Verma",
+     "Vivek"
+    ],
+    [
+     "Fleisig",
+     "Eve"
+    ],
+    [
+     "Tomlin",
+     "Nicholas"
+    ],
+    [
+     "Klein",
+     "Dan"
+    ]
+   ],
+   "year": 2024,
+   "container": "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
+   "volume": null,
+   "issue": null,
+   "page": "1702-1717",
+   "publisher": "Association for Computational Linguistics",
+   "type": "proceedings-article"
+  }
+ },
+ "arxiv": {
+  "kirchenbauer2023": {
+   "source": "http://export.arxiv.org/api/query?id_list=2301.10226",
+   "arxiv_id": "2301.10226",
+   "ok": true,
+   "title": "A Watermark for Large Language Models",
+   "authors": [
+    "John Kirchenbauer",
+    "Jonas Geiping",
+    "Yuxin Wen",
+    "Jonathan Katz",
+    "Ian Miers",
+    "Tom Goldstein"
+   ],
+   "year": "2023"
+  },
+  "kirchenbauer2024reliability": {
+   "source": "http://export.arxiv.org/api/query?id_list=2306.04634",
+   "arxiv_id": "2306.04634",
+   "ok": true,
+   "title": "On the Reliability of Watermarks for Large Language Models",
+   "authors": [
+    "John Kirchenbauer",
+    "Jonas Geiping",
+    "Yuxin Wen",
+    "Manli Shu",
+    "Khalid Saifullah",
+    "Kezhi Kong",
+    "Kasun Fernando",
+    "Aniruddha Saha",
+    "Micah Goldblum",
+    "Tom Goldstein"
+   ],
+   "year": "2023"
+  },
+  "sadasivan2023": {
+   "source": "http://export.arxiv.org/api/query?id_list=2303.11156",
+   "arxiv_id": "2303.11156",
+   "ok": true,
+   "title": "Can AI-Generated Text be Reliably Detected?",
+   "authors": [
+    "Vinu Sankar Sadasivan",
+    "Aounon Kumar",
+    "Sriram Balasubramanian",
+    "Wenxiao Wang",
+    "Soheil Feizi"
+   ],
+   "year": "2023"
+  },
+  "mitchell2023detectgpt": {
+   "source": "http://export.arxiv.org/api/query?id_list=2301.11305",
+   "arxiv_id": "2301.11305",
+   "ok": true,
+   "title": "DetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature",
+   "authors": [
+    "Eric Mitchell",
+    "Yoonho Lee",
+    "Alexander Khazatsky",
+    "Christopher D. Manning",
+    "Chelsea Finn"
+   ],
+   "year": "2023"
+  },
+  "bao2024fastdetectgpt": {
+   "source": "http://export.arxiv.org/api/query?id_list=2310.05130",
+   "arxiv_id": "2310.05130",
+   "ok": true,
+   "title": "Fast-DetectGPT: Efficient Zero-Shot Detection of Machine-Generated Text via Conditional Probability Curvature",
+   "authors": [
+    "Guangsheng Bao",
+    "Yanbin Zhao",
+    "Zhiyang Teng",
+    "Linyi Yang",
+    "Yue Zhang"
+   ],
+   "year": "2023"
+  },
+  "hans2024binoculars": {
+   "source": "http://export.arxiv.org/api/query?id_list=2401.12070",
+   "arxiv_id": "2401.12070",
+   "ok": true,
+   "title": "Spotting LLMs With Binoculars: Zero-Shot Detection of Machine-Generated Text",
+   "authors": [
+    "Abhimanyu Hans",
+    "Avi Schwarzschild",
+    "Valeriia Cherepanova",
+    "Hamid Kazemi",
+    "Aniruddha Saha",
+    "Micah Goldblum",
+    "Jonas Geiping",
+    "Tom Goldstein"
+   ],
+   "year": "2024"
+  },
+  "yang2023dnagpt": {
+   "source": "http://export.arxiv.org/api/query?id_list=2305.17359",
+   "arxiv_id": "2305.17359",
+   "ok": true,
+   "title": "DNA-GPT: Divergent N-Gram Analysis for Training-Free Detection of GPT-Generated Text",
+   "authors": [
+    "Xianjun Yang",
+    "Wei Cheng",
+    "Yue Wu",
+    "Linda Petzold",
+    "William Yang Wang",
+    "Haifeng Chen"
+   ],
+   "year": "2023"
+  },
+  "hu2023radar": {
+   "source": "http://export.arxiv.org/api/query?id_list=2307.03838",
+   "arxiv_id": "2307.03838",
+   "ok": true,
+   "title": "RADAR: Robust AI-Text Detection via Adversarial Learning",
+   "authors": [
+    "Xiaomeng Hu",
+    "Pin-Yu Chen",
+    "Tsung-Yi Ho"
+   ],
+   "year": "2023"
+  },
+  "zhao2024unigram": {
+   "source": "http://export.arxiv.org/api/query?id_list=2306.17439",
+   "arxiv_id": "2306.17439",
+   "ok": true,
+   "title": "Provable Robust Watermarking for AI-Generated Text",
+   "authors": [
+    "Xuandong Zhao",
+    "Prabhanjan Ananth",
+    "Lei Li",
+    "Yu-Xiang Wang"
+   ],
+   "year": "2023"
+  },
+  "kuditipudi2024": {
+   "source": "http://export.arxiv.org/api/query?id_list=2307.15593",
+   "arxiv_id": "2307.15593",
+   "ok": true,
+   "title": "Robust Distortion-free Watermarks for Language Models",
+   "authors": [
+    "Rohith Kuditipudi",
+    "John Thickstun",
+    "Tatsunori Hashimoto",
+    "Percy Liang"
+   ],
+   "year": "2023"
+  },
+  "solaiman2019": {
+   "source": "http://export.arxiv.org/api/query?id_list=1908.09203",
+   "arxiv_id": "1908.09203",
+   "ok": true,
+   "title": "Release Strategies and the Social Impacts of Language Models",
+   "authors": [
+    "Irene Solaiman",
+    "Miles Brundage",
+    "Jack Clark",
+    "Amanda Askell",
+    "Ariel Herbert-Voss",
+    "Jeff Wu",
+    "Alec Radford",
+    "Gretchen Krueger",
+    "Jong Wook Kim",
+    "Sarah Kreps",
+    "Miles McCain",
+    "Alex Newhouse",
+    "Jason Blazakis",
+    "Kris McGuffie",
+    "Jasmine Wang"
+   ],
+   "year": "2019"
+  },
+  "zellers2019grover": {
+   "source": "http://export.arxiv.org/api/query?id_list=1905.12616",
+   "arxiv_id": "1905.12616",
+   "ok": true,
+   "title": "Defending Against Neural Fake News",
+   "authors": [
+    "Rowan Zellers",
+    "Ari Holtzman",
+    "Hannah Rashkin",
+    "Yonatan Bisk",
+    "Ali Farhadi",
+    "Franziska Roesner",
+    "Yejin Choi"
+   ],
+   "year": "2019"
+  },
+  "liang2024mapping": {
+   "source": "http://export.arxiv.org/api/query?id_list=2404.01268",
+   "arxiv_id": "2404.01268",
+   "ok": true,
+   "title": "Mapping the Increasing Use of LLMs in Scientific Papers",
+   "authors": [
+    "Weixin Liang",
+    "Yaohui Zhang",
+    "Zhengxuan Wu",
+    "Haley Lepp",
+    "Wenlong Ji",
+    "Xuandong Zhao",
+    "Hancheng Cao",
+    "Sheng Liu",
+    "Siyu He",
+    "Zhi Huang",
+    "Diyi Yang",
+    "Christopher Potts",
+    "Christopher D Manning",
+    "James Y. Zou"
+   ],
+   "year": "2024"
+  },
+  "krishna2023paraphrase": {
+   "source": "http://export.arxiv.org/api/query?id_list=2303.13408",
+   "arxiv_id": "2303.13408",
+   "ok": true,
+   "title": "Paraphrasing evades detectors of AI-generated text, but retrieval is an effective defense",
+   "authors": [
+    "Kalpesh Krishna",
+    "Yixiao Song",
+    "Marzena Karpinska",
+    "John Wieting",
+    "Mohit Iyyer"
+   ],
+   "year": "2023"
+  },
+  "qwen3": {
+   "source": "http://export.arxiv.org/api/query?id_list=2505.09388",
+   "arxiv_id": "2505.09388",
+   "ok": true,
+   "title": "Qwen3 Technical Report",
+   "authors": [
+    "An Yang",
+    "Anfeng Li",
+    "Baosong Yang",
+    "Beichen Zhang",
+    "Binyuan Hui",
+    "Bo Zheng",
+    "Bowen Yu",
+    "Chang Gao",
+    "Chengen Huang",
+    "Chenxu Lv",
+    "Chujie Zheng",
+    "Dayiheng Liu",
+    "Fan Zhou",
+    "Fei Huang",
+    "Feng Hu",
+    "Hao Ge",
+    "Haoran Wei",
+    "Huan Lin",
+    "Jialong Tang",
+    "Jian Yang",
+    "Jianhong Tu",
+    "Jianwei Zhang",
+    "Jianxin Yang",
+    "Jiaxi Yang",
+    "Jing Zhou",
+    "Jingren Zhou",
+    "Junyang Lin",
+    "Kai Dang",
+    "Keqin Bao",
+    "Kexin Yang",
+    "Le Yu",
+    "Lianghao Deng",
+    "Mei Li",
+    "Mingfeng Xue",
+    "Mingze Li",
+    "Pei Zhang",
+    "Peng Wang",
+    "Qin Zhu",
+    "Rui Men",
+    "Ruize Gao",
+    "Shixuan Liu",
+    "Shuang Luo",
+    "Tianhao Li",
+    "Tianyi Tang",
+    "Wenbiao Yin",
+    "Xingzhang Ren",
+    "Xinyu Wang",
+    "Xinyu Zhang",
+    "Xuancheng Ren",
+    "Yang Fan",
+    "Yang Su",
+    "Yichang Zhang",
+    "Yinger Zhang",
+    "Yu Wan",
+    "Yuqiong Liu",
+    "Zekun Wang",
+    "Zeyu Cui",
+    "Zhenru Zhang",
+    "Zhipeng Zhou",
+    "Zihan Qiu"
+   ],
+   "year": "2025"
+  },
+  "guo2023hc3": {
+   "source": "http://export.arxiv.org/api/query?id_list=2301.07597",
+   "arxiv_id": "2301.07597",
+   "ok": true,
+   "title": "How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation, and Detection",
+   "authors": [
+    "Biyang Guo",
+    "Xin Zhang",
+    "Ziyuan Wang",
+    "Minqi Jiang",
+    "Jinran Nie",
+    "Yuxuan Ding",
+    "Jianwei Yue",
+    "Yupeng Wu"
+   ],
+   "year": "2023"
+  },
+  "wang2024m4": {
+   "source": "http://export.arxiv.org/api/query?id_list=2305.14902",
+   "arxiv_id": "2305.14902",
+   "ok": true,
+   "title": "M4: Multi-generator, Multi-domain, and Multi-lingual Black-Box Machine-Generated Text Detection",
+   "authors": [
+    "Yuxia Wang",
+    "Jonibek Mansurov",
+    "Petar Ivanov",
+    "Jinyan Su",
+    "Artem Shelmanov",
+    "Akim Tsvigun",
+    "Chenxi Whitehouse",
+    "Osama Mohammed Afzal",
+    "Tarek Mahmoud",
+    "Toru Sasaki",
+    "Thomas Arnold",
+    "Alham Fikri Aji",
+    "Nizar Habash",
+    "Iryna Gurevych",
+    "Preslav Nakov"
+   ],
+   "year": "2023"
+  },
+  "koike2024outfox": {
+   "source": "http://export.arxiv.org/api/query?id_list=2307.11729",
+   "arxiv_id": "2307.11729",
+   "ok": true,
+   "title": "OUTFOX: LLM-Generated Essay Detection Through In-Context Learning with Adversarially Generated Examples",
+   "authors": [
+    "Ryuto Koike",
+    "Masahiro Kaneko",
+    "Naoaki Okazaki"
+   ],
+   "year": "2023"
+  },
+  "yang2023survey": {
+   "source": "http://export.arxiv.org/api/query?id_list=2310.15654",
+   "arxiv_id": "2310.15654",
+   "ok": true,
+   "title": "A Survey on Detection of LLMs-Generated Content",
+   "authors": [
+    "Xianjun Yang",
+    "Liangming Pan",
+    "Xuandong Zhao",
+    "Haifeng Chen",
+    "Linda Petzold",
+    "William Yang Wang",
+    "Wei Cheng"
+   ],
+   "year": "2023"
+  },
+  "bhattacharjee2023conda": {
+   "source": "http://export.arxiv.org/api/query?id_list=2309.03992",
+   "arxiv_id": "2309.03992",
+   "ok": true,
+   "title": "ConDA: Contrastive Domain Adaptation for AI-generated Text Detection",
+   "authors": [
+    "Amrita Bhattacharjee",
+    "Tharindu Kumarage",
+    "Raha Moraffah",
+    "Huan Liu"
+   ],
+   "year": "2023"
+  },
+  "proehl2024benchmark": {
+   "source": "http://export.arxiv.org/api/query?id_list=2406.11670",
+   "arxiv_id": "2406.11670",
+   "ok": true,
+   "title": "Benchmarking of LLM Detection: Comparing Two Competing Approaches",
+   "authors": [
+    "Thorsten Pröhl",
+    "Erik Putzier",
+    "Rüdiger Zarnekow"
+   ],
+   "year": "2024"
+  }
+ },
+ "web": {
+  "cac2023": {
+   "source": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+   "ok": true,
+   "status": 200,
+   "title": "生成式人工智能服务管理暂行办法_中央网络安全和信息化委员会办公室"
+  },
+  "cac2025labels": {
+   "source": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+   "ok": true,
+   "status": 200,
+   "title": "关于印发《人工智能生成合成内容标识办法》的通知_中央网络安全和信息化委员会办公室"
+  },
+  "sklearn": {
+   "source": "https://jmlr.org/papers/v12/pedregosa11a.html",
+   "ok": true,
+   "status": 200,
+   "title": "Scikit-learn: Machine Learning in Python"
+  },
+  "hc3chinese": {
+   "source": "https://huggingface.co/datasets/Hello-SimpleAI/HC3-Chinese",
+   "ok": true,
+   "status": 200,
+   "title": "Hello-SimpleAI/HC3-Chinese · Datasets at Hugging Face"
+  },
+  "gptzero": {
+   "source": "https://gptzero.me",
+   "ok": true,
+   "status": 200,
+   "title": "AI Detector - Free AI Checker for ChatGPT, GPT-6 &amp; Gemini"
+  },
+  "siliconflow_pricing": {
+   "source": "https://siliconflow.cn/pricing",
+   "ok": true,
+   "status": 200,
+   "title": "大模型 API 价格方案 - 硅基流动 SiliconFlow"
+  },
+  "qwen36": {
+   "source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+   "ok": true,
+   "status": 200,
+   "title": "Qwen/Qwen3.6-35B-A3B · Hugging Face"
+  },
+  "glmz1": {
+   "source": "https://huggingface.co/THUDM/GLM-Z1-9B-0414",
+   "ok": true,
+   "status": 200,
+   "title": "zai-org/GLM-Z1-9B-0414 · Hugging Face"
+  }
+ },
+ "gb": {
+  "gb45438": {
+   "source": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=45438",
+   "ok": true,
+   "code": "GB 45438-2025",
+   "name": "网络安全技术 人工智能生成合成内容标识方法",
+   "state": "现行",
+   "issued": "2025-02-28",
+   "effective": "2025-09-01",
+   "hcno": "F32EA2A561F1886CD8D606513512D547"
+  }
+ }
+}

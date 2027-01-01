@@ -1,0 +1,13 @@
+{
+ "key": "Q05104",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.72,
+ "ok": true,
+ "content": "附睾炎治疗需分急性与慢性。急性期以抗生素治疗为主，需遵医嘱足量足疗程用药，并配合卧床休息、阴囊托高及冷敷，以减轻肿胀疼痛。慢性期则侧重热敷、理疗及改善局部血液循环。若伴有高热或脓肿形成，可能需住院静脉输液或手术引流。治疗期间务必忌酒辛辣，避免久坐，性伴侣同治以防复发，切勿自行停药。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 104,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

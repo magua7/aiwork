@@ -1,0 +1,13 @@
+{
+ "key": "Q01062",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.16,
+ "ok": true,
+ "content": "2014 年时，我所在的互联网内容创作与知识服务领域正处于快速扩张期。移动互联网红利开始爆发，用户习惯从 PC 端向移动端迁移，行业整体呈现显著增长态势。虽然部分传统广告收入面临压力，但通过移动应用、社交媒体及新型付费模式，多数从业者迎来了业务量的大幅攀升。竞争虽趋激烈，但市场蛋糕迅速做大，整体经营状况向好，尚未出现行业性衰退，反而为后续几年的多元化发展奠定了坚实基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 100,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

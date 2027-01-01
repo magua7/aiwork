@@ -1,0 +1,13 @@
+{
+ "key": "Q00443_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.31,
+ "ok": true,
+ "content": "韩国人金某在疑似感染MERS期间仍前往中国，这一行为严重缺乏公德心与社会责任感。在疫情未排除且存在潜在传播风险的情况下，无视公共卫生安全，不仅置自身健康于不顾，更将公众置于危险之中。这种漠视规则、放任风险的态度，极易加剧恐慌、阻碍防疫工作，并损害国家形象。对此类行为，理应受到舆论谴责与法律规制，若明知感染而故意 Travel 或隐瞒病情，可能构成妨害传染病防治罪，需承担相应法律责任，以警示后人珍爱生命、敬畏规则。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 88,
+ "completion_tokens": 118,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04969_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.34,
+ "ok": true,
+ "content": "肛瘘无法自愈，药物仅能缓解症状，无法根治。鉴于患者75岁且病史长达十年，目前行走不便，建议尽快前往正规医院肛肠外科就诊。通常需通过手术（如瘘管切开术或挂线疗法）才能彻底治愈。老年人手术需评估心肺功能等基础状况，医生会制定个性化方案。切勿轻信“特效药”或偏方，以免延误病情导致复杂化。日常保持局部清洁，高锰酸钾坐浴可减轻不适，但最终确诊与治疗请以专业医生面诊为准。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 102,
+ "completion_tokens": 113,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

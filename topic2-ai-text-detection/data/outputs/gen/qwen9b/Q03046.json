@@ -1,0 +1,13 @@
+{
+ "key": "Q03046",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.45,
+ "ok": true,
+ "content": "缓冲存储器（Buffer）是计算机系统中用于协调速度差异部件的高速存储区域，通常位于 CPU 与 I/O 设备或内存之间。由于处理器运算速度远快于外部设备（如磁盘、网卡）的数据传输速度，缓冲器能暂时存放待处理或已接收的数据，起到“蓄水池”的作用。它能有效防止因速度不匹配导致的系统阻塞或数据丢失，显著提高整体工作效率。例如，在打印时，CPU 可将大量数据先写入缓冲区，再逐步发送给打印机，从而避免 CPU 长时间等待。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 114,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

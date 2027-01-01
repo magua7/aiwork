@@ -1,0 +1,13 @@
+{
+ "key": "Q01540",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 11.7,
+ "ok": true,
+ "content": "日军主要靠“换防制”与“人质制”防范伪军。抗日时期，日军将伪军分散编入各联队，由日军军官直接指挥，切断其独立作战能力；同时扣留伪军高层家属作为人质，一旦怀疑倒戈便立刻严惩。此外，日军对伪军严密监控，限制其武器装备，仅赋予守备等辅助任务，并频繁调换防区，使其难以建立稳固的忠诚网络，从而最大限度降低诈降风险。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 112,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

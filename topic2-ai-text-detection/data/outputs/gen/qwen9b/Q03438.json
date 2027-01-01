@@ -1,0 +1,13 @@
+{
+ "key": "Q03438",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.11,
+ "ok": true,
+ "content": "视网膜显示屏是一种分辨率极高的显示技术，其像素密度（PPI）达到或超过人眼在正常阅读距离下的极限分辨能力，使得屏幕在任何距离观看都清晰无锯齿，彻底消除肉眼可见的像素点。该技术曾由 Apple 尝试但受限于功耗未大规模商用。目前，Micro-LED 和高分辨率 OLED 技术正逐步逼近这一标准，为移动设备和 AR/VR 设备带来极致清晰、沉浸式的视觉体验。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02345",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.01,
+ "ok": true,
+ "content": "Linux 内核是 Linux 操作系统的核心，负责管理计算机的硬件资源（如 CPU、内存、磁盘）并提供系统调用接口。它屏蔽了硬件细节，让应用程序无需关心底层设备如何工作。作为开源软件，Linux 内核支持多种硬件架构，具有模块化、高可靠性和强大网络功能等特点，是服务器、嵌入式设备及超级计算机广泛采用的基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 78,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

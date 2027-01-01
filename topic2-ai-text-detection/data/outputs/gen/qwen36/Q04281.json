@@ -1,0 +1,13 @@
+{
+ "key": "Q04281",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.94,
+ "ok": true,
+ "content": "平方求幂是一种高效计算幂运算的算法，主要用于快速计算 a 的 n 次方。其核心思想是利用指数 n 的二进制表示，通过反复平方底数并根据二进制位是否为 1 来累积结果。相比线性遍历，该方法将时间复杂度从 O(n) 降低至 O(log n)，在密码学和大数运算中至关重要，能显著减少乘法操作次数，提升计算效率。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 88,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

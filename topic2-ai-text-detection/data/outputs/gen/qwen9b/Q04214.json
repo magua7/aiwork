@@ -1,0 +1,13 @@
+{
+ "key": "Q04214",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.62,
+ "ok": true,
+ "content": "EMS 业务指电子制造服务（Electronic Manufacturing Services），是面向全球电子企业的专业外包模式。厂商将研发、生产、测试等环节委托给 EMS 厂商，后者提供从零部件采购、组装到成品交付的全流程服务。该模式帮助企业降低资本投入、缩短上市周期并专注于核心研发，广泛应用于消费电子、通讯及汽车电子等领域，是信息产业链中关键的制造支撑环节。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 82,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

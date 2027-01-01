@@ -1,0 +1,13 @@
+{
+ "key": "Q03559_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.26,
+ "ok": true,
+ "content": "Ruby 是一种面向对象的动态解释型编程语言，由日本程序员松本行弘（ matz ）于 1993 年创建。其设计理念强调“最小惊讶原则”，旨在让代码既易于阅读又方便编写，具有极高的灵活性和表达力。Ruby 拥有简洁优雅的语法，广泛应用于 Web 开发领域，尤其是借助强大的 Ruby on Rails 框架，大幅提升了应用开发效率。尽管在底层执行速度上略逊于部分编译型语言，但凭借其丰富的开源生态、活跃的社区支持以及开发者友好的特性，Ruby 在现代软件工程行业中仍占据重要地位，深受初创团队及中大型项目青睐。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 131,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

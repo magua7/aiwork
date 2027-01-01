@@ -1,0 +1,13 @@
+{
+ "key": "Q04880_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.91,
+ "ok": true,
+ "content": "开通手机银行并不等于自动获得购买理财产品的资格。通常需要在登录手机银行后，完成风险承受能力评估，确保个人风险等级与拟购理财产品的风险等级相匹配。随后，需单独签署电子版理财产品协议，并绑定本人名下的一类银行账户作为资金结算账户。完成上述步骤后，即可在手机银行 APP 的理财专区浏览并购买合规的理财产品，但投资需谨慎，请仔细阅读产品说明书。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

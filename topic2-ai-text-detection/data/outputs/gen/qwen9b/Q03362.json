@@ -1,0 +1,13 @@
+{
+ "key": "Q03362",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.71,
+ "ok": true,
+ "content": "异或门（XOR）是数字逻辑电路中的基本门电路之一，其特性是当两个输入信号不同时输出为 1（真），相同时输出为 0（假）。例如，输入 0 和 1 时输出 1，而 0 和 0 或 1 和 1 时输出 0。它在计算机科学和密码学中至关重要，常用于加法器的半加器设计、数据校验以及加密算法中的位运算，是实现二进制加法不进位的核心组件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 108,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

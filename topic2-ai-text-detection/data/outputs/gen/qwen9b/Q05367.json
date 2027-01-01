@@ -1,0 +1,13 @@
+{
+ "key": "Q05367",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.88,
+ "ok": true,
+ "content": "精索静脉曲张大多为良性，无需过度恐慌。日常需避免久站久坐，每隔一小时起身活动。穿着宽松内裤或阴囊托带，以减轻坠胀感。忌食辛辣刺激及烟酒，多吃富含蛋白质和维生素的食物。保持规律作息，避免熬夜和过度劳累。适当进行慢跑等温和运动，但严禁长时间骑自行车或剧烈负重。若症状加重或影响生育，请及时就医评估是否需手术干预。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 96,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

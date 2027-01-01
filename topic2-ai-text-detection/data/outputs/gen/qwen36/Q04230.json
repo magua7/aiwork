@@ -1,0 +1,13 @@
+{
+ "key": "Q04230",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 8.4,
+ "ok": true,
+ "content": "H.320是国际电信联盟（ITU-T）制定的面向综合业务数字网（ISDN）的视听终端及系统标准，专为窄带电路交换网络设计。它定义了视频、音频、数据及呼叫控制信令的协议栈，支持在64kbps至384kbps速率下进行高质量实时视频会议。该系统主要由MCU（多点控制单元）、终端设备及网络接口组成，具备强互操作性，可连接不同厂商设备。尽管随着IP网络兴起，H.320逐渐被H.323和SIP等基于分组交换的标准取代，但它在早期视频会议发展史上具有里程碑意义，确保了跨平台、跨运营商的标准化通信。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 86,
+ "completion_tokens": 146,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

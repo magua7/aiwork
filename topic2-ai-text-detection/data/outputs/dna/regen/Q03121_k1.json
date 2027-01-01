@@ -1,0 +1,13 @@
+{
+ "key": "Q03121_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.59,
+ "ok": true,
+ "content": "WiMax，全称 worldwide interoperability for Microwave Access（全球微波接入互操作性），是一种基于 IEEE 802.16 标准的无线宽带接入技术，常被称为“金属 Wi-Fi”。与局域网标准的 Wi-Fi 不同，WiMax 专为远距离广域网络连接设计，单基站理论覆盖半径可达 50 公里，有效解决了农村或偏远地区网络连接困难的问题。\n\n它最初旨在替代传统的有线宽带，提供高质量的无线回程服务。凭借较高的传输速率和更远的覆盖范围，WiMax 在 3G 时代曾被视为一种重要的补充技术。然而，随着 4G LTE 技术的成熟与普及，后者在移动性支持和生态兼容性上更具优势，导致 WiMax 的市场份额大幅萎缩。如今，虽然 WiMax 已不再是主流通信标准，但在某些特定的固定无线接入场景中仍可见其身影，它是无线通信技术从局域网向广域演进过程中的重要一环。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 192,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

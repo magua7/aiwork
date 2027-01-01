@@ -1,0 +1,13 @@
+{
+ "key": "Q04367",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.88,
+ "ok": true,
+ "content": "块差错概率是指数据传输中，整个数据块（Packet）出现至少一个比特的错误，导致该块无法被接收端正确识别或恢复的概率。它不同于误码率，后者关注单位长度内的平均错误比特数。在通信系统中，即使误码率很低，由于数据包较长，块差错概率仍可能较高，因此常需结合前向纠错或重传机制来降低其影响，保障数据完整性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

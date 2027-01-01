@@ -1,0 +1,13 @@
+{
+ "key": "Q02199_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.98,
+ "ok": true,
+ "content": "数据采集器（Data Collector）是一种便携式移动数据终端，主要用于在现场快速、准确地采集和处理各类数据。它通常具备扫描条码、RFID读写、GPS定位等功能，并能通过Wi-Fi或蜂窝网络实时传输数据至后台系统。广泛应用于物流仓储、零售盘点、公共交通及工业自动化等领域，旨在替代手工记录，大幅提升工作效率与数据准确性，实现业务流程的数字化管理。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 79,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04980_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.19,
+ "ok": true,
+ "content": "输卵管堵塞不必恐慌，治疗方案需视堵塞程度及位置而定。若堵塞较轻，可咨询医生尝试腹腔镜手术疏通；若堵塞严重或术后仍未孕，试管婴儿（IVF）是更直接有效的选择。建议尽快前往正规医院生殖中心评估，结合年龄和卵巢功能制定个性化方案。29岁正值育龄黄金期，积极配合治疗，自然受孕或借助辅助生殖技术，成功几率都很高，请保持信心。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 98,
+ "completion_tokens": 91,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

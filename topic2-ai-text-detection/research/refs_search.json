@@ -1,0 +1,200 @@
+{
+ "arxiv_search": {
+  "hc3": [
+   {
+    "arxiv_id": "2301.07597",
+    "title": "How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation, and Detection",
+    "authors": [
+     "Biyang Guo",
+     "Xin Zhang",
+     "Ziyuan Wang",
+     "Minqi Jiang",
+     "Jinran Nie",
+     "Yuxuan Ding",
+     "Jianwei Yue",
+     "Yupeng Wu"
+    ],
+    "year": "2023"
+   }
+  ],
+  "m4": [
+   {
+    "arxiv_id": "2305.14902",
+    "title": "M4: Multi-generator, Multi-domain, and Multi-lingual Black-Box Machine-Generated Text Detection",
+    "authors": [
+     "Yuxia Wang",
+     "Jonibek Mansurov",
+     "Petar Ivanov",
+     "Jinyan Su",
+     "Artem Shelmanov",
+     "Akim Tsvigun",
+     "Chenxi Whitehouse",
+     "Osama Mohammed Afzal",
+     "Tarek Mahmoud",
+     "Toru Sasaki",
+     "Thomas Arnold",
+     "Alham Fikri Aji",
+     "Nizar Habash",
+     "Iryna Gurevych",
+     "Preslav Nakov"
+    ],
+    "year": "2023"
+   }
+  ],
+  "outfox": [
+   {
+    "arxiv_id": "2307.11729",
+    "title": "OUTFOX: LLM-Generated Essay Detection Through In-Context Learning with Adversarially Generated Examples",
+    "authors": [
+     "Ryuto Koike",
+     "Masahiro Kaneko",
+     "Naoaki Okazaki"
+    ],
+    "year": "2023"
+   }
+  ],
+  "ghostbuster": [
+   {
+    "arxiv_id": "2305.15047",
+    "title": "Ghostbuster: Detecting Text Ghostwritten by Large Language Models",
+    "authors": [
+     "Vivek Verma",
+     "Eve Fleisig",
+     "Nicholas Tomlin",
+     "Dan Klein"
+    ],
+    "year": "2023"
+   }
+  ],
+  "detective": [],
+  "reliability": [
+   {
+    "arxiv_id": "2306.04634",
+    "title": "On the Reliability of Watermarks for Large Language Models",
+    "authors": [
+     "John Kirchenbauer",
+     "Jonas Geiping",
+     "Yuxin Wen",
+     "Manli Shu",
+     "Khalid Saifullah",
+     "Kezhi Kong",
+     "Kasun Fernando",
+     "Aniruddha Saha",
+     "Micah Goldblum",
+     "Tom Goldstein"
+    ],
+    "year": "2023"
+   }
+  ],
+  "odyssey": [],
+  "survey": [
+   {
+    "arxiv_id": "2310.15654",
+    "title": "A Survey on Detection of LLMs-Generated Content",
+    "authors": [
+     "Xianjun Yang",
+     "Liangming Pan",
+     "Xuandong Zhao",
+     "Haifeng Chen",
+     "Linda Petzold",
+     "William Yang Wang",
+     "Wei Cheng"
+    ],
+    "year": "2023"
+   }
+  ],
+  "conda": [
+   {
+    "arxiv_id": "2309.03992",
+    "title": "ConDA: Contrastive Domain Adaptation for AI-generated Text Detection",
+    "authors": [
+     "Amrita Bhattacharjee",
+     "Tharindu Kumarage",
+     "Raha Moraffah",
+     "Huan Liu"
+    ],
+    "year": "2023"
+   }
+  ]
+ },
+ "crossref_search": {
+  "awt": [
+   {
+    "doi": "10.1109/sp40001.2021.00083",
+    "title": "Adversarial Watermarking Transformer: Towards Tracing Text Provenance with Data Hiding",
+    "year": 2021,
+    "container": "2021 IEEE Symposium on Security and Privacy (SP)",
+    "first_author": "Abdelnabi",
+    "type": "proceedings-article"
+   },
+   {
+    "doi": "10.1145/3297280.3297645",
+    "title": "Towards textualising analytic provenance for visual analytics using natural language gener",
+    "year": 2019,
+    "container": "Proceedings of the 34th ACM/SIGAPP Symposium on Applied Computing",
+    "first_author": "Khawaja",
+    "type": "proceedings-article"
+   },
+   {
+    "doi": "10.1017/s1351324923000487",
+    "title": "Data-to-text generation using conditional generative adversarial with enhanced transformer",
+    "year": 2023,
+    "container": "Natural Language Engineering",
+    "first_author": "Seifossadat",
+    "type": "journal-article"
+   }
+  ],
+  "ghostbuster": [
+   {
+    "doi": "10.18653/v1/2024.naacl-long.95",
+    "title": "Ghostbuster: Detecting Text Ghostwritten by Large Language Models",
+    "year": 2024,
+    "container": "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
+    "first_author": "Verma",
+    "type": "proceedings-article"
+   },
+   {
+    "doi": "10.20944/preprints202503.1735.v1",
+    "title": "Detecting Pretraining Text Usage in Large Language Models Using Semantic Echo Analysis",
+    "year": 2025,
+    "container": "",
+    "first_author": "Gosar",
+    "type": "posted-content"
+   },
+   {
+    "doi": "10.33140/eoa.01.02.10",
+    "title": "Detecting Propaganda in News Articles Using Large Language Models",
+    "year": 2024,
+    "container": "Engineering: Open Access",
+    "first_author": "",
+    "type": "journal-article"
+   }
+  ],
+  "hc3": [
+   {
+    "doi": "10.2139/ssrn.7153816",
+    "title": "A Corpus Linguistic Comparison of Human-Written and ChatGPT-Generated Nursing Abstracts",
+    "year": 2026,
+    "container": "",
+    "first_author": "Danis",
+    "type": "posted-content"
+   },
+   {
+    "doi": "10.31234/osf.io/5yz8n_v2",
+    "title": "How funny is ChatGPT? A comparison of human- and A.I.-produced jokes",
+    "year": 2025,
+    "container": "",
+    "first_author": "Gorenz",
+    "type": "posted-content"
+   },
+   {
+    "doi": "10.31234/osf.io/5yz8n_v1",
+    "title": "How funny is ChatGPT? A comparison of human- and A.I.-produced jokes",
+    "year": 2024,
+    "container": "",
+    "first_author": "Gorenz",
+    "type": "posted-content"
+   }
+  ]
+ }
+}

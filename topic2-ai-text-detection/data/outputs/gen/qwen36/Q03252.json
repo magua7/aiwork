@@ -1,0 +1,13 @@
+{
+ "key": "Q03252",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 7.21,
+ "ok": true,
+ "content": "QPSK即正交相移键控，是一种高效的双工调制技术。它通过改变载波相位来传输数字信息，利用两个正交载波（I路和Q路）各携带两个比特，使每个符号代表4种可能的相位状态。相比BPSK，QPSK在相同带宽下数据速率翻倍，频谱利用率高。尽管抗噪性能略低于BPSK，但它在卫星通信、Wi-Fi及移动通信中广泛应用，因其能在有限的频谱资源中实现高速数据传输，是现代数字通信系统的核心调制方式之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 117,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

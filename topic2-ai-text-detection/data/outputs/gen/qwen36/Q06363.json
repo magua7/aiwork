@@ -1,0 +1,13 @@
+{
+ "key": "Q06363",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.41,
+ "ok": true,
+ "content": "建议待病情稳定、治疗终结后申请伤残鉴定，通常骨折术后3-6个月较为合适，具体需咨询专业鉴定机构。赔偿方面，因对方有交强险，应先由交强险在限额内优先赔付（含医疗费、伤残赔偿金等）；超出交强险部分，按事故责任比例由对方的商业险或本人承担。鉴于您伤情较重，务必保留好所有医疗票据、病历及误工证明，以便准确计算赔偿总额。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 122,
+ "completion_tokens": 93,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

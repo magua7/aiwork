@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_4",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.29,
+ "ok": true,
+ "content": "这段文字看起来是由乱码、无意义的字符组合以及可能的系统故障导致的，内容本身无法构成通顺的语义。因此，无法在保持原意的基础上进行自然改写。建议您检查数据来源或提供正确的文本以便我为您处理。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 110,
+ "completion_tokens": 50,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

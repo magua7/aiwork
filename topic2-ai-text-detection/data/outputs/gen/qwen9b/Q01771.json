@@ -1,0 +1,13 @@
+{
+ "key": "Q01771",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.37,
+ "ok": true,
+ "content": "两者各有优劣，并非简单的谁更好。单步跟踪（debugger）能动态查看变量状态和控制代码执行流，适合排查逻辑复杂、状态依赖强的问题，且无需修改代码。打印日志则成本低、便于记录执行全过程，适合分析历史数据或性能瓶颈，但无法像调试器那样实时交互和暂停。\n\n最佳实践是结合使用：开发阶段用调试器定位具体逻辑错误，生产环境用日志监控异常和趋势。选择哪种手段，应取决于问题性质、代码复杂度以及对侵入性的要求。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 86,
+ "completion_tokens": 112,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q05128_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.95,
+ "ok": true,
+ "content": "偶尔勃起困难未必是病理性的性功能障碍，高压和焦虑常为主要诱因。建议首先放松心态，避免过度自责，这本身就会加重负担。与伴侣坦诚沟通，获取情感支持而非指责，能有效缓解紧张。调整作息，保证充足睡眠，适度运动以释放压力。若症状持续存在且影响生活，建议前往正规医院男科或泌尿外科就诊，排查生理成因，切勿自行用药。必要时可寻求心理咨询，共同改善亲密关系质量。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 121,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

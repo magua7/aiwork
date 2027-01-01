@@ -1,0 +1,13 @@
+{
+ "key": "Q02700_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.16,
+ "ok": true,
+ "content": "RAM全称为随机存取存储器，俗称内存，是计算机中用于临时存放正在运行程序和数据的关键硬件。它具有读写速度快、断电后数据丢失的特性，作为CPU与硬盘之间的数据缓冲区，极大地提升了系统响应速度和多任务处理能力。计算机性能不仅取决于CPU，RAM容量大小直接影响同时开启应用的流畅度。若内存不足，系统会频繁调用速度较慢的虚拟内存，导致卡顿。随着软件需求增加，现代电脑通常配备8GB至32GB甚至更高的内存，以确保高效稳定的运行体验。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 108,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

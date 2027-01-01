@@ -1,0 +1,13 @@
+{
+ "key": "Q01540_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.78,
+ "ok": true,
+ "content": "日军难以完全预判，主要采取高压监控与利益捆绑双管齐下。日军精锐常驻伪军基地，监视其一举一动，若发现异动即刻镇压。同时通过发放高薪、配发武器及承诺战后保全地位来笼络高层。此外，利用伪军内部矛盾，扶植亲日派制衡异己，并定期轮调部队以防其形成稳固的倒戈联盟。这种严密的控制网络虽非绝对，但极大增加了诈降的成本与风险。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 112,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

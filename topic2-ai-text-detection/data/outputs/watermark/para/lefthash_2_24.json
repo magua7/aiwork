@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_24",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.49,
+ "ok": true,
+ "content": "这段文字存在严重的逻辑断裂、用词混乱及无意义字符（如\"[EOS]\"），且内容不符合任何已知的经济或物理事实（例如“三毛烟老师三角感觉”、“24 年代中国家”等表述均无法理解）。因此，无法在保持原意的基础上进行自然改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 94,
+ "completion_tokens": 65,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

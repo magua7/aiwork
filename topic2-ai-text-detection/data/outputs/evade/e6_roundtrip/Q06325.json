@@ -1,0 +1,13 @@
+{
+ "key": "Q06325",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 29.69,
+ "ok": true,
+ "content": "\nModern society is witnessing a surge in psychological issues, primarily driven by high-pressure fast-paced lifestyles and intense social competition. Information overload fuels endless comparisons and anxiety, while alienation in interpersonal relationships intensifies feelings of isolation. Despite growing awareness of mental health, the lingering stigma continues to discourage many from seeking timely assistance. Additionally, digitized living erodes authentic emotional connections, narrowing the channels for emotional expression. These compounded factors have resulted in increasingly heavy mental burdens and a widespread prevalence of psychological distress.",
+ "reasoning": "\n<think>\n嗯，用户让我把一段中文翻译成地道自然的英文，而且只要输出译文，不需要其他内容。首先，我需要仔细理解原文的意思。原文讲的是现代社会心理问题增多的原因，包括高压快节奏生活、激烈竞争、信息爆炸带来的比较和焦虑、人际关系疏离、孤独感加剧，还有心理健康认知提升但病耻感阻碍求助，数字化生活导致情感连接减弱，情绪宣泄渠道变窄等等。\n\n接下来，我要确保翻译准确，同时保持自然流畅。比如“高压快节奏的生活”可以译为“high-pressure fast-paced lifestyle”。“激烈的社会竞争”可能用“intense social competition”或者“fierce societal competition”更合适。然后“信息爆炸”是“information overload”，导致“无休止的比较与焦虑”这里的“无休止”可以用“endless”或者“constant”比较贴切。\n\n人际关系疏离，“疏离”翻译成“alienation”或者“estrangement”都可以，但可能“alienation”更常用。孤独感加剧，用“worsen loneliness”或者“intensify feelings of isolation”。要注意时态和语态，中文多用主动，英文可能需要被动或更客观的结构。\n\n关于病耻感，英文常用“stigma”或者“stigma associated with mental health issues”，这里“阻碍许多人及时求助”可以处理成“discourages many from seeking timely assistance”。数字化生活削弱真实的情感连接，可能用“digitized life”或者“digitalized lifestyle”，但“digitized”更常见。“真实的情感连接”翻译成“ authentic emotional connections”，而“情绪宣泄渠道变窄”可以译为“limited avenues for emotional expression”。\n\n然后检查整体结构，确保逻辑连贯。可能需要调整句子顺序，使英文更流畅。比如，把原因和结果分开，或者用连接词衔接。最后通读一遍译文，确保没有遗漏信息，并且符合英文表达习惯，避免直译导致的生硬。",
+ "finish_reason": "stop",
+ "prompt_tokens": 111,
+ "completion_tokens": 511,
+ "reasoning_tokens": 413,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

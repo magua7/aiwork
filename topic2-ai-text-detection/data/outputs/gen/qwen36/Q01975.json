@@ -1,0 +1,13 @@
+{
+ "key": "Q01975",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.26,
+ "ok": true,
+ "content": "人类未将鹰、鹤或大型鸟类驯化为坐骑，主要受限于生物学特性。首先，鸟类的骨骼中空且轻盈，无法承受成年人的体重，强行骑乘会导致其骨骼断裂死亡。其次，鸟类繁殖周期长、孵化难度大，难以像马匹那样进行规模化育种。历史上曾存在巨型鸟类如象鸟，但因人类捕猎和栖息地破坏在人类历史早期已灭绝，并未形成骑乘传统。因此，受生理结构制约及物种灭绝影响，大型鸟类从未成为人类坐骑。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 119,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q05526",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.75,
+ "ok": true,
+ "content": "面对已婚且不幸的他，心动虽真实，但介入他人婚姻本质是自私的。他的痛苦源于家庭，而你的加入只会让他的愧疚加深，也让你陷入道德与情感的泥潭。真正的幸福不该建立在牺牲他人之上。与其沉溺于短暂的慰藉，不如保持距离，把这份情感转化为自我成长的动力。你值得一段光明正大、无需隐瞒的亲密关系。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 77,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

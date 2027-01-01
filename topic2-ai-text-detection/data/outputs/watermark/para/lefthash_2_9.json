@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_9",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.73,
+ "ok": true,
+ "content": "信息传输的基本单元通常是帧，即一次传输一个计数的文本数据。这种方式在点对点开发中应用广泛，通过多星组网实现高效的信息传递。在传统模式下，传输仅涉及数字信息的简单转发。例如，在可靠的信道上，系统需处理丢包与重传问题；而光纤通信则利用总线架构实现互不干扰的稳定传输，其核心特点在于对传输速度与频率的精准控制。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 134,
+ "completion_tokens": 88,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

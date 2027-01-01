@@ -1,0 +1,13 @@
+{
+ "key": "Q03794",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.58,
+ "ok": true,
+ "content": "自耦变压器是一种特殊的变压器，其初级线圈和次级线圈共用一部分绕组。它通过电磁感应和直接电气连接两种方式传递能量，结构比传统双绕组变压器更紧凑、材料消耗更少、效率更高。常用于需要较小电压变换比且对隔离要求不高的场合，如电动机的启动控制、电压调节及实验室电源等，具有体积小、成本低的特点。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 79,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

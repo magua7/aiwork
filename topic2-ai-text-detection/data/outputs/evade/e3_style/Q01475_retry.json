@@ -1,0 +1,13 @@
+{
+ "key": "Q01475_retry",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.39,
+ "ok": true,
+ "content": "这个问题其实是观察社会现象时不得不面对的，现在就自问自答下：主要结论：黄安的所作所为若不能促进两岸民间的深层理解，反而制造对立情绪，那即便打着“爱国”旗号，客观上也在拉大心理距离。如果年轻人因为他的言论而对岸同胞产生误解甚至敌意，根据两岸关系发展的底层逻辑，这种“情绪化宣泄”终究无法转化为真正的和解。下面是正文，只想知道核心观点的可以无视。为两岸和平",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 400,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

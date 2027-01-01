@@ -1,0 +1,13 @@
+{
+ "key": "Q00046",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.08,
+ "ok": true,
+ "content": "喝冷水或冷茶确实可能对部分人群造成不适，如刺激肠胃引发腹痛，尤其是对脾胃虚寒者。现代医学认为，温度适宜（约 40-50℃）的饮品最利于吸收。关于功效，冷茶主要成分与热茶一致，抗氧化等核心功效并未完全消失，但热茶能更好地促进血液循环和代谢。因此，建议根据自身体质选择，若无不适，适量饮用冷茶通常无害，但胃弱者仍宜喝温茶。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 99,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

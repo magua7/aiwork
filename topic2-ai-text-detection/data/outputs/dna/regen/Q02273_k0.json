@@ -1,0 +1,13 @@
+{
+ "key": "Q02273_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.7,
+ "ok": true,
+ "content": "源程序，又称源代码，是程序员使用某种编程语言（如C、Java、Python等）编写的、供人类阅读和理解的一系列指令文本。它是软件开发的基础，包含了算法逻辑、数据结构及程序控制流等核心内容。在计算机运行前，源程序需通过编译器或解释器转化为机器码，才能被CPU直接执行。由于采用自然语言和符号表示，源程序具有高度的可读性和可维护性，是软件版本控制和团队协作的关键载体。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

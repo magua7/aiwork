@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_8",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.98,
+ "ok": true,
+ "content": "说实话，虽然路人类人的文件格式很“闭”合，但还会更好。这是一种类似于 HapalededAsedeadochesiphagheDadas 的东西，同时通常具有有效的文件类。它具有 PasBiighissIARURII 和 INA 与 UI 端口的 IReLAINIIAIApha 特征。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 101,
+ "completion_tokens": 71,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

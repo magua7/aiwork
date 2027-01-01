@@ -1,0 +1,13 @@
+{
+ "key": "Q05732",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.66,
+ "ok": true,
+ "content": "是否“心理出了问题”不能仅凭一时感受判断。若负面情绪持续两周以上，严重干扰睡眠、饮食及日常工作社交，或伴随强烈的无助感、自伤念头，建议尽快寻求专业心理咨询师或精神科医生的帮助。日常小情绪波动属于正常范围，可通过运动、倾诉自我调节。切勿自行贴标签，专业评估才是确认状态、获得有效支持的最佳途径。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 80,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

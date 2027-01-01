@@ -1,0 +1,13 @@
+{
+ "key": "Q02432",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.99,
+ "ok": true,
+ "content": "Hibernate 是一个广泛使用的 Java 持久层框架，属于对象关系映射（ORM）工具。它的主要功能是解决 Java 应用程序与关系型数据库之间的数据交互难题。通过 Hibernate，开发者可以直接使用面向对象的方式操作数据库，无需编写繁琐的 SQL 语句。\n\nHibernate 会将 Java 实体类自动映射到数据库中的表，将类的属性映射为列。在执行增删改查操作时，框架负责生成相应的 SQL 语句，处理数据结果集，并管理数据库连接。此外，它还提供了强大的缓存机制和事务管理功能，有效提升了开发效率和系统性能。作为 Spring 生态的重要组成部分，Hibernate 极大地简化了企业级 Java 应用的数据持久化工作。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 143,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

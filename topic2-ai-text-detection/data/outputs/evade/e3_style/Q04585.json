@@ -1,0 +1,13 @@
+{
+ "key": "Q04585",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.01,
+ "ok": true,
+ "content": "IMS，IP Multimedia Subsystem，全 IP 多媒体子系统。它是基于全 IP 架构的统一通信解决方案，旨在将语音、视频、消息等多种多媒体业务融合在单一网络上。IMS 的核心架构包含 P-CSCF、I-CSCF、S-CSCF 等关键网元，通过标准化接口实现业务控制与承载分离。无论用户身处何地，只要接入 IP 网络，即可享受一致的高清多媒体服务。其支持会话、位置、状态等基础功能，广泛应用于 VoLTE、VoWiFi 及后续 5G 融合业务中，是移动互联网发展的基石。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 605,
+ "completion_tokens": 125,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

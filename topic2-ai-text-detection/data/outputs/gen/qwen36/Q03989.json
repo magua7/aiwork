@@ -1,0 +1,13 @@
+{
+ "key": "Q03989",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.94,
+ "ok": true,
+ "content": "组播扩展OSPF（Multicast OSPF，简称MOSP）是一种基于OSPF协议的增强版本，旨在支持IP组播通信。传统OSPF主要用于单播路由计算，而MOSP通过扩展其链路状态数据库，将组播组成员信息和组播树结构纳入其中，从而动态构建并维护组播分发树。\n\nMOSP的核心机制在于允许路由器交换组播相关的链路状态通告（LSA），使得网络中的每个路由器都能掌握全网组播源和接收者的位置。这种分布式信息同步方式避免了集中式控制器的依赖，提高了网络的灵活性和可扩展性。此外，MOSP能够根据网络拓扑变化实时调整组播路由路径，优化带宽使用并减少冗余流量。尽管MOSP在理论上提供了高效的组播路由方案，但由于其复杂性及与其他组播协议（如PIM）的兼容性挑战，在实际大规模部署中应用相对有限，目前更多作为研究或特定场景下的技术储备存在。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 84,
+ "completion_tokens": 198,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

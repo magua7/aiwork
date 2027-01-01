@@ -1,0 +1,13 @@
+{
+ "key": "Q03659",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.06,
+ "ok": true,
+ "content": "半双工（Half-duplex）是指通信信道中数据只能单向传输，但收发双方均可使用。在同一时刻，信道要么发送数据，要么接收数据，不能同时进行。就像对讲机，按住讲话时别人只能听，松开才能听到对方声音。这种模式节省线路资源，但通信效率低于全双工，适用于对实时性要求不高或线路受限的场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

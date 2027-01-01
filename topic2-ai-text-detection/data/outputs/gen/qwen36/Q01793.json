@@ -1,0 +1,13 @@
+{
+ "key": "Q01793",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 11.76,
+ "ok": true,
+ "content": "此举虽出于实用主义，但略显矫情。AssistiveTouch 本质是为肢体障碍者设计的无障碍工具，其操作逻辑与物理按键存在差异，长期使用反而可能降低效率。Home 键虽会损耗，但现代 iPhone 设计已兼顾耐用性，且换键成本低廉。为防微小损耗而启用辅助功能，不仅是对设计初衷的误用，也可能带来不必要的交互负担。建议通过贴膜或更换电池等常规方式延长设备寿命，而非过度依赖系统级辅助工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 104,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

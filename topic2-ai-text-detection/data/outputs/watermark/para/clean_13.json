@@ -1,0 +1,13 @@
+{
+ "key": "clean_13",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.39,
+ "ok": true,
+ "content": "结合快慢节奏，患者接口治疗一般类释放大公司从业学科学发光，可以不依赖换维护理论。若经验工作性进展缓慢，你所需要的更新体验与伤害吸引便已发生。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 88,
+ "completion_tokens": 41,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

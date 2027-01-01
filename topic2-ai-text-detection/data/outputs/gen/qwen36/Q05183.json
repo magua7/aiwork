@@ -1,0 +1,13 @@
+{
+ "key": "Q05183",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.08,
+ "ok": true,
+ "content": "首先需澄清，35岁患前列腺增生极罕见，您的症状更可能是慢性前列腺炎或尿路感染。建议尽快前往正规医院泌尿外科就诊，通过前列腺液检查、B超及尿常规明确病因。切勿自行用药，以免延误病情。若确诊为前列腺炎，通常采用抗生素、α受体阻滞剂联合生活方式调整（如避免久坐、忌辛辣、规律作息）进行治疗。只有经医生确诊为前列腺增生且药物无效时，才考虑手术。请重视早期规范诊疗。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 109,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

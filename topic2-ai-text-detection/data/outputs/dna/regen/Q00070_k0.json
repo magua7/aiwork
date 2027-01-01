@@ -1,0 +1,13 @@
+{
+ "key": "Q00070_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.96,
+ "ok": true,
+ "content": "口腔溃疡目前医学上暂无“根治”手段，因其成因复杂，多与免疫、遗传、压力及营养缺乏有关。治疗核心在于缓解症状和缩短病程。建议局部使用溃疡贴、喷雾或含漱液止痛消炎；同时补充维生素B族、锌等营养素，调整作息，减少熬夜，保持口腔卫生。若溃疡频繁发作、面积大或超过两周未愈，务必就医排查白塞病、肠道疾病等潜在病因，才是根本解决之道。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 92,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

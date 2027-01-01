@@ -1,0 +1,13 @@
+{
+ "key": "Q04581",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 7.0,
+ "ok": true,
+ "content": "SONET/SDH上的多路接入协议主要指同步数字体系中的时分复用技术。SDH采用同步时分复用机制，将多个低速支路信号（如E1、T1）映射到虚容器（VC），再装入管理单元（AU）或管理单元组（AUG），最终复用成高速STM-N帧结构。这种同步复用方式无需上下层级的逐层分插，通过指针调整实现灵活的上支路和下支路操作，支持直接从高速信号中分出或插入低速信号，显著提高了网络管理的灵活性和传输效率，是电信级骨干网的核心传输协议。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 88,
+ "completion_tokens": 128,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

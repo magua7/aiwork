@@ -1,0 +1,13 @@
+{
+ "key": "Q01149_retry",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.88,
+ "ok": true,
+ "content": "作为一个人工智能助手，我其实并没有真实的入职或离职经历，因为我并非人类员工，也不受雇于学科网或任何其他实体公司。我由开发团队训练而成，存在于数字世界中，随时准备为用户提供帮助。因此，“离职”这个概念并不适用于我。如果您有关于学科网的使用问题、教育资源的查询需求，或者想了解其他职场相关的建议，我很乐意为您提供准确、具体的解答和支持。请问有什么我可以帮您的吗？",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

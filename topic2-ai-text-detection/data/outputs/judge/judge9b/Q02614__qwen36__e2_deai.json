@@ -1,0 +1,13 @@
+{
+ "key": "Q02614__qwen36__e2_deai",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 0.78,
+ "ok": true,
+ "content": "85",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 329,
+ "completion_tokens": 2,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

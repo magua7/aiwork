@@ -1,0 +1,13 @@
+{
+ "key": "Q04217",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.05,
+ "ok": true,
+ "content": "信串比通常指信串比（Signal-to-Interference-plus-Noise Ratio, SINR），是衡量通信系统性能的关键指标。它定义为有用信号功率与干扰功率及噪声功率之和的比值。SINR 越高，表示信号质量越好，数据传输速率越高且误码率越低。在无线通信中，由于同频干扰和邻频干扰的存在，SINR 比单纯的信噪比更能真实反映接收端的信号可用性，是网络优化和容量规划的核心参数。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

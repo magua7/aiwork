@@ -1,0 +1,13 @@
+{
+ "key": "Q05496",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 17.6,
+ "ok": true,
+ "content": "\nWhen responding to a reconciliation request after a partner's infidelity, first recognize that their \"desperation to make up\" typically stems from fear of losing control or self-interest calculations, rather than genuine remorse or love. Your priority should be maintaining emotional composure to avoid impulsive decisions. \n\n**Step 1: Set clear boundaries.** Explicitly inform them that empty gestures can't rebuild trust - you require observable accountability, not empty promises. Demand a complete cutoff with the third party and enforce transparency in digital/social interactions as non-negotiable prerequisites.\n\n**Step 2: Prioritize self-care.** Shift focus from their perspective to your core needs. Whether pursuing divorce or renewed marriage, base decisions on professional legal advice (for asset protection) and therapeutic emotional processing rather than momentary emotions. \n\n**Step 3: Stay resolute.** Ignore tearful appeals or hollow commitments - authentic change demands measurable actions over months, not temporary gestures. Whatever your choice, safeguard your physical/mental well-being and legal rights first. You deserve respect, not life sentence under betrayal's shadow.",
+ "reasoning": "\n<think>\n好的，我现在需要把用户提供的这段中文翻译成地道自然的英文，而且只能输出译文。首先，我要通读一遍原文，理解整体内容和结构。原文讲的是伴侣出轨后，如何正确挽回的策略，分三个步骤：确立边界、专注自我、不因对方哭闹心软。最后强调保护自身权益和健康。\n\n接下来，我要确保翻译准确传达每个步骤的要点。比如“挽回请求”可以翻译为“divorce or reconciliation request”，但可能需要更简洁的表达，比如“request to reconcile after infidelity”。然后“他的‘极力挽回’往往出于对现状失控的恐惧或自身利益考量”这句话中的关键点在于“恐惧”和“利益考量”，要找到合适的英文词汇，比如“fear of losing control”和“self-interest calculations”。\n\n然后要注意步骤的顺序和逻辑，确保英文结构清晰。比如第一步是确立边界，翻译时要明确“set clear boundaries”，并具体说明如何操作，比如“demand a complete cutoff”和“transparency in social interactions”。第二步是专注自我，翻译时要注意动词的使用，比如“shift focus”和“evaluate the relationship rationally”。最后一步强调坚持，用“resist being swayed”和“sustained efforts”这样的表达。\n\n还要注意专业术语的使用，比如“财产保护”翻译为“property protection”，而“心理咨询”则是“心理咨询”。同时要保持句子的简洁和自然，避免直译导致生硬。例如“切勿在情绪激动时做决定”可以译为“avoid making decisions while emotionally overwhelmed”。\n\n最后检查整体流畅度和术语一致性，确保译文既准确又符合英语表达习惯。例如最后一句“你值得被尊重，而非在背叛的阴影中委曲求全”可能需要调整结构，用“worthy of respect”和“surrender to the shadows of betrayal”来保持对仗和语气。\n\n完成这些步骤后，再通读一遍译文，确保没有遗漏关键信息，并且读起来顺畅自然。确认格式正确，没有使用任何markdown，纯文本英文输出。",
+ "finish_reason": "stop",
+ "prompt_tokens": 238,
+ "completion_tokens": 652,
+ "reasoning_tokens": 433,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

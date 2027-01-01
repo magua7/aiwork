@@ -1,0 +1,13 @@
+{
+ "key": "Q04654_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.55,
+ "ok": true,
+ "content": "随机服务系统，又称排队系统，是研究具有随机性到达和服务过程的组织模型。它主要由输入过程、排队规则和服 务机构三部分组成。由于顾客到达时间间隔和服务时间通常服从特定概率分布，系统状态随时间随机变化。该理论广泛应用于通信网络、交通管理及生产制造等领域，旨在分析排队长度、等待时间等指标，从而优化资源配置，提高服务效率并降低系统成本。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

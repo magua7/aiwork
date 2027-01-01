@@ -1,0 +1,13 @@
+{
+ "key": "Q05526",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.41,
+ "ok": true,
+ "content": "这份心动虽真实，但需清醒看待。他婚姻不幸，未必适合你，更可能将你卷入复杂的伦理困境。即便他离婚，因感情始于“拯救”或“共情”，基础往往脆弱，易重蹈覆辙。真正的幸福源于独立与自爱，而非填补他人的空缺。请试着将这份情感转化为自我成长的动力，保持距离，让时间过滤冲动。你值得一段光明正大、彼此尊重的健康关系，而非在别人的废墟上重建希望。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 77,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

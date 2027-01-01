@@ -1,0 +1,13 @@
+{
+ "key": "Q03759",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.52,
+ "ok": true,
+ "content": "WAPI，全称为无线局域网鉴别和保密基础结构（Wire LAN Authentication and Privacy Infrastructure），是中国自主研发并拥有的无线局域网安全标准。它由国家标准化管理委员会发布，旨在解决Wi-Fi等国际通用标准在安全性上的不足，特别是防止非法接入和数据窃听。\n\n与基于PSK预共享密钥的传统Wi-Fi认证不同，WAPI采用基于数字证书的双向身份认证机制。这意味着终端设备和接入点都需要相互验证对方身份，从而有效抵御中间人攻击和伪造热点。尽管WAPI在推动中国网络安全自主可控方面具有战略意义，并在政府、金融等关键领域得到广泛应用，但由于其认证过程复杂且与国际Wi-Fi联盟标准存在差异，导致其在消费级市场的普及面临一定阻力，至今仍处于与国际标准共存或逐步融合的过渡阶段。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 162,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

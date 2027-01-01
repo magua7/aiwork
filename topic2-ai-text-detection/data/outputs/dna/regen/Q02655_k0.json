@@ -1,0 +1,13 @@
+{
+ "key": "Q02655_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.42,
+ "ok": true,
+ "content": "系统文件是指操作系统运行所必需的核心程序和数据文件，通常位于系统目录中。它们包含引导程序、驱动程序、配置文件及动态链接库等，负责管理硬件资源、提供基础服务及支撑应用程序运行。用户一般不应随意修改或删除这些文件，否则可能导致系统崩溃或功能异常。确保系统文件完整且未被篡改，对于维持计算机稳定高效运行至关重要。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 78,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

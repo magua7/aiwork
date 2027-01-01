@@ -1,0 +1,13 @@
+{
+ "key": "clean_27",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.49,
+ "ok": true,
+ "content": "这段文字包含乱码、未定义的术语（如 OSinendTrnale、SB40209TMR7）以及明显的逻辑断裂和符号错误（如 [UNK]、[EOS]），无法通过改写还原本意。建议提供清晰、完整的原始文本以便我协助润色。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 101,
+ "completion_tokens": 64,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,69 @@
+\section{基础检测实验结果}\label{sec:base}
+
+\subsection{主实验：主生成器 vs 人类}
+表~\ref{tab:main} 与图~\ref{fig:main_auroc}、\ref{fig:roc} 是 test 集 \TestPairs{} 道题上 10 个检测器对主生成器 Qwen3.6-35B-A3B 原始回答的区分结果（人类回答为负类）。
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{各检测器在 test 上对主生成器原始回答的检测效果（阈值在 dev 上确定；最后一列只对方向反转的零样本方法有意义）}\label{tab:main}
+\resizebox{\textwidth}{!}{\input{tables/main}}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.8\textwidth]{fig_main_auroc.png}
+\caption{各检测器的 AUROC（test，主生成器 vs 人类）。}\label{fig:main_auroc}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.62\textwidth]{fig_roc.png}
+\caption{各检测器的 ROC 曲线（test，主生成器 vs 人类）。}\label{fig:roc}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.8\textwidth]{fig_tpr_fpr.png}
+\caption{固定误报率下的检出率：阈值取 dev 上人类分数的 95\% 与 99\% 分位数。}\label{fig:tpr}
+\end{figure}
+
+\input{sec4_results}
+
+\subsection{跨生成器泛化}
+表~\ref{tab:cross} 把同一套检测器（监督式的只在主生成器上训练过）用在另外三个来源上：另一个 Qwen 模型（Qwen3.5-9B）、另一个模型家族的推理模型（GLM-Z1-9B）和 2023 年的 ChatGPT。
+
+\begin{table}[htbp]\centering\zihao{6}
+\caption{跨生成器泛化：AUROC / TPR@FPR=5\%（test，各生成器 vs 人类；GLM-Z1 与 ChatGPT 的篇幅未与人类回答对齐）}\label{tab:cross}
+\input{tables/cross}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.75\textwidth]{fig_cross_generator.png}
+\caption{检测器 × 生成器的 AUROC 热力图。}\label{fig:cross}
+\end{figure}
+
+\input{sec4_cross}
+
+\subsection{格式痕迹值多少}
+主生成器的原始回答中带 Markdown 列表或加粗的只有 \MarkdownRateAi\%，人类回答为零，所以“只看格式”在主生成器上几乎没有区分力（AUROC 约 0.50）；
+GLM-Z1 作为推理模型带格式的比例也只有 14\%（AUROC 0.57）。这说明对当前这代模型，格式痕迹已经不是一个可靠的信号，
+本作业统一先转纯文本再比较，避免把格式差异当成风格差异。
+
+\subsection{是什么被学到了：风格特征与指示性 n-gram}
+图~\ref{fig:style} 给出 32 项风格特征中 AI 与人类标准化均值差最大的 20 项，图~\ref{fig:ngram} 是 SVM 权重最大的 n-gram，完整表格见附录 \ref{app:style}。
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.8\textwidth]{fig_style_features.png}
+\caption{风格特征的标准化均值差（AI − 人类），正负各 10 项。}\label{fig:style}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.8\textwidth]{fig_ngram_top.png}
+\caption{指向 AI（左）与指向人类（右）的字符 n-gram 及其 SVM 权重。}\label{fig:ngram}
+\end{figure}
+
+\input{sec4_features}
+
+\subsection{分领域与检测器一致性}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.8\textwidth]{fig_domain.png}
+\caption{分领域 AUROC（test，主生成器 vs 人类；题数少于 8 的领域未画出）。}\label{fig:domain}
+\end{figure}
+
+\input{sec4_domain}

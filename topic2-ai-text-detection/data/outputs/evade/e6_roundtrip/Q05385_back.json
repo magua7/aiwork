@@ -1,0 +1,13 @@
+{
+ "key": "Q05385_back",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 31.43,
+ "ok": true,
+ "content": "\n弱精症主要根据精子前向运动率（PR）和总运动率（PR+NP）来分类。轻度弱精症定义为PR在10%-25%之间，严重病例则是PR低于10%。临床患者通常无症状，多在生育能力评估时被发现。部分患者可能出现性欲减退、勃起功能障碍、睾丸不适或持续性下腹/会阴不适感等症状。由于个体差异较大，仅凭症状自行评估病情轻重不科学。我们强烈建议您定期做精液分析并结合临床随访，治疗方案调整必须由医生指导进行。未经专业指导擅自停药坚决不可取。",
+ "reasoning": "\n<think>\n好的，我现在需要处理用户的这个翻译请求。用户给了一段英文的医学内容，要求翻译成自然、口语化的中文，并且只输出译文。首先，我得仔细阅读原文，理解其中的专业术语和结构。\n\n原文讲的是精子活动力分类，分为PR和NP，还有轻度、重度病例的定义，以及患者的常见症状和注意事项。翻译时要确保专业术语的准确性，比如“asthenospermia”翻译成“弱精症”比较合适。“forward motility (PR)”是前向精子运动率，而“total motility (PR + NP)”是总精子运动率，这里NP应该是非前向运动。需要确认这些术语的常用译法，避免误解。\n\n接下来是症状部分，“diminished libido”是性欲减退，“erectile dysfunction”是勃起功能障碍，“testicular discomfort”是睾丸不适，“dragging sensations”可能是指拖拽感，也就是下腹或会阴部的持续不适感。这些需要用常见的口语表达，让读者容易理解。\n\n用户要求翻译成自然、口语化的中文，所以要注意避免过于直译，使用更符合中文表达习惯的句子结构。例如，“We strongly recommend...”可以翻译为“我们强烈建议您...”，保持建议的语气。同时要注意专业性和口语化的平衡，确保信息准确，同时读起来顺畅。\n\n另外，用户提到只输出译文，不需要其他内容。所以翻译完成后要检查是否有额外解释或格式，确保只返回译文。还要注意格式问题，用户给的例子中是分行的中文，可能需要保持类似的格式，但用自然的口语表达。\n\n现在需要逐句翻译：\n\n第一句：“Asthenospermia is primarily classified based on sperm forward motility (PR) and total motility (PR + NP).” 翻译成“弱精症主要根据精子前向运动率（PR）和总运动率（PR+NP）来分类。”这里PR和NP可能需要加注释，但用户没有特别说明，可能保持原样。\n\n接下来：“Mild cases are defined by PR between 10-25%, while severe cases involve PR below 10%.” 翻译成“轻度弱精症定义为PR在10%-25%之间，严重病例则是PR低于10%。”这里要注意数字格式，用户原文用的是英文标点，中文翻译应该用中文标点。\n\n然后：“Clinically, patients typically remain asymptomatic, often discovering their condition during infertility evaluations.” 翻译为“临床患者通常无症状，多在生育能力评估时被发现。”这里“asymptomatic”翻译成“无症状”比较准确。\n\n接下来提到伴随症状：“Some may exhibit associated symptoms such as diminished libido, erectile dysfunction, testicular discomfort, or dragging sensations.” 翻译成“部分患者可能出现性欲减退、勃起功能障碍、睾丸不适或持续性下腹/会阴不适感等症状。”这里需要注意术语的准确性，比如“dragging sensations”要找到合适的中文表达，可能需要用“持续性不适感”并具体说明部位。\n\n然后是关于个体差异的建议：“Given significant individual variability, symptom-based self-assessment of病情 severity is inappropriate.” 翻译成“由于个体差异较大，仅凭症状自行评估病情轻重不科学。”这里“病情 severity”可以译为“病情轻重”更口语化。\n\n最后部分：“We strongly recommend regular semen analysis combined with clinical follow-ups, and that treatment adjustments should only be made under medical supervision. Discontinuing medications independently without professional guidance remains strictly discouraged.” 翻译成“我们强烈建议您定期做精液分析并结合临床随访，治疗方案调整必须由医生指导进行。未经专业指导擅自停药坚决不可取。”这里要注意语气，用“坚决不可取”来强调重要性。\n\n检查整个译文是否符合口语化要求，比如使用“我们强烈建议您”而不是“建议患者”，更贴近口语。同时确保专业术语准确，结构清晰。再检查是否有遗漏或误译，特别是数字和百分比是否正确。确认无误后，将译文按用户要求只输出中文部分，不添加其他内容。",
+ "finish_reason": "stop",
+ "prompt_tokens": 158,
+ "completion_tokens": 985,
+ "reasoning_tokens": 857,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

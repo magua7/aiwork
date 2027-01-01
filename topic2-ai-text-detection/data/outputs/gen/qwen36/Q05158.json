@@ -1,0 +1,13 @@
+{
+ "key": "Q05158",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.66,
+ "ok": true,
+ "content": "您描述的症状（无痛小肿块后迅速增大、剧痛、出血）更符合“血栓性外痔”或“嵌顿痔”，而非典型内痔。建议立即就医肛肠科确诊。急性期需卧床休息，避免久坐久站，保持大便通畅。医生可能会建议口服消肿止痛药物、外用痔疮膏或栓剂。若疼痛剧烈或血栓较大，可能需微创手术剥离血栓。切勿自行挤压，以免感染加重，务必由专业医生处理以缓解症状并防止复发。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 129,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02381",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.74,
+ "ok": true,
+ "content": "分类器是一种用于将数据划分为不同类别的算法模型。它通过分析输入特征，学习数据背后的规律，进而预测新数据所属的类别。常见于垃圾邮件过滤、图像识别、疾病诊断等领域。例如，邮件分类器能自动判断邮件是否为广告。其核心在于训练阶段利用已有标签数据优化模型参数，实现对新样本的准确归类。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 76,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

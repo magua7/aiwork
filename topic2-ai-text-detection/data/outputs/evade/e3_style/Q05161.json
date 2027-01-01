@@ -1,0 +1,13 @@
+{
+ "key": "Q05161",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.23,
+ "ok": true,
+ "content": "中老年人心动过速若引发心脏停搏，的确是会危及生命的，您好，心动过速药物治疗建议口服倍他乐克，地高辛和复方丹参滴丸，外用硝酸甘油含片缓解，严重时需要有安装起搏器手术治疗，该手术治疗一般绝不会复发，除此之外，患者在治疗期间，除了按时服药外，患者的生活作息和心理调节也是尤为重要，患者一定要防止精神上过度的焦虑和急躁，以免对病情的彻底恢复引发了不必要的影响。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 418,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

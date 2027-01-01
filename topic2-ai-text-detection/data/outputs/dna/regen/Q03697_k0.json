@@ -1,0 +1,13 @@
+{
+ "key": "Q03697_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.72,
+ "ok": true,
+ "content": "手机软件，通常称为移动应用（Mobile App），是专为智能手机等移动设备开发的计算机程序。它运行在Android、iOS等移动操作系统之上，旨在满足用户在通信、娱乐、工作、学习及生活中的多样化需求。从社交聊天到移动支付，从导航定位到内容创作，手机软件极大地拓展了设备的实用边界。其开发涉及前端界面与后端逻辑的结合，需兼顾不同机型性能与用户体验，通过应用商店分发分发。随着技术发展，云应用与轻量化程序 también 丰富了软件形态，成为现代数字生活不可或缺的核心组成部分。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 116,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

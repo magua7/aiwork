@@ -1,0 +1,13 @@
+{
+ "key": "Q02497_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.15,
+ "ok": true,
+ "content": "CDMA 全称为码分多址（Code Division Multiple Access），是一种先进的无线通信技术，广泛应用于第二代及第三代移动通信网络中。与传统的频分多址（FDMA）或时分多址（TDMA）不同，CDMA 允许所有用户在同一时间、同一频率上进行通信，其核心优势在于通过独特的伪随机码序列来区分不同的用户信号。\n\n在传输过程中，CDMA 将用户数据与特定的扩频码相乘，使信号频谱得到扩展，从而具备极强的抗干扰能力和保密性。即使多个用户同时发送数据，接收端也能通过相关解码技术准确分离出目标信号，大幅提高了频谱利用率和系统容量。此外，CDMA 具有软切换功能，使得移动终端在切换基站时通话更流畅、掉话率更低。虽然目前主流网络已逐步转向 4G LTE 和 5G，但 CDMA 的技术理念对后续通信标准的发展产生了深远影响。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 198,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

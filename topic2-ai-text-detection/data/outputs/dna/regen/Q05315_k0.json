@@ -1,0 +1,13 @@
+{
+ "key": "Q05315_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.89,
+ "ok": true,
+ "content": "新生儿黄疸非常常见，主要因婴儿体内胆红素代谢异常所致，分为生理性和病理性。孩子皮肤发黄确实多见于黄疸，但确诊不能仅凭肉眼观察，需结合经皮胆红素测定或血清检测，尤其要看眼结膜是否发黄。治疗上，生理性黄疸通常多喂奶促进排泄即可自愈；若病理性黄疸数值较高，需遵医嘱进行蓝光照射，重度者甚至需换血治疗，切勿自行用药，以免延误病情或增加肝脏负担。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 90,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

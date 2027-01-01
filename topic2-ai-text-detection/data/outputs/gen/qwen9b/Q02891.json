@@ -1,0 +1,13 @@
+{
+ "key": "Q02891",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.92,
+ "ok": true,
+ "content": "硬盘分区表是存储在硬盘特定区域（如 MBR 的 64 字节）的数据结构，主要用于记录硬盘上各个分区的起始和结束位置、大小及文件系统类型等关键信息。它相当于硬盘的“目录索引”，帮助操作系统识别并管理存储空间。常见的分区表格式包括传统的 MBR（主引导记录），支持最多四个主分区，以及更现代的 GPT（GUID 分区表），能支持更大容量和更多分区。若分区表损坏，系统将无法找到分区，导致数据丢失或无法启动，此时需通过专业工具进行修复或重建。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 123,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

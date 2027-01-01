@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_15",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.63,
+ "ok": true,
+ "content": "如果父亲真的因此感到委屈，毕竟孩子出生后的长期生活都建立在这样的基础之上，那么未来父亲的生活意愿恐怕也会随之改变。我们是否可以先试着理清：他当初做出生孩子的选择时，真正想要的是什么？或许只有理解了这背后的初心，才能明白他现在的选择与感受。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 114,
+ "completion_tokens": 62,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

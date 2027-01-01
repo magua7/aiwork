@@ -1,0 +1,13 @@
+{
+ "key": "Q00580",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.49,
+ "ok": true,
+ "content": "我痴迷阿姆，不仅因他炸裂的 Flow，更因那些直击灵魂的歌词。他常以底层视角剖析人性，将痛苦转化为力量，让人在困境中看到希望。若必须选一首，那一定是《Lose Yourself》。这首歌完美诠释了“机会只给有准备的人”，从考场到拳台，节奏紧凑如战鼓，每一句都在呐喊：别犹豫，立刻行动。听着它，仿佛能听到自己心跳加速，瞬间被点燃斗志。无论经历多少挫折，只要旋律响起，就有一股不服输的劲头涌上心头，这正是阿姆最珍贵的馈赠。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 116,
+ "completion_tokens": 126,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

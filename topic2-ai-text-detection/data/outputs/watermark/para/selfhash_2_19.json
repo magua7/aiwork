@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_19",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.67,
+ "ok": true,
+ "content": "人无法被他人彻底定义或重塑，如何生活终究是每个人自己的事。你只需顺着对方的节奏行事，因为那本就是属于他们自己的世界。或许爱或恐惧都源于对人格的误解，但生气或断绝联系并非解决之道。当一个人陷入困境或伤害他人时，我们所能做的，是给予帮助，让生命回归应有的平衡。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 114,
+ "completion_tokens": 76,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

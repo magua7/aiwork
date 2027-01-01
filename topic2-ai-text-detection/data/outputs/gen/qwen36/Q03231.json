@@ -1,0 +1,13 @@
+{
+ "key": "Q03231",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 7.57,
+ "ok": true,
+ "content": "APN 的全称是 Access Point Name，中文意为“接入点名称”。它是手机或其他移动设备连接运营商蜂窝网络以访问互联网或特定数据服务时必须配置的一组参数。你可以将其理解为移动网络的“网关地址”，它告诉设备如何与运营商的核心网进行通信。\n\nAPN 通常包含接入点名称、代理服务器、端口号以及特定的认证方式等信息。不同的 APN 对应不同的网络服务，例如普通的上网 APN 用于浏览网页，而 MMS APN 则专门用于发送彩信。如果 APN 设置错误，设备将无法上网或无法收发彩信，但不会影响语音通话功能。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 133,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

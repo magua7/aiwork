@@ -1,0 +1,13 @@
+{
+ "key": "Q01472",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.94,
+ "ok": true,
+ "content": "这种“鄙视链”源于 CS 传统信仰与 ML 实用主义的冲突。经典 CS 强调算法确定性、可解释性及理论完备性，而早期机器学习（尤其是深度学习）常被视为“黑盒”，依赖大数据试错，缺乏严谨的数学推导逻辑。这种对“不可解释性”的抗拒，加上学术界对理论深度的推崇，催生了部分程序员的优越感。他们将 ML 类比为占星术，实则是用传统程序员的逻辑洁癖，去解构新兴技术的模糊边界，以此确认自身在技术演进中的正统地位。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 116,
+ "completion_tokens": 118,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

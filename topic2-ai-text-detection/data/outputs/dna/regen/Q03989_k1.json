@@ -1,0 +1,13 @@
+{
+ "key": "Q03989_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.81,
+ "ok": true,
+ "content": "组播扩展 OSPF（MOSPF）是 OSPF 协议的一种扩展机制，旨在支持基于组播的路由选择。与标准 OSPF 仅支持单播路由不同，MOSPF 利用原有的 OSPF 数据库和邻居状态，通过扩展链路状态通告（LSA）来携带组播组成员关系信息。\n\n在 MOSPF 网络中，每个路由器根据其接收到的 LSU 构建一个包含组播组成员信息的链路状态数据库。随后，它运行最短路径优先（SPF）算法的改进版本，以到达多个目的地的形式计算到达组播组成员的最短路径树。这种“多目的地”方式能够有效优化带宽消耗，避免向无组成员的区域泛洪组播流量。尽管 MOSPF 实现了组播路由，但由于其 SPF 计算复杂度高且对数据库同步要求严格，实际部署中较少使用，目前组播路由更多依赖 PIM 协议实现。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 84,
+ "completion_tokens": 192,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

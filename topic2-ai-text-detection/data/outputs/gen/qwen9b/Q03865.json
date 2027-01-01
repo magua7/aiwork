@@ -1,0 +1,13 @@
+{
+ "key": "Q03865",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.79,
+ "ok": true,
+ "content": "80 端口是计算机网络中 TCP/IP 协议的一个标准端口号，默认被 HTTP 协议使用。它是 Web 服务（如 Apache、Nginx、IIS）的默认监听端口，因此当你在浏览器输入网址而未指定端口时，默认就是向服务器的 80 端口发起请求。作为公认的服务端口，它常被操作系统预留，无需用户特殊配置即可访问。若该端口被占用或防火墙拦截，可能导致网页无法加载。出于安全考虑，许多服务器会将其重定向至更高端口（如 8080）或启用 HTTPS 的 443 端口，但 80 端口仍是互联网信息交换最基础的入口之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 145,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

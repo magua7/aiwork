@@ -1,0 +1,13 @@
+{
+ "key": "Q02502",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.12,
+ "ok": true,
+ "content": "C++ 是一种广泛使用的高级、通用编程语言，由 Bjarne Stroustrup 于 1983 年在贝尔实验室开发。它作为 C 语言的扩展，保留了 C 的高效性和灵活性，同时引入了面向对象编程（OOP）特性，如类、继承和多态，以及泛型编程支持（模板）。C++ 强调零开销抽象，允许程序员直接操控硬件资源，因此被广泛应用于系统软件、游戏引擎、高频交易及嵌入式开发等领域。尽管学习曲线较陡，但其强大的性能控制能力和丰富的标准库使其成为当今工业界不可或缺的核心工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 124,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

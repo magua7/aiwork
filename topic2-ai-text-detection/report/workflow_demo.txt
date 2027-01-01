@@ -1,0 +1,25 @@
+$ python -m src.workflow docs/examples/ai_sample.txt
+--prevalence 0.2
+{
+  "detector_scores": {
+    "ngram_svm": 0.44,
+    "style_lr": 0.998,
+    "embed_lr": 0.584
+  },
+  "p_ai_fused": 0.892,
+  "assumed_prevalence": 0.2,
+  "process_evidence": "none",
+  "oral_check": "untested",
+  "posterior": 0.674,
+  "risk_tier": "中",
+  "next_steps": [
+   
+"请学生提供写作过程材料（提纲、草稿、版本历史、参考资料清
+单）",
+    "不公开点名、不在成绩中体现",
+    "材料充分则到此为止"
+  ],
+  "caveat":
+"本结果只是筛查线索：检测器有误报与漏报，也可能被改写绕过
+；不得仅凭分数认定作弊。"
+}

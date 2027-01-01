@@ -1,0 +1,13 @@
+{
+ "key": "Q05079",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.63,
+ "ok": true,
+ "content": "推荐前往深圳市人民医院（南方医科大学深圳医院）或北京大学深圳医院。这些三甲医院的泌尿外科或男科设备先进、医生经验丰富，能针对早泄、精子液化异常及发黄等复杂症状进行精准诊断与治疗。建议优先挂号男科专病门诊，通过精液常规、性激素等检查明确病因，制定个性化方案，切勿盲目自行用药，以免延误病情。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 77,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

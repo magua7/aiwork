@@ -1,0 +1,13 @@
+{
+ "key": "Q02228",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.26,
+ "ok": true,
+ "content": "堆栈段是程序内存模型中的关键部分，主要用于存储动态分配的变量、函数调用时的返回地址、局部变量以及参数。它遵循“后进先出”（LIFO）原则，通过栈顶指针和栈底指针管理内存空间。当函数被调用时，系统会自动将相关数据压入堆栈；函数执行完毕返回后，这些资源再被弹出释放。由于堆栈操作高效且由编译器自动管理，它极大地简化了程序开发，是处理递归和子程序调用的核心机制。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 111,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02882",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.71,
+ "ok": true,
+ "content": "在计算机领域，安全性是指保护信息系统、网络、数据及硬件资源免受未经授权的访问、攻击、泄露、篡改或破坏的能力。它旨在确保数据的机密性（不泄露）、完整性（不被篡改）和可用性（随时可访问）。通过防火墙、加密技术、身份认证及安全策略等手段，构建多层防御体系，以维持系统的稳定运行和用户信任，是数字化时代的核心基石。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 82,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

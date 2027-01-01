@@ -1,0 +1,13 @@
+{
+ "key": "Q00741",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.52,
+ "ok": true,
+ "content": "Leap Motion 的核心原理是利用双目红外摄像头捕捉手部骨骼发出的红外光线，并通过三角测距法构建三维空间模型。它发射不可见红外光，当手指遮挡光线时，传感器接收反射信号，算法实时计算手指与摄像头的距离及角度，从而精确还原手部姿态。这种技术无需接触设备，响应速度极快。未来，随着 VR/AR 设备的普及及计算机视觉算法的进步，Leap Motion 将更深度融入元宇宙交互、医疗手术辅助及无障碍设计中，推动“手势即界面”的自然人机交互成为主流，实现更沉浸、直觉化的数字体验。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 84,
+ "completion_tokens": 128,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

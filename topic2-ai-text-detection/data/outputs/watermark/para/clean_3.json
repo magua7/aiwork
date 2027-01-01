@@ -1,0 +1,13 @@
+{
+ "key": "clean_3",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.65,
+ "ok": true,
+ "content": "对于血小板偏低或内径狭窄导致血流不畅的患者，若需进行治疗，可尝试针对头痛、腹痛等症状进行缓解；同时，对于孕期出现的焦虑情绪，也可通过专业手段减轻负担。某些疗法可能涉及激素使用或辐射治疗，需注意这些方法对细胞的潜在影响及副作用，务必在医生指导下谨慎选择，避免病情加重。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 128,
+ "completion_tokens": 71,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

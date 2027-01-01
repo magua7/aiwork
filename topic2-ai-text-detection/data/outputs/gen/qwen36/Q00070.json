@@ -1,0 +1,13 @@
+{
+ "key": "Q00070",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.7,
+ "ok": true,
+ "content": "口腔溃疡目前医学上尚无绝对“根治”的方法，因其病因复杂，常与免疫、遗传、压力及营养缺乏有关。治疗重点在于缓解疼痛、促进愈合及减少复发。建议您保持口腔卫生，使用含氯己定漱口水；补充维生素B族、锌和铁；避免辛辣刺激性食物，保证充足睡眠，减轻精神压力。若溃疡超过两周未愈或频繁发作，请务必就医排查白塞病等潜在全身性疾病，切勿盲目依赖偏方。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 92,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

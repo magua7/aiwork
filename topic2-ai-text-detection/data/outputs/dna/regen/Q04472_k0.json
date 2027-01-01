@@ -1,0 +1,13 @@
+{
+ "key": "Q04472_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.67,
+ "ok": true,
+ "content": "LTE FDD/TDD融合组网中，互操作主要包括系统内同频切换、异频切换及系统间互操作三类。针对双模终端，网络依据信号质量与负载策略，引导UE在FDD与TDD小区间无缝切换，以均衡负载并保障连续覆盖。同时，支持向2G/3G网络回落，确保在LTE覆盖盲区时语音及数据的无缝衔接，从而提升整体网络效能与用户感知。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 90,
+ "completion_tokens": 96,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

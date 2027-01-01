@@ -1,0 +1,13 @@
+{
+ "key": "Q00582",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.05,
+ "ok": true,
+ "content": "要是真想把常州译得有点欧美奇幻那味儿，我觉得可以往中土或者权游里找灵感，搞点带古英语或者凯尔特风的那种音韵。比如把 Changzhou 改成 Changthorne，thorne 是荆棘的意思，听着就像个满是荒原或者边境要塞的地方，自带一种肃杀感。或者叫 Changmere 也行，mere 指的是湖泊，感觉就像个藏在深水沼泽里的神秘古城。要是想要那种厚重的历史感和堡垒的气势，Changhold 也不错，hold 有种领地、要塞的意思。这么改也就是加个后缀的事儿，瞬间就把现代城市变成了奇幻小说里的古老城邦，听着挺像那么回事儿，既保留了发音的近似，又多了点故事感。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 330,
+ "completion_tokens": 154,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

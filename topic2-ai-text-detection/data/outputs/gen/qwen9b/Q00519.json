@@ -1,0 +1,13 @@
+{
+ "key": "Q00519",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.5,
+ "ok": true,
+ "content": "刚入职时，看到满屏的 Excel 公式和复杂的业务流程图，脑子里瞬间一片空白，完全搞不懂老板在画什么饼。或者是在国外旅游，突然遇到中文指示牌，那些生僻字排列组合，让人怀疑自己是不是走错片场。\n\n还有那种“社死”时刻：电梯里大家都在低头看手机，只有你尴尬地站着，空气突然安静，你只能假装深沉地思考宇宙终极问题，脸部表情管理彻底失控。这种被信息差或社交规则瞬间击中的感觉，大概就是传说中的“一脸懵逼”吧。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 120,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

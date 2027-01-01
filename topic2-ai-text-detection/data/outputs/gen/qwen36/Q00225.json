@@ -1,0 +1,13 @@
+{
+ "key": "Q00225",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 9.7,
+ "ok": true,
+ "content": "DNF玩家群体庞大且多元，涵盖从硬核搬砖党、追求极限伤害的深渊大佬，到喜爱剧情与角色的情怀老玩家。其可玩性核心在于深度的角色构建与装备驱动：通过不断刷图获取极品装备，实现战力指数级增长，带来强烈的正反馈。此外，丰富的职业特色、高难度的团本挑战以及社交协作机制，共同构成了其独特的游戏乐趣，即便画面复古，依旧凭借扎实的战斗手感吸引大量忠实用户。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 84,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

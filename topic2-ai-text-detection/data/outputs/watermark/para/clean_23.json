@@ -1,0 +1,13 @@
+{
+ "key": "clean_23",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.46,
+ "ok": true,
+ "content": "这段文字包含大量无意义的乱码、错别字和逻辑不通的句子，无法还原出原本的真实含义。因此，无法在保持原意的基础上进行自然改写。建议您提供清晰、准确的原文内容，以便我为您提供有效的帮助。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 162,
+ "completion_tokens": 50,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q05136",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.62,
+ "ok": true,
+ "content": "上海治疗疝气推荐瑞金医院、中山医院或华山医院，这些三甲医院普外科实力强劲，微创技术成熟。术后肚子发硬多为正常现象，系切口愈合、局部组织水肿或补片植入后的正常反应。若伴有剧烈疼痛、红肿发热或硬块持续增大，需警惕感染或血肿。建议遵医嘱穿着腹带固定，避免提重物，保持切口干燥。定期复查，由医生评估恢复情况，切勿自行按压或热敷。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 90,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

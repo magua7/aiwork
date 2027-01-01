@@ -1,0 +1,13 @@
+{
+ "key": "Q01678_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.95,
+ "ok": true,
+ "content": "深夜独自回家，巷口路灯忽明忽暗。余光瞥见前方有个黑影静立，脚步越急，那影子移动越快，始终保持着十米的距离。寒风骤起，寒意直透脊背。直到跑进小区大门，回头望去，身后空无一人，只有被风吹乱的落叶。虽理智告知那是错觉，但那一瞬间的毛骨悚然，至今想起仍让人后背发凉，仿佛真有看不见的存在在暗中跟随。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

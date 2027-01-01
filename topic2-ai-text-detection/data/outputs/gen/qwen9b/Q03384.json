@@ -1,0 +1,13 @@
+{
+ "key": "Q03384",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.86,
+ "ok": true,
+ "content": "生物安全柜是一种用于保护操作人员、环境及实验样本免受生物危害的实验室通风设备。它通过HEPA高效过滤器对吸入和排出的空气进行过滤，形成受控的气流模式，防止病原微生物外泄或污染。主要适用于操作致病微生物、有毒化学品或进行无菌接种等场景，需根据防护等级（如Class II）选择，并定期维护以确保其过滤效率和气流稳定性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q00665__qwen36__e5_homoglyph",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 0.76,
+ "ok": true,
+ "content": "85",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 239,
+ "completion_tokens": 2,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

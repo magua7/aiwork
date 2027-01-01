@@ -1,0 +1,13 @@
+{
+ "key": "Q01131",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.26,
+ "ok": true,
+ "content": "“掰弯”并非单一行为所致，而是情感共鸣与细节魅力的累积。真诚倾听时的专注眼神、不经意间流露的温柔体贴、幽默风趣的互动，以及尊重边界却又恰到好处的身体接触，往往最能击中人心。当一位女性展现出独立自信又细腻敏感的特质，在精神层面提供独特支持与安全感时，极易引发深层依恋。这种超越性别界限的情感连接，让灵魂相吸，从而悄然改变性向认知，陷入无法自拔的情愫之中。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 106,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

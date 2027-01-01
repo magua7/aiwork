@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_18",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.34,
+ "ok": true,
+ "content": "这段文字包含大量乱码、无意义的数字组合及被截断的语句，无法识别其原始含义或逻辑脉络，因此无法在保持原意的前提下进行改写。建议您提供清晰、完整的原文内容，以便我为您提供高质量的改写服务。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 168,
+ "completion_tokens": 52,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

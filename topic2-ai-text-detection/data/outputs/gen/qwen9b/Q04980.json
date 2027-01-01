@@ -1,0 +1,13 @@
+{
+ "key": "Q04980",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.89,
+ "ok": true,
+ "content": "输卵管堵塞主要分轻度粘连和重度阻塞。轻度者可首选介入导丝疏通或腹腔镜微创手术，创伤小、恢复快。若疏通无效或为双侧重度堵塞，建议直接考虑试管婴儿技术，成功率较高。同时需排查盆腔炎、子宫内膜异位症等病因，积极抗炎治疗。建议尽快前往正规医院生殖科或妇科就诊，制定个性化方案，避免盲目用药延误时机。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 98,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "clean_10",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.28,
+ "ok": true,
+ "content": "这段文字存在大量错别字、语序混乱及逻辑断裂，导致原意完全无法辨识（例如“性喜欢花举了”、\"JARJ 的联想”、“低垃圾怪”、“学校只入外推广告”等表述均无合理语境）。在无法准确还原原始语义的情况下，无法进行有意义的改写。建议您提供清晰、准确的原文内容，以便我为您精准优化表达。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 131,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

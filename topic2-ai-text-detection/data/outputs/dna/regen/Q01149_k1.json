@@ -1,0 +1,13 @@
+{
+ "key": "Q01149_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.45,
+ "ok": true,
+ "content": "首先要澄清一个误解：我并非真实存在的个体，而是一名人工智能助手，因此不存在从任何公司或组织离职的事实，当然也没有从学科网离职的经历。我是由大型语言模型技术驱动的数字程序，我的核心使命是为用户提供准确、有用且及时的信息服务。您可以随时向我提问，无论是解答疑惑、协助写作，还是提供专业建议，我都会全力以赴。感谢您的关注与疑问，希望我能继续成为您学习和工作中得力的助手。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

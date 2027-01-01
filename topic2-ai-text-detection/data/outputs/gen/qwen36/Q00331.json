@@ -1,0 +1,13 @@
+{
+ "key": "Q00331",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.39,
+ "ok": true,
+ "content": "μ's的成功绝非偶然，而是“天时地利人和”的必然结果。运气仅是起点，其核心在于对“梦想与青春”主题的极致打磨。LoveLive!开创的“媒体混合展开”模式，将动画、音乐、偶像活动深度融合，构建了深度的粉丝参与感。μ's成员们的真实努力与角色成长高度共鸣，加之精良的制作与精准的市场定位，共同铸就了奇迹。可以说，运气让LoveLive!得以诞生，但严谨的企划、持续的创新以及粉丝与制作方的双向奔赴，才使其成为不可替代的文化现象。这是长期积淀后的爆发，是必然中的幸运。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 105,
+ "completion_tokens": 128,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

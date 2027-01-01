@@ -1,0 +1,13 @@
+{
+ "key": "Q03865_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.82,
+ "ok": true,
+ "content": "80端口是互联网上最常用的网络端口之一，主要用于超文本传输协议（HTTP）。它是Web服务器的标准监听端口，当用户通过浏览器访问一个HTTP网站时，浏览器会默认向服务器的80端口发送请求，服务器则通过该端口返回网页数据。这一端口设计极大简化了网络访问流程，用户无需在网址中手动输入端口号。此外，80端口通常允许未经加密的数据传输，常与443端口（HTTPS）配合使用以保障通信安全。它是构建万维网基础设施关键组成部分，广泛应用于各类网站服务及反向代理场景中。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 123,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

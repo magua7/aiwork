@@ -1,0 +1,13 @@
+{
+ "key": "Q05386_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.82,
+ "ok": true,
+ "content": "判断眼距是否过宽，主要看内眼角内侧的间距。正常情况下，两眼内眦间距约等于一只眼睛的宽度。若距离明显大于一眼宽，且伴有鼻子低平、鼻梁塌陷、通贯掌等特征，需警惕21三体综合征（唐氏综合征）。你提到自己眼距也宽，可能有家族遗传特征。但仅凭外观不能确诊，医生怀疑是基于综合观察。请务必遵医嘱带宝宝去医院做染色体核型分析，这是确诊的唯一金标准。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 124,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

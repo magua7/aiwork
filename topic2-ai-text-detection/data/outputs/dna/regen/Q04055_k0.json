@@ -1,0 +1,13 @@
+{
+ "key": "Q04055_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.91,
+ "ok": true,
+ "content": "数据库索引是用于加速数据检索的一种特殊数据结构，类似于书籍的目录。它通过创建指向表中特定列的有序引用，避免全表扫描，从而显著缩短查询响应时间。常见的索引类型包括 B+树、Hash 索引等。虽然索引能极大提升读取性能，但会增加写入开销并占用额外存储空间，因此需根据查询频率和数据特征合理设计，以平衡读写性能。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 84,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

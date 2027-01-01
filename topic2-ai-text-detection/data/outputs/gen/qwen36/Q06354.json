@@ -1,0 +1,13 @@
+{
+ "key": "Q06354",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.87,
+ "ok": true,
+ "content": "要结识深层共鸣者，首先需向内探索，清晰界定自身的价值观与核心诉求，唯有自我完整，方能吸引同频之人。其次，主动投身于能引发思想碰撞的垂直领域社群，如读书会、深度工作坊或公益项目，这些场景天然筛选出追求精神富足的同路人。最后，保持真诚与开放，不急于求成，在倾听与共情中展现真实的脆弱与深刻，让时间沉淀出真正契合的灵魂伴侣。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 77,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

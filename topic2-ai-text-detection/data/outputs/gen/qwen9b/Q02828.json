@@ -1,0 +1,13 @@
+{
+ "key": "Q02828",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.18,
+ "ok": true,
+ "content": "Windows 10 是由微软公司推出的第六代 Windows 操作系统，于 2015 年正式发布。它取代了 Windows 8 系列，定位为长期支持版本。该界面融合了桌面与触控操作，引入了开始菜单的回归、任务视图、Cortana 智能助手及 Edge 浏览器等核心功能。Windows 10 提供家庭版、专业版等多种版本，广泛应用于个人电脑、平板及服务器，以其平衡的性能、丰富的应用生态及跨设备同步能力，成为目前全球最主流的桌面操作系统之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 114,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

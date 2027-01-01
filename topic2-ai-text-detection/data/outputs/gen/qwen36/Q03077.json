@@ -1,0 +1,13 @@
+{
+ "key": "Q03077",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 15.1,
+ "ok": true,
+ "content": "Webkit 是一个开源的浏览器渲染引擎，其核心职责是将网页的代码（如 HTML、CSS 和 JavaScript）解析并转换为计算机屏幕上可见的图形界面。它最初由苹果公司于 2005 年从 KDE 项目的 KHTML 引擎中 fork 出来，旨在为 Safari 浏览器提供快速、标准的网页渲染能力。\n\nWebkit 的架构设计精巧，主要由 WebCore 和 JavaScriptCore 两个核心模块组成。WebCore 负责处理文档对象模型（DOM）树、层叠样式表（CSS）以及排版布局，确保网页元素在屏幕上准确显示；而 JavaScriptCore（JSC）则是一个高性能的 JavaScript 引擎，负责执行网页中的脚本逻辑。这种分离式设计使得 Webkit 能够高效地处理复杂的网页内容，并保持代码的可维护性。\n\n由于其轻量级、高性能以及对 Web 标准的良好支持，Webkit 迅速成为移动开发领域的标准选择。苹果公司的 iOS 和 macOS 系统上的 Safari 浏览器均采用 Webkit 作为默认引擎。此外，早期的 Google Chrome 和 Android 系统浏览器也基于 Webkit 开发，虽然后来谷歌转向了自研的 Blink 引擎，但 Webkit 在移动端的影响力依然巨大。如今，除了苹果生态，许多 Linux 发行版浏览器（如 Epiphany）以及部分智能设备浏览器也依然依赖 Webkit 引擎，使其在跨平台网页渲染领域占据着不可替代的地位。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04985",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 128.75,
+ "ok": true,
+ "content": "\nThe left-sided testicular pain and fullness you described are highly suggestive of epididymitis or orchitis. Epididymitis is typically caused by bacterial infections, so the first step in effective treatment is identifying the specific pathogen. During the acute phase, antibiotic therapy should be the primary approach, commonly using левофлоксацин (Levofloxacin) and cefalexin (first-generation cephalosporins) with strict adherence to the doctor's prescribed dosage and duration to prevent chronic progression. Concurrent measures include rest and wearing a scrotal support bandage to elevate the affected testis and facilitate swelling reduction.冷敷 (cold compression) is recommended in early stages, transitioning to теплые процедуры (heat therapy) later. Should there be elevated temperatures or severe疼痛 (severe pain), immediate medical attention is crucial to rule out testicular torsion, a life-threatening emergency. Please undergo definitive diagnosis through urinalysis and scrotal ultrasound at a urology orAndrology department; self-medication must be avoided to prevent病情 deterioration.",
+ "reasoning": "\n<think>\n好的，我现在需要把用户提供的这段中文翻译成地道自然的英文。首先，我要仔细阅读原文，理解每个部分的意思和医学建议。\n\n第一句提到左侧睾丸疼痛和胀感，高度疑似附睾炎或睾丸炎。这里需要注意专业术语的准确性，比如“附睾炎”是epididymitis，“睾丸炎”是orchitis。然后解释附睾炎的常见原因，是细菌感染，治疗需要明确病因，急性期用抗生素，常用药物如左氧氟沙星和头孢类，强调遵医嘱足疗程服用，避免慢性化。接着是休息建议，使用阴囊托带，抬高患侧，早期冷敷后期热敷。如果有高热或剧烈疼痛，要立即就医排除睾丸扭转。最后建议去泌尿外科或男科做检查，不要自行用药延误病情。\n\n翻译时要注意几个点：专业术语的准确性，比如“阴囊托带”应该是scrotal support bandage或类似的英文表述；“足疗程服用”可能翻译为complete the full prescribed course。另外，保持语气的专业但易懂，适合医疗建议的场景。还要注意句子结构的连贯性，比如使用连接词“while”或“additionally”来衔接不同的建议部分。\n\n可能遇到的挑战是如何将中文中的医学术语准确对应到英文，同时保持自然流畅。例如，“阴囊彩超检查”应该是scrotal ultrasound examination。另外，中文里的“务必”可以用“must”或“it is crucial to”来表达，但要注意语气是否合适。\n\n再检查一下有没有遗漏的关键信息，比如“避免转为慢性”翻译为“to prevent it from progressing to a chronic condition”是否准确。还有“切勿自行用药延误病情”需要加强语气，可能用“Do not self-medicate to avoid delaying the病情”或者更自然的表达方式。\n\n最后确保整体译文符合英文医疗建议的常见表达方式，避免直译导致生硬。可能需要调整句子结构，比如将长句拆分成更易懂的短句，使用分点或连接词使逻辑更清晰。",
+ "finish_reason": "stop",
+ "prompt_tokens": 160,
+ "completion_tokens": 656,
+ "reasoning_tokens": 437,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

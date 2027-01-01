@@ -1,0 +1,13 @@
+{
+ "key": "Q03719",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.76,
+ "ok": true,
+ "content": "CAM 是内容寻址内存（Content Addressable Memory）的缩写，又称关联存储器。与传统按地址访问的内存不同，用户直接向 CAM 输入完整的数据内容（关键字），而非地址，硬件会自动比较并返回该内容对应的存储地址或数据，实现并行搜索。这种机制无需复杂算法即可在纳秒级时间内完成精确匹配，广泛应用于网络硬件（如路由器中的 MAC 地址表查找）、防火墙规则匹配及高速缓存索引等场景，显著提升了特定匹配任务的执行效率。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

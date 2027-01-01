@@ -1,0 +1,13 @@
+{
+ "key": "Q04654",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.38,
+ "ok": true,
+ "content": "随机服务系统是指顾客到达和接受服务的时间均具有随机性的排队系统。与确定性系统不同，其到达间隔和服务时间服从某种概率分布（如泊松分布或负指数分布）。这类系统广泛存在于现实世界，如银行排队、电话交换机及网络数据流。研究此类系统旨在平衡服务效率与运营成本，通过优化队列长度和等待时间，提升整体服务能力。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

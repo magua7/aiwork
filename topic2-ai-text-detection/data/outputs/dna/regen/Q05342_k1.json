@@ -1,0 +1,13 @@
+{
+ "key": "Q05342_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.3,
+ "ok": true,
+ "content": "绝对不建议这样做。首先，婴儿发高烧时身体虚弱，需要充分休息以对抗感染，外出不仅无助于康复，还可能因温差变化加重病情或引发交叉感染。其次，夜间环境嘈杂、温度低，不利于患儿休养。\n\n另外，注意到您描述自身存在失眠、心慌及精神不佳的情况，这同样需要重视。长期的睡眠障碍和焦虑会损害健康并影响工作表现。建议您近期调整作息，尝试放松技巧，若症状持续，请务必咨询专业医生进行身心评估，切勿带病或让婴儿出门，应先确保双方 health status 稳定。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 120,
+ "completion_tokens": 121,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

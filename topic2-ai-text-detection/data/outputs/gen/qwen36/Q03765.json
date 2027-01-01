@@ -1,0 +1,13 @@
+{
+ "key": "Q03765",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.78,
+ "ok": true,
+ "content": "火控雷达是专为指导武器精确打击目标而设计的雷达系统。它具备高精度测距、测角及跟踪能力，能实时解算目标运动参数，为导弹或火炮提供稳定的照射引导或制导信号。相比搜索雷达，其作用距离较短但精度极高，通常安装在舰艇、战机或地面防空系统中，是实现“发现即摧毁”关键链路的核心传感器。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 82,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

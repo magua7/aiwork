@@ -1,0 +1,13 @@
+{
+ "key": "Q05081",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.27,
+ "ok": true,
+ "content": "食道癌放疗后病情仍有可能继续发展。虽然放疗能有效杀灭局部肿瘤细胞，但若存在微小残留病灶或远处转移，肿瘤可能复发或进展。此外，两年后若未定期复查，难以及时发现潜在风险。建议患者保持良好心态，坚持定期随访，包括胃镜、CT等检查，以便早期干预。同时注重营养支持，增强免疫力，必要时结合化疗或靶向治疗，以最大程度控制病情，延长生存期。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 96,
+ "completion_tokens": 93,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

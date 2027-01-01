@@ -1,0 +1,13 @@
+{
+ "key": "Q00086",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.15,
+ "ok": true,
+ "content": "三层实木地板通常采用胶合工艺，若选用优质环保胶水，其甲醛释放量符合国家标准，安全性较高。但在高温高湿环境下，劣质产品可能存在微量有害物质释放风险，建议认准 E0 或 ENF 级认证。保养方面，它比纯实木更稳定，抗变形能力强，日常只需定期吸尘和打蜡即可，无需频繁特殊维护，兼顾了环保性与便利性，适合家庭铺设。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 93,
+ "completion_tokens": 89,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

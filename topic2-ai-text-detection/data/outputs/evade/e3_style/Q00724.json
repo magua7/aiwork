@@ -1,0 +1,13 @@
+{
+ "key": "Q00724",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.13,
+ "ok": true,
+ "content": "新白娘子传奇之所以经典，核心在于“情”字。赵雅芝饰演的白素贞端庄大气，叶童的许仙温润如玉，还有陈美琪的小青灵动可爱，几人的演绎让角色深入人心。背景音乐更是灵魂，小虎队的《爱》、苏有朋的《吻别》以及周慧敏的《爱你之后》，旋律一起瞬间穿越时空。剧情虽已播出多年，但那份跨越人妖的执着与纯粹，至今仍能触动无数人的心弦，成为永恒的记忆。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 379,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

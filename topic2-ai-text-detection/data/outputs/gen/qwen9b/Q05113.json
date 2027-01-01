@@ -1,0 +1,13 @@
+{
+ "key": "Q05113",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.26,
+ "ok": true,
+ "content": "早泄治疗首选正规医院男科，医生会根据病因（如心理因素、前列腺炎等）开具达泊西汀等药物或进行行为疗法。关于阴茎大小，成年男性 7 厘米以上属正常范围，多数情况仅因视觉误差或脂肪堆积显得短小，减脂或拉伸可能改善视觉效果，手术风险大且非必需。切勿轻信网络“增大神药”或偏方，以免损伤身体。建议调整心态，加强锻炼，必要时寻求专业心理咨询。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 95,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

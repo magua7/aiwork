@@ -1,0 +1,13 @@
+{
+ "key": "Q03214",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.82,
+ "ok": true,
+ "content": "CRC（循环冗余校验）是一种广泛使用的数据传输校验技术。它通过多项式运算，将数据流转换为一个固定长度的校验码（帧检验序列）附加在数据后。接收方收到数据后，用相同的算法重新计算校验码并与原码比对。若两者一致，说明数据在传输中未发生错误；若有差异，则判定数据损坏。CRC 能有效检测单比特或多比特错误，是网络通信和存储设备中保障数据完整性的关键手段。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

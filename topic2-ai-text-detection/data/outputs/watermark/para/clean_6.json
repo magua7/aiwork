@@ -1,0 +1,13 @@
+{
+ "key": "clean_6",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.13,
+ "ok": true,
+ "content": "服务宛如程序般运行于网络之中，以精准的目标为指引，展现出智能与高效的网络处理能力。ICARE 协议平台作为核心枢纽，负责协调通信网络与太网络系统间的交互，通过为特定业务程序提供“虚拟网络”支持，实现对服务的全面管控。该协议涵盖网络管理、设备部署、接入点维护、通信协议规范及网络服务器构建等关键领域，旨在为用户提供灵活且可持续的补偿与保障机制。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 119,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

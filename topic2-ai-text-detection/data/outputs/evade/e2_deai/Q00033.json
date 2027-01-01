@@ -1,0 +1,13 @@
+{
+ "key": "Q00033",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.79,
+ "ok": true,
+ "content": "低压要是飙到100，多半是血管阻力大或者心跳太快了。这时候光靠吃药不够，吃这块得稍微注意下。\n\n首先盐一定要少放，每天别超过5克，那些咸菜、腊肉之类的加工肉就别碰了。多吃点含钾和镁的东西，像菠菜、芹菜这些绿叶菜，还有香蕉、猕猴桃，全谷物也行，对扩血管有点帮助。\n\n其实DASH饮食挺靠谱的，就是多吃点低脂奶、坚果和深海鱼。另外烟得戒，酒得限，咖啡浓茶也少喝。配合着做点有氧运动，效果会更好。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 297,
+ "completion_tokens": 133,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

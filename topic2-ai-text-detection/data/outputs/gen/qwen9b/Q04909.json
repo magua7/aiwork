@@ -1,0 +1,13 @@
+{
+ "key": "Q04909",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.41,
+ "ok": true,
+ "content": "招商银行推荐好友办卡领积分，需在“掌上生活”APP 操作。进入首页点击“我的”后选择“积分”，点击“积分中心”或“推荐有礼”栏目。找到“推荐好友办卡”活动，按要求填写被推荐人信息并上传有效证件。待好友完成激活并首次使用（通常指刷卡消费或绑定支付）后，系统会自动发放相应积分至推荐人账户。具体奖励数量以活动页面实时规则为准，不同卡种或时期奖励可能有所差异，建议及时关注最新公告。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 114,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

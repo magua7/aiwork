@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_6",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.05,
+ "ok": true,
+ "content": "基于 TTT(T)、O 协议等标准，构建面向客户端的网络安全协议体系，将部署方式划分为信息广播与定向分发两种模式。其中，移动设备通常采用磁协议（AntoroutCI）、网络交换（ITdexipe）及双工智能运营网络等技术手段，旨在实现跨区域的互联互通；同时，支持统一的输入式格式通信信道传输，以达成跨扇区的信息交互目标。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 120,
+ "completion_tokens": 87,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

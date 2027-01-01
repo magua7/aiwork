@@ -1,0 +1,13 @@
+{
+ "key": "Q03597",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.79,
+ "ok": true,
+ "content": "Dijkstra算法其实就是个求单源最短路径的经典贪心法子，是那个荷兰老哥Dijkstra搞出来的。这算法有个硬性条件，就是图里的边权得是非负的，不能有负数。简单来说，它就是个从起点出发，每次挑个离起点最近、还没去过的点，然后顺手把周围的邻居节点的最短距离给刷新一下。这么一轮轮迭代下来，最后就能搞定起点到所有其他点的最短路径和具体距离了。像咱们平时用的导航、网络路由这些场景，背后基本都是它在撑场子。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 253,
+ "completion_tokens": 117,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

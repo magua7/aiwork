@@ -1,0 +1,13 @@
+{
+ "key": "Q04974",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.32,
+ "ok": true,
+ "content": "乙肝“大三阳”妈妈在规范干预下可以母乳喂养。关键在于宝宝出生后12小时内必须接种乙肝疫苗和乙肝免疫球蛋白（HBIG），这是阻断母婴传播的核心。完成全程疫苗接种后，建议在宝宝7-12个月时检测乙肝表面抗体（抗-HBs）。若抗体滴度≥10 mIU/mL，说明宝宝已产生有效保护力，此时母乳喂养是安全的；若抗体不足，需补种疫苗。同时，若乳头破裂出血，应暂停亲喂，待愈合后再继续。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 94,
+ "completion_tokens": 109,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

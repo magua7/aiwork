@@ -1,0 +1,13 @@
+{
+ "key": "Q05398",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.66,
+ "ok": true,
+ "content": "罗红霉素是大环内酯类抗生素，主要针对支原体、衣原体等敏感菌，对引起细菌性阴道炎的厌氧菌（如加德纳菌）效果不佳，通常不作为首选药。你描述的下体剧痒和黄色分泌物，更可能是霉菌性阴道炎或滴虫性阴道炎，需经白带常规检查确诊。请勿自行用药，以免延误病情或导致菌群失调。建议立即前往正规医院妇科就诊，遵医嘱使用针对性药物（如甲硝唑或克霉唑等）治疗。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 104,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

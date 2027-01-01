@@ -1,0 +1,13 @@
+{
+ "key": "Q04981",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.11,
+ "ok": true,
+ "content": "其实月经周期在25到30天波动挺正常的，这跟早点闭经真没啥关系。医学上只要是在21到35天之间，而且前后差不超过7天，都算规律。大多数女性45到55岁绝经都是自然现象，周期长短并不决定你什么时候绝经。当然，如果你的周期短于21天或者变化特别大，那可能有点内分泌问题，比如黄体功能不足啥的，这时候最好去问问医生看看，别自己吓自己，总觉得更年期要提前了。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 257,
+ "completion_tokens": 114,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

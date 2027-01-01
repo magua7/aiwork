@@ -1,0 +1,13 @@
+{
+ "key": "Q04597_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.27,
+ "ok": true,
+ "content": "算法逻辑图，通常指流程图，是用标准化图形符号直观描述算法执行步骤的工具。它通过矩形表示处理步骤，菱形表示判断条件，箭头连接各环节以展示控制流向。这种图表能清晰呈现分支、循环及数据结构变化，帮助开发者在编码前梳理思路、优化逻辑并发现潜在错误，是软件工程中沟通与设计的重要辅助手段。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 75,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

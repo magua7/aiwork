@@ -1,0 +1,13 @@
+{
+ "key": "Q02141",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.73,
+ "ok": true,
+ "content": "全双工（Full-Duplex）指通信系统能在两个方向上同时进行数据传输的技术。与半双工不同，全双工允许信号双向并行流动，无需等待信道空闲，从而显著提升通信效率并降低延迟。常见于现代电话网络、以太网交换及Wi-Fi通信中，它通过分离发送和接收通道或采用时间分割技术实现，确保数据实时、高效地双向交互。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 85,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

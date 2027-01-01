@@ -1,0 +1,13 @@
+{
+ "key": "Q05139",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.22,
+ "ok": true,
+ "content": "输卵管堵塞主要通过疏通或辅助生殖改善。轻度堵塞且位置靠远端，可考虑腹腔镜手术疏通，术后需注意防粘连并尽快备孕。若堵塞严重、反复通液无效或伴有严重积水，试管婴儿（IVF）是更高效的选择，能绕过输卵管直接受精。建议先做造影明确堵塞部位和程度，由医生评估方案。同时，姐姐需调整心态，避免焦虑影响内分泌，夫妻双方共同检查，男方精液分析也很重要。积极配合治疗，多数患者都能拥有健康宝宝。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 138,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

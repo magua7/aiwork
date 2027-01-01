@@ -1,0 +1,13 @@
+{
+ "key": "Q01375",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.07,
+ "ok": true,
+ "content": "该规定旨在厘清责任边界，倒逼航空公司提升准点率与服务能力。过去“延误即免费”易被滥用，导致运营成本转嫁给全社会。新规下，若航司因自身原因延误，仍须承担食宿；仅因天气、流量等非航责因素，旅客才需自理。这并非推卸责任，而是推动行业从“被动兜底”转向“主动优化”。长远看，将促使航司加强调度与地面保障，提升运行效率，最终实现乘客体验与行业发展的双赢。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

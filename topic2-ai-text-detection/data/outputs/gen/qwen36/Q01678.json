@@ -1,0 +1,13 @@
+{
+ "key": "Q01678",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 7.63,
+ "ok": true,
+ "content": "其实并无超自然经历，唯有一次深夜加班后的心理惊悚。独自穿过空荡的地下车库，手电筒光影晃动，总觉得身后有脚步声跟随。回头却空无一人，只听见自己急促的心跳。那晚的寂静被无限放大，每一处阴影都仿佛藏着窥视的眼睛。直到冲出车库见到路灯下的车流，紧绷的神经才稍得缓解。如今回想，那不过是孤独与疲惫交织下的潜意识投射，却足以让人铭记那份毛骨悚然的寒意。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

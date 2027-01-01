@@ -1,0 +1,13 @@
+{
+ "key": "Q04980",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.38,
+ "ok": true,
+ "content": "你好：输卵管堵塞主要看是否通畅，建议先做造影检查明确程度。轻度可尝试腹腔镜疏通或通液，重度往往需考虑试管婴儿，毕竟两边都堵的话自然受孕几率极低。平时注意卫生，别盲目乱吃药。年龄还小要抓紧调理，合理饮食，忌辛辣生冷，定期复查，保持心情舒畅，早治疗早好别拖延。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 403,
+ "completion_tokens": 79,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

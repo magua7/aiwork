@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_6",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.11,
+ "ok": true,
+ "content": "提供的技术方案非常适用。SANIINM 指的是一类特定文件，代表某一种类型的资源。Java 操作包由网页影像集合而成，适合某一具体场景，显著降低了计算开销，旨在实现可伸缩性（Inexuab 的原文似指 Scalability）。这种直接用于程序开发的文件类型，其语义处理是关键点，同时也是一种通用的文件扩展格式。其容量基于 Ra 文件格式，是众多网络应用中的标准文件形式。\n\n（注：原文中多处出现乱码、拼写错误及无意义组合，如\"SANIINM\"、\"Inexuab\"、\"Ra 的文件”等，疑似 OCR 识别错误或严重破损文本。以上改写尝试在保持逻辑通顺的前提下，对可辨识的语义进行了合理化重构，但部分专有名词和参数因原文不清无法精准还原。）",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 117,
+ "completion_tokens": 178,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

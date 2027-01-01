@@ -1,0 +1,13 @@
+{
+ "key": "Q03879",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.92,
+ "ok": true,
+ "content": "抓包工具是用于捕获网络数据包的分析软件，如 Wireshark。它能监听网络接口流量，将传输的 HTTP、TCP 等协议数据解包并展示，让用户查看具体内容。常用于网络故障排查、安全审计或协议分析。使用时需注意权限与法律边界，仅分析自身网络流量，避免窃取他人敏感信息。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 71,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

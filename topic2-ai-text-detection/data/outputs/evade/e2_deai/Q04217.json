@@ -1,0 +1,13 @@
+{
+ "key": "Q04217",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.34,
+ "ok": true,
+ "content": "信串比其实就是 SINR，全称挺长但意思很简单，就是有用信号跟干扰加噪声的比值。这玩意儿在通信里特别重要，直接决定了你网速快不快、卡不卡。简单说就是 SINR 越高，信号质量越好，传数据越快，出错也少。为啥非得看这个而不是单纯看信噪比呢？因为无线环境里，周围肯定有同频或者邻频的干扰源，光看噪声不够准。SINR 更能真实反映你手机到底能不能接收到信号，所以搞网络优化或者规划容量的时候，这指标是核心中的核心。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 262,
+ "completion_tokens": 128,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

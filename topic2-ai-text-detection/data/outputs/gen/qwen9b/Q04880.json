@@ -1,0 +1,13 @@
+{
+ "key": "Q04880",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.94,
+ "ok": true,
+ "content": "开通手机银行后，通常即可直接购买理财产品，但需先完成风险承受能力评估。登录手机银行 APP，进入“理财”或“基金”专区，选择心仪产品后按照提示操作即可。部分银行可能要求首次购买前进行视频双录或上传身份证件验证。建议仔细阅读产品说明书，确认风险等级与自身匹配，并注意交易时间，避免错过自动扣款或申赎机会。如有具体产品疑问，可咨询银行在线客服。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

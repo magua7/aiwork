@@ -1,0 +1,13 @@
+{
+ "key": "Q04956",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 25.25,
+ "ok": true,
+ "content": "\nADHD etiology remains incompletely elucidated, primarily attributed to the interplay of multiple factors rather than a single cause. First, genetic predisposition plays a pivotal role, as evidenced by marked family aggregation patterns. Secondly, neurobiological factors are critical, with potential dysfunctions in neurotransmitter systems regulating attention and behavior (such as dopamine and norepinephrine). Additionally, perinatal risk factors including maternal smoking/alcohol consumption, toxic exposure, preterm birth, and low birth weight may elevate susceptibility. Environmental influences such as lead poisoning and early-life trauma are also associated. Please note that excessive sugar intake or parenting deficiencies are not direct etiologies. Consult a healthcare provider for standardized evaluation and intervention.",
+ "reasoning": "\n<think>\n好的，我现在需要处理用户的翻译请求。首先，用户提供了一段关于多动症（ADHD）病因的中文段落，要求翻译成地道、自然的英文，并且只输出译文。我得仔细分析原文内容，确保准确传达专业术语和复杂的信息。\n\n首先，原文提到ADHD的病因尚未明确，是多种因素共同作用的结果。这里要注意“尚未完全明确”可以翻译为“has not been fully elucidated”或者“remains unclear”，但考虑到学术论文中常用的表达，可能选择“has not been fully elucidated”更正式。接下来，遗传因素是关键，需要准确翻译“家族聚集性”，通常对应“family clustering”或“family aggregation”，这里可能用“family aggregation”更专业。\n\n然后是神经生物学因素，涉及神经递质如多巴胺和去甲肾上腺素的功能异常。这里要确保术语正确，比如“调节注意力和行为的神经递质”可以译为“neurotransmitters that regulate attention and behavior”。同时，注意句子的逻辑连接，比如“其次”用“Secondly”或“Additionally”更合适。\n\n孕期或围产期的不良因素部分，需要准确翻译医疗术语，比如“母亲吸烟、饮酒”是“ maternal smoking, alcohol consumption”，“接触有毒物质”是“exposure to toxic substances”，“早产低体重”通常译为“preterm birth and low birth weight”。这部分要保持专业同时清晰易懂。\n\n环境因素部分，铅暴露是“lead exposure”，早期创伤用“early trauma”或者“early-life trauma”更准确。需要注意用户提到的“吃糖多或教养不当并非直接病因”，这里要明确翻译“consuming excessive sugar”和“improper parenting”，并确保语气委婉，符合医疗建议的口吻。\n\n用户可能希望译文既专业又自然，适合医学或教育领域的读者。因此，要选择合适的词汇，避免过于口语化或生硬。同时，用户可能没有明确说出的需求是保持段落结构，确保各因素分点清晰，但根据要求，只需输出译文，可能需要调整连接词使其更流畅。\n\n最后检查是否遗漏任何信息，比如“遵医嘱进行规范评估与干预”要准确传达，可能用“consult a healthcare provider for standardized evaluation and intervention”。注意不要添加额外信息，严格按原文翻译。\n\n现在综合这些考虑，组织成流畅的英文句子，确保专业术语正确，逻辑清晰，同时保持自然。例如，使用“primarily attributed to the interplay of multiple factors”来替代直译，使句子更地道。检查语法和用词准确性，确保译文符合学术标准，同时易于理解。",
+ "finish_reason": "stop",
+ "prompt_tokens": 164,
+ "completion_tokens": 695,
+ "reasoning_tokens": 551,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

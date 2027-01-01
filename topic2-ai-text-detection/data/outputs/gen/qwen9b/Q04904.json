@@ -1,0 +1,13 @@
+{
+ "key": "Q04904",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.72,
+ "ok": true,
+ "content": "基准利率是金融机构对最优质客户发放贷款时收取的最低利率，常被称为“无风险利率”。它由中央银行制定并调整，是整个国家金融体系的定价基准。其他银行在制定存款、贷款利率时，通常以基准利率为基础，结合市场供求和风险因素进行上下浮动。因此，基准利率的升降直接影响全社会的资金成本和融资意愿，是央行实施货币政策的关键工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 69,
+ "completion_tokens": 80,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

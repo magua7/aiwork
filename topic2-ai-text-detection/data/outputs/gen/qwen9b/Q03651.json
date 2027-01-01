@@ -1,0 +1,13 @@
+{
+ "key": "Q03651",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.52,
+ "ok": true,
+ "content": "文件传输协议（FTP，File Transfer Protocol）是互联网上用于在客户端与服务器之间进行文件传输的标准网络协议。它运行在 TCP 协议之上，默认使用 21 端口建立控制连接，20 端口进行数据传输。FTP 的核心机制是将文件以二进制流的形式传输，支持上传、下载、删除、重命名等多种文件操作，广泛应用于网页资源分发、软件更新及大型文件共享场景。\n\n为了保障安全性，传统的 FTP 存在密码明文传输的漏洞，因此衍生出更为安全的变体。其中，FTPS 通过在 FTP 基础上增加 SSL/TLS 加密层，实现了传输过程的全程加密；而 SFTP（SSH 文件传输协议）则基于 SSH 协议，不仅加密传输数据，还统一管理控制通道，提供了更高的安全等级。尽管现代网络环境中 HTTP/HTTPS 和 SFTP 正逐渐替代传统 FTP，但凭借其成熟稳定的架构，FTP 依然是文件管理领域不可或缺的基础协议之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 203,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

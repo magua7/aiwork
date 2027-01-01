@@ -1,0 +1,13 @@
+{
+ "key": "Q03746",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.5,
+ "ok": true,
+ "content": "数据集说白了就是一堆按规矩整理好的原始数据。平时咱们见的表格、图片、文字或者那些向量，其实都是它的样子。这玩意儿在机器学习里特别关键，一般得切成训练集、验证集和测试集三块，不然模型光知道死记硬背，换个新数据就傻眼了。所以说，数据要是干净、完整又有代表性，做出来的模型才靠谱；要是数据拉胯，后面算法再牛也没用，毕竟这是搞数据驱动决策的老底子和基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 254,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

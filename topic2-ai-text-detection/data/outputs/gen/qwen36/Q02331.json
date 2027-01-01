@@ -1,0 +1,13 @@
+{
+ "key": "Q02331",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.53,
+ "ok": true,
+ "content": "交叉开关是一种用于连接多个输入和输出端口的硬件交换矩阵，常见于高性能计算、网络交换及多处理器系统中。它通过内部开关阵列，允许任意输入端点与任意输出端点同时建立独立连接，从而实现并行通信。相比传统总线，交叉开关避免了数据传输冲突，显著提升了系统带宽和多任务处理能力，是现代计算机架构中实现高效数据路由的关键组件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "clean_16",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.77,
+ "ok": true,
+ "content": "术的图 nccrom、使用程序（MaterackSen、LoplicacoonlGenchADiogecomesondrobfcedgeroneTrI）。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 36,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

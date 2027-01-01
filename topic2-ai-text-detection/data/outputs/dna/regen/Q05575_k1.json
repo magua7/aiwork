@@ -1,0 +1,13 @@
+{
+ "key": "Q05575_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.57,
+ "ok": true,
+ "content": "复婚需极度谨慎。出轨代表信任破产，若未深刻反省且无实质改变，复婚极可能重蹈覆辙，对孩子成长更不利。孩子需要的是稳定、健康的原生家庭氛围，而非一个破碎的家庭外壳。若男方已真心悔改并建立透明互动，可尝试长期考察；否则，建议独立抚养或共同育儿，避免让孩子在虚伪平静中缺乏安全感。记住，单亲父母的爱若能给孩子足够滋养，远胜过充满欺骗的二元结构。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

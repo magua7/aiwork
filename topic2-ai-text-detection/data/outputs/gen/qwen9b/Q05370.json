@@ -1,0 +1,13 @@
+{
+ "key": "Q05370",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.79,
+ "ok": true,
+ "content": "甲亢典型症状包括高代谢表现：如食欲亢进但体重下降、疲乏无力、怕热多汗、心悸手抖、情绪易激动或焦虑等，部分患者还可能出现大便次数增多、失眠及甲状腺肿大。您描述的“极度饥饿却消瘦、精力不足、浑身无力”虽符合部分甲亢特征，但也可见于糖尿病、甲状腺功能减退或慢性消耗性疾病。建议尽快前往医院内分泌科，检查甲状腺功能（如 TSH、FT3、FT4）以明确诊断，切勿自行猜测用药。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 105,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

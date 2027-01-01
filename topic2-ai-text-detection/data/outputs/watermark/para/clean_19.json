@@ -1,0 +1,13 @@
+{
+ "key": "clean_19",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.16,
+ "ok": true,
+ "content": "这段文字中存在大量乱码和错别字，导致语义完全不通，无法进行符合原意的改写。建议您提供内容清晰、表述准确的原文，以便我为您重新润色。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 62,
+ "completion_tokens": 39,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

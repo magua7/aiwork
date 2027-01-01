@@ -1,0 +1,13 @@
+{
+ "key": "Q00046",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.73,
+ "ok": true,
+ "content": "喝冷茶并非完全无益，但确实需注意适度。冷茶中的茶多酚、咖啡碱等抗氧化成分依然存在，功效并未消失，只是口感和刺激性可能因温度降低而减弱。不过，冷饮易刺激肠胃，尤其对脾胃虚寒者，可能引发腹痛或消化不良。此外，久置的冷茶易滋生细菌或被氧化，影响风味与安全。建议现泡现饮，若觉热茶太烫，可稍凉至温热再喝，既护肠胃又能较好保留茶香与营养，避免空腹饮用浓冷茶。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 99,
+ "completion_tokens": 116,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

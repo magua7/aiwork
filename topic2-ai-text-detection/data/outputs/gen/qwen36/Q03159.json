@@ -1,0 +1,13 @@
+{
+ "key": "Q03159",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.04,
+ "ok": true,
+ "content": "电脑死机是指计算机在运行过程中，因软件冲突、硬件故障或资源耗尽等原因，导致系统完全停止响应操作的状态。此时，屏幕画面通常静止不动，鼠标和键盘输入失效，用户无法进行任何指令操作。这种现象可能表现为程序无响应或整个系统蓝屏、黑屏。解决死机问题通常需要强制重启，并进一步排查驱动兼容性、内存稳定性或散热状况，以恢复电脑的正常功能。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

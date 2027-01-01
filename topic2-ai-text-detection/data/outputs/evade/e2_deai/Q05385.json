@@ -1,0 +1,13 @@
+{
+ "key": "Q05385",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.7,
+ "ok": true,
+ "content": "弱精症这事儿，医生主要看精子往前游的能力（PR）还有总活力（PR+NP）。一般轻度弱精的PR值在10%到25%之间，重度就是低于10%了。其实大多数人平时没啥感觉，要不是为了要孩子去查精液，根本不知道自己有问题。少数人可能会有性欲下降、勃起不行，或者睾丸那边隐隐作痛、坠胀得慌。不过每个人的体质不一样，光靠感觉实在不准，还是建议定期去复查个精液常规，听医生的话调整方案，千万别自己觉得好点了就擅自停药。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 262,
+ "completion_tokens": 124,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

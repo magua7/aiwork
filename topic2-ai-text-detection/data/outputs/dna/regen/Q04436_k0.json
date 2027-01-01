@@ -1,0 +1,13 @@
+{
+ "key": "Q04436_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.65,
+ "ok": true,
+ "content": "批规范化是对神经网络中每一层输入数据进行标准化处理的技术。它在训练过程中，通过对小批量数据进行均值和方差的归一化，使其分布更稳定。这能有效缓解内部协变量偏移问题，加速模型收敛，允许使用更高的学习率。此外，它还能充当正则化手段，一定程度上防止过拟合，显著提升深度学习模型，特别是深层网络的训练效率与稳定性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 79,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

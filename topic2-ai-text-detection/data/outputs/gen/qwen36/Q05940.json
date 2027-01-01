@@ -1,0 +1,13 @@
+{
+ "key": "Q05940",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.36,
+ "ok": true,
+ "content": "三十岁以上的男性通常心智更为成熟，经历过社会的历练与情感的沉淀，情绪稳定性强，能提供更深层的安全感。他们往往具备更清晰的人生目标和经济基础，懂得包容与倾听，在处理亲密关系时更加理性且富有责任感。这种成熟魅力不仅体现在生活照顾上，更在于精神层面的共鸣与支持，能引导伴侣共同成长，因此对追求稳定高质量关系的异性具有天然吸引力。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 82,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q05386",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.29,
+ "ok": true,
+ "content": "眼距宽确实与 21 三体综合征有关，但单凭这一点不能直接确诊，需结合智力发育迟缓、特殊面容等综合判断。医生让你去查是负责任的。你自身眼距宽、鼻梁低，可能属于家族遗传或个体差异，不必过度焦虑。建议带宝宝做唐氏筛查或染色体核型分析以明确诊断。日常生活中多观察宝宝反应，保持心情愉悦，避免情绪波动影响宝宝，祝一切顺利！",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 467,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

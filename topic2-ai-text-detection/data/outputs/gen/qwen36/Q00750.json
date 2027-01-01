@@ -1,0 +1,13 @@
+{
+ "key": "Q00750",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 7.92,
+ "ok": true,
+ "content": "住宿首选青年旅舍或胶囊旅馆，提前预订可更便宜；利用JR四国铁路周游券覆盖主要交通，市内则多乘巴士或骑行。饮食方面，避开景区餐厅，选择便利店、超市购买便当或饭团，晚餐可寻找“午市套餐”或平价拉面店。免费景点如漫步高知城周边、参观道后温泉（仅泡汤区免费）也是好选择。此外，随身携带水杯，避免购买瓶装水。8月天气炎热，注意防暑，合理分配体力，享受四国的自然与人文之美。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 106,
+ "completion_tokens": 121,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q01683",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.6,
+ "ok": true,
+ "content": "聊点重口味的真不少，但得看氛围。刚入学那会儿，室友在床边聊“人体构造”，那个细节太直白，听得我脸红心跳，赶紧溜去厕所。也有时候大家吐槽食堂饭菜难吃，或者抱怨隔壁寝室太吵，这算不算重口味呢？其实只要不涉黄涉暴，大家都能接受。毕竟大学里什么都聊，只是分寸要拿捏好，别让空气突然凝固。就像以前那样，聊着聊着突然有人讲冷笑话，气氛立马就轻松了，谁还纠结那些话题呢。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 390,
+ "completion_tokens": 121,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

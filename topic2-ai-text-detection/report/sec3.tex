@@ -1,0 +1,142 @@
+\section{实验设计}\label{sec:design}
+
+\subsection{总体流程}
+图~\ref{fig:pipeline} 是整体流程：先把 HC3 中文版整理成“同一道题、人写一份、模型写一份”的配对数据；
+主生成器的原始回答进入两条支路——一条直接送入全部检测器得到基础检测指标，另一条经过 9 种“去 AI 味”手段后再送入同样的检测器，比较检出率的变化；
+水印实验单独在自训练的小模型上进行。所有模型请求的原始返回都落盘保存，评估、统计和图表可以不再调用模型而离线复现。
+
+\begin{figure}[htbp]\centering
+\resizebox{0.98\textwidth}{!}{%
+\begin{tikzpicture}[
+  node distance=5mm and 7mm,
+  box/.style={draw, rounded corners=2pt, align=center, font=\small, minimum height=8mm, inner sep=3pt, fill=white},
+  data/.style={box, fill=blue!8}, model/.style={box, fill=orange!12}, det/.style={box, fill=green!10}, rule/.style={box, fill=gray!12},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[data] (hc3) {HC3 中文版\\6367 题};
+\node[model, right=of hc3] (gen) {开源模型回答\\Qwen3.6-35B-A3B（主）\\Qwen3.5-9B、GLM-Z1-9B};
+\node[data, right=of gen] (pairs) {配对数据\\test 220 / dev 121 / train 401};
+\node[det, right=of pairs] (det) {10 个检测器\\基础检测指标};
+\node[rule, below=9mm of gen] (ev) {“去 AI 味”手段 ×9\\模型改写 / 规则扰动 / 回译 / 混合};
+\node[det, below=9mm of det] (det2) {同一套检测器\\检出率变化};
+\node[model, below=9mm of ev] (lm) {MiniZH（自训练 2.37M）\\困惑度 · 突发性 · Binoculars};
+\node[rule, right=of lm] (wm) {绿名单水印\\生成 · 检测 · 扰动};
+\draw[arr] (hc3) -- (gen);
+\draw[arr] (gen) -- (pairs);
+\draw[arr] (pairs) -- (det);
+\draw[arr] (pairs.south) |- (ev.west);
+\draw[arr] (ev) -- (det2);
+\draw[arr] (det.south) -- (det2.north);
+\draw[arr] (hc3.south) |- (lm.west);
+\draw[arr] (lm) -- (wm);
+\draw[arr, dashed] (lm.east) -| (det.south west);
+\end{tikzpicture}}
+\caption{实验流程。虚线表示 MiniZH 作为打分模型参与困惑度类检测器。}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{数据}\label{sec:data}
+人类文本来自 HC3 中文版（Hello-SimpleAI/HC3-Chinese，\texttt{all.jsonl}，21.7 MB，CC-BY-SA-4.0）\cite{guo2023hc3,hc3chinese}。
+HC3 在 2023 年初收集，当时大模型尚未普及，可以把它的人类回答视为不含大模型生成文本。每道题取一条 150–600 字的人类回答，
+同时保留 HC3 自带的 ChatGPT 回答作为“旧模型”对照（记为 gpt2023）。按领域分层、以题目为单位划分（随机种子 42），
+同一道题的所有回答只会落在同一个集合，表~\ref{tab:data} 是各领域的题量。
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{HC3 中文配对语料的划分（按题目计）}\label{tab:data}
+\input{tables/data}
+\end{table}
+
+pool 里的题目只提供人类回答，用来训练自训练语言模型，不调用模型生成，以节省接口费用。
+主生成器在 train / dev / test 上各生成一条回答；两个次生成器只在 test 上生成。各来源的有效条数与篇幅见表~\ref{tab:samples}。
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{各类文本的有效条数与篇幅（字数按去格式后的纯文本统计）}\label{tab:samples}
+\zihao{6}\input{tables/samples}
+\end{table}
+
+\textbf{生成提示词}：system 为“你是一名中文问答网站的资深答题者，回答准确、具体、语言自然”，
+user 为问题加“请用中文作答，篇幅约 $n$ 字。直接写出回答正文，不要复述问题，也不要提到自己是 AI 或语言模型”，
+其中 $n$ 是同一题人类回答字数四舍五入到 50 的倍数，目的是把篇幅这个混杂因素对齐。温度 0.7。
+输出若截断、少于 80 字或自称 AI，则重新生成一次，仍不合格则该题对该生成器作废。
+
+\subsection{生成器}
+主生成器是 Qwen3.6-35B-A3B\cite{qwen36}（用户指定的模型），通过硅基流动接口调用；Qwen3.5-9B 是 Qwen3 系列\cite{qwen3}的稠密小模型；
+GLM-Z1-9B\cite{glmz1} 是另一模型家族的推理模型，接口免费。它们都是开源权重模型。
+需要说明的是，账户余额在实验中途用尽（第 \ref{sec:honest} 节），Qwen3.5-9B 只写出了 647 条，之后再未补生成，所以它在 test 上只有 90 题有配对。
+
+\subsection{检测器}\label{sec:detectors}
+全部检测器输出“分数越高越像 AI”的分数。文本先统一去掉 Markdown 列表、加粗、标题等格式（\path{src/textutil.py} 的 \texttt{to\_plain}），
+避免把格式差异当成风格差异；格式本身的作用在第 \ref{sec:base} 节单独量化。
+
+\textbf{零样本（不使用任何 AI 样本）}。打分模型 MiniZH 是一个 4 层、192 维、6 个注意力头的 GPT-2 结构字符级语言模型（2.37M 参数，词表 2856），
+只在 train 与 pool 题目下的人类回答（约 266 万字）上从零训练，dev / test 的一道题都没见过；用不同随机种子训练了两个（a 为 4 轮、b 为 3 轮），作为 Binoculars 的观察者 / 表演者对。
+\begin{itemize}
+  \item 困惑度 ppl\_bits：MiniZH-a 对每个字的负对数似然取平均，再除以 $\ln 2$ 换成比特。
+  \item 突发性 burst：按终止标点分句，取各句平均负对数似然的标准差，再取负号。
+  \item Binoculars：$\log \mathrm{PPL}_a(x)$ 除以观察者分布下表演者的平均交叉熵，取负号\cite{hans2024binoculars}。
+\end{itemize}
+MiniZH 远小于文献中使用的打分模型（Binoculars 用的是 Falcon-7B / 7B-Instruct），所以这三个检测器只能说明“小模型的困惑度能提供多少信号”。
+
+\textbf{监督式分类器}。在 train 划分的主生成器回答（AI）与人类回答上训练，dev 上定阈值：
+\begin{itemize}
+  \item ngram\_svm：字符 1–3 元组 TF-IDF（sublinear，min\_df=3，最多 8 万维）+ 线性 SVM（$C=0.5$，类加权），分数取决策函数。
+  \item style\_lr：32 项风格计量特征（句长均值与变异系数、标点密度、连接词 / AI 腔套话 / 口语词 / 人称 / 情态词密度、n 元组重复率、字符熵、句首多样性等，词表见 \path{src/features.py}）标准化后输入逻辑回归（$C=0.5$）。
+  \item embed\_lr：bge-m3 句向量（1024 维，L2 归一化）\cite{chen2024m3}+ 逻辑回归（$C=1$）。
+\end{itemize}
+实现基于 scikit-learn\cite{sklearn}。
+
+\textbf{LLM 判别}。把纯文本交给模型：“请判断下面这段中文回答是由人写的，还是由 AI（大语言模型）生成的。只输出一个 0 到 100 的整数，表示‘由 AI 生成’的概率百分比”。
+温度 0，解析第一个整数并除以 100 作为分数。judge9b（Qwen3.5-9B）判断全部文本；judge36（Qwen3.6-35B-A3B，与主生成器相同，属于“自我检测”）因输出单价高，只判断未改写的原始文本。
+
+\textbf{重生成比对}。对 test 的每道题，让主生成器在温度 1.0 下重新回答 2 次；对待测文本 $x$ 与重生成样本 $r_k$，
+dna\_ngram 取 $-\frac{1}{K}\sum_k\big(1-|G(x)\cap G(r_k)|/|G(x)|\big)$（$G$ 为字符二元组集合），
+dna\_embed 取 $-\frac{1}{K}\sum_k\big(1-\cos(e(x),e(r_k))\big)$。与原文越“像同一个模型写出来的”，分数越高\cite{yang2023dnagpt}。
+
+\textbf{多信号融合}。把上述检测器在 dev 上的分数标准化后输入逻辑回归（$C=0.3$），得到融合分数，供教师端流程使用。
+
+\subsection{“去 AI 味”规避手段}\label{sec:variants}
+表~\ref{tab:variants} 列出全部手段。模型改写类一律温度 0.8；为控制费用，“去 AI 味”提示词改写用两个改写模型各做一份，以便比较改写者强弱。
+规则扰动类对人类文本同样施加，用来观察误报率随扰动的变化。所有规则扰动按题号播种，可复现。
+
+\begin{table}[htbp]\centering\zihao{6}
+\caption{“去 AI 味”规避手段}\label{tab:variants}
+\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{6.5cm}>{\raggedright\arraybackslash}p{2.7cm}@{}}
+\toprule 代号 & 名称 & 做法 & 执行者 \\
+\midrule
+base & 原始 AI 文本 & 不处理 & -- \\
+e1\_para & 通用同义改写 & “保持原意，换一种说法” & GLM-Z1-9B \\
+e2\_deai & “去 AI 味”提示词改写 & 五条要求：不分点不套话、句长错落、用词自然具体、带个人语气、保持原意 & Qwen3.6-35B-A3B \\
+e2\_deai9b & 同上 & 同一提示词 & Qwen3.5-9B \\
+e3\_style & 风格迁移生成 & 给 2 条 train 划分的人类回答作范例，让模型模仿其口吻重新回答原题 & Qwen3.5-9B \\
+e4\_typo & 模拟人工笔误 & 约 2\% 的字换成同音 / 形近字、约 2\% 漏字、随机删逗号、插入 3 处口语词 & 本地规则 \\
+e5\_homoglyph & 同形字 + 零宽字符 & 能替换的汉字换成 CJK 兼容区（U+F900 起）的同形字，每 6–8 个字插入一个零宽空格 & 本地规则 \\
+e6\_roundtrip & 回译 & 中→英→中 & GLM-Z1-9B \\
+e7\_hybrid30 / 50 & 人机混合 & 用同一题的人类回答随机替换 AI 回答中 30\% / 50\% 的句子 & 本地规则 \\
+hmix30 / 50 & 人类为主 & 人类回答中随机混入 30\% / 50\% 的 AI 句子（用于“部分使用 AI”的分析） & 本地规则 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+对每种手段记录：全部检测器的分数、在既定阈值下是否仍被判为 AI、相对原始文本的分数位移、与原文的语义相似度（bge-m3 余弦）以及长度比。
+
+\textbf{防御侧}。检测端在打分前先做预处理（\texttt{defend}）：Unicode NFKC 规范化（把兼容区同形字还原为规范字）并删除零宽 / 控制字符，
+再比较 e5 前后的检出率，验证这类“隐形扰动”能否被一行代码化解。
+
+\subsection{水印实验}
+在 MiniZH-a 上用 Transformers 内置实现\cite{kirchenbauer2023}生成带水印的文本：从 pool 的人类回答取 16 个字作提示，续写 150 个 token，
+温度 1.0、不做 top-$k$ / top-$p$ 截断。绿名单比例 $\gamma=0.5$，$\delta\in\{1,2,4\}$；lefthash（以上一个 token 为种子，论文算法 2）
+与 selfhash（以 token 自身为种子，等价于全局固定的绿名单，即 Unigram 类水印\cite{zhao2024unigram}）两种方案，另设无水印对照。
+检测用 WatermarkDetector 的 $z$ 分数，$z\ge 4$ 判为带水印（单侧 $p\approx 3\times10^{-5}$）。扰动包括随机换字 10\% / 20\% / 30\%、随机删字 30\%、插入零宽字符，
+以及让 Qwen3.5-9B 改写（每条件 30 条）。质量代价用 MiniZH-b 下文本的每字符比特数衡量。
+
+\subsection{评价指标}\label{sec:metrics}
+\begin{itemize}
+  \item AUROC：test 上主生成器回答与人类回答的区分度，95\% 置信区间由按题目重采样 1000 次的自助法给出。
+  \item TPR@FPR：阈值取 dev 上人类分数的 95\% / 99\% 分位数（即允许 5\% / 1\% 的误报率），再在 test 上统计 AI 回答的检出率。
+  \item 准确率与此时的 FPR：阈值取 dev 上使 TPR$-$FPR 最大的点；两类在 dev 上完全分开时取间隔中点。
+  \item 规避效果：同一阈值下各手段的“被判为 AI 的比例”，以及相对原始文本的平均分数位移；水印用 $z\ge4$ 的检出率。
+  \item 检测器之间：test 原始文本上分数的 Spearman 相关，以及 FPR = 5\% 阈值下判定的 McNemar 检验。
+\end{itemize}
+
+\subsection{计算环境与费用}
+全部在一台没有独立显卡的笔记本（i5-1340P，16 GB 内存）上完成。MiniZH 的 CPU 训练约 38 分钟一个；10 个检测器对约 1.1 万条文本打分在几分钟内完成。
+接口费用按硅基流动公开单价\cite{siliconflow_pricing}从原始请求记录汇总，明细见附录表~\ref{tab:cost}。

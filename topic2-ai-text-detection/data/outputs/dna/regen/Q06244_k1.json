@@ -1,0 +1,13 @@
+{
+ "key": "Q06244_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.88,
+ "ok": true,
+ "content": "喜欢睡觉可能源于多重因素。从生理角度看，充足的睡眠有助于大脑清理代谢废物、恢复精力，让你醒来时感到神清气爽。心理上，睡眠是天然的避风港，能提供短暂的心理抽离感，缓解日常焦虑。此外，若长期处于高压状态，身体会通过嗜睡发出“需要休息”的信号。建议观察清醒时的状态，若精力充沛，这可能只是个人舒适的作息偏好；若伴随持续疲惫，则需关注潜在的健康问题，适当调整生活节奏。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

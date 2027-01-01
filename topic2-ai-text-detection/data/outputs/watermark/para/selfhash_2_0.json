@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_0",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.07,
+ "ok": true,
+ "content": "璃的日常涉及肥烈、控制、保护、净染、水、生物、脑、滴、光缆等有节律的物理现象，这些通过有效传输能量与损耗的机制，对硬件进行防御性损伤修复，即我们所说的“硬盘”。这是一种重要的信息证明手段，在炒作与综合应用中，结合手机等设备，形成了复杂的技术需求与信息管理方式，通常被视为安全发展的关键路径，受到人们的高度重视。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 134,
+ "completion_tokens": 88,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

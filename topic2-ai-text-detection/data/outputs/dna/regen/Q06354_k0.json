@@ -1,0 +1,13 @@
+{
+ "key": "Q06354_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.72,
+ "ok": true,
+ "content": "想结识深层共鸣者，核心在于“吸引”而非“寻找”。首先，深耕个人兴趣领域，在读书、艺术或专业社群中保持高频互动，因为共同价值是共鸣的基石。其次，学会适度自我暴露，真诚分享脆弱与独特观点，能筛选出真正同频的人。最后，保持耐心与开放，多参与线下深度对话活动，在安静倾听与真诚回应中，让灵魂的自然靠近取代刻意的社交寒暄。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 77,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

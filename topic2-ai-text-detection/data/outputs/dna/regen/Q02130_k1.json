@@ -1,0 +1,13 @@
+{
+ "key": "Q02130_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.59,
+ "ok": true,
+ "content": "扩展槽是计算机主板上的接口插座，主要用于插入扩展卡以增强或补充硬件功能。常见的类型包括pci、pci-e和内存插槽等。通过扩展槽，用户可以轻松添加独立显卡、声卡、网卡、硬盘控制器等设备，从而提升计算机的性能或连接特定外部设备。扩展槽的设计使得计算机硬件升级变得灵活且经济，用户无需更换整个主机即可满足新的计算需求。它确保了不同兼容硬件之间的标准连接，是组装和升级电脑时不可或缺的关键部件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

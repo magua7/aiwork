@@ -1,0 +1,13 @@
+{
+ "key": "Q03190",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.82,
+ "ok": true,
+ "content": "MTBF，全称为平均故障间隔时间（Mean Time Between Failures），是衡量系统或组件可靠性的关键指标。它定义为在两次相邻故障之间系统能够正常运行的平均时间。对于可修复的系统，如服务器、网络设备或工业机械，MTBF 尤为重要，因为它反映了系统在维护周期内的稳定性与耐用程度。\n\n计算 MTBF 通常基于大量样本的测试数据或历史运行记录，公式为总运行时间除以故障次数。较高的 MTBF 值意味着更低的故障频率和更高的系统可用性，从而减少停机损失和维护成本。需要注意的是，MTBF 并非指产品的使用寿命，而是统计意义上的平均间隔。在信息科学领域，优化硬件设计、采用冗余架构以及实施预防性维护，都是提升 MTBF 的有效手段，对于保障数据中心和关键基础设施的连续运转具有重要意义。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 170,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

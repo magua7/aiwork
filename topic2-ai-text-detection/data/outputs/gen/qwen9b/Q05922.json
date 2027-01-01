@@ -1,0 +1,13 @@
+{
+ "key": "Q05922",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.98,
+ "ok": true,
+ "content": "心理咨询能显著改善生活。它提供了一个安全、保密的空间，帮助你梳理情绪、识别非理性信念并学习应对压力的技巧。通过持续的探索与练习，许多人能打破旧有的思维和行为模式，提升自我认知与人际关系质量。虽然效果因人而异，但咨询并非“魔法”，它更像是一种赋能工具，配合你的主动改变，能有效提升心理韧性，让你更从容地面对生活挑战。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 83,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

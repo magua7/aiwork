@@ -1,0 +1,13 @@
+{
+ "key": "Q05573_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.3,
+ "ok": true,
+ "content": "这种迷茫很常见，酒店管理的核心并非只会端茶倒水，而是培养极强的沟通协调、应变能力与服务意识。这些软技能在任何注重用户体验的行业都极具价值。建议你先从基层轮岗或前厅、客房等核心部门做起，积累实战经验。同时，利用在校理论优势，向宾客关系、收益管理或品牌营销等更专业的细分领域转型。不要否定自己，多看行业全景，找到擅长领域，信心自会随能力提升而回归。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

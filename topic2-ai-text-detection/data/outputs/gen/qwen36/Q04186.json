@@ -1,0 +1,13 @@
+{
+ "key": "Q04186",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.49,
+ "ok": true,
+ "content": "通用个人号码并非全球统一标准，通常指在特定国家或地区用于唯一标识个人的身份编码。例如，日本的My Number（个人编号）或新加坡的NRIC。它旨在简化行政手续、提升政府服务效率并加强社会保障体系的安全性。该号码通常包含个人信息，具有法律效力，需严格保护以防泄露。不同国家的命名和规则各异，使用时需遵循当地法律法规，确保数据安全与隐私合规。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 89,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

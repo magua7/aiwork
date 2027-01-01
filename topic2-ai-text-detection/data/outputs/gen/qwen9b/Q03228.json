@@ -1,0 +1,13 @@
+{
+ "key": "Q03228",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.08,
+ "ok": true,
+ "content": "WAVE 全称为 Writing a Very Extensible Audio file，是一种开放的音频文件格式。它由 WAVE 扩展创建，旨在解决传统 WAVE 格式限制过多的问题。该格式支持多声道、高采样率及多种压缩算法，具备极高的灵活性和扩展性，能够存储无损或有损音频数据。由于其结构清晰且易于实现，WAVE 常被用于音频编辑软件内部传输或作为测试标准，广泛应用于专业音频处理和软件开发领域。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

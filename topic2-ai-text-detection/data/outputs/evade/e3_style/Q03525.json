@@ -1,0 +1,13 @@
+{
+ "key": "Q03525",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.01,
+ "ok": true,
+ "content": "MyEclipse 全称 MyEclipse IDE，是基于 Eclipse 平台开发的一站式 Java 企业级应用集成开发环境（IDE）。它由美国 MyEclipse，Inc. 公司开发，旨在为 Web 开发、企业应用构建及移植提供高效支持。该工具预置了大量针对主流 Web 框架的插件（如 Struts、JSF、Spring、Hibernate、JSF 等），极大简化了数据库连接与配置过程。用户无需从零搭建环境，即可快速进行 Java EE 项目的开发、调试与部署。其特点在于集成度高、上手快，曾是 Java 后端开发的常用利器，但随着 Spring Boot 等现代框架的普及，其市场占有率已逐步下降。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 400,
+ "completion_tokens": 146,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

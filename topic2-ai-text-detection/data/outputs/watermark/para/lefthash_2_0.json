@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_0",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.28,
+ "ok": true,
+ "content": "这段文字包含大量无意义的字符堆砌、乱码（如\"[UNK]\"）以及逻辑不通的词汇组合，无法还原出原本的真实含义。因此，无法在保持原意的基础上对其进行自然流畅的改写。如果您能提供清晰、准确的原始内容，我很乐意为您重新表述。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 155,
+ "completion_tokens": 60,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

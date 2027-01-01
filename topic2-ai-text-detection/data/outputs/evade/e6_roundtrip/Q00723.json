@@ -1,0 +1,13 @@
+{
+ "key": "Q00723",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 14.38,
+ "ok": true,
+ "content": "\nCommon post-laser surgery complications include night vision decline (halos, starbursts), dry eye syndrome, regression of vision, and corneal flap-related issues. The symptoms your friend described—poor night vision and ocular itching—are indeed frequent postoperative manifestations, particularly those induced by dry eye syndrome manifesting as pruritus and reduced night contrast sensitivity. However, delaying treatment carries significant risks due to marked individual variability, as severe dry eye or keratocyte expansion could result in irreversible damage. Not all patients can tolerate these side effects; comprehensive preoperative assessments are crucial to evaluate corneal thickness, morphology, and tear film production. Avoid making impulsive decisions based on others' experiences—strict adherence to ophthalmologist consultations for personalized ocular condition evaluations is strongly recommended.",
+ "reasoning": "\n<think>\n好的，我需要把用户提供的这段中文翻译成地道自然的英文。首先，通读一遍原文，理解整体内容和重点。这段文字主要讲激光手术的常见后遗症，以及朋友提到的症状可能的原因和建议的术前评估。\n\n接下来，我要注意专业术语的准确性，比如“夜间视力下降”翻译成“night vision decline”比较合适。“眩光、光晕”对应“halos and starbursts”，这些是眼科专业术语，必须准确。干眼症是“dry eye syndrome”，角膜瓣相关并发症是“complications associated with corneal flaps”。\n\n然后，用户提到的朋友的症状是夜间看不清和眼睛痒，这些要明确翻译出来，并连接上下文，说明是干眼引发的问题。要注意逻辑关系，比如“但‘忍着去做’的风险极大”这里需要转折，用“However, delaying treatment”可能更自然，避免直译的生硬。\n\n关于个体差异部分，“个体差异显著”可以译为“significant individual variability”，强调每个人的情况不同。后面的结果如严重干眼或角膜扩张导致的不可逆损伤，要准确表达因果关系，使用“resulting in irreversible damage such as”来连接。\n\n建议部分要注意语气，用“strongly recommend”比“suggest”更有力度。术前评估的具体内容，如角膜厚度、形态和泪液分泌情况，要准确翻译，确保专业读者能理解。最后一句提醒不要轻信他人经历，要听从专业医生的建议，可以用“Do not rely solely on others' experiences”来传达。\n\n还要检查整个段落的流畅性和逻辑性，确保英文读起来自然，没有直译的痕迹。例如，中文里的“切勿因轻信他人经历而盲目决定”可以处理为“Do not rely solely on others' experiences and make hasty decisions”，这样更符合英文表达习惯。\n\n最后通读译文，检查术语是否正确，句子结构是否合理，有没有遗漏或错误的信息。确保译文既准确又自然，符合英文医学文献或健康指导的风格。",
+ "finish_reason": "stop",
+ "prompt_tokens": 151,
+ "completion_tokens": 583,
+ "reasoning_tokens": 424,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

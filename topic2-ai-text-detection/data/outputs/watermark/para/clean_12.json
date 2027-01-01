@@ -1,0 +1,13 @@
+{
+ "key": "clean_12",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.13,
+ "ok": true,
+ "content": "年轻人的青春究竟去向何方？对于此类提问，你似乎并不担忧，因为你的关注点在于背叛与培训。送上祝福！",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 67,
+ "completion_tokens": 27,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

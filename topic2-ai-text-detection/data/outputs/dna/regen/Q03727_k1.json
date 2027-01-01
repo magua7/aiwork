@@ -1,0 +1,13 @@
+{
+ "key": "Q03727_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.51,
+ "ok": true,
+ "content": "B树是一种自平衡的多路搜索树，常用于数据库和文件系统的索引结构。与二叉树不同，B树的每个节点可包含多个键值和多个子节点分支，从而显著降低树的高度，减少磁盘I/O次数。它通过保持所有叶子节点处于同一深度，确保插入、删除和查找操作的时间复杂度稳定为对数级。B树特别适合存储在外部存储器中，能有效利用缓存局部性，提升大规模数据检索效率。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

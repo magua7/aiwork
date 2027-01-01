@@ -1,0 +1,13 @@
+{
+ "key": "Q03357_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.35,
+ "ok": true,
+ "content": "DisplayPort 是一种由视频电子标准协会（VESA）制定的数字显示接口标准，旨在替代传统的 VGA、DVI 和 HDMI 接口。它支持高带宽数据传输，能够轻松驱动高分辨率、高刷新率的显示器，广泛应用于计算机、笔记本电脑及专业图形工作站。\n\n该接口具备自适应同步技术（G-Sync/FreeSync），能有效减少画面撕裂，提升游戏体验。此外，DisplayPort 支持多流传输（MST）功能，允许通过菊花链方式串联多个显示器，简化桌面布线。其紧凑的接口设计也使其成为现代轻薄设备的主流选择，代表了当前高性能显示连接的发展趋势。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 131,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

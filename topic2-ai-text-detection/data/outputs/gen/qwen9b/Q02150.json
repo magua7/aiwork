@@ -1,0 +1,13 @@
+{
+ "key": "Q02150",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.04,
+ "ok": true,
+ "content": "Spring 是由 Pivotal 公司构建的、目前 Java 平台中最流行的开源应用框架之一。它最初由 Rod Johnson 创建，旨在简化企业级 Java 应用程序的开发，其核心理念是“控制反转”（IoC）和“面向切面编程”（AOP）。\n\n在 Spring 出现之前，开发者通常需要手动创建和管理对象的生命周期，这被称为“手动装配”，不仅繁琐且难以维护。Spring 通过引入 IoC 容器，将对象的创建、依赖关系注入以及生命周期管理全部交由容器处理。开发者只需通过简单的配置文件或注解声明依赖，容器便会自动完成对象的组装。这种机制极大地降低了代码的耦合度，提升了系统的可测试性和可维护性。\n\nSpring 框架体系庞大且模块丰富，其中最核心的包括 Spring Core、Spring Context、Spring Beans 以及 Spring AOP。除此之外，它还衍生出了众多针对特定场景的子项目，如 Spring MVC 用于构建 Web 应用，Spring Data 简化数据库访问，Spring Boot 则进一步降低了项目启动和配置的复杂度，通过“约定优于配置”的理念让开发者能迅速搭建起生产级应用。\n\n如今，Spring 已成为 Java 生态的基石，广泛应用于从大型企业系统到微服务架构的各种场景中，是 Java 开发者必备的核心技能之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 267,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

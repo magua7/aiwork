@@ -1,0 +1,13 @@
+{
+ "key": "Q03376",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.19,
+ "ok": true,
+ "content": "GIF 是图形交换格式（Graphics Interchange Format）的缩写，是一种由 CompuServe 公司于 1987 年开发的位图图像文件格式。它支持最多 256 种颜色，具备透明背景和动画功能，文件体积小巧，加载迅速。由于其广泛的兼容性和对简单动画的支持，GIF 成为网络交流中表达情绪、展示简短动态内容的流行载体，广泛应用于社交媒体和即时通讯软件中。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04407",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.04,
+ "ok": true,
+ "content": "可变参数模板是 C++14 引入的新特性，允许函数模板的参数列表中包含一个可变数量参数的包（parameter pack）。它解决了传统模板中难以处理不定长参数列表的难题。通过 `void...` 或 `T... args` 等语法，函数模板能灵活接收任意个数和类型的实参，常用于递归模板元编程、完美转发以及简化类似 `printf` 的可变参数函数实现，极大提升了代码的通用性和简洁性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

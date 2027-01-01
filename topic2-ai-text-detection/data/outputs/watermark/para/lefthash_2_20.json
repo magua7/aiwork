@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_20",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.38,
+ "ok": true,
+ "content": "这段文字存在大量乱码、错别字和逻辑断裂，导致原意无法被准确解读。其中包含的\"00.0 万行”、\"49 年”、\"4 年 5 万”等数据与\"欧春”、“激光”、“秘密光碟”等词汇之间缺乏合理的上下文关联，无法推断出完整的语义。作为 AI 助手，我无法基于如此严重失真的内容进行有意义的改写或润色。建议您重新核对并输入清晰、准确的原始文本。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 146,
+ "completion_tokens": 110,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

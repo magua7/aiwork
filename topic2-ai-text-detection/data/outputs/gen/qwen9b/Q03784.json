@@ -1,0 +1,13 @@
+{
+ "key": "Q03784",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.17,
+ "ok": true,
+ "content": "RAID 1（镜像级别）通过将所有数据实时写入两块硬盘，实现完全镜像备份。其核心优势在于高可靠性：当其中一块硬盘损坏时，系统可自动切换至另一块完好硬盘，确保数据不丢失且服务不中断。缺点是存储利用率仅为 50%，因为两块盘的容量总和才等于实际可用空间，适用于对数据安全要求极高但对成本不敏感的场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 84,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

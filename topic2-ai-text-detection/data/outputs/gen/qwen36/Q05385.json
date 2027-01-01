@@ -1,0 +1,13 @@
+{
+ "key": "Q05385",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 8.72,
+ "ok": true,
+ "content": "弱精症主要依据精子前向运动能力（PR）及总活力（PR+NP）划分。轻度弱精指PR在10%-25%之间，重度则低于10%。临床上，患者多无明显自觉症状，常因不育就诊才发现。部分患者可能伴有性欲减退、勃起功能障碍或睾丸隐痛、坠胀感。由于个体差异大，不能仅凭感觉判断病情轻重，建议定期复查精液常规，结合医生指导调整治疗方案，切勿自行停药。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 123,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

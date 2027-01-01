@@ -1,0 +1,13 @@
+{
+ "key": "Q06318",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.59,
+ "ok": true,
+ "content": "经济压力确实易引发家庭矛盾，但可尝试以下方法：首先，坦诚沟通彼此收支观念，共同制定预算表，明确各自责任；其次，设立短期共同目标（如存钱计划），增强协作感；若分歧难解，可寻求专业婚姻咨询师帮助，学习非暴力沟通技巧。记住，夫妻是战友，经济问题只是考验，通过理解与妥协，往往能度过难关，重建信任。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 89,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04281_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.74,
+ "ok": true,
+ "content": "平方求幂是一种高效计算大整数幂次方的算法。其核心思想是基于指数的二进制表示，通过反复平方底数并在对应二进制位为1时乘入结果，将时间复杂度从线性的 O(n) 降低至对数级的 O(log n)。例如计算 a^13 时，利用 13 的二进制 1101，只需进行几次平方和乘法即可得到结果。该方法广泛应用于密码学及计算机代数系统中，显著提升了大数运算的效率。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

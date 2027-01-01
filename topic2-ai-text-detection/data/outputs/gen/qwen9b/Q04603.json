@@ -1,0 +1,13 @@
+{
+ "key": "Q04603",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.62,
+ "ok": true,
+ "content": "检索型业务指以海量数据存储与高效查询为核心的信息服务模式。用户通过关键词、条件组合等方式，在庞大数据库中快速定位所需信息，典型代表包括搜索引擎、电商商品搜索及图书馆检索系统。此类业务强调索引技术、算法优化与响应速度，旨在降低信息获取成本，满足用户即时获取特定数据的强需求，是互联网信息分发的基础形态。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 78,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

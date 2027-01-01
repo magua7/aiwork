@@ -1,0 +1,13 @@
+{
+ "key": "Q03686",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.03,
+ "ok": true,
+ "content": "所谓数字营销，说白了就是靠上网、玩手机、刷社交软件这些渠道去推你的产品或服务。具体干啥呢？比如搞搞SEO优化、写写内容、发发邮件，或者在社交平台上投广告，形式挺多样的。跟传统那套比起来，数字营销最牛的地方就是能精准找到你想找的人，还能随时互动，而且每一步数据都能追踪。企业拿着这些数据改策略，不仅转化率上去了，获客成本也降下来了，品牌宣传和销售增长自然就更高效啦。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 232,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

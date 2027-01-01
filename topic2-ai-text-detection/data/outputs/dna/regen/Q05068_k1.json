@@ -1,0 +1,13 @@
+{
+ "key": "Q05068_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.78,
+ "ok": true,
+ "content": "单脐动脉虽属脐带异常，但多数单纯性单脐动脉胎儿预后良好。其主要风险在于可能合并染色体异常或结构畸形，如心脏、肾脏问题，也可能导致胎儿生长受限。28周查出需重视，遵医嘱定期B超监测胎儿发育及血流情况。若排除了其他畸形且生长正常，通常只需加强产检密度，密切注意胎动，无需过度焦虑，多数宝宝能健康出生。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 115,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

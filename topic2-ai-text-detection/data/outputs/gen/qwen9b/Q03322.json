@@ -1,0 +1,13 @@
+{
+ "key": "Q03322",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.55,
+ "ok": true,
+ "content": "动态 IP 地址是指由网络服务提供商（ISP）自动分配给用户的临时互联网协议地址。与固定的静态 IP 不同，每次用户断开连接或租约到期后，重新上线时可能会获得一个全新的 IP 地址。这种机制通常通过 DHCP（动态主机配置协议）实现，能有效缓解 IP 资源短缺问题，并增强网络安全性，因为攻击者难以锁定固定目标。不过，动态 IP 也不利于需要远程访问或搭建服务器的用户，后者通常需要申请静态 IP 地址。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

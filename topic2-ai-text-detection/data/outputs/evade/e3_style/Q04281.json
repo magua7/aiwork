@@ -1,0 +1,13 @@
+{
+ "key": "Q04281",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.02,
+ "ok": true,
+ "content": "平方求幂（Exponentiation by Squaring）是一种高效的算法技巧，用于在多项式时间内计算底数的整数次幂。其核心思想是利用指数的二进制分解，通过反复自乘（平方）来减少乘法运算次数，将复杂度从线性级降为对数级。该方法特别适用于大数运算，能显著提升计算效率，是密码学、数论及科学计算中处理幂运算的标准范式。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 325,
+ "completion_tokens": 89,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

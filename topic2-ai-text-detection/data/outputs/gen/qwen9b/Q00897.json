@@ -1,0 +1,13 @@
+{
+ "key": "Q00897",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.27,
+ "ok": true,
+ "content": "背日语单词切忌死记硬背。首先，利用假名拼读规律，将单词拆分成音节，像背中文拼音一样自然朗读，建立“音 - 形”联系。其次，结合场景记忆，多听课文原文，让耳朵熟悉发音，通过语境理解词义，比单纯看汉字更牢固。再者，善用“间隔重复”法，使用 Anki 等工具，在遗忘临界点复习，效率最高。最后，切忌贪多求快，每天专注掌握少量新词，并尝试造句运用。坚持积累，你会发现单词不再是拦路虎。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 92,
+ "completion_tokens": 124,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04377_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.0,
+ "ok": true,
+ "content": "不可用性是指信息系统或非计划停机时间占总运行时间比例的高级别状态。它通常由硬件故障、软件缺陷、网络中断或人为错误导致，使得系统无法按预期提供服务。在信息科学中，不可用性是衡量系统可靠性的关键负向指标，与“可用性”互为补数。高不可用性会严重影响用户体验和业务连续性，因此企业需通过冗余设计、故障转移和定期维护等手段，力求将其降至最低，以确保服务的高稳定性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

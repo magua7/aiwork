@@ -1,0 +1,13 @@
+{
+ "key": "Q05718",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 9.62,
+ "ok": true,
+ "content": "成为优秀心理咨询师需长期深耕。首先，系统学习心理学理论并获取专业资质。其次，持续接受个人体验与督导，深化自我觉察，处理自身议题以避免反移情干扰。同时，建立稳固的伦理意识，严守保密原则。在实践中，涵养共情能力，保持中立与非评判态度，倾听来访者真实需求。最后，保持终身学习心态，不断更新专业知识和技能，以真诚、稳定的关系陪伴来访者成长。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 71,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

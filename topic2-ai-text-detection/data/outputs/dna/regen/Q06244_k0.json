@@ -1,0 +1,13 @@
+{
+ "key": "Q06244_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.84,
+ "ok": true,
+ "content": "特别喜欢睡觉通常源于身心对休息的深层渴望。首先，睡眠是身体修复的关键期，若近期压力大、劳累或睡眠质量不佳，身体会通过嗜睡发出补觉信号。其次，这可能反映心理需求，如逃避焦虑或寻求安全感。生理上，饮食不规律、缺乏运动或潜在的健康问题（如贫血、甲减）也会导致疲倦。建议审视作息与健康状况，若长期异常，需及时就医排查，适度调整生活方式以恢复精力平衡。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

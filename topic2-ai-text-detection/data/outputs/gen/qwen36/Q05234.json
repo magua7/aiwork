@@ -1,0 +1,13 @@
+{
+ "key": "Q05234",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.23,
+ "ok": true,
+ "content": "孩子持续高烧四天且伴有嗓子红肿，建议尽快就医查明病因，排除流感、疱疹性咽峡炎或细菌感染等。期间请密切监测体温，若超过38.5℃可遵医嘱使用布洛芬或对乙酰氨基酚退热，注意交替用药间隔。同时鼓励孩子多喝温水，保持室内通风，饮食以清淡易消化为主。若出现精神萎靡、呼吸急促或抽搐等重症迹象，需立即急诊处理，切勿自行滥用抗生素。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

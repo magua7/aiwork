@@ -1,0 +1,13 @@
+{
+ "key": "Q04812",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.2,
+ "ok": true,
+ "content": "近三个月内在同一家机构能否多次贷款，主要取决于该机构的信贷政策与您的还款记录。通常需满足“无逾期、无欠息”且当前贷款处于正常还款阶段。部分机构允许通过“借新还旧”或“提前结清后重新授信”实现多次借款，但会严格评估您的负债率及信用评分。若频繁申请，可能导致额度降低或被拒。建议先咨询具体机构规定，并维护良好信用记录以提高成功率。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 75,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

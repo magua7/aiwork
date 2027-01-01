@@ -1,0 +1,13 @@
+{
+ "key": "Q03137_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.16,
+ "ok": true,
+ "content": "YAML（YAML Ain't Markup Language）是一种直观且易于人类阅读的数据序列化标准，常用于配置文件、日志数据传输以及应用程序状态管理。其核心理念是“数据优于语法”，旨在通过简洁明了的格式来描述数据，最大限度地减少人类编码过程中的认知负担。\n\n在结构上，YAML 依赖缩进表示层级关系，使用空格而不是括号或逗号来分隔键值对。例如，通过简单的键值对如 `name: John` 或列表形式如 `- item1`，就能清晰定义数据结构。这种设计使得它在处理嵌套对象、数组以及复杂配置树时显得格外优雅，无需像 JSON 或 XML 那样依赖大量符号来标记数据的边界，从而提升了文件的可读性和可维护性。\n\nYAML 广泛应用于 DevOps 领域，是 Docker Compose、Kubernetes、Ansible 等工具的核心配置格式。尽管它在处理海量数据时的性能略逊于二进制格式，且对空格缩进极其敏感（需严格遵循规范以避免解析错误），但其极高的易读性和跨语言支持能力，使其成为现代软件开发中不可或缺的数据交换格式之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 232,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

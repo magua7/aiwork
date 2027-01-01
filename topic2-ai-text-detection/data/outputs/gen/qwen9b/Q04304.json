@@ -1,0 +1,13 @@
+{
+ "key": "Q04304",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.21,
+ "ok": true,
+ "content": "卫星交换多址（Satellite Switched Multichannel, SSM）是一种利用卫星网络实现高效带宽分配的技术。其核心在于通过地面站控制卫星上的多波束转发器，根据各个用户终端的实际通信需求，动态地将多个窄波束“交换”合并成一个宽波束，或反之将宽波束分割。\n\n这种机制解决了传统固定波束卫星通信中“静态分配”导致的资源浪费问题。当多个用户同时通信时，系统能灵活调整波束覆盖范围，集中资源服务活跃区域，从而大幅提升频谱利用率和系统容量。SM 技术广泛应用于高清视频分发、应急通信及大容量数据传输场景，是构建灵活、高效卫星通信网络的关键手段。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 148,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

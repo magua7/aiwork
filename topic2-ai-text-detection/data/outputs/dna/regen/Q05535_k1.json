@@ -1,0 +1,13 @@
+{
+ "key": "Q05535_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.14,
+ "ok": true,
+ "content": "这种压抑感非常正常，请相信你的感受。家人的限制源于陈旧观念，而非你能力的不足。旅行是拓展视野、认识自我的美好经历，性别从来不是束缚脚步的理由。试着心平气和地与他们沟通，强调安全计划和独立出行的必要性，或先尝试短途周边游证明自己的成熟。若劝说无效，经济允许的话不妨悄悄成行，安全归来后用经历打破偏见。你有权掌控自己的人生，不必因他人的恐惧而停下探索的脚步。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

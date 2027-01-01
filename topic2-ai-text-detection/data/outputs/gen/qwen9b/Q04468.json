@@ -1,0 +1,13 @@
+{
+ "key": "Q04468",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.38,
+ "ok": true,
+ "content": "用户交换机防火墙（PBX Firewall）是专为内部电话系统设计的网络安全屏障。它部署在用户交换机（PBX）与公共电话网络（PSTN）之间，主要过滤非法呼叫、防欺诈电话及恶意流量，防止外部攻击渗透至内部通信网络。同时，它还能监控通话行为，保障企业语音通信的机密性与完整性，是现代企业语音安全架构的关键组件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 83,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

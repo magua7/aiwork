@@ -1,0 +1,13 @@
+{
+ "key": "Q01090",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.24,
+ "ok": true,
+ "content": "选择橱柜面板需平衡美观与实用性。UV烤漆表面光亮、耐磨且性价比高；钢琴烤漆质感高级但易留指纹划痕；模压板造型丰富、耐刮，适合欧式风格；爱格板等进口颗粒板环保等级高（通常达F4星或ENF），稳定性强。从健康环保角度，箱体板首选无醛添加的实木多层板或高环保等级的颗粒板（如爱格、克诺斯邦），务必认准ENF级或F4星认证，确保甲醛释放量极低，保障家人居住安全。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 110,
+ "completion_tokens": 117,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

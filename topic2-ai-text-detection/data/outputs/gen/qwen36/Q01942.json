@@ -1,0 +1,13 @@
+{
+ "key": "Q01942",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 185.67,
+ "ok": true,
+ "content": "首推观夏（To Summer），其东方植物香调如“昆仑煮雪”、“颐和金桂”，不仅气味独特，瓶身设计更是极具东方美学韵味，送礼自用皆宜。其次是野兽派（The Beast），从花艺延伸至家居香氛与床品，将浪漫氛围融入日常细节，品质感极佳。还有马利（Marie’s），作为百年老字号，其专业级颜料与画材性价比极高，是艺术创作者的宝藏。这些品牌虽小众，却在质感、设计及文化内核上独具匠心，真正做到了“始于颜值，忠于品质”，值得细细品味与收藏。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 127,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04472_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.76,
+ "ok": true,
+ "content": "LTE FDD/TDD融合组网的互操作主要指用户终端在两种制式间进行切换或重定向，以平衡频谱资源与业务需求。核心方案包括基于消息的盲重定向、带测量的重定向以及基于测量的切换。其中，盲重定向适用于覆盖增强场景，而对等测量切换则需解决FDD与TDD间频率点测量差异及测量间隙配置问题，确保在异构网络间实现无缝连接与负载均衡。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 90,
+ "completion_tokens": 96,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

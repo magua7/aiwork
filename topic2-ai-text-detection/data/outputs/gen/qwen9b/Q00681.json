@@ -1,0 +1,13 @@
+{
+ "key": "Q00681",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.23,
+ "ok": true,
+ "content": "零额度或低额度信用卡主要用于提升个人信用评分、作为备用支付工具或测试账户，并非借记卡。其本质仍为贷记卡，允许在额度内透支消费。存入资金后，该部分金额称为“溢缴款”，通常不计付活期利息，因为银行无需承担资金成本。取款时若产生手续费，银行会按规收取；部分银行支持免费溢缴款归还。建议将信用卡视为信用工具，而非储蓄账户，避免不必要的资金损失。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 118,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

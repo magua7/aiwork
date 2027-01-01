@@ -1,0 +1,7 @@
+以 AI 为主体、混入同一题人类回答的句子后，检出率随 AI 比例下降：70\% AI 的文本（e7\_hybrid30）仍被 n-gram 检测器标出 \FlagNgramSvmESevenHybridThirty\%、风格特征 \FlagStyleLrESevenHybridThirty\%、句向量 \FlagEmbedLrESevenHybridThirty\%；
+各占一半时（e7\_hybrid50）三项降到 \FlagNgramSvmESevenHybridFifty\%、\FlagStyleLrESevenHybridFifty\%、\FlagEmbedLrESevenHybridFifty\%。
+反过来，以人类回答为主体、混入 30\% AI 句子的文本（hmix30）被标出的比例为 \FlagNgramSvmHmixThirty\%、\FlagStyleLrHmixThirty\%、\FlagEmbedLrHmixThirty\%，混入一半时为 \FlagNgramSvmHmixFifty\%、\FlagStyleLrHmixFifty\%、\FlagEmbedLrHmixFifty\%。
+
+两点值得注意。第一，“一半一半”的文本处在多数检测器的边界上——n-gram 检测器标出的概率在 \FlagNgramSvmHmixFifty\% 到 \FlagNgramSvmESevenHybridFifty\%，风格特征与句向量只有 \FlagEmbedLrHmixFifty\%–\FlagStyleLrESevenHybridFifty\%。这不是阈值没调好，而是“含多少 AI 算 AI 生成”本身没有自然边界；
+教育场景里应当用规则（是否披露、是否允许）而不是检测分数来处理这类文本。第二，即使是人类为主的混合文本，n-gram 检测器也会把其中相当一部分标出来，
+说明“用 AI 写一段再自己补几段”并不能让检测器安静下来，但同样也不能据此断定整篇是 AI 写的。

@@ -1,0 +1,13 @@
+{
+ "key": "Q04092",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.48,
+ "ok": true,
+ "content": "HTTP（HyperText Transfer Protocol，超文本传输协议）是应用层协议，用于分布式、协作式和超媒体信息系统，是万维网数据通信的基础。它位于 TCP/IP 应用层，主要负责在 Web 客户与 Web 服务器之间交换信息。在 HTTP1.1 版本下，默认采用非持久连接，效率较低。而 HTTP2.0 则支持多路复用、头部压缩等特性，传输效率显著提升。HTTP 的优点在于简单灵活、无状态机制便于扩展、支持多种数据格式，是互联网最核心的通信协议之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 347,
+ "completion_tokens": 120,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

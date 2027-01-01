@@ -1,0 +1,13 @@
+{
+ "key": "Q02087",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.81,
+ "ok": true,
+ "content": "SMP 说白了就是多核架构里最经典的那种：好几颗处理器芯子共用一块主内存和总线，外面挂的硬件也一起共享，然后由一个操作系统统一管着。这些处理器地位都差不多，能跑一样的指令，谁有空谁就干活，尽量别偏科，让系统跑得平衡点。这么搞最大的好处就是并行处理能力变强了，吞吐量蹭蹭往上涨。现在咱们用的服务器、工作站，甚至不少高端 PC 都在用这路子，毕竟想搞高性能计算，这技术还是绕不开的基石。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 236,
+ "completion_tokens": 116,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

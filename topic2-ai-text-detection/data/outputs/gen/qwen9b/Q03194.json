@@ -1,0 +1,13 @@
+{
+ "key": "Q03194",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.31,
+ "ok": true,
+ "content": "极限编程（XP）是一种以人、沟通、简单设计和重构为核心的敏捷软件开发方法。它强调通过短迭代周期快速交付软件，利用结对编程、测试驱动开发（TDD）、持续集成和重构等技术提升代码质量与响应速度。XP 主张开发团队与客户紧密协作，根据需求变化灵活调整计划，确保软件始终满足用户实际需求，同时保持系统的高可维护性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 83,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

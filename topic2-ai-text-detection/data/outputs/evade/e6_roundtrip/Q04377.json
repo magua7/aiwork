@@ -1,0 +1,13 @@
+{
+ "key": "Q04377",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 50.91,
+ "ok": true,
+ "content": "\nUnavailability refers to the state where a system or service cannot provide the expected functionality or performance when required. It is typically caused by hardware failures, software defects, network outages, or malicious attacks, manifesting as service interruptions, response delays, or inaccessible data. In information science, unavailability serves as a critical inverse metric for system reliability, directly correlating with availability. Reducing unavailability necessitates strategies such as redundant designs, fault-tolerant mechanisms, and rapid recovery protocols to ensure business continuity and enhance user experience.",
+ "reasoning": "\n<think>\n好的，用户让我翻译一段关于不可用性的中文技术文档，要求地道自然，只输出译文。首先，我需要仔细理解原文内容，确保准确传达技术术语和概念。\n\n原文首句解释不可用性的定义，要明确“系统或服务在需要时无法提供预期功能或性能的状态”。这里要注意专业术语的准确性，比如“不可用性”对应“unavailability”，而“硬件故障、软件缺陷”等要准确翻译，比如“hardware failures, software defects”。\n\n接下来，用户提到不可用性的表现，如服务中断、响应延迟等。需要确保这些技术场景的英文表达地道，比如“服务中断”是“service interruptions”，“响应延迟”是“response delays”。\n\n然后是关于不可用性在信息科学中的重要性，作为可靠性反面指标，这里要处理专业术语，比如“关键反面指标”可以译为“critical inverse metric”。同时注意句子的逻辑关系，确保英文连贯。\n\n最后关于降低不可用性的方法，如冗余设计、容错机制等，这些术语需要准确对应，比如“冗余设计”是“redundant designs”，“容错机制”是“fault-tolerant mechanisms”。还要注意动词的使用，比如“通过...确保”可以用“through...ensure”。\n\n检查是否有重复或冗余的表达，确保译文简洁。同时保持技术文档的正式语气，但又要自然流畅，符合英文科技论文的标准。可能需要注意句子的结构，比如中文多用逗号连接，而英文可能需要分句或使用更清晰的连接词。\n\n最后通读译文，确认技术术语正确，语句结构自然，没有语法错误。确保只输出译文，不添加任何解释或额外内容。可能用户是技术文档的作者或工程师，需要准确且专业的翻译，所以对术语的准确性要求较高，同时希望译文读起来顺畅，符合英文表达习惯。",
+ "finish_reason": "stop",
+ "prompt_tokens": 112,
+ "completion_tokens": 501,
+ "reasoning_tokens": 395,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

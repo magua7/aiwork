@@ -1,0 +1,13 @@
+本作业围绕“AI 写作场景下的文本检测与‘去 AI 味’攻防”做了四部分工作。
+（1）构造中文配对测试集：HC3 中文版中同一道题的人类回答，分别与开源模型 Qwen3.6-35B-A3B（主生成器）、Qwen3.5-9B、GLM-Z1-9B 以及 HC3 自带的 ChatGPT（2023）回答配对，篇幅对齐，test 220 / dev 121 / train 401 题。
+（2）实现并比较 10 个检测器：在 test 上，字符 n-gram + SVM 与 32 项风格特征 + 逻辑回归对主生成器的 AUROC 分别为 \AurocNgramSvm{} 与 \AurocStyleLr{}，允许 5\% 误报时检出 \TprFiveNgramSvm\% 与 \TprFiveStyleLr\%；
+bge-m3 句向量 + 逻辑回归为 \AurocEmbedLr{}；DNA-GPT 式重生成比对为 \AurocDnaNgram{}（需能调用生成器）。
+用自训练的 2.37M 参数小模型算困惑度、突发性和 Binoculars，效果差且方向与文献相反（AI 文本反而更难预测）；
+直接让开源大模型判断“是不是 AI 写的”，AUROC 只有 \AurocJudgeNineB{}（Qwen3.5-9B）与 \AurocJudgeThirtySix{}（Qwen3.6-35B-A3B）。
+监督式分类器换到其他生成器后 AUROC 普遍下降。分析表明它们学到的主要是特定模型的书面语语域与用字习惯。
+（3）对照 9 种“去 AI 味”手段：用主生成器按“去 AI 味”提示词改写后，n-gram 检测器的检出率从 \FlagNgramSvmBase\% 降到 \FlagNgramSvmETwoDeai\%，风格特征从 \FlagStyleLrBase\% 降到 \FlagStyleLrETwoDeai\%，多信号融合从 \FlagFusionBase\% 降到 \FlagFusionETwoDeai\%；
+通用同义改写反而让文本更像 AI，风格迁移与回译只能部分规避，模拟笔误对 n-gram 分类器几乎无影响、对风格特征与句向量有一定影响；同形字 + 零宽字符这类“隐形扰动”对人眼没有价值，而且检测端一行 Unicode 预处理即可完全化解。
+人机混合文本的检出率随 AI 句子比例下降，是检测器最不可靠的区间。水印实验（在自训练小模型上）表明绿名单水印对 token 级编辑稳健、对模型改写脆弱：$\delta\ge2$ 时检出 80\%–100\%，换字 30\% 后静态绿名单仍有 77\%，改写后只剩 3\%–7\%。
+（4）缺陷分析与工具：定量给出基础率对阳性预测值的影响（真实使用率只有 5\% 时，被标记者中真正用了 AI 的仅 \PpvEmbedLrFive\%–\PpvNgramSvmFive\%）；
+设计并实现了面向写作者的“AI 痕迹诊断 + 改写建议 + 可披露改写记录”工具原型，以及教师端多模态研判流程——把检测分数、过程证据和现场核验合并，输出风险分级与下一步取证动作，而不是“是否作弊”的结论。
+全部实验脚本、对照数据、原始模型返回、图表与机核参考文献（39 条）随报告开源；接口总花费 \TotalCost{} 元。

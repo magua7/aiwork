@@ -1,0 +1,27 @@
+{
+ "name": "minizh_b",
+ "seed": 2,
+ "params": 2365056,
+ "vocab_size": 2856,
+ "texts": 12834,
+ "chars": 2657520,
+ "epochs": 3,
+ "steps": 1281,
+ "context": 192,
+ "batch": 32,
+ "loss_eval_final": 4.278979619344075,
+ "ppl_per_char": 72.16676485450918,
+ "bits_per_char": 6.173262676892642,
+ "train_minutes": 38.5,
+ "config": {
+  "n_positions": 192,
+  "n_embd": 192,
+  "n_layer": 4,
+  "n_head": 6,
+  "n_inner": 768,
+  "resid_pdrop": 0.1,
+  "embd_pdrop": 0.1,
+  "attn_pdrop": 0.1,
+  "activation_function": "gelu_new"
+ }
+}

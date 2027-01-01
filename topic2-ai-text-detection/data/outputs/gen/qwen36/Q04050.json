@@ -1,0 +1,13 @@
+{
+ "key": "Q04050",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.02,
+ "ok": true,
+ "content": "高斯滤波是一种基于高斯函数的线性平滑滤波技术，主要用于图像去噪和模糊处理。它通过计算像素邻域内加权平均值来平滑数据，其中权重由高斯分布决定，中心像素权重最高，随距离增加而递减。这种滤波能有效消除高斯噪声，同时较好地保留图像边缘信息，避免过度模糊，广泛应用于图像处理、信号处理及计算机视觉领域。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

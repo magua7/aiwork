@@ -1,0 +1,13 @@
+{
+ "key": "Q05974",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.3,
+ "ok": true,
+ "content": "九年讲台耕耘，若感前景黯淡，这份纠结源于对职业价值的重新审视。高校非铁饭碗，长期固定思维易陷瓶颈。建议先利用年假或休学间隙，尝试兼职咨询、企业培训或科研转化，测试市场反馈。同时梳理核心竞争力，如教学成果或学术专长，评估行业需求。若确认无法适应，不必因沉没成本犹豫，三十岁重启职场仍有无限可能。与其内耗，不如小步试错，将焦虑转化为行动力，寻找更适合的赛道。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 109,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

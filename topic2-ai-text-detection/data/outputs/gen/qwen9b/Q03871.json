@@ -1,0 +1,13 @@
+{
+ "key": "Q03871",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.69,
+ "ok": true,
+ "content": "刹车辅助系统（BAS）是一种电子安全装置，能在驾驶员紧急踩下制动踏板时瞬间识别，并自动施加最大制动力，同时将制动时间缩短至 0.6 秒以内。该系统通过传感器监测踏板压力，一旦判断为急刹，便立即提升液压，帮助车辆更快减速，尤其在突发状况下能显著缩短制动距离，有效降低事故风险。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 80,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

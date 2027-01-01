@@ -1,0 +1,13 @@
+{
+ "key": "Q02584",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.32,
+ "ok": true,
+ "content": "Mac Pro 是苹果公司推出的一款面向专业用户的高端台式电脑。它以其强大的性能、卓越的扩展性和模块化设计著称，主要服务于视频制作、3D 渲染、软件开发及科学计算等高负载领域。其外观采用标志性的圆柱形或机架式造型，内部搭载高性能 Apple Silicon 芯片或 Intel 处理器，支持大量内存与高速存储，提供丰富的接口和灵活的配置选项，旨在满足专业人士对极致效率与可靠性的严苛需求。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

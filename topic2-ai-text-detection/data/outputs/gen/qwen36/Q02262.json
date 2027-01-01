@@ -1,0 +1,13 @@
+{
+ "key": "Q02262",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.11,
+ "ok": true,
+ "content": "显卡插槽，通常指主板上用于安装独立显卡的扩展接口，其最通用的标准为 PCIe（Peripheral Component Interconnect Express）插槽。随着技术发展，它已从早期的 PCI、AGP 演变而来，目前主流版本为 PCIe 3.0 和 4.0，新一代显卡甚至支持 PCIe 5.0。\n\n该插槽通过金手指与显卡核心连接，不仅为显卡提供必要的电力供应，更关键的是负责 CPU 与显卡之间的高速数据传输。插槽的版本和通道数（如 x16、x8）直接决定了带宽上限，进而影响游戏帧率和专业渲染效率。在物理形态上，常见的显卡插槽较长，拥有多条引脚，并具备防呆设计以防插反。此外，主板上不同位置的插槽可能共享带宽或受 CPU 支持限制，因此升级显卡时需确认主板兼容性及插槽版本，以确保硬件性能得到充分发挥。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 185,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

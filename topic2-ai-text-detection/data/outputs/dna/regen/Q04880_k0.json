@@ -1,0 +1,13 @@
+{
+ "key": "Q04880_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.23,
+ "ok": true,
+ "content": "开通手机银行后，通常可以直接购买理财产品，但需满足几个前置条件。首先，必须完成风险承受能力评估，系统会自动将你匹配相应的产品等级。其次，购买非保本浮动收益型理财，往往需要首次购买时进行“双录”（录音录像）或线下柜台签约。一旦完成风险评估并绑定银行卡，即可在App内浏览、筛选并下单购买符合自身风险偏好的理财产品，整个过程便捷高效，无需前往银行网点。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

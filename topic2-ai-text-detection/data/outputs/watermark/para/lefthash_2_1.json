@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_1",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.33,
+ "ok": true,
+ "content": "3）制定软件系列化防护方案。面对外部人员入侵多系统的威胁，应通过保护数据修复机制及规范操作习惯来构建多层次的安全防线，确保在异常情况下仍能维持系统的稳定与安全。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 71,
+ "completion_tokens": 43,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

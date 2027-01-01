@@ -1,0 +1,13 @@
+{
+ "key": "clean_8",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.01,
+ "ok": true,
+ "content": "C22。在 9 月，苹果公司与纳公司之间的资源交流处于激烈竞争状态。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 22,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

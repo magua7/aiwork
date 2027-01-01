@@ -1,0 +1,13 @@
+{
+ "key": "Q02130",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.87,
+ "ok": true,
+ "content": "扩展槽是计算机主板上用于安装扩展卡的物理接口插槽，主要作用是增强主机的功能或提升性能。常见的扩展槽包括用于显卡的PCI Express x16插槽、用于声卡或网卡等设备的PCIe x1或x4插槽，以及旧式的PCI插槽。用户可以将这些扩展卡插入对应的扩展槽，并通过驱动程序在操作系统中识别和使用新硬件。扩展槽的型号、数量和规格直接决定了主板升级硬件的灵活性和兼容性，是评估主板扩展能力的重要指标。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

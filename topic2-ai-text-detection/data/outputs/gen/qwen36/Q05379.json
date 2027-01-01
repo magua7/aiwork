@@ -1,0 +1,13 @@
+{
+ "key": "Q05379",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.48,
+ "ok": true,
+ "content": "若B超未探及孕囊，需高度警惕宫外孕可能，请务必遵医嘱复查血HCG及孕酮，动态观察数值变化，切勿自行用药。若确认为自然流产，应立即卧床休息，避免劳累及性生活，注意阴道出血量及腹痛情况，一旦出血多于月经量或剧烈腹痛需急诊就医。保持外阴清洁以防感染，术后一个月内禁止盆浴。请严格遵循医生指导进行清宫或药物治疗，并按时复查B超确认流产完全，以保障身体健康。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 87,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

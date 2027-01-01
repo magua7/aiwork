@@ -1,0 +1,13 @@
+{
+ "key": "Q05113_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.0,
+ "ok": true,
+ "content": "早泄治疗需综合进行，首先建议前往正规医院泌尿外科或男科就诊，排除前列腺炎等潜在病因。临床上常用SSRI类药物（如达泊西汀）或局部麻醉剂延缓射精。同时，可尝试“动停法”等行为训练提升控制力，并配合心理疏导缓解焦虑。关于阴茎尺寸，多数情况在正常范围，过度关注易加重心理负担。保持健康生活方式，加强锻炼，必要时咨询专业医生制定个性化方案，切勿盲目服用偏方或壮阳药。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 95,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

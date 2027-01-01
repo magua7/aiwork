@@ -1,0 +1,13 @@
+{
+ "key": "Q03086",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.92,
+ "ok": true,
+ "content": "5D电影说白了就是给传统3D加了点“料”。你戴着特制眼镜看立体画面，屁股底下的座椅还会跟着剧情前后左右晃、震动或者升降，特别带感。影院里还会适时喷出烟雾、水雾甚至雨水，有的还有气味和光影配合，把你从头到脚都调动起来。这种沉浸式体验完全打破了以前坐着不动看电影的限制，代入感极强，看着就感觉自己也在那个场景里一样，尤其是看那些科幻、动作或者冒险题材的时候，效果特别明显。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 271,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02198",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.95,
+ "ok": true,
+ "content": "网络电话（VoIP，Voice over IP）是一种基于 IP 数据包传输语音的通信技术。它将模拟语音信号数字化，封装成数据包，通过互联网或其他网络进行传输，最终还原为声音。相比传统电话，VoIP 具有成本低、功能丰富及灵活性高等优势，广泛应用于企业通信、远程会议及个人即时通讯等领域。需注意，其音质和稳定性受网络带宽及延迟影响较大，且对网络安全防护提出了更高要求。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 297,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

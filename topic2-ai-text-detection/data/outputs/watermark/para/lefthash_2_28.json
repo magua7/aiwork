@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_28",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.72,
+ "ok": true,
+ "content": "这段文字存在大量乱码、错别字及逻辑不通的语句（如“守养读”、“加马龙北金属”、\"[EOS]\"等），导致无法准确还原其原始含义。因此，在无法确认核心事实的情况下，无法提供符合“保持原意”要求的改写版本。建议您提供经过校对或清晰的原始文本，以便我进行准确的优化。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 127,
+ "completion_tokens": 78,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

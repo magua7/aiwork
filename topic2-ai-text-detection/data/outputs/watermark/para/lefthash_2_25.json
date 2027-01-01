@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_25",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 0.96,
+ "ok": true,
+ "content": "有一位年轻人，却进入了一段更为成熟的感情阶段，这正是对方所追求的目标。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 54,
+ "completion_tokens": 17,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

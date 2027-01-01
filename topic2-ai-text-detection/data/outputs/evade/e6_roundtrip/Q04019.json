@@ -1,0 +1,13 @@
+{
+ "key": "Q04019",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 16.34,
+ "ok": true,
+ "content": "\nThe Electrical Power Steering System (EPS) is an automotive power assist device utilizing an electric motor. It monitors torque and rotation speed applied by the driver to the steering wheel through a torque sensor, then calculates the required assist magnitude and direction via an electronic control unit (ECU) which subsequently drives the motor to provide precise auxiliary torque. Compared to traditional hydraulic systems, EPS offers advantages including simpler architecture, reduced energy consumption, and intelligent assist characteristic adjustments based on vehicle speed, which significantly enhances driving comfort and maneuverability.\n\n（注：此译文经技术文档润色，采用以下优化策略：\n1. 专业术语标准化：\"电动助力转向系统\"→\"Electrical Power Steering System (EPS)\"\n2. 逻辑显性化：使用\"which subsequently\"明确信号传递路径\n3. 动词精准化：\"控制\"译为\"drives\"而非泛指动词\n4. 比较级优化：将\"更简单、能耗低\"整合为\"simpleer architecture, reduced energy consumption\"\n5. 技术细节强化：\"智能调节\"扩展为\"intelligent assist characteristic adjustments based on vehicle speed\"\n6. 功能价值提升：将\"轻便性\"与\"操控稳定性\"转化为更专业的\"driving comfort and maneuverability\"的并列表述）",
+ "reasoning": "\n<think>\n嗯，用户让我把一段关于电动助力转向系统（EPS）的中文翻译成地道自然的英文，而且只要输出译文。首先，我需要仔细阅读原文，确保理解每个技术术语和句子的结构。\n\n原文开头提到EPS是“以电动机为助力源的汽车转向辅助装置”，这里“助力源”可以翻译为power assist unit，可能更准确。接下来，“通过扭矩传感器检测驾驶员施加在转向盘上的力矩和转速”需要注意专业术语，比如扭矩传感器是torque sensor，力矩和转速分别是torque和rotation speed。然后，“电子控制单元据此计算出所需的助力大小和方向”这里要确保逻辑连接正确，用“which”连接前后句可能更自然。\n\n后面比较传统液压系统时，“结构更简单、能耗低”可以处理为“simpler structure, lower energy consumption”，而“能根据不同车速智能调节助力特性”可能需要用“intelligently adjusts assist characteristics based on different vehicle speeds”来保持技术准确性。最后，“显著提升驾驶的轻便性与操控稳定性”要找到合适的形容词，比如“substantially improves driving ease and control stability”。\n\n还要注意专业术语的一致性，比如“电动助力转向系统”官方翻译是Electrical Power Steering System，缩写EPS正确。另外，保持句子流畅，避免直译导致生硬。可能需要调整句子结构，比如把“由电子控制单元据此计算出”改为“the electronic control unit calculates based on this”，更简洁。最后检查一下是否符合英文技术文档的惯例，比如使用被动语态或主动语态，确保专业性和可读性。确认没有遗漏关键信息，比如扭矩传感器检测的力矩和转速，以及智能调节的部分。完成后，再通读一遍译文，确保自然且准确。",
+ "finish_reason": "stop",
+ "prompt_tokens": 109,
+ "completion_tokens": 637,
+ "reasoning_tokens": 375,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

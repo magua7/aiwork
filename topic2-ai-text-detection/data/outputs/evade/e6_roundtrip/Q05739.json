@@ -1,0 +1,13 @@
+{
+ "key": "Q05739",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 21.11,
+ "ok": true,
+ "content": "\nEmotional disconnection and numbness often stem not from losing our capacity to love, but from the brain's self-protective response to chronic stress or trauma. When emotional overload becomes too intense, the brain may temporarily disconnect sensory pathways to prevent further pain. \n\nFirst, please stop self-blame. This state is temporary, not a permanent flaw. Reconnect with your body through micro-sensory experiences - feel the warmth of hot water, savor the aroma of coffee - these concrete interactions can gradually reignite your perceptual awareness. \n\nSecond, allow yourself \"emotional空白期.\" Don't force immediate action to love or feel. Let emotions marinate in their own time. \n\nIf this prolonged condition disrupts daily functioning, consult a professional therapist. Their expertise can help uncover the root causes: unresolved trauma, emerging depression, or other psychological factors. Healing is necessarily slow - practice self-compassion as you would care for a wounded friend. As safety feels re-established, those frozen emotions will begin to thaw and flow again.",
+ "reasoning": "\n<think>\n好的，用户让我翻译一段中文到地道的英文，而且只要输出译文。首先，我需要仔细阅读原文，理解每个部分的意思。原文讲的是情感上的“失联”和麻木感，解释这是自我保护机制，然后给出建议，最后提到专业帮助的重要性。\n\n接下来，我要考虑如何准确传达这些概念。比如“情感上的失联”可以翻译成“emotional disconnection”或者“disconnection in feeling”，但可能需要更自然的表达。“麻木感”应该是“numbness”或者“感阙”，但后者不太常用，可能需要调整。\n\n然后看具体建议部分，比如“从微小的感官体验入手”，这里要找到合适的英文表达，比如“start with small sensory experiences”或者“begin with tiny sensory interactions”，得选最自然的说法。还有“情绪负荷过重”可能翻译为“emotional overload”，这个比较常见。\n\n用户要求只输出译文，所以不需要加解释或额外内容。要确保用词准确且句子流畅，符合英语习惯。比如“自我保护机制”可以是“self-protective mechanism”，“暂时切断感受通道”可能需要用更地道的表达，比如“temporarily disconnects the pathways for processing emotions”。\n\n还要注意时态和语态，学术性的内容可能需要被动语态，但建议部分用主动语态更合适。比如“请停止自我指责”翻译成“Please stop self-blame”比较直接。\n\n最后检查整体结构，确保逻辑清晰，每段对应原文的结构。可能需要分段落，但用户没特别说明格式，所以按原文段落分。完成后，再通读一遍英文译文，确保自然流畅，没有语法错误，并且忠实于原意。",
+ "finish_reason": "stop",
+ "prompt_tokens": 221,
+ "completion_tokens": 570,
+ "reasoning_tokens": 360,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

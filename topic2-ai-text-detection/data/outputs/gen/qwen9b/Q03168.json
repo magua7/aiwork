@@ -1,0 +1,13 @@
+{
+ "key": "Q03168",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.62,
+ "ok": true,
+ "content": "DS18B20 是一款单总线数字温度传感器，由 Dallas Semiconductor（现属 Maxim Integrated）生产。它最显著的特点是拥有独立的 1-Wire 通信接口，无需额外数据线和电源线，仅需一根信号线即可连接 MCU，极大简化了硬件设计。\n\n该传感器内置高精度温度转换电路，测量范围覆盖 -55℃至+125℃，典型精度为±0.5℃。它支持多点组网，每颗芯片都有唯一的 64 位 ROM 编码，允许在同一总线上并联多个传感器并单独读取数据，非常适合分布式温度监测场景。此外，DS18B20 具备非易失性的温度存储功能，即使断电也能保存最后一次测量结果。在工业控制、气象监测及智能家居等领域，因其体积小、成本低、抗干扰能力强而广泛应用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 84,
+ "completion_tokens": 176,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

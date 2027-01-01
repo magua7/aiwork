@@ -1,0 +1,13 @@
+{
+ "key": "Q04208",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.9,
+ "ok": true,
+ "content": "数字无绳电话系统是一种基于数字信号传输技术的室内无线通信设备。它通过底座连接电话线路，将语音信号转换为数字码流，经无线射频传输至手持机，再由手持机还原为声音。相比模拟系统，其抗干扰能力强、保密性高、通话音质更清晰，且具备更强的功能扩展性，如多机扩展、加密通话等，广泛应用于现代家庭和办公环境。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 84,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

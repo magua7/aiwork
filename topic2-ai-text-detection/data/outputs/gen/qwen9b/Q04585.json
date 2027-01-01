@@ -1,0 +1,13 @@
+{
+ "key": "Q04585",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.15,
+ "ok": true,
+ "content": "IMS（IP 多媒体子系统）应用是基于 3GPP 标准构建的下一代多媒体通信框架。它利用全 IP 网络提供语音、视频、即时消息、 Presence 状态及多方会议等核心服务。典型应用包括企业统一通信系统、运营商 VoLTE/VoWiFi 业务以及各类融合多媒体平台。其优势在于打破传统电路交换限制，实现跨网络、跨终端的灵活多媒体交互，是未来通信演进的关键基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

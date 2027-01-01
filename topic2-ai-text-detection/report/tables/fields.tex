@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lp{11.5cm}@{}}
+\toprule 字段 & 含义 \\
+\midrule
+\texttt{tid} & 唯一标识：题号:生成器:手段 \\
+\texttt{qid} & HC3 题号（Q00001 起） \\
+\texttt{split} & train / dev / test / pool \\
+\texttt{domain} & HC3 领域 \\
+\texttt{generator} & human、qwen36、qwen9b、glmz1、gpt2023 \\
+\texttt{variant} & base 或规避手段代号（表 4） \\
+\texttt{text} & 原始文本 \\
+\texttt{plain} & 去 Markdown 后的纯文本（检测器默认输入） \\
+\texttt{defended} & plain 再做 NFKC + 去零宽字符 \\
+\texttt{label} & human / ai / mixed \\
+\bottomrule
+\end{tabular}

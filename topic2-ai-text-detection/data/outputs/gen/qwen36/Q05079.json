@@ -1,0 +1,13 @@
+{
+ "key": "Q05079",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.98,
+ "ok": true,
+ "content": "深圳治疗早泄推荐前往三甲医院男科或泌尿外科，如深圳市人民医院、北京大学深圳医院及深圳市第二人民医院。这些医院具备完善的检查设备与专业医师团队，诊疗规范。关于精子发黄、结块，多与禁欲时间过长、前列腺炎症或生殖道感染有关，建议进行精液常规及前列腺液检查以明确病因。切勿轻信私立专科医院广告，务必选择正规公立医疗机构进行科学诊治。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

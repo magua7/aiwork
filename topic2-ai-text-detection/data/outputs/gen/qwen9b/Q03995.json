@@ -1,0 +1,13 @@
+{
+ "key": "Q03995",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.01,
+ "ok": true,
+ "content": "摩尔定律由英特尔创始人戈登·摩尔于 1965 年提出。其核心观点是：集成电路上可容纳的晶体管数目，约每隔 18 至 24 个月便会增加一倍，性能也随之提升一倍，而成本减半。这一经验规律曾长期指导半导体产业发展，推动了计算机算力呈指数级增长。尽管近年面临物理极限挑战，但它仍是衡量芯片技术演进的重要基准。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 91,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

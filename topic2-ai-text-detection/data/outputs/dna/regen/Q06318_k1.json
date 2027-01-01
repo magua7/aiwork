@@ -1,0 +1,13 @@
+{
+ "key": "Q06318_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.33,
+ "ok": true,
+ "content": "经济压力确实容易激化矛盾，但解决之道在于“共同面对”而非“相互指责”。建议先冷静双方情绪，进行一次深度坦诚的沟通，明确各自的财务焦虑点与底线。尝试建立透明的家庭账目，制定切实可行的还债或储蓄计划，让彼此看到改变的希望。若沟通困难，可寻求专业婚姻咨询师或债务顾问协助。记住，夫妻是利益共同体，只有同心协力优化收支结构，才能重建信任，让日子重新变得有奔头。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

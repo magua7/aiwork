@@ -1,0 +1,13 @@
+{
+ "key": "Q03023",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.55,
+ "ok": true,
+ "content": "计算网格（Computational Grid）是一种分布式计算架构，旨在将地理位置分散、异构的计算机资源通过高速网络连接起来，形成一个逻辑上的超级计算机。其核心目标是实现资源共享、协同解决大规模科学计算问题。用户无需关心底层资源的物理位置和管理细节，即可利用网格中的计算能力、存储设备和专业软件。它广泛应用于高能物理、生物信息学及气象预测等领域，通过标准化协议整合不同厂商的硬件与软件，极大地提升了计算效率和资源利用率，是云计算发展前的重要分布式计算模式。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

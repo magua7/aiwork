@@ -1,0 +1,13 @@
+{
+ "key": "Q01162",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.21,
+ "ok": true,
+ "content": "部分爱好者“黑”大疆，多源于早期产品体验与价格策略的落差。大疆凭借极致性价比和强大营销迅速垄断市场，导致许多国产竞品难以生存；同时，大疆固件更新频繁，老机型易出现功能阉割或兼容性问题，引发老用户不满。此外，部分用户认为大疆过度保护知识产权，对开源改装持保守态度，限制了 DIY 空间。不过，随着大疆推出针对 DIY 爱好者的开放固件和配件，这种对立情绪正在逐渐缓解，更多转向理性讨论与共存。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 115,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

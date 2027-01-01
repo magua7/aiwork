@@ -1,0 +1,13 @@
+{
+ "key": "Q01340",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.6,
+ "ok": true,
+ "content": "这些“交大”虽同源或名称相近，但定位与地域差异显著。上海交大与西安交大均为顶尖“华东五校”及C9成员，学科实力强劲，其中上交偏理工医，西交侧重能源动力；西南交大在轨道交通领域独树一帜，行业认可度极高；北京交大依托首都资源，在土木、运输及信息技术方面优势明显；南京交通大学则侧重邮电通信与信息技术。它们共同构成了中国高等教育中“交大”体系的多维格局，各具特色，互为补充。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 87,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

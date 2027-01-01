@@ -1,0 +1,13 @@
+{
+ "key": "Q03181",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 12.18,
+ "ok": true,
+ "content": "int函数通常指将数值转换为整数类型的函数。在Python等编程语言中，若参数为浮点数，它会直接截断小数部分，保留整数部分，而非进行四舍五入；若参数为字符串，则需确保字符串内容为合法的整数格式，否则可能引发错误。此外，在C++等语言中，int是整型关键字，而int()作为构造函数可实现类型转换。其核心作用是将其他数值类型强制转换为整型，常用于数据处理中的取整操作或类型统一，是编程中基础且重要的类型转换工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 116,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

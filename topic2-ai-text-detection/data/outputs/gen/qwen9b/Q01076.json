@@ -1,0 +1,13 @@
+{
+ "key": "Q01076",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.85,
+ "ok": true,
+ "content": "对于 HTC Wildfire G8 这类老旧机型，Root 的必要性很低。虽然 Root 能解锁自定义启动器、移除预装软件（Bloatware）及获得超频性能，但对 G8 而言，这些功能提升有限且风险巨大。\n\n主要坏处在于：Root 会直接破坏系统完整性，导致官方 OTA 升级无法进行，手机变砖风险极高；更重要的是，银行类 App 和多数安全软件检测到 Root 后将拒绝运行，影响日常支付与账号安全。HTC G8 硬件配置低，即便 Root 后也难以通过优化获得质的飞跃，反而可能因刷入不兼容 ROM 导致死机。\n\n建议普通用户保持原样使用，若需清理垃圾或更换界面，可尝试官方允许用户自定义的 ROM 或轻量级清理工具，无需冒险 Root。除非你是高级玩家用于学习刷机，否则弊远大于利。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 100,
+ "completion_tokens": 189,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

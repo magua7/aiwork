@@ -1,0 +1,13 @@
+{
+ "key": "Q05164",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.39,
+ "ok": true,
+ "content": "宝宝出院后仍有咳嗽和喉间痰音，说明呼吸道炎症尚未完全消退。不建议自行给宝宝服用“消炎药”（通常指抗生素），因为支气管肺炎多由病毒引起，抗生素无效且滥用有害。若之前未明确细菌感染证据，无需加用。建议遵医嘱继续雾化治疗以稀释痰液，多喂温水，保持室内湿度。若咳嗽加剧、出现发热或呼吸急促，请及时复诊，由医生判断是否需要调整用药。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 161,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

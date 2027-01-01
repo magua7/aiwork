@@ -1,0 +1,13 @@
+{
+ "key": "Q03936_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.28,
+ "ok": true,
+ "content": "在信息科学领域，“Fossil”（化石）并非指生物遗骸，而是指一款轻量级、自包含的版本控制系统软件。它由D. Richard Hipp开发，旨在替代Git或Subversion，特别适合嵌入式系统或需要单一二进制文件管理的场景。Fossil的核心特点在于其“自愈合”能力，即一个单一的二进制文件同时包含源代码管理、Wiki文档、工单跟踪和网站发布功能。这种高度集成的设计使得项目部署极其简便，只需分发一个文件即可实现完整的数据备份与版本管理，无需依赖外部数据库或服务器组件，因此在对资源受限环境有高要求的项目中备受青睐。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 133,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

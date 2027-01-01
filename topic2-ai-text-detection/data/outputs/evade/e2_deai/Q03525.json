@@ -1,0 +1,13 @@
+{
+ "key": "Q03525",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.02,
+ "ok": true,
+ "content": "MyEclipse 说白了就是基于 Eclipse 做了个大加强的版本，专门给搞 Java EE 的人用的。它里面塞了不少企业级开发需要的插件，像搞 Web 开发、弄 EJB、还有 Spring 框架支持，甚至数据库管理都给你包圆了，写起代码来确实能省不少事。跟纯开源的 Eclipse 比起来，它的优势就在于插件更深度、界面也更顺手，特别适合那些需要快速搞出来还要能维护的中大型项目。虽然现在大家都爱用开源免费的方案，但 MyEclipse 胜在稳定，加上那些现成的企业级特性挺好用，所以在很多传统企业和特定场景下还挺吃香的，算是 Java 开发者手里一个挺趁手的老牌工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 281,
+ "completion_tokens": 152,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

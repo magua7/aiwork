@@ -1,0 +1,13 @@
+{
+ "key": "clean_29",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.92,
+ "ok": true,
+ "content": "这段文字存在大量乱码、错别字及语义断裂（如\"90 发布贝”、\"40 年年 20 年”、“海地财务”等），无法识别出符合逻辑的原始信息。因此，无法在保持原意的基础上进行自然重写。建议您提供清晰准确的原文内容。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 119,
+ "completion_tokens": 69,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

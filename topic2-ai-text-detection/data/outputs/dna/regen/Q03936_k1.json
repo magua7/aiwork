@@ -1,0 +1,13 @@
+{
+ "key": "Q03936_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.18,
+ "ok": true,
+ "content": "在信息科学领域，“Fossil”通常指代一种版本控制系统，名为 Fossil SCM。它由百年飓风软件公司（Century Global Computing）开发，不仅具备分布式版本控制功能，还集成了项目跟踪、Wiki 和论坛等协作工具。与 Git 类似，Fossil 将数据存储在单一的 SQLite 数据库文件中，这使得备份、迁移和管理变得极为简便，无需外部服务器即可运行。其设计初衷是为了简化开源软件的开发流程，特别适合小型团队或个人项目。尽管知名度不及 Git，但 Fossil 凭借其自包含特性、强大的原子提交能力和内建的 Web 界面，在特定开发者社区中拥有一定的忠实用户。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 135,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

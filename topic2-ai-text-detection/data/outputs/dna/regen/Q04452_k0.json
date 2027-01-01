@@ -1,0 +1,13 @@
+{
+ "key": "Q04452_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.76,
+ "ok": true,
+ "content": "分层广义线性模型（Hierarchical Generalized Linear Model, HGLM）是将广义线性模型（GLM）与多级模型（Multilevel Model）或混合效应模型相结合的一种统计框架。它旨在处理具有嵌套结构或层级特征的数据，例如学生嵌套于班级、患者嵌套于医院等场景。\n\n该模型允许截距和/或回归系数在不同层级单元间随机变化，从而捕捉组间异质性。通过引入随机效应，HGLM 既保留了 GLM 对非正态响应变量（如二分类计数数据）的处理能力，又解决了数据非独立性问题，避免了传统模型中标准误估计偏差的风险。此外，HGLM 还能扩展至非线性固定效应或嵌套分散参数，广泛应用于社会科学、医学研究等领域，以更精准地推断变量关系并控制层级聚类带来的偏倚。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 176,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

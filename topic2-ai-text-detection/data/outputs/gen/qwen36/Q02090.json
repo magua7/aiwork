@@ -1,0 +1,13 @@
+{
+ "key": "Q02090",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 33.26,
+ "ok": true,
+ "content": "CPAN 全称为 Comprehensive Perl Archive Network（全面 Perl 档案网络），它是 Perl 编程语言生态系统中最大、最核心的软件仓库和资源共享平台。自 1995 年建立以来，CPAN 已经积累了数以万计的 Perl 模块、文档以及相关的工具集，涵盖了从基础数据处理到复杂网络编程、Web 开发、生物信息学等几乎一切计算机领域。\n\n对于 Perl 开发者而言，CPAN 扮演着不可或缺的角色。它不仅提供了海量的现成代码库，极大地提高了开发效率，还通过 CPAN Testers 社区确保代码的质量与兼容性。开发者可以利用 cpan 命令行工具或现代的 cpanm 等安装器，轻松获取、安装和更新这些模块，从而快速构建健壮的应用程序。\n\n此外，CPAN 还体现了开源社区协作共享的精神。许多资深程序员将自己编写的实用代码上传至此，供全球用户免费使用和改进。尽管近年来其他语言生态也蓬勃发展，但 CPAN 依然是 Perl 语言生命力持久、资源丰富的重要基石，是每一位 Perl 开发者必须熟悉的基础设施。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 221,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

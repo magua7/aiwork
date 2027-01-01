@@ -1,0 +1,13 @@
+{
+ "key": "Q06006",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.53,
+ "ok": true,
+ "content": "确诊四级精神分裂症确实意味着病情较重，这种痛苦感非常真实且难以承受，请允许自己感到艰难。请务必严格遵医嘱服药，这是稳定病情的基石，切勿自行停药。同时，寻求家属的陪伴与支持至关重要，他们是你坚强的后盾。可以尝试正念冥想或简单运动来缓解焦虑。若痛苦难以忍受，请及时联系医生调整方案或寻求心理危机干预。你并不孤单，专业帮助和家人的爱会陪你慢慢走出阴霾。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

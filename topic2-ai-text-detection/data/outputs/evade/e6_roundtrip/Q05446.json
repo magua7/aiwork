@@ -1,0 +1,13 @@
+{
+ "key": "Q05446",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 28.67,
+ "ok": true,
+ "content": "\nThe invisible waves of melancholy often manifest like a silent tsunami beneath the surface of everyday life. While surrounded by bustling chatter, you might suddenly feel isolated in a sunlit room.前一秒 buried in trivial anxieties, the next minute you’re overwhelmed by an inexplicable void. The helplessness of expecting this \"nowhere\" moment to strike without warning or logic - that's where emotional torment really lies, like sudden weather shifts leaving you unprepared.\n\nFirst, permit yourself this state without immediate judgment or escape. Grief isn't a weakness, but your soul's siren signaling overburdened stress or unmet needs. When that wave of low-grade depression hits, observe it like watching clouds drift - notice the physical sensations: chest tightness? constricted throat? - Use bodily awareness to anchor your mind present, Countering cognitive overflow.\n\nSecondly, establish micro-cornerstones. When宏大的目标 feel distant, focus on concrete tasks: brewing tea mindfully, hearing the water stream; reorganizing desk corners, restoring order. These tiny acts rebuild mastery over life节奏. Combine with consistent sleep and moderate exercise - physiological stability forms the bedrock of emotional equilibrium.\n\nLastly, create connection portals. Share via trusted relationships, or vent through creative expression like journaling or art. If this recurs disrupting daily life, consulting a clinical psychologist demonstrates true strength. Remember emotional tides follow cycles: what's dark today precedes tomorrow's light. You're never truly alone - embracing vulnerability is integral to reclaiming wholeness.",
+ "reasoning": "\n<think>\n好的，用户让我把一段中文翻译成地道自然的英文，而且只要输出译文。首先，我需要仔细阅读原文，理解其内容和情感基调。原文主要讲述情绪管理，提到莫名的悲伤、情绪波动、如何应对等。用户可能希望译文不仅准确，还要保持原文的温暖和同理心，适合心理咨询或类似场景使用。\n\n接下来，我要注意一些关键术语的翻译，比如“无声的海啸”可能需要用比喻，比如“silent tsunami”。“锚点”这里翻译成“锚点”可能不够自然，得找合适的美式表达，比如“锚定措施”或者“small anchors”。“身体感受”要准确，比如胸口沉闷是“ Tightness in your chest”，喉咙发紧是“Tension in your throat”。\n\n还要保持句子的流畅和自然，避免直译导致生硬。例如“不要急于审判或逃离”可以译为“don’t rush to judge or flee from it”，这样更符合英语表达习惯。另外，原文结构清晰，分三段，翻译时也需要保持这种结构，使用Firstly, Secondly, Finally来引导。\n\n需要注意文化差异，比如中文中的“锚点”在英文中可能用“grounding techniques”更合适。同时，保持专业但亲切的语气，因为目标读者可能是在寻求帮助的人，所以语言要温暖，鼓励性强。\n\n最后检查是否有遗漏的信息，确保所有要点都涵盖，比如情绪潮汐的比喻，接纳脆弱的重要性，寻求专业帮助的建议等。确保术语一致性，比如“心理咨询师”译为“clinical psychologist”更准确。整体读一遍，确保自然流畅，没有语法错误。",
+ "finish_reason": "stop",
+ "prompt_tokens": 401,
+ "completion_tokens": 655,
+ "reasoning_tokens": 347,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

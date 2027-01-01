@@ -1,0 +1,13 @@
+{
+ "key": "Q00094",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.01,
+ "ok": true,
+ "content": "绝大多数癫痫患者寿命与常人无异。只要规范治疗、按时服药，控制发作频率，预期寿命不受影响。即便药物难治，只要避免严重意外伤害（如溺水、车祸），寿命也通常正常。关键在于严格遵医嘱、规律生活并定期复查。若病情长期失控或合并其他严重疾病，可能缩短寿命，但这并非癫痫本身直接导致，而是并发症或意外风险所致。科学管理是关键。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

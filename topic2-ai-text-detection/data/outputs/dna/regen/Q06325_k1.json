@@ -1,0 +1,13 @@
+{
+ "key": "Q06325_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.0,
+ "ok": true,
+ "content": "现代社会心理问题增多，主要源于高压快节奏的生活状态。职场竞争加剧、经济负担沉重以及社交媒体的比较文化，使人长期处于焦虑与倦怠中。同时，原子化社会削弱了传统社区支持，人际疏离导致孤独感加剧。此外，对心理健康的认知虽有提升，但病耻感犹存，使得潜在患者不愿求助，现象显得更加普遍。科技虽连接世界，却也制造了新的孤独，共同推高了心理问题的发生率。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q05233",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.67,
+ "ok": true,
+ "content": "无精症分梗阻性与非梗阻性，治疗方案截然不同。梗阻性可通过手术疏通或穿刺取精结合试管婴儿解决；非梗阻性若为激素缺乏，可使用克罗米芬、HCG等药物调理。若药物无效，可考虑显微取精术。切勿盲目自行服药，务必前往正规医院生殖中心明确病因。即使无精子，通过辅助生殖技术仍有希望拥有后代，请保持信心，配合医生规范治疗。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 137,
+ "completion_tokens": 91,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q01662",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.7,
+ "ok": true,
+ "content": "金燕西婚后转变的核心在于阶级差异与自我迷失。婚前他因缺乏家庭约束，将满腔热血与新鲜感倾注于冷清秋；婚后却迅速沉溺于大少爷的奢靡生活，被众星捧月包围，逐渐丧失了当初的敏感与真诚。他无法理解冷清秋务实的价值观，更不愿在柴米油盐中妥协。这种“变”并非针对她个人，而是他本性中贪图安逸、缺乏责任感的暴露。当激情褪去，两人精神世界的鸿沟便无法跨越，最终只能渐行渐远。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 126,
+ "completion_tokens": 119,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

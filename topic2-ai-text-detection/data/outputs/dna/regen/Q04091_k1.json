@@ -1,0 +1,13 @@
+{
+ "key": "Q04091_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.56,
+ "ok": true,
+ "content": "瘦客户机是一种依赖Centralized Computing（集中计算）架构的终端设备。与功能强大的个人电脑不同，它的硬件配置相对简单，主要依赖服务器或云服务来处理绝大部分计算任务、运行应用程序及存储数据。瘦客户机本身仅负责接收指令、显示界面以及处理基本输入输出操作。其优势在于安全性高、易于集中管理和维护、能耗低且初始成本低，特别适用于需要统一数据管控的办公环境、呼叫中心或教育机房等场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

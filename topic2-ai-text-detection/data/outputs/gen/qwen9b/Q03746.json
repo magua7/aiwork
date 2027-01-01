@@ -1,0 +1,13 @@
+{
+ "key": "Q03746",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.57,
+ "ok": true,
+ "content": "在信息科学中，DataSet 通常指数据库中存储的表格结构，也是 Python 机器学习库 Pandas 中的核心对象。它由行（索引）和列（字段）组成，用于组织和管理结构化数据。与 DataFrame 相比，DataSet 更强调单一表的概念，不具备多表关联操作能力。在数据预处理阶段，DataSet 常用于加载、清洗和转换原始数据，为后续的模型训练提供规范化的输入格式。其高效的数据访问特性使其成为数据分析与挖掘任务中不可或缺的基础组件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 108,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

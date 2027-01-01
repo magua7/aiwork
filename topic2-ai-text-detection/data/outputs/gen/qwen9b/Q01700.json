@@ -1,0 +1,13 @@
+{
+ "key": "Q01700",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.65,
+ "ok": true,
+ "content": "MIUI 和 Flyme 确实因功能丰富而显得比原生安卓更“臃肿”，但它们并非单纯堆砌冗余应用。原生安卓追求极致纯净，但自定义能力较弱；氢 OS 虽基于原生，却因停止更新已退出历史舞台。\n\n相比之下，MIUI 和 Flyme 通过深度定制，提供了强大的本地化服务、丰富的主题玩法及便捷的工具链，极大提升了用户体验。这种“臃肿”实则是为了适应中国用户复杂的使用场景。只要用户按需管理后台，两者在流畅度上已非常接近，多出来的功能才是其核心优势所在。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 86,
+ "completion_tokens": 129,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

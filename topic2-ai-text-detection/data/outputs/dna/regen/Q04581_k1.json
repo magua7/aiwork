@@ -1,0 +1,13 @@
+{
+ "key": "Q04581_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.83,
+ "ok": true,
+ "content": "SONET/SDH上的多路接入协议主要指同步数字体系（SDH）的字节间插复用机制。在SDH中，低速率信号（如STM-1中的多个PDH信号或VC-12/VC-3）通过同步字节间插方式进行复用，形成一个高速率的STM-N帧结构。这种复用方式严格按时钟同步，确保各低速通道在高速帧中占据固定位置，便于直接上下电路而不需分解整个帧，从而实现高效、灵活的业务分发与汇聚，是ASON（自动交换光网络）实现连接控制与智能化管理的基础设施之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 88,
+ "completion_tokens": 127,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

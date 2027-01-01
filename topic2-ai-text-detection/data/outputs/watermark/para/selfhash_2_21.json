@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_21",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.84,
+ "ok": true,
+ "content": "郁症中的“发泄成分症”可能表现为对当时延发血管隐性状况的感知偏差，进而引发一系列生理与心理层面的连锁反应。尽管症状看似严重，但在多数情况下，通过及时干预仍可有效缓解。其成因复杂，常涉及情绪压抑、药物代谢异常、内分泌失调、慢性炎症反应以及生活压力等多重因素的共同作用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 125,
+ "completion_tokens": 75,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03231",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.56,
+ "ok": true,
+ "content": "APN 是访问点名称（Access Point Name）的缩写，它是移动通信网络中用于标识数据连接目标的关键参数。通俗来讲，它就像是一个门牌号，告诉手机应该将互联网请求发送到运营商的哪一个特定服务网络。在 3G、4G 或 5G 网络中，用户需要配置 APN 才能建立正确的数据通道。不同的运营商或业务类型（如上网、彩信、集团数据网）往往对应不同的 APN 值。若 APN 设置错误或缺失，设备虽能注册到网络，却无法访问外部互联网。这类设置通常由移动运营商提供，是手机接入数据网的必要逻辑参数，常见于工程模式或网络设置菜单中。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 443,
+ "completion_tokens": 150,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

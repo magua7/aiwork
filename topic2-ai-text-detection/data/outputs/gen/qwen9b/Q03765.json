@@ -1,0 +1,13 @@
+{
+ "key": "Q03765",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.84,
+ "ok": true,
+ "content": "火控雷达是用于精确引导武器攻击的关键系统。它不仅能探测和跟踪目标，还能实时解算目标的距离、速度、航向等参数，为火控系统提供制导数据。在现代军事中，火控雷达常与光电、数据链融合，支持导弹、舰炮或机炮实现高精度自动或半自动射击，显著提升打击效能和反应速度。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 79,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

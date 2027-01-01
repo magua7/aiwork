@@ -1,0 +1,13 @@
+{
+ "key": "Q02587",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.46,
+ "ok": true,
+ "content": "A12 Bionic 是苹果公司于 2018 年推出的一款 64 位架构系统级芯片（SoC），主要搭载于 iPhone XS、iPhone XS Max 及 iPhone XR 等机型。它是全球首款采用 7 纳米制程工艺的商用移动处理器，显著提升了能效比。该芯片包含 6 核 CPU、4 核 GPU 以及性能提升两倍的神经网络引擎，极大地增强了机器学习能力。凭借强大的硬件支持，A12 Bionic 实现了更出色的图形渲染速度、更低功耗以及更快速的语音识别功能，为后续 iOS 系统中的增强现实和人工智能应用奠定了坚实基础，是该时期移动设备性能的重要标杆。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 142,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

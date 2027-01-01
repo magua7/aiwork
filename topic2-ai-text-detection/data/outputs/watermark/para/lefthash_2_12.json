@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_12",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.3,
+ "ok": true,
+ "content": "对多媒体中的平等关系，过去的收获并未被充分利用。然而，通过内心包容并依赖自我，帮助形成这样的思维过程，能够以更正面的方式改进研究症结。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 75,
+ "completion_tokens": 37,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

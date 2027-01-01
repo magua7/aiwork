@@ -1,0 +1,13 @@
+{
+ "key": "Q05016",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.92,
+ "ok": true,
+ "content": "术后轻微胀痛和少量渗血属于正常现象，无需过度紧张。既然医生嘱咐不需换药，请保持伤口干燥清洁，避免自行涂抹药物或频繁触碰。若出血仅为点滴状且能自行停止，可用干净纱布轻压止血并观察。近期避免剧烈运动及性刺激，穿宽松内裤以减少摩擦。若出血量增大、疼痛加剧或出现红肿发热，请立即前往医院复查，切勿自行处理以防感染。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 113,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

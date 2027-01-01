@@ -1,0 +1,13 @@
+{
+ "key": "Q04722",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.68,
+ "ok": true,
+ "content": "罗浮堡大学（Universitas Rubricus）校友名录暂无权威公开数据。该校规模较小，未建立类似“千人计划”或“长江学者”那样的高规格人才引进与校友追踪体系。其毕业生多流入当地中小企业或基层行政岗位，缺乏进入国际顶尖机构或国家级智库的典型案例。部分网络流传的“知名校友”多为虚构或误植。建议参考该校官网档案室或联系校史馆获取内部名单，切勿轻信非官方渠道的夸大宣传，以免产生误导。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 380,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02764",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.43,
+ "ok": true,
+ "content": "HTML5 是超文本标记语言的最新标准之一，由万维网联盟制定，旨在构建更强大、更智能的网页。它不仅仅是标签的更新，更引入了丰富的原生功能，大幅减少了对第三方插件（如 Flash）的依赖。\n\n在多媒体方面，HTML5 原生支持音频和视频播放，无需额外插件即可嵌入。在图形处理上，通过 Canvas 和 SVG 技术，网页能实现复杂的动态绘图和交互式动画。此外，它增强了本地存储能力（如 LocalStorage），让网页能像桌面应用一样保存用户数据；同时引入了地理定位、离线应用支持（Service Workers）以及更完善的表单控件和拖放功能。\n\nHTML5 强调语义化，使用如 `<header>`、`<nav>`、`<article>` 等标签明确页面结构，不仅提升可读性，也有助于搜索引擎优化（SEO）和无障碍浏览。作为现代 Web 开发的基石，它与 CSS3 和 JavaScript 共同构成了构建响应式、互动性极强的 Web 应用的核心技术栈。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 217,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

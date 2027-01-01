@@ -1,0 +1,13 @@
+{
+ "key": "clean_15",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.11,
+ "ok": true,
+ "content": "在心理学视角下，恋爱中确实常出现许多复杂的情况。如果你能跳出失败的框架，主动审视父母、家庭环境以及社会观念对男性成长的多重影响，或许就能更清晰地理解问题所在。关键在于，我们不必一味寻求外界的认可或照顾，而应尝试理清这些层层叠叠的期待如何塑造了我们的行为。当你能看清这些动力来源，并愿意主动面对而非逃避时，便迈出了真正理解自我、化解困惑的一步。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 126,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_19",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.0,
+ "ok": true,
+ "content": "人在困境中，良好的环境往往能提供及时援助；而一旦陷入孤立无援的境地，交友便显得尤为珍贵——若等到衣食难继时才去寻求朋友的帮助，未免太迟了。婚姻亦如是，缘分之中更应看重相互扶持与时间沉淀。如果总想着牺牲自我去维系关系，却从未真正审视过彼此是否合适，那么这样的婚姻又能维持多久呢？外部环境固然重要，但人与人之间真挚的联结才是解决问题的根本之道。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 116,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

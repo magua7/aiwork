@@ -1,0 +1,13 @@
+{
+ "key": "Q03478",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.89,
+ "ok": true,
+ "content": "驻波是两列频率相同、振幅相近且传播方向相反的波叠加时形成的特殊波动现象。在驻波中，某些位置始终静止不动，称为波节；相邻波节间的各点则剧烈振动，振幅最大，称为波腹。与行波不同，驻波的能量不随波传播，而是在波节和波腹间往复转换。这种现象常见于弦乐器发声、微波腔体及光学干涉系统中，是波动叠加原理的重要体现。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02114__human__hmix30",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 0.64,
+ "ok": true,
+ "content": "95",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 289,
+ "completion_tokens": 2,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

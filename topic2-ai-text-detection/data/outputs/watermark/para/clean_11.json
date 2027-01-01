@@ -1,0 +1,13 @@
+{
+ "key": "clean_11",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.38,
+ "ok": true,
+ "content": "这段文字存在大量乱码、缺失字符及逻辑不通顺的情况，导致无法准确还原其原始含义。其中出现的\"r8,U\"、\"基颖与\"、\"电话社会员\"、\"流应团埃拜\"等词汇均不符合正常中文表达习惯，推测可能是编码错误、OCR 识别失误或文本损坏所致。因此，无法在保持原意的前提下进行自然改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 133,
+ "completion_tokens": 85,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

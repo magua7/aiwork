@@ -1,0 +1,13 @@
+{
+ "key": "Q04377",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.82,
+ "ok": true,
+ "content": "简单说就是系统崩了或者卡得连不上，完全没法用。不管是硬件坏了、软件有 bug、网断了，还是被黑客攻击，结果都一样，要么服务直接挂掉，要么反应慢得像蜗牛，数据也看不了。在搞技术这块，这其实就是衡量系统稳不稳的一个反面指标，跟可用性那是相对的概念。想解决这个问题，基本就是靠多备几手（冗余设计）、让系统有点抗造能力（容错），再加上出事了能赶紧恢复，目的就是为了保证业务别停，用户别骂街。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 244,
+ "completion_tokens": 116,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

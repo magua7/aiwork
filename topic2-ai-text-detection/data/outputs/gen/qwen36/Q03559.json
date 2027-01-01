@@ -1,0 +1,13 @@
+{
+ "key": "Q03559",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.06,
+ "ok": true,
+ "content": "Ruby 是一种由松本行弘设计的开源、动态、通用的编程语言，强调简洁与生产力。它采用纯面向对象的设计，所有值均为对象，语法优雅且接近自然语言，极大提升了代码的可读性与开发效率。Ruby 拥有强大的元编程能力和丰富的标准库，尤其在 Web 开发领域，配合 Rails 框架，实现了“约定优于配置”的理念，让开发者能快速构建高效、可扩展的应用程序。因其灵活性和社区活跃度，Ruby 深受开发者喜爱，广泛应用于初创公司、快速原型开发及大型后端系统构建中。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 114,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

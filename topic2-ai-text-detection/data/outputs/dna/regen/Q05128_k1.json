@@ -1,0 +1,13 @@
+{
+ "key": "Q05128_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.81,
+ "ok": true,
+ "content": "首先请放松心情，一次性表现不佳并不等于患上了性功能障碍。近期工作压力大、疲劳及焦虑情绪是导致勃起困难的常见诱因，属于暂时性生理反应。建议你与伴侣坦诚沟通，缓解心理压力，避免过度自责。同时，适当调整作息，保证充足睡眠，加强锻炼以提升身体素质。若频繁出现类似情况，建议前往正规医院男科或泌尿外科就诊，排查潜在病因，切勿自行盲目服药。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 121,
+ "completion_tokens": 85,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

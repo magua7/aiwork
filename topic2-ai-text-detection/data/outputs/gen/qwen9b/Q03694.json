@@ -1,0 +1,13 @@
+{
+ "key": "Q03694",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.35,
+ "ok": true,
+ "content": "RNA 干扰（RNA interference，简称 RNAi）是一种高度保守的生物学机制，细胞利用它来沉默特定基因的表达。该过程始于双链 RNA（dsRNA）进入细胞，随后被一种名为 Dicer 的酶切割成短小的干扰 RNA（siRNA）。这些 siRNA 会被装载到 RNA 诱导沉默复合体（RISC）中，其中一条链作为向导，引导复合体精准识别并结合与之互补的 mRNA 分子。一旦结合成功，RISC 便会切割并降解该 mRNA，使其无法翻译成蛋白质，从而在转录后水平阻断基因功能。\n\n这一机制不仅是细胞应对病毒入侵和抑制转座子的天然防御武器，也是现代生物医学研究的核心工具。科学家利用人工合成的 siRNA 模拟天然过程，实现对特定致病基因的“关闭”，为治疗癌症、遗传病及病毒感染提供了极具前景的疗法。此外，RNAi 技术已被广泛应用于基因功能筛选和功能基因组学研究中，帮助研究人员快速解析成千上万个基因的具体作用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 209,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

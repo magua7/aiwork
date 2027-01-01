@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_14",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.16,
+ "ok": true,
+ "content": "信号连接口不仅负责物理连接，还支持数据传输。同时，传输接口也涉及中文文本的传输模式，其中“模式”指的是一种语言信息的传输控制方式。当多个传出模式能够传送同一种数字信息时，说明该传感分类式已具备信息发布能力。这涉及对无法与处理流程交互的信息进行时间维度上的感知与结构分析。此外，各类信息之间的交互依赖于通信技术，通过信息技术实现信息的有效传输，确保通信过程中的频率与信号输出准确无误。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 118,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

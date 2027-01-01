@@ -1,0 +1,13 @@
+{
+ "key": "Q01074",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.26,
+ "ok": true,
+ "content": "狮子座热情外向，渴望被关注，行事果断直接；巨蟹座则内敛敏感，注重情感安全感，习惯隐忍退让。矛盾核心在于“自我表达”与“情绪感受”的冲突：狮子座说一不二，常忽略巨蟹细腻的情绪变化，让巨蟹感到被忽视；而巨蟹座的试探与反复，又会让追求效率的狮子觉得拖沓难缠。此外，狮子需要舞台上的赞美，巨蟹却习惯默默付出，这种互动模式若缺乏理解，极易引发争吵。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

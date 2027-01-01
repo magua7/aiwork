@@ -1,0 +1,13 @@
+{
+ "key": "Q05147_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.92,
+ "ok": true,
+ "content": "早泄的诱因复杂，包括心理焦虑、前列腺炎症、龟头敏感度过高及激素水平异常等。鹿血牡蛎片属于保健食品或普通食品，并非药品，缺乏科学证据表明其能“救治”阳痿早泄，切勿盲目迷信夸大宣传。如需治疗，请务必前往正规医院泌尿外科或男科就诊，由医生明确病因后对症用药。切勿在非正规渠道购买宣称“祖传秘方”的产品，以免延误病情或损害健康。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 91,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_23",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.38,
+ "ok": true,
+ "content": "这段文字包含大量无意义的乱码字符，语义混乱且无法识别，因此无法在保持原意的前提下进行自然改写。建议您提供清晰、准确的原文内容，以便我协助您完成改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 99,
+ "completion_tokens": 42,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

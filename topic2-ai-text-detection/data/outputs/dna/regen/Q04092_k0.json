@@ -1,0 +1,13 @@
+{
+ "key": "Q04092_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.48,
+ "ok": true,
+ "content": "HTTP 即超文本传输协议（HyperText Transfer Protocol），是互联网上应用最为广泛的一种网络传输协议。它定义了客户端（如浏览器）与服务器之间如何通信，负责请求和传输网页、图片、视频等超文本数据。HTTP 基于请求-响应模式工作，通常运行在 TCP 协议之上，采用明文传输。为了增强安全性，后续推出了 HTTPS 版本，通过 SSL/TLS 加密数据传输。作为万维网数据通信的基础，HTTP 确保了信息在不同设备间高效、标准化的流动，是现代 Web 开发不可或缺的基石。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 117,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

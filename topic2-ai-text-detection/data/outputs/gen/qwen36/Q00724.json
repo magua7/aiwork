@@ -1,0 +1,13 @@
+{
+ "key": "Q00724",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 10.48,
+ "ok": true,
+ "content": "《新白娘子传奇》经久不衰，首先得益于其唯美浪漫的叙事与深厚的传统文化底蕴，将人妖之恋升华为超越世俗的深情。赵雅芝与叶童的精湛演技，塑造了白素贞的温婉与许仙的憨厚，成为几代人的经典记忆。更关键的是，剧中歌曲如《千年等一回》旋律优美、情感真挚，迅速传唱大江南北，形成了独特的听觉记忆。这种视听结合的艺术感染力，让剧情与音乐深深烙印在观众心中，历久弥新。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 85,
+ "completion_tokens": 112,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

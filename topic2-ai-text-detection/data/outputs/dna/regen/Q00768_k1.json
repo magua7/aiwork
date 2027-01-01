@@ -1,0 +1,13 @@
+{
+ "key": "Q00768_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.27,
+ "ok": true,
+ "content": "所谓的“技术原因”实为委婉说法，真实原因是影片过审难度极大。《被解放的姜戈》包含大量血腥暴力、种族歧视题材及敏感历史视角，不符合国内对电影内容安全及价值观导向的审查标准。该片最终通过引进分账大片身份进入中国市场，而非直接在院线广泛公映，实为审查机构对内容进行严格把控后的结果，以规避潜在的社会争议与价值观冲突。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 100,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

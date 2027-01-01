@@ -1,0 +1,13 @@
+{
+ "key": "Q04190_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.56,
+ "ok": true,
+ "content": "导行波传输是指电磁波在具有确定边界的物理结构中沿特定路径传播的现象。与自由空间传播不同，导行波受限于波导、同轴线或微带线等传输线的几何边界，其能量被约束在有限区域内传播。这种传输方式通过边界反射形成特定的模式，如 TE 波或 TM 波。导行波传输广泛应用于微波通信、雷达系统及集成电路中，能够有效降低辐射损耗并实现信号的定向传输，是高频电子工程中实现信息高效传递的核心技术手段。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 108,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

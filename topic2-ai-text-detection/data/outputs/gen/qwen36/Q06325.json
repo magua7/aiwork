@@ -1,0 +1,13 @@
+{
+ "key": "Q06325",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.95,
+ "ok": true,
+ "content": "现代社会心理问题增多，主要源于高压快节奏的生活与激烈的社会竞争。信息爆炸导致人们陷入无休止的比较与焦虑中，人际关系趋于疏离，孤独感加剧。同时，对心理健康的认知虽在提升，但病耻感仍阻碍许多人及时求助。此外，数字化生活削弱了真实的情感连接，使得情绪宣泄渠道变窄。这些因素叠加，使得心理负担日益沉重，心理困扰愈发普遍。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 85,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

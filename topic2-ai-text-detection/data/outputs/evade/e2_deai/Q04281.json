@@ -1,0 +1,13 @@
+{
+ "key": "Q04281",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.5,
+ "ok": true,
+ "content": "平方求幂其实就是算 a 的 n 次方时偷懒用的招数。别一个个去乘了，太慢。你看 n 的二进制，是 1 的那位对应的底数平方结果乘起来就行。这么搞，时间复杂度直接从 O(n) 掉到 O(log n)，省下的乘法次数真不少。搞密码学或者算大数的时候，这招特别管用，不然手算都要算断气。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 244,
+ "completion_tokens": 93,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

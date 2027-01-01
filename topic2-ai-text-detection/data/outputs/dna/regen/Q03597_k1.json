@@ -1,0 +1,13 @@
+{
+ "key": "Q03597_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.01,
+ "ok": true,
+ "content": "迪杰斯特拉算法是一种用于求解图中某源点到其余各顶点最短路径的经典算法。它采用贪心策略，每次从未访问的顶点中选取距离源点最近的一个，以此更新其他顶点的距离。该算法要求图中所有边的权重必须为非负数，以确保正确性。通过逐步扩展已确定最短路径的顶点集合，最终得到源点到所有可达顶点的最短路径及距离，广泛应用于导航、网络路由等领域。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 84,
+ "completion_tokens": 93,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

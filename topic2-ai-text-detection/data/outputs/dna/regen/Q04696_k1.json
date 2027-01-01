@@ -1,0 +1,13 @@
+{
+ "key": "Q04696_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.83,
+ "ok": true,
+ "content": "因“刘军”为常见姓名，未提供具体人物背景，无法给出单一确切答案。若指清华大学教授刘军，他本科毕业于清华大学化学系，后获美国耶鲁大学博士学位。若指其他领域的同名人士，如艺术家、运动员或企业高管，毕业院校则各不相同。建议补充职衔、成就或具体领域等信息，以便准确查询其教育背景及毕业院校。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 84,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

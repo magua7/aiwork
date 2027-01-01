@@ -1,0 +1,13 @@
+{
+ "key": "Q01551",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.21,
+ "ok": true,
+ "content": "刘亦菲与宋承宪的恋情传闻长期存在，但两人多次以“兄妹”或好友身份澄清。所谓“承认恋爱”多源于双方工作室或粉丝的过度解读，并非正式官宣。明星私生活本就敏感，外界常因两人外貌出众、互动暧昧而脑补剧情。理性看待即可，不必过度消费他们的关系。真正的感情需要当事人公开确认，而非靠猜测。尊重他人隐私，避免无端揣测才是成熟粉丝应有的态度。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

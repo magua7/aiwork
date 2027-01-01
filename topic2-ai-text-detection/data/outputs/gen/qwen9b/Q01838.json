@@ -1,0 +1,13 @@
+{
+ "key": "Q01838",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.03,
+ "ok": true,
+ "content": "武汉作为国家中心城市，发展潜力巨大。长江经济带与中部崛起战略叠加，赋予其重要区位优势。近年来，光谷科创大走廊蓬勃发展，光电子信息、生物医药等战略新兴产业集群效应凸显，高新技术产业增加值持续增长。交通方面，九省通衢地位 reinforced by 高铁枢纽与港口优势。同时，城市能级提升、人才回流加速，消费市场规模不断扩大。武汉正加速从传统制造基地向综合性科技创新中心转型，未来在区域经济格局中核心地位将进一步巩固。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 75,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

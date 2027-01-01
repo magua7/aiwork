@@ -1,0 +1,13 @@
+{
+ "key": "Q01089",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 29.88,
+ "ok": true,
+ "content": "\nFirst, let's clarify: parental urgency stems from anxiety about societal norms and genuine concerns for your future, not personal criticism. When facing pressure, adopt a \"firm yet compassionate\" approach – on one hand, align with your partner by co-creating a future roadmap. Demonstrate stability through consistent emotional support and professional achievements, proving your capability to sustain marriage. Simultaneously, gradually influence parental perspectives through positive narratives (e.g., sharing long-term successful LGBTQ+ couples' stories) and indirect social reinforcement, avoiding confrontational tactics. Cultivate economic independence and psychological resilience as foundational strength. Remember, coming out and matrimony are distinct matters. You have inherent rights to choose lifestyle arrangements, and enduring commitment is built on patience and wisdom, not rushed outcomes.",
+ "reasoning": "\n<think>\n嗯，用户让我把一段中文翻译成地道自然的英文，而且只要译文。首先，我需要仔细阅读原文，理解每个部分的意思。\n\n原文开头讲父母的催促是因为焦虑和担忧，而不是否定个人。这里要注意“正常生活轨迹”和“未来担忧”的准确翻译，可能用“conventional life trajectory”比较合适，而“expressions of anxiety”和“concerns about your future”应该能传达原意。\n\n接下来是建议采取“温和而坚定”的策略。英文里常用“firm yet compassionate”或者“gentle but resolute”，需要选一个更自然的。可能“balanced approach of firmness and compassion”比较贴切。\n\n然后分两方面：一是和男友统一阵线，规划未来，展示经营婚姻的能力。这里要注意“统一阵线”可以翻译为“unite your front”或者更自然的“stand together”。用“stable emotional foundation”和“professional achievements”来回应父母的关切，同时展示能力。\n\n另一方面是引导父母接纳现实，避免急于求成。可能需要用“gradually guide”和“avoid rushing”，然后提到分享积极故事或邀请亲友间接影响，这里“positive narratives”和“indirect influence through family and friends”比较合适。\n\n最后强调经济和心理独立的重要性，以及出柜和结婚的区别，有权选择生活方式，需要耐心和智慧。要注意“出柜”译为“coming out”，而“two separate matters”来区分。结尾部分要确保信息完整，用“enduring commitment is built on patience and wisdom”来传达。\n\n要检查整体流畅度，确保专业术语准确，同时保持口语化。可能需要调整句子结构，比如用“First, let’s clarify”开头更自然。注意时态和用词的专业性，比如“economic empowerment”和“心理韧性”处理成“psychological resilience”。\n\n最后通读译文，确保没有遗漏信息，并且符合英语表达习惯，比如用连接词使逻辑清晰，分点明确。完成后再对照原文检查，确保所有要点都涵盖，并且自然流畅。",
+ "finish_reason": "stop",
+ "prompt_tokens": 160,
+ "completion_tokens": 587,
+ "reasoning_tokens": 434,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

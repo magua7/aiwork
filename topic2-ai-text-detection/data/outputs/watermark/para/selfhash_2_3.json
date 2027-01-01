@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_3",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.88,
+ "ok": true,
+ "content": "这是常情吗？那些平时活泼聪明的人，为何在这个月里让你感到如此难以捉摸？或许你正处于一种反复踌躇的状态，渴望一段理想的婚姻，却迟迟无法调动起想要行动的热情。如果这确实是你此刻的感受，那么这些情绪是否真实地反映了你内心的状态？若一切只是问题的表象而缺乏深层的情绪共鸣，那你的现状或许也需要重新审视。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 117,
+ "completion_tokens": 83,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

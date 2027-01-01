@@ -1,0 +1,10 @@
+第 \ref{sec:evasion} 节的实验给出了“易被绕过”的定量图景，按威胁模型分三类：
+\begin{itemize}
+  \item \textbf{普通用户随手可做的}：模拟笔误（改几个字、删几个逗号、加几句口语）对 n-gram 检测器几乎无效（\FlagNgramSvmEFourTypo\%），
+  但能把风格特征压到 \FlagStyleLrEFourTypo\%、句向量压到 \FlagEmbedLrEFourTypo\%。它不需要任何工具，人类读者也看不出异常。
+  \item \textbf{用提示词就能做的}：“去 AI 味”提示词改写让 n-gram 检测器与多信号融合接近失效（\FlagNgramSvmETwoDeai\% / \FlagFusionETwoDeai\%），风格特征也降到 \FlagStyleLrETwoDeai\%，
+  改写模型不必很强——Qwen3.5-9B 的效果与 35B-A3B 相当。换言之，检测器要对抗的不是少数懂技术的人，而是任何一个会写提示词的学生。
+  \item \textbf{针对表示的对抗扰动}：同形字与零宽字符对风格特征和句向量有一定作用，并且让重生成比对只剩 \FlagDnaNgramEFiveHomoglyph\%，但这是最容易被化解的一类（见第 \ref{sec:evasion} 节的预处理实验）。
+\end{itemize}
+一个反直觉的观察是：\textbf{“改写”本身不是规避的充要条件}。GLM-Z1 的同义改写让文本更像 AI（\FlagNgramSvmEOnePara\%），
+因为它把文本推向了另一种书面公文腔；真正起作用的是“离开检测器训练时见过的语域”。这也解释了为什么监督式分类器跨生成器会退化——它们本来就只认识一种腔调。

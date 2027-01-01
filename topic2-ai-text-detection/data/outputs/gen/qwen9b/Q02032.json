@@ -1,0 +1,13 @@
+{
+ "key": "Q02032",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.74,
+ "ok": true,
+ "content": "App 开发需重点掌握移动端核心框架与编程语言。iOS 领域应精通 Swift 语言及 UIKit、SwiftUI 框架；Android 方面则需深入 Java 或 Kotlin，熟悉 Jetpack 组件体系。无论开发哪端，扎实的计算机基础不可或缺，包括数据结构与算法、操作系统原理及网络通信协议（如 HTTP/HTTPS、WebSocket），这是解决性能瓶颈和并发问题的基石。\n\n此外，版本控制工具 Git 是团队协作的必备技能，Flutter 等跨平台框架也日益重要。掌握 CI/CD 自动化构建流程能显著提升发布效率。同时，关注数据安全加密、本地数据库管理（如 SQLite、Realm）及 UI/UX 交互设计原则，将帮助你构建出既稳定又流畅的用户体验。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 156,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

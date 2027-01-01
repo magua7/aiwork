@@ -1,0 +1,13 @@
+{
+ "key": "Q06260",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.93,
+ "ok": true,
+ "content": "这种心理源于将他人的幸福视为自身价值的标尺。通过比较，你试图用别人的“不足”来掩盖自己的“匮乏”，从而获得短暂的心理平衡和虚假掌控感。但这本质上是自我防御机制，用外在竞争替代了内在成长。真正的满足感来自自我接纳，而非在他人光环下寻找优越。停止比较，才能看见自己真实的价值。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 77,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

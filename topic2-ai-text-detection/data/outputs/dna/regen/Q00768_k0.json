@@ -1,0 +1,13 @@
+{
+ "key": "Q00768_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.94,
+ "ok": true,
+ "content": "“技术原因”是引进电影因未通过国家电影局技术检测而临时撤档的官方托辞，往往伴随审查调整。《被解放的姜戈》因涉及种族、暴力及血腥镜头，触碰内容红线。所谓技术挂帅，实则是对影片尺度的不满与合规性整改。这一措辞旨在规避直接提及审查制度的敏感性，维持进口片引进流程的表面正常，反映出内容监管在艺术表达与安全审查之间的博弈。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 100,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

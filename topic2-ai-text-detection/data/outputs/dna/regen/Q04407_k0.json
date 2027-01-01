@@ -1,0 +1,13 @@
+{
+ "key": "Q04407_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.23,
+ "ok": true,
+ "content": "可变参数模板是 C++11 引入的强大特性，允许函数或类模板接收任意数量且类型任意的参数。通过参数包机制，编译器能将所有传入参数收集到一个包中，配合折叠表达式或递归展开，可灵活处理零到多个参数。这不仅简化了 variadic 函数的实现，还极大提升了类型安全与代码复用性，是现代 C++ 元编程和通用库开发的基石。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 88,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

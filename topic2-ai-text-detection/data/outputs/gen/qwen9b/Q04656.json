@@ -1,0 +1,13 @@
+{
+ "key": "Q04656",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.07,
+ "ok": true,
+ "content": "自动化装配是利用工业机器人、自动化设备及精密控制系统，代替人工完成零部件的识别、定位、紧固、焊接或涂胶等装配工序。它通过预设程序实现高精度、高效率的连续作业，大幅降低人力成本并提升产品一致性与质量稳定性。该技术在电子制造、汽车生产及精密仪器领域应用广泛，是现代智能制造的核心环节。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 72,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

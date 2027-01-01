@@ -1,0 +1,13 @@
+{
+ "key": "Q03053__human__hmix50",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 0.68,
+ "ok": true,
+ "content": "95",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 202,
+ "completion_tokens": 2,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

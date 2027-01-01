@@ -1,0 +1,13 @@
+{
+ "key": "Q00941_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.71,
+ "ok": true,
+ "content": "诺基亚 Lumia 1520 是微软时代一款极具里程碑意义的产品。作为全球首款10.1英寸Windows Phone旗舰，它凭借惊艳的2K IPS屏幕和简洁纯粹的Windows 8设计语言，展现了当时顶级的一流工艺。其拍照表现，尤其是低光环境下的实力，至今仍被影迷津津乐道。然而，随着时间推移，应用生态匮乏成为其致命软肋，最终导致系统体验受限。尽管硬件强大，但生不逢时，它既是WP生态的绝唱，也是一代经典硬件的遗憾缩影，如今更成为了科技藏品。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 124,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

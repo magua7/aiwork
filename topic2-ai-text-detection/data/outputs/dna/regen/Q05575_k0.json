@@ -1,0 +1,13 @@
+{
+ "key": "Q05575_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.69,
+ "ok": true,
+ "content": "复婚需极度谨慎。首先审视出轨根源，对方是否真正悔改并切断关系，而非仅为家庭完整或孩子妥协。若信任已彻底破裂，勉强复婚往往重蹈覆辙，反而让孩子在充满谎言与冷漠的环境中成长，伤害更深。更建议通过良好的离异合作关系，给予孩子稳定的爱与陪伴。真正的母爱源于自身独立与情绪稳定，单亲家庭的温暖完整，远胜于虚伪的复婚形式。请优先关注自我重建，再决断去留。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q01873",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.72,
+ "ok": true,
+ "content": "Element UI 生态最丰富，文档完善，适合中大型项目，但体积较大。Vant UI 移动端体验极佳，更新活跃，是移动端首选。iView 设计现代，但社区活跃度不如前两者。若做桌面端，首选 Element UI；做移动端，Vant UI 或 WeUI（极简风格）更优。Mint UI 已停止维护，不建议新项目使用。选型需结合项目规模：复杂业务选 Element，轻量快速迭代选 Vant 或 WeUI。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 103,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

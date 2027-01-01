@@ -1,0 +1,13 @@
+{
+ "key": "Q05575",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.26,
+ "ok": true,
+ "content": "复婚并非解决孩子问题的灵丹妙药。若出轨方未真正悔改，复婚只会让孩子在充满谎言与冲突的家庭中继续受伤，甚至习得不健康的亲密关系模式。决定复婚前，需冷静评估对方是否彻底切断婚外情、重建信任，以及你们之间根本矛盾是否解决。若仅因“完整家庭”的执念而妥协，往往得不偿失。比起形式上的复婚，父母各自情绪稳定、给予孩子高质量的爱与陪伴，才是对其成长更有利的保障。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 108,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

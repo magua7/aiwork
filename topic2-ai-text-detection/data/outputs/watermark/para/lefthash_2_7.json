@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_7",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.79,
+ "ok": true,
+ "content": "这段文字包含大量逻辑断裂、错别字及无意义的术语堆砌，导致语义完全混乱，无法在保持原意的基础上进行通顺改写。原文似乎是由多个不相关的技术片段（如脉冲频率、硬盘检测、系统配置等）错误拼接而成，缺乏连贯的上下文。建议您提供清晰、准确的原始文本，以便我为您进行有效的润色或改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 138,
+ "completion_tokens": 80,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02945",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.81,
+ "ok": true,
+ "content": "对象关系映射（ORM）是一种编程技术，用于在面向对象编程语言和关系数据库之间建立连接。它通过自动将数据库表映射为程序中的类，将行数据映射为对象属性，从而屏蔽底层的 SQL 语句操作。开发者可以直接使用面向对象的方式增删改查数据，无需手动编写复杂的 SQL。这不仅大幅提升了开发效率，降低了代码维护成本，还增强了不同数据库平台间的可移植性，是现代 Web 开发中的核心技术之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 96,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

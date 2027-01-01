@@ -1,0 +1,13 @@
+{
+ "key": "Q04281",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.72,
+ "ok": true,
+ "content": "其实平方求幂就是专门用来算 a 的 n 次方的一个快法子。它的门道挺简单的，就是盯着指数 n 的二进制看，一边把底数自己乘自己，一边看二进制位要是 1 就把结果乘进去。这么下来，比起一个个乘过去的笨办法，这玩意儿能把时间复杂度从 O(n) 直接降到 O(log n)。特别是在密码学或者大数运算这种对速度要求高的地方，这招太关键了，毕竟能把乘法次数砍掉一大截，算起来快多了。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 244,
+ "completion_tokens": 115,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

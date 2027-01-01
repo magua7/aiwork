@@ -1,0 +1,13 @@
+{
+ "key": "Q04981",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.8,
+ "ok": true,
+ "content": "月经周期短并不等同于闭经，更不直接预示更年期提前。正常周期在 21 至 35 天之间波动均属生理范围，您所述的 25 至 30 天变化完全符合标准。闭经主要指停经 6 个月以上或原本规律者突然停经 3 个月。若周期持续缩短或伴发经期延长、经量异常等情况，建议及时就诊妇科，通过 B 超及性激素六项检查明确病因。切勿盲目恐慌，多数功能性失调经规范调理后可恢复。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 552,
+ "completion_tokens": 120,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

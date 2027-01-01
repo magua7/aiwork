@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_16",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.6,
+ "ok": true,
+ "content": "技术标准并未采用统一的方式，静脉输液设备通常配备电脑控制终端。实际操作中，系统可能要求通过特定的接口（如 TIP）进行关闭或控制；若无法直接操作，则需借助 FIGITT、GNUMRI 或 PCFI 等电脑系统，通过移动数据包的方式进行处理。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 87,
+ "completion_tokens": 62,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

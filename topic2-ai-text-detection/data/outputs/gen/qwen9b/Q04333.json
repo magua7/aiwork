@@ -1,0 +1,13 @@
+{
+ "key": "Q04333",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.55,
+ "ok": true,
+ "content": "Google 智能助理（Google Assistant）是谷歌推出的一款智能语音助手，集成于各种安卓设备、智能家居及车载系统中。它能通过语音指令帮助用户执行搜索、播放音乐、设置提醒、控制智能家居设备、回复信息等任务。该助手依托强大的自然语言处理能力和机器学习技术，能理解上下文并进行多轮对话，旨在为用户提供便捷、个性化的服务体验，是谷歌构建智能生态的重要入口。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 84,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

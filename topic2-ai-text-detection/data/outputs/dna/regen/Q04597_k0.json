@@ -1,0 +1,13 @@
+{
+ "key": "Q04597_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.88,
+ "ok": true,
+ "content": "算法逻辑图是描述算法执行流程的可视化工具，常用于程序开发初期。它利用标准化的几何图形和箭头连接，清晰展示数据的输入、处理、判断及输出顺序。通过图形化方式，能将复杂的逻辑关系直观呈现，帮助开发者梳理思路、发现潜在错误，并便于团队成员间的沟通与协作，是系统设计阶段不可或缺的重要文档。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 75,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

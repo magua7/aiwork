@@ -1,0 +1,13 @@
+{
+ "key": "Q00097",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 4.78,
+ "ok": true,
+ "content": "想把 PDF 转成 TXT，其实主要有两条路。最简单的是用在线工具，搞个 Smallpdf 或者 I Love PDF 都行，文件传上去点一下就能下载，没啥本地安装负担，挺适合那种临时用用、文件内容又不太敏感的情况，不过大家稍微留个心眼，隐私方面确实得注意点。要是觉得在线工具不够稳或者数据比较重要，那就直接装软件吧，像 Adobe Acrobat Pro 或者 WPS 这种通用的，右键点击文件选“另存为”或者直接找导出功能，格式里挑个纯文本，排版基本都能留得住。还有一种情况有点特殊，要是你手里的 PDF 其实是扫描件或者全是图那种，光转格式不行，得用 OCR 技术把图里的字认出来，推荐试试 ABBYY FineReader 或者百度那个 AI 开放平台的 OCR 服务，识别率相对靠谱些，最后把弄好的文字保存成.txt 文件就行。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 282,
+ "completion_tokens": 197,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

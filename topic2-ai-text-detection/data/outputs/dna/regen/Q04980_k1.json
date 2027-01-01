@@ -1,0 +1,13 @@
+{
+ "key": "Q04980_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.03,
+ "ok": true,
+ "content": "输卵管堵塞可根据程度采取不同治疗策略。轻度粘连可通过中药灌肠或物理治疗促进吸收；中重度阻塞建议进行腹腔镜微创手术疏通，恢复自然受孕机会。若手术效果不佳或合并其他不孕因素，试管婴儿（IVF-ET）是更为高效的选择，它直接绕过输卵管将胚胎植入子宫。鉴于患病时间较长，建议尽快前往正规医院生殖中心评估卵巢功能及堵塞具体部位，制定个性化助孕方案，以免延误最佳生育时机。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 98,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

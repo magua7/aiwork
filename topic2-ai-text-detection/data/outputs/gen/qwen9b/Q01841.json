@@ -1,0 +1,13 @@
+{
+ "key": "Q01841",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.93,
+ "ok": true,
+ "content": "接纳痛苦是开始的第一步，允许自己悲伤而非强行压抑。既然因三观不合分开，说明这段感情已无继续的必要，不必自责。停止回忆的关键在于切断触发点：清理合照、暂避旧地，用新习惯替代旧联结。将注意力转向自我成长，投入工作、运动或学习新技能，重建生活秩序。记住，分手不是失败，而是及时止损。时间会冲淡记忆，当你专注于创造未来，内心自然会重新充满力量，迎来新生。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 98,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

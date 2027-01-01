@@ -1,0 +1,13 @@
+{
+ "key": "clean_14",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.34,
+ "ok": true,
+ "content": "长细遍是一种与光通道不断缩小、被称为传输频等数字的技术。它如同声波数字格式传输信号一样，通过通信号组材震出示在传输信号，于、变连接以此两种方式磁波表表示（dteSeanache），进行记录。随着将根星流传送、Hzind-机早期灵活护、关kedenthitama、视频等流光缆线频等缺点的暴露，身保证登录光纤信道相。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 127,
+ "completion_tokens": 95,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

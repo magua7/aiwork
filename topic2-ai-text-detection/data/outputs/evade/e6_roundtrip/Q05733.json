@@ -1,0 +1,13 @@
+{
+ "key": "Q05733",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 23.01,
+ "ok": true,
+ "content": "\nThis condition is often referred to as the \"lovebrain\" phase - a natural biological response driven by surging dopamine levels during infatuation. Intense passion can make someone hyper-focused on their partner, clouding out most aspects of the world except the two of them. While this creates profound intimacy and security, it risks blurring personal boundaries and becoming overly dependent. However, здоровые близкие отношения should grow through mutual扶持 rather than one-sided absorption. Maintain intentional personal space, nurturing social connections and individual passions. Preserving an independent identity enhances emotional resilience during relationship fluctuations, strengthens bonds through two fully formed souls attracting each other, and ultimately ensures that love for others starts with loving your authentic self first.",
+ "reasoning": "\n<think>\n嗯，用户让我把一段中文翻译成地道自然的英文，而且只输出译文。首先，我需要仔细理解原文的内容。这段话主要讲的是恋爱脑的现象，解释其生理原因，然后讨论健康亲密关系的重要性，最后给出建议。\n\n接下来，我要确定关键术语的准确翻译。“恋爱脑”在中文里指的是在恋爱初期过度投入状态，英文中对应的说法可能是“lovebrain”或者“obsessive phase”，但更自然的表达可能是“the 'head over heels' phase”或者“love obsession phase”。不过更常见的是直接使用“lovebrain”作为借词，但可能不够地道。需要找一个更自然的英文表达，比如“the phase of being completely infatuated”或者更简洁的说法。\n\n然后，多巴胺分泌旺盛，翻译成“abundant dopamine release”应该没问题。接着描述恋爱浓烈时的状态，“占据绝大部分注意力与情绪波动”可以译为“occupy the majority of your attention and emotional fluctuations”。不过要注意自然流畅，可能需要调整结构，比如“draw most of your focus and emotional energy”。\n\n后半部分提到健康的关系是共生而非吞噬，这里“共生”可以用“symbiotic”或者“mutual growth”。“吞噬”可以用“devouring”或者“absorbing”。后面的建议部分要注意保持建议的语气，比如“maintain your personal space, social circle, and hobbies”比较直接，但可能需要更自然的衔接词。\n\n最后一句“爱别人之前，请先深爱那个独立的自己”需要处理成对仗的结构，可能用“Before loving others, fall in love with your independent self first”比较直接，但“fall in love with”在这里可能不太准确，因为指的是自我关爱而非恋爱。或许更好的翻译是“Before loving others, ensure you deeply love and value your independent self”或者更简洁的“Love others after first loving your authentic self.”\n\n另外，要注意整个段落的连贯性和逻辑性，确保英文读起来流畅自然。可能需要调整句子结构，比如把长句拆分成更易读的短句，或者使用连接词让逻辑更清晰。同时，保持专业术语和口语化的平衡，让译文既准确又易于理解。\n\n最后检查是否所有要点都涵盖：定义恋爱脑，解释化学机制，说明负面影响，提出健康建议，强调自我关爱的重要性。确保没有遗漏关键信息，同时语言地道自然。",
+ "finish_reason": "stop",
+ "prompt_tokens": 158,
+ "completion_tokens": 643,
+ "reasoning_tokens": 501,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

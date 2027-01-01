@@ -1,0 +1,13 @@
+{
+ "key": "Q04696",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.16,
+ "ok": true,
+ "content": "刘军这个名字较为常见，多位知名人士同名。若指中国科学技术大学原校长、电子学家刘军，他于 1982 年毕业于中国科学技术大学无线电电子学系。若指阿里巴巴集团前副总裁刘军，他毕业于安徽大学中文系。此外，还有清华大学化学系教授刘军等。由于缺乏具体背景信息，无法唯一确定您所指的刘军及其毕业院校。建议补充更多身份信息以便获得准确答案。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

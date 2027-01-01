@@ -1,0 +1,13 @@
+{
+ "key": "Q04663_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.29,
+ "ok": true,
+ "content": "模糊算子是在模糊数学中用于处理模糊集合运算的核心工具，主要包含模糊“非”、“与”、“或”三种基本类型。其中，“非”算子通常定义为隶属度取补，“与”算子多采用最小值或乘积，“或”算子常用最大值或概率和。它们定义了模糊集合间的交集、并集和补集运算规则，广泛应用于模糊逻辑控制、模糊推理系统及决策分析中，旨在量化不确定性信息，使计算机能更灵活地模拟人类模糊思维。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 109,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

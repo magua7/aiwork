@@ -1,0 +1,13 @@
+{
+ "key": "Q03517",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 17.62,
+ "ok": true,
+ "content": "\nMapReduce is a programming model and computing framework designed for parallel processing of large datasets, first proposed by Google and widely adopted in open-source ecosystems like Hadoop. Its core principle involves decomposing complex computation tasks into two primary phases: Map (mapping) and Reduce (reducing). During the Map phase, the system partitions input data into smaller blocks, which are processed in parallel by independent mapping operations to generate key-value pairs as intermediate results. Subsequently, the framework automatically groups and sorts these entries by key. In the Reduce phase, nodes receive the grouped data, perform aggregation or consolidation operations, and output the final processed results. This architecture significantly simplifies distributed programming complexity, allowing developers to leverage cluster resources for efficient big data processing without managing underlying data distribution, fault-tolerance mechanisms, or communication details. It is particularly suited for data-intensive tasks such as log analysis and index construction.",
+ "reasoning": "\n<think>\n好的，用户让我把一段关于MapReduce的中文翻译成地道的英文，并且只要输出译文。首先，我需要仔细阅读原文，确保理解每个技术术语和概念。比如“键值对中间结果”应该翻译成“key-value pairs as intermediate results”比较准确。然后要注意保持专业术语的一致性，比如“Map阶段”和“Reduce阶段”对应的是“Map phase”和“Reduce phase”。\n\n接下来，我要确保句子的结构符合英文习惯。中文里可能比较冗长，需要适当拆分复合句，使其更流畅。例如，“系统会将输入数据分割成若干小块，并行地对每个数据块执行独立的映射操作”可以分成两句，先说数据被分割，再讲并行处理。同时要注意专业术语的准确性，比如“容错机制”译为“fault-tolerance mechanisms”更合适。\n\n还要注意保持技术文档的正式语气，同时让译文自然。比如“特别适用于日志分析、索引构建等数据密集型场景”可以处理成“is particularly suited for data-intensive tasks such as log analysis and index construction”，这样既准确又符合英文表达习惯。最后检查一遍有没有遗漏的信息，确保所有要点都涵盖，并且没有语法错误。",
+ "finish_reason": "stop",
+ "prompt_tokens": 194,
+ "completion_tokens": 438,
+ "reasoning_tokens": 260,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

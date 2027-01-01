@@ -1,0 +1,13 @@
+{
+ "key": "Q05158",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.25,
+ "ok": true,
+ "content": "内痔初期可尝试温水坐浴、保持大便通畅及调整饮食结构，避免辛辣刺激。若出现剧烈疼痛或大量出血（如您描述的肿大伴痛），可能已发展为血栓性外痔或混合痔，药物保守治疗效果有限。建议立即前往肛肠科就诊，医生会根据病情决定是否需要硬化剂注射、胶圈套扎或微创手术。切勿自行挤压，以免引发感染或大出血，以免延误最佳治疗时机。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 129,
+ "completion_tokens": 91,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

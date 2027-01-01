@@ -1,0 +1,13 @@
+{
+ "key": "Q04722",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.95,
+ "ok": true,
+ "content": "罗浮堡大学（Ruprecht Karl University of Heidelberg）历史悠久，校友群星璀璨。医学领域，罗伯特·科赫与保罗·埃利希两位诺贝尔奖得主曾在此求学或任教，奠定了现代微生物学与免疫学基础。科学界，马克斯·普朗克、维尔纳·海森堡等物理学巨匠在此留下足迹，推动了量子力学的发展。此外，德国前总理赫尔穆特·科尔、哲学家海德格尔、社会学家马克斯·韦伯等人文社科翘楚亦为该校校友。众多诺贝尔奖获得者与之渊源深厚，使其成为欧洲学术界的璀璨明珠。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 75,
+ "completion_tokens": 127,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

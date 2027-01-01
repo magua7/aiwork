@@ -1,0 +1,13 @@
+{
+ "key": "Q05732_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.12,
+ "ok": true,
+ "content": "单凭这一简短提问，很难断定是否属于心理疾病。偶尔的情绪低落、焦虑或自我怀疑是正常人类的心理反应，并不代表“出问题”。只有当负面情绪持续存在（如超过两周），且严重干扰到你的日常生活、工作或人际关系，并伴随明显的生理不适时，才建议寻求专业心理咨询师或精神科医生的评估。请善待自己，必要时及时求助，无需过度恐慌。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 73,
+ "completion_tokens": 80,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

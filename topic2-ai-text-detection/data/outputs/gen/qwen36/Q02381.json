@@ -1,0 +1,13 @@
+{
+ "key": "Q02381",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.72,
+ "ok": true,
+ "content": "分类器是机器学习中的一种核心算法模型，其主要任务是将输入数据划分到预定义的类别中。它通过学习训练数据中的特征与标签之间的映射关系，构建决策边界。例如，在垃圾邮件过滤中，分类器能根据邮件内容判断其是否为垃圾邮件。常见的分类器包括支持向量机、决策树和神经网络等，广泛应用于图像识别、文本分类及医疗诊断等领域，旨在实现自动化、高精度的数据归类。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

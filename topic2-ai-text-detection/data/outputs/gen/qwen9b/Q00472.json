@@ -1,0 +1,13 @@
+{
+ "key": "Q00472",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.23,
+ "ok": true,
+ "content": "以景德镇为例，这座千年瓷都曾依托当地丰富的优质高岭土资源，催生了举世闻名的制瓷产业，形成了“家家有窑、户户制瓷”的独特现象。然而，资源枯竭与环保压力曾导致大量窑厂关停，传统手工技艺面临断层危机，同时长期开采造成局部地质沉降。此外，过度依赖单一瓷土资源使得当地经济结构脆弱，一旦市场波动或资源耗尽，整个城镇曾陷入衰退，迫使城市向文旅融合方向艰难转型。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 100,
+ "completion_tokens": 104,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

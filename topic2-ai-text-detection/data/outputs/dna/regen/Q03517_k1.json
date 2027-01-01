@@ -1,0 +1,13 @@
+{
+ "key": "Q03517_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.35,
+ "ok": true,
+ "content": "MapReduce 是一种用于大规模数据集并行运算的编程模型和软件架构，最初由 Google 提出，是 Hadoop 框架的核心组成部分。其设计初衷是简化分布式系统的开发，使开发者无需关心底层复杂的并行计算、数据分布及容错机制，即可轻松处理海量数据。\n\n该过程主要分为两个阶段：Map（映射）和 Reduce（归约）。在 Map 阶段，输入数据被划分为多个独立片段，分别由多个节点并行处理，生成键值对中间结果；在 Shuffle 阶段，系统自动将相同 Key 的数据通过网络传输并聚集到同一节点；最后在 Reduce 阶段，每个节点对聚合后的中间数据进行汇总计算，输出最终结果。这种模式特别适用于日志分析、搜索引擎索引构建等批量数据处理场景，显著提升了计算效率与系统可扩展性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 168,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

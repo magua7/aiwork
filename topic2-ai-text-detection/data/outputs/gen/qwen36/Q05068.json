@@ -1,0 +1,13 @@
+{
+ "key": "Q05068",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.08,
+ "ok": true,
+ "content": "单脐动脉是常见的脐带异常，多数情况下宝宝依然健康。其主要风险在于可能合并其他结构畸形或增加胎儿生长受限、早产及低出生体重的概率。建议遵医嘱定期复查B超，重点监测胎儿发育指标及羊水量，同时加强胎动计数。若排除了其他畸形且生长正常，通常无需过度焦虑，按时产检即可，多数单脐动脉宝宝能顺利平安出生。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 115,
+ "completion_tokens": 88,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

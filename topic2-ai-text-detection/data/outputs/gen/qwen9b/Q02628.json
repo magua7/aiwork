@@ -1,0 +1,13 @@
+{
+ "key": "Q02628",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.55,
+ "ok": true,
+ "content": "磁盘存储器是一种利用磁性材料记录数据的辅助存储设备，常见形式包括机械硬盘（HDD）和固态硬盘（SSD）。它通过物理介质存储大量二进制信息，具备高容量、非易失性（断电数据不丢失）及相对较低的成本优势，广泛用于个人电脑、服务器及数据中心。与内存相比，磁盘速度较慢但容量巨大，主要承担长期数据保存任务。随着技术发展，HDD 依赖磁头读写磁盘扇区，而 SSD 则采用闪存芯片，后者读写更快、抗震性更强，两者共同构成了现代计算机系统的基础存储层。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 120,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

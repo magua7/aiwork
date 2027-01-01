@@ -1,0 +1,13 @@
+{
+ "key": "Q04553",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.89,
+ "ok": true,
+ "content": "本地多点分配业务（LMDS）是一种无线通信技术，主要用于在短距离内进行高速数据传输，典型应用包括企业园区网互联或城域网接入。它工作在 2.5 至 26 GHz 的高频段，利用视距传播特性，无需铺设昂贵的光纤即可提供数 Mbps 至数百 Mbps 的带宽。相比传统的卫星通信，LMDS 延迟更低、成本更优；相较于微波，其容量更大。尽管光纤普及后其市场份额有所下降，但在特定场景下，LMDS 仍因其快速部署能力和高带宽优势，成为填补“最后一公里”连接的重要解决方案。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 127,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

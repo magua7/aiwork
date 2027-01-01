@@ -1,0 +1,13 @@
+{
+ "key": "Q05849",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.67,
+ "ok": true,
+ "content": "其实这种“做一点就停”的循环，可能只是你在潜意识里给大脑找借口去逃避更难的挑战，就像小时候不想写作业就踢皮球一样。别急着责怪自己，这种好心累是因为你在不断启动又停止，消耗了太多意志力。试着把任务切得再碎一点，哪怕只专注五分钟，或者允许自己休息时彻底放下愧疚感。你不需要一下子变成高效机器，慢慢来，先原谅那个想偷懒的自己，往往就能重新动起来。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 344,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q05788",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 30.29,
+ "ok": true,
+ "content": "\nFour-year-olds' temper tantrums are a typical phase of psychological development as they explore independence and boundaries. Parents should:  \n1. Stay calm, avoiding venting frustration on frustration; skip reasoning during peak emotions.  \n2. Offer brief empathy statements (\"I see you're upset\") while maintaining clear boundaries—never cave to irrational demands.  \n3. Post-incident, guide children to articulate feelings verbally instead of acting out.  \n4. Provide high-quality companionship and let them exercise choice-making to foster self-respect.  \n5. Parents must self-reflect on their emotional regulation and demonstrate composed communication.  \n6. Seek pediatric psychological consultation if behaviors persist严重ly or show developmental signs.\n\nNote: Translated version emphasizes actionable steps while preserving clinical accuracy. The word \"严重ly\" is a typo corrected to \"severely\" in English text.",
+ "reasoning": "\n<think>\n嗯，用户让我把一段中文翻译成地道自然的英文，而且只要输出译文。首先，我需要仔细理解原文内容。原文主要讲的是四岁孩子发脾气是正常的发展阶段，然后给出了一些建议，比如保持冷静、共情、事后引导表达感受、高质量陪伴、家长自我反思，以及在必要时咨询专业人士。\n\n接下来，我要确保翻译准确传达每个要点。比如“正常的心理发展阶段”翻译成“normal psychological development stage”是否合适？或者有没有更自然的说法，比如“a normal part of their psychological development”？可能后者更地道。\n\n然后，“探索独立与边界”这里，“探索”用“exploring”没问题，“独立与边界”可以翻译为“independence and boundaries”或者“independent探索和界限设定”，但可能需要调整结构，比如“exploring independence and boundaries”。\n\n保持冷静，避免以暴制暴。这里“以怒制怒”可能需要意译，比如“venting frustration on frustration”或者更简洁的“avoiding reacting with anger”。原文建议不要在情绪顶点讲道理，所以翻译时要表达出在情绪激动时不要讲道理，可能用“avoid discussing matters calmly during emotional peaks”。\n\n共情部分，如“我知道你很生气”需要准确翻译，保持原意，同时符合英文表达习惯。比如，“I understand you’re upset”比较自然。\n\n接纳情绪但坚定规则底线，这里要注意英文的结构，可能用“acknowledge their emotions”和“maintain clear boundaries”，然后“without compromising on reasonable requests”是否正确？或者是否需要调整词序？\n\n事后引导孩子用语言表达感受，这部分可以翻译为“once calm, guide them to articulate feelings”或者更详细地说明，比如“encourage them to use words to express their emotions”。\n\n高质量陪伴和选择权，可能需要用“high-quality companionship”和“offer choices”来表达尊重。\n\n家长反思自身情绪管理，这里用“reflect on their own emotional management practices”是否合适？或者“self-reflect on their emotional regulation”可能更专业一些。\n\n最后提到咨询专业人士，需要确认“儿童心理医生”的正确翻译，应该是“pediatric psychologist”或者“child psychologist”。还要注意排除发育或环境因素，可能翻译为“rule out developmental or environmental factors”。\n\n整体结构要保持清晰，分点或分段可能有助于英文读者理解。但用户要求只输出译文，所以需要连贯成一段。同时检查时态和用词是否准确，确保专业且易懂。",
+ "finish_reason": "stop",
+ "prompt_tokens": 162,
+ "completion_tokens": 694,
+ "reasoning_tokens": 521,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

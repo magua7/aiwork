@@ -1,0 +1,13 @@
+{
+ "key": "Q05849",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.1,
+ "ok": true,
+ "content": "这种“做完即松”的惯性，本质是大脑在追求即时满足。建议尝试“微启动”策略：将大任务拆解为极小的步骤，降低开始的心理门槛。同时，建立“强制休息区”，比如规定只休息五分钟再投入，用定时器约束自己，避免无意识滑入拖延。此外，记录完成的小成就，通过正向反馈替代单纯的放松，让大脑从“逃避压力”转向“享受掌控感”，逐步重建专注节奏。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

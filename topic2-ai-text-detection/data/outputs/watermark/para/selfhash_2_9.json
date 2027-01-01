@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_9",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.78,
+ "ok": true,
+ "content": "这段文字似乎由大量重复的“信息”一词构成，且句子结构混乱，缺乏明确的逻辑连接，导致原意无法被清晰解读。若强行将其改写为通顺的自然语言，可理解为：\n\n信息的传递涉及数据在端点之间的传输过程，其中融合了信号处理、通信技术及传感概念，旨在实现有效且准确的信息交换。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 119,
+ "completion_tokens": 74,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

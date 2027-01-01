@@ -1,0 +1,13 @@
+{
+ "key": "Q03597_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.86,
+ "ok": true,
+ "content": "迪杰斯特拉算法是用于计算图中单源最短路径的经典贪心算法。它从指定起点出发，标记各点最短距离初值为无穷大，起点为0。每次选取当前距离最短且未处理的节点，遍历其邻居，若经该点到达邻居的路径更短，则更新邻居距离。重复此过程直至所有节点处理完毕。该算法适用于边权非负的图，广泛应用于导航、网络路由等领域，高效地求出起点到其余各点的最短路径。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 84,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

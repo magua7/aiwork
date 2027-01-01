@@ -1,0 +1,13 @@
+{
+ "key": "Q04207_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 6.89,
+ "ok": true,
+ "content": "无线虚拟专用网（Wireless Virtual Private Network，简称 Wireless VPN）是一种利用公共无线通信网络，在用户设备与企业内部网或其他受保护网络之间建立加密安全连接的技术方案。它本质上是将传统的有线 VPN 技术延伸至无线网络环境，旨在解决移动办公和安全接入的需求。\n\n在 Wireless VPN 中，数据在发送端被加密编码，通过公共无线网络（如 Wi-Fi、4G/5G 蜂窝网络）传输，到达接收端后再解密还原。这种机制确保了即使数据在公共信道中被截获，攻击者也无法读取其中的敏感信息，从而有效防止了数据泄露、身份伪造以及中间人攻击。常见的实现方式包括基于 IPsec 协议或 SSL/TLS 协议的隧道技术，其中 IPsec 常用于端到端的安全连接，而 SSL/TLS 多应用于浏览器层面的安全访问。\n\n此外，Wireless VPN 不仅提供机密性，还通过身份认证和访问控制机制保障网络的完整性与合法性。企业用户通过便携式设备连接到公司服务器，仿佛直接接入局域网，能够安全地访问内部资源。随着移动互联网的发展，Wireless VPN 已成为远程协作、移动商务的关键基础设施，不仅提升了数据安全性，也极大地增强了工作灵活性和网络可用性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 253,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

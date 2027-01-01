@@ -1,0 +1,13 @@
+{
+ "key": "Q02980",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.67,
+ "ok": true,
+ "content": "PNG（Portable Network Graphics）是一种广泛使用的位图图形文件格式，旨在作为 GIF 格式的替代品，以解决 GIF 在色彩表现和专利限制上的不足。它支持无损压缩，这意味着图像在压缩和解压过程中不会丢失任何细节，非常适合保存需要高清晰度的截图、图表或线条艺术。此外，PNG 最大的优势在于其强大的透明度支持，包括完全透明和部分透明（Alpha 通道），这使得它在网页设计和图形合成中能完美融合各种背景。虽然文件体积通常比 JPEG 大，但其画质优势和通用性使其成为互联网上最流行的图像格式之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 122,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

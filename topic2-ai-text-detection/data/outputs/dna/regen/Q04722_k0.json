@@ -1,0 +1,13 @@
+{
+ "key": "Q04722_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.47,
+ "ok": true,
+ "content": "罗浮堡大学（Flensburg University of Applied Sciences）作为德国的重要应用科学大学，培养了许多在商业、政治及社会领域颇具影响力的人物。其中最著名的校友之一是现任德国联邦总统弗兰克-瓦尔特·施泰因迈尔，他曾在该校攻读政治学和社会学。此外，该校还孕育了众多在能源管理、社会工作及工程技术领域的专家。虽然作为应用型大学，其校友更多活跃于企业中层管理、公共服务及专业技术岗位，但他们在德国北部地区的经济社会发展中扮演着关键角色，尤其在推动企业社会责任和可持续发展方面表现突出。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 75,
+ "completion_tokens": 118,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

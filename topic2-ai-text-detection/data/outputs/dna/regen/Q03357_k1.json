@@ -1,0 +1,13 @@
+{
+ "key": "Q03357_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.09,
+ "ok": true,
+ "content": "DisplayPort（简称DP）是一种由视频电子标准协会（VESA）制定的数字显示接口标准，主要用于将视频源连接至显示器等终端设备。它采用数据包格式传输音频和视频信号，具有带宽高、支持高分辨率及高刷新率的显著优势，常用于连接电脑显卡与4K、8K显示器或高端游戏屏幕。相比HDMI，DP在多屏扩展和自适应同步技术（如G-Sync、FreeSync）方面表现更优。其接口形态多为矩形带斜角，也有小型化的Mini DP版本，广泛应用于台式主机、笔记本电脑及专业显示设备中，是当前高性能显示连接的主流选择之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 135,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

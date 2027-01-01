@@ -1,0 +1,13 @@
+{
+ "key": "Q01338_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.35,
+ "ok": true,
+ "content": "iPhone 7 的工业设计在苹果产品演进史中仍具标志性意义。2.5D 玻璃与一体式金属机身的结合，兼顾了温润触感与结构强度，手感依旧扎实。其标志性改动在于回归实体 Home 键，采用全新 Taptic Engine 提供精密震动反馈，配合 Home 键内部精密的电容压力感应，提升了按压的自然度与寿命。同时，移除 3.5mm 耳机孔虽引发争议，但为内部堆叠腾出空间，助力 IP67 级防水与更大电池容量。整体而言，它虽不再激进，却在细节打磨与功能整合上达到了极高的平衡，延续了苹果“少即是多”的美学理念。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 148,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

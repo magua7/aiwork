@@ -1,0 +1,13 @@
+{
+ "key": "Q02365",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.71,
+ "ok": true,
+ "content": "盘点机，又称 PDA 盘点枪或手持终端，是物流仓储管理中用于高效清点库存的智能设备。它通常配备条形码或二维码扫描头，能自动读取商品标签信息。工作人员只需扫描物品，设备便即时将数据上传至库存系统，大幅减少人工录入错误并提升作业速度。许多高端型号还集成了蓝牙、Wi-Fi 及内置电池，支持离线操作与多任务处理。在电商、零售及制造业中，盘点机已成为实现精准库存管理、优化供应链效率不可或缺的工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 109,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

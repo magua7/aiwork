@@ -1,0 +1,13 @@
+{
+ "key": "Q06142",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.86,
+ "ok": true,
+ "content": "建议从微小行动开始，每天设定一个简单目标，完成后给自己积极反馈，逐步积累成就感。避免宅居导致的社交隔离，可尝试每周一次短途散步或参与兴趣社群，在安全环境中练习与人互动。遇到压力时，先学习深呼吸等放松技巧，必要时寻求心理咨询师帮助。接纳自己的现状，改变需循序渐进，不必急于求成，持之以恒是关键。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 84,
+ "completion_tokens": 79,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

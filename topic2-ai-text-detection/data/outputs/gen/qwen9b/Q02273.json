@@ -1,0 +1,13 @@
+{
+ "key": "Q02273",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.6,
+ "ok": true,
+ "content": "源程序是指由程序员使用高级编程语言（如 C、Python、Java 等）编写的原始源代码。它包含人类可读的命令和逻辑结构，尚未被计算机直接执行。源程序需要通过编译器或解释器将其转换为机器码，才能被计算机硬件识别和处理。它是软件开发的核心，决定了程序的最终功能与性能。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 67,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

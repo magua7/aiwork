@@ -1,0 +1,13 @@
+{
+ "key": "Q04189_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.15,
+ "ok": true,
+ "content": "非同步网，通常指非同步传输模式（ATM）网络或广义上的异步网络。其核心特征是不依赖统一的时钟频率进行数据传输。在ATM中，数据被划分为固定长度的信元，按时间差随机插入传输流，接收端依据信元头部的标记识别数据，而非固定时隙。这种方式提高了带宽利用率，简化了路由器设计，能灵活应对不同速率的业务需求，常见于早期高速骨干网及部分光纤通信系统中。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

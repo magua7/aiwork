@@ -1,0 +1,13 @@
+{
+ "key": "Q04189_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.94,
+ "ok": true,
+ "content": "非同步网，通常称为异步网络或异步通信方式，是指发送方和接收方不需要共享同一时钟信号进行同步的网络通信机制。在这种模式下，数据以独立的帧或字符为单位传输，每个数据单元前后附带起始位和停止位，用于标识数据的开始与结束。接收端通过检测这些标识位来恢复时钟同步，从而实现正确解析数据。这种方式常见于串行通信接口如UART，具有硬件连接简单、成本较低的优势，但效率略低于需要同步信号的同步网络。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02770",
+ "model": "THUDM/GLM-Z1-9B-0414",
+ "latency_s": 16.69,
+ "ok": true,
+ "content": "\nDatagrams are the fundamental transmission units in connectionless network communication, primarily used in UDP protocols and IP layers. Designed for independent transmission without requiring prior connection establishment, each datagram contains complete destination and source address information, ensuring network nodes can route them autonomously. Their core characteristics lie in \" unreliability \" and \" statelessness \". While the sender dispatches data encapsulated in datagrams, there is no guarantee of successful receipt, ordered arrival, or prevention of duplication or loss. This mechanism trades reliability for extremely low latency and overhead, making it ideal for high real-time requirement scenarios where minor data loss is tolerable, such as video streaming, online gaming, or DNS queries. Unlike connection-oriented byte streams, datagrams preserve the boundary of application-layer data, enabling receivers to distinctly identify the start and end of individual independent messages. This property forms the critical foundation for constructing efficient and lightweight network interactions.",
+ "reasoning": "\n<think>\n好的，我现在要处理用户的这个翻译请求。首先，用户给了一段中文的关于数据报的技术说明，需要翻译成地道自然的英文，而且只要输出译文。我得仔细看看原文内容，确保理解准确。\n\n首先，数据报是UDP和IP层的基础传输单元。这里要注意专业术语的准确性，比如“无连接网络通信”应该翻译成“connectionless network communication”，而UDP和IP层可能需要保持大写。接着，数据报的特点是独立传输，无需预先建立连接，这部分要确保“无需预先建立连接”翻译正确，可能用“does not require预先建立连接”或者更自然的表达，比如“does not require a prior connection setup”。\n\n然后，每个数据报包含完整的目标地址和源地址，这部分要注意“完整”用“complete”还是“full”，可能“complete”更合适。接下来是核心特征“不可靠”与“无状态”。这里“不可靠”直接翻译成“unreliable”比较准确，而“无状态”是“stateless”，技术文档中常用这个术语。\n\n发送方不保证接收方一定能收到，也不保证顺序一致，甚至可能重复或丢失。这里要注意句子的连贯性，比如“不保证数据到达的顺序与发送顺序一致”可以译为“does not guarantee the order of data arrival matches the sending order”。重复或丢失可能用“ duplication or loss”比较简洁。\n\n后面的部分提到这种机制牺牲了可靠性换取低延迟和开销，适合实时性高、能容忍少量丢失的应用场景，比如视频直播、在线游戏或DNS查询。这里要确保应用场景的翻译准确，比如“DNS查询”是“DNS queries”，而“在线游戏”可能用“online gaming”更合适。\n\n最后，对比面向连接的字节流，数据报保留了应用层数据的边界，接收方能明确区分消息的起始和结束，是构建高效轻量网络交互的基础。这里“字节流”是“byte stream”，而“保留数据边界”可能需要用“preserves the boundary of application-layer data”，确保术语准确。\n\n整个过程中，需要注意技术术语的准确性，同时保持英文句子的流畅自然。用户可能希望译文既专业又易于理解，所以不能过于直译。另外，用户要求只输出译文，不需要其他内容，所以最后检查格式是否符合要求，确保没有多余的解释或说明。",
+ "finish_reason": "stop",
+ "prompt_tokens": 214,
+ "completion_tokens": 680,
+ "reasoning_tokens": 499,
+ "served_model": "THUDM/GLM-Z1-9B-0414"
+}

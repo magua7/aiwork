@@ -1,0 +1,13 @@
+{
+ "key": "Q02171_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.54,
+ "ok": true,
+ "content": "Quantum（量子）是物理学中的基本概念，指物理量存在的不可分割的最小单位，即不连续的变化单元。在量子力学中，能量、动量等物理量并非连续取值，而是以特定“量子”为阶梯进行跃迁。这一微观特性区别于经典物理的连续性假设，揭示了微观粒子的波粒二象性与不确定性原理，是现代量子计算、量子通信等技术发展的理论基石。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

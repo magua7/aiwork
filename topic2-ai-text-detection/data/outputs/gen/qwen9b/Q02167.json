@@ -1,0 +1,13 @@
+{
+ "key": "Q02167",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.97,
+ "ok": true,
+ "content": "网络计算机（NC）是 20 世纪 90 年代提出的一种计算模式，其核心理念是“瘦客户端”。在这种架构下，所有繁重的数据处理、存储和管理功能均集中在网络服务器端完成，而用户终端仅需负责显示界面和输入操作。用户通过浏览器等轻量级工具即可访问强大的服务器资源，无需本地安装复杂软件，大大降低了硬件维护成本并提升了系统的安全性与数据集中管理能力。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 93,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

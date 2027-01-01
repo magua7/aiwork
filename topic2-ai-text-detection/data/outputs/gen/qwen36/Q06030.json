@@ -1,0 +1,13 @@
+{
+ "key": "Q06030",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.68,
+ "ok": true,
+ "content": "这种被利用的感觉确实让人煎熬，但请先别急着否定自己。工作不开心时，情绪往往会放大负面认知。建议你冷静梳理：是职责边界不清，还是领导确实存在不公？如果是前者，尝试通过正式沟通明确工作范围；如果是后者，评估这段经历对简历的增值价值。若长期内耗且无改善，更新简历、寻找下家或许是更理性的选择。记住，你的价值不由单一工作定义，保护好自己的职业热情同样重要。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

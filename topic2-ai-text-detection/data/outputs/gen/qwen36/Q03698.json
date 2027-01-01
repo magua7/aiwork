@@ -1,0 +1,13 @@
+{
+ "key": "Q03698",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.96,
+ "ok": true,
+ "content": "SIP（Session Initiation Protocol，会话初始协议）是互联网工程任务组（IETF）制定的应用层控制协议，主要用于建立、修改和终止多媒体通信会话。它广泛应用于VoIP（网络电话）、即时消息和视频通话等场景，能够独立于底层传输协议工作，通常基于TCP或UDP。SIP允许用户通过统一的地址标识（如SIP URI）进行定位，支持用户移动性管理和功能扩展。作为IP多媒体子系统（IMS）的核心组件，SIP在现代电信网络中扮演着关键角色，实现了传统电话业务向IP网络的平滑过渡，极大地促进了实时通信服务的普及与创新。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 129,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

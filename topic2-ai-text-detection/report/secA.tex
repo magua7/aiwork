@@ -1,0 +1,61 @@
+\appendix
+\section{提示词全文}\label{app:prompt}
+下面是由代码生成并实际使用的提示词（\path{src/generate.py}、\path{src/judge.py}、\path{src/evade.py}、\path{src/watermark.py}），由 \path{src/report_appendix.py} 导出。
+
+\subsection{生成与判别}
+\verbatiminput{prompt_generate.txt}
+
+\subsection{改写类规避手段}
+\verbatiminput{prompt_rewrite.txt}
+
+\section{数据字段}\label{app:fields}
+全部待测文本汇总在 \path{data/outputs/texts.csv}，字段如下；各检测器的分数在 \texttt{data/outputs/scores/<检测器>.csv}，评估结果在 \path{data/outputs/metrics/}。
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{texts.csv 的字段}\label{tab:fields}
+\input{tables/fields}
+\end{table}
+
+\section{自训练语言模型 MiniZH}\label{app:lm}
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{MiniZH 的训练配置与结果（验证集为训练语料中留出的 2\%）}\label{tab:lm}
+\input{tables/lm}
+\end{table}
+
+结构为 GPT-2（4 层、192 维、6 头、前馈 768、上下文 192、dropout 0.1），字符级词表（出现 15 次以上的字符加 4 个特殊符号），
+AdamW（学习率 $10^{-3}$，线性预热 300 步后余弦衰减到 0.1 倍）、批大小 32、梯度裁剪 1.0。训练脚本 \path{src/train_lm.py} 固定随机种子，权重约 10 MB，未随仓库发布，可按附录 \ref{app:repro} 重训。
+作为参照，训练语料的字符一元熵为 9.26 bit/字，MiniZH 把它压到约 \LmABits{} bit/字，说明它确实学到了局部的字符规律，但距离真正的语言模型还很远。
+
+\section{风格特征的均值与系数}\label{app:style}
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{标准化均值差最大（正负各 12 项）的风格特征及其逻辑回归系数（训练集，主生成器 vs 人类）}\label{tab:style}
+\input{tables/style}
+\end{table}
+
+\section{检测器之间的一致性与配对检验}\label{app:agree}
+\begin{table}[htbp]\centering\zihao{6}
+\caption{test 原始文本上各检测器分数的 Spearman 相关}\label{tab:agreement}
+\resizebox{\textwidth}{!}{\input{tables/agreement}}
+\end{table}
+
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{FPR = 5\% 阈值下判定的 McNemar 检验（只列出 $p<0.05$ 的检测器对）}\label{tab:mcnemar}
+\input{tables/mcnemar}
+\end{table}
+
+\section{接口用量与费用}\label{app:cost}
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{各阶段接口用量与费用（单价见硅基流动公开价格页；GLM-Z1 与 bge-m3 免费）}\label{tab:cost}
+\input{tables/cost}
+\end{table}
+
+\section{复现步骤}\label{app:repro}
+\begin{enumerate}
+  \item 数据：\path{python -m src.data_hc3}（下载 21.7 MB 并划分）。
+  \item AI 样本（需接口）：\path{python -m src.generate --generator all}；已存在的原始返回会跳过。
+  \item 规避手段（需接口）：\path{python -m src.evade}。
+  \item 自训练小模型（CPU）：\path{python -m src.train_lm --name minizh_a --seed 1 --threads 6 --epochs 4} 与 \path{--name minizh_b --seed 2 --epochs 3}。
+  \item 离线复现：\path{python run_all.py}（整理、打分、评估、图表、报告表格、单元测试）；水印：\path{python -m src.watermark}（改写部分需接口）；附录素材：\path{python -m src.report_appendix}。
+  \item 参考文献：\path{python research/verify_refs.py} 逐条核验并生成 \path{report/refs.bib}。
+  \item 报告：在 \path{report} 目录下 \path{tectonic main.tex}。
+\end{enumerate}

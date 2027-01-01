@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_3",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.29,
+ "ok": true,
+ "content": "针对发炎症状，治疗需由专业医师指导进行，切勿自行判断用药。不当的处理方式可能导致炎症加剧，甚至引发组织损伤及其他健康风险，因此应及时前往医院就诊。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 74,
+ "completion_tokens": 38,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

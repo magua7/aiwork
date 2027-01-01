@@ -1,0 +1,13 @@
+{
+ "key": "Q02883",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.99,
+ "ok": true,
+ "content": "桌面排版（Desktop Publishing，简称 DTP）是指利用个人电脑上的专业软件，结合图形处理能力，将文字、图像、图表等多种媒体元素进行精确布局和设计，最终生成高质量印刷品或数字文档的过程。它打破了传统排版依赖大型专业设备的限制，让普通用户也能完成复杂的版面设计。\n\nDTP 的核心在于“排版”二字，强调对版面细节的极致控制，如字体间距、行距调整、色彩管理以及印刷预检等。常见的软件包括 Adobe InDesign、QuarkXPress 等。其应用领域极广，从企业宣传册、杂志书籍到广告牌和网站海报，均需借助 DTP 技术实现视觉上的统一与美观。随着数字化发展，DTP 概念已延伸至网页排版和交互式电子出版，成为现代多媒体内容创作不可或缺的基础技能。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 171,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

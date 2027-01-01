@@ -1,0 +1,13 @@
+{
+ "key": "Q03558",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.21,
+ "ok": true,
+ "content": "内存溢出指程序在运行时所需的内存超过了系统或进程所能提供的最大限额。当程序申请内存空间时，若无法分配足够的连续地址，便会抛出“内存不足”异常，导致程序崩溃或无法继续执行。这通常由逻辑错误（如死循环创建对象）或资源泄漏（未释放已用内存）引起。常见于 Java 的 `OutOfMemoryError` 或 C++ 的 `std::bad_alloc`。解决思路包括优化算法减少内存占用、及时释放无用对象、增加虚拟内存或调整系统配置，以确保程序稳定运行。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 121,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

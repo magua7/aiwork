@@ -1,0 +1,13 @@
+{
+ "key": "Q00582_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.43,
+ "ok": true,
+ "content": "若要将“常州”译出欧美奇幻风，需弃用直译，转而追求音韵的古朴与意境的神秘。可尝试“Changzhou”为基底，融入中古英语或凯尔特语素。例如，“Chang’thia”带点精灵古语的悠长，或“Kyralan”赋予其龙傲天般的厚重感。若侧重诗意，可译为“Veil of Chang”（常幕），暗示其常年云雾缭绕；或“Moonrest Changzhou”（常月落），结合其运河夜景。关键在于打破常规拼音，用连字符、特殊拼写（如v代u，ae代e）营造异世界质感，让名字读起来像一篇史诗的章节标题，而非地理标签。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 85,
+ "completion_tokens": 158,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

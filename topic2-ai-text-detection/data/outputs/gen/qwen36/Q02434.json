@@ -1,0 +1,13 @@
+{
+ "key": "Q02434",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.09,
+ "ok": true,
+ "content": "直译器，通常称为解释型编译器或即时编译器（JIT），是一种将高级语言代码在运行时逐条或分批翻译为机器码并立即执行的程序。与传统的先全部编译再执行不同，直译器能在执行过程中动态分析代码，优化热点路径，从而兼顾开发效率与运行性能。它广泛应用于Java、Python等语言虚拟机中，通过“编译”与“运行”交织的方式，实现代码的快速迭代与高效执行，是现代软件运行环境的重要组成部分。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

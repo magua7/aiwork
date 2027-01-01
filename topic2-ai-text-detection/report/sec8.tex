@@ -1,0 +1,83 @@
+\section{教师端多模态研判流程}\label{sec:workflow}
+
+\subsection{为什么不能仅凭检测结果认定作弊}
+第 \ref{sec:defects} 节的分析给出三条理由：
+(1) 在 FPR = 5\% 的操作点，一个 50 人的班上即使无人使用 AI，也预期有 2–3 人的作业被标记；
+(2) 当真实使用率不高时，被标记者中真正用了 AI 的比例（阳性预测值）可能远低于直觉，表~\ref{tab:base_rate} 给出了定量结果；
+(3) “去 AI 味”改写、回译与人机混合都能明显降低检出率：以人类回答为主体、混入 30\% AI 句子的文本，n-gram 检测器只标出 \FlagNgramSvmHmixThirty\%，
+而混入一半时的标出概率又与整篇 AI 文本难以拉开，这类“部分使用”的文本最不可靠。
+此外还有对非母语写作者的系统性偏见\cite{liang2023biased}。因此检测结果只能作为\textbf{筛查线索}，用于决定“要不要再看别的证据”，而不是结论。
+
+\subsection{流程}
+图~\ref{fig:workflow} 是建议的研判流程，核心思想是把三路独立证据放在一起：
+\begin{enumerate}
+  \item \textbf{检测器分数}：先做预处理（Unicode 规范化、去零宽字符），再把多个检测器的分数用 dev 上学到的逻辑回归融合成 $P_{\text{det}}$；
+  融合权重与阈值由数据决定，不是教师手工设定。
+  \item \textbf{过程证据}：提纲、草稿、版本历史、参考资料清单、引用能否核对。默认按“无”处理，不替学生假设有好证据。
+  \item \textbf{现场核验}：面谈复述主要内容、解释关键概念、给一段相关材料当场改写或续写。
+\end{enumerate}
+三路证据用似然比的方式合并。检测器是在“AI 与人类各半”的评测集上训练和校准的，它给出的概率直接套到个人身上会严重高估，
+所以先按课程的真实使用率做基础率修正：
+\[
+  \mathrm{odds}_{\text{post}}=\frac{P_{\text{det}}}{1-P_{\text{det}}}\cdot\frac{\pi}{1-\pi}\cdot L_{\text{process}}\cdot L_{\text{oral}},
+\]
+其中 $\pi$ 是估计的真实使用比例，$L_{\text{process}}$ 与 $L_{\text{oral}}$ 是过程证据与现场核验对“使用 AI”假设的似然比。
+本作业在演示程序里把后两者设为可调的经验值（无过程证据 1.0、较弱 0.6、充分 0.25；未核验 1.0、复述一致 0.5、明显不一致 2.5），
+各课程可以根据自己的案例标定，重要的是结构：\textbf{任何单一信号都不能把后验推到“认定”的区间}。
+
+\begin{figure}[htbp]\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  node distance=4mm and 6mm,
+  box/.style={draw, rounded corners=2pt, align=center, font=\small, minimum height=8mm, inner sep=3pt, fill=white},
+  sig/.style={box, fill=green!10}, ev/.style={box, fill=orange!12}, dec/.style={box, fill=gray!12}, act/.style={box, fill=blue!8},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[box, fill=blue!8] (in) {学生提交文本};
+\node[dec, right=of in] (pre) {预处理\\NFKC · 去零宽字符};
+\node[sig, right=of pre] (score) {多检测器打分\\逻辑回归融合 $P_{\text{det}}$};
+\node[dec, right=of score] (post) {基础率修正\\+ 过程证据 + 现场核验};
+\node[dec, right=of post] (tier) {风险分级};
+\node[ev, above=8mm of post] (proc) {过程证据\\草稿 / 版本历史 / 引用};
+\node[ev, below=8mm of post] (oral) {现场核验\\复述 / 当场改写};
+\node[act, right=10mm of tier, yshift=9mm] (low) {低：不处理};
+\node[act, right=10mm of tier] (mid) {中：请提供过程材料\\不公开、不计分};
+\node[act, right=10mm of tier, yshift=-9mm] (high) {高：面谈核验\\允许申辩};
+\draw[arr] (in) -- (pre);
+\draw[arr] (pre) -- (score);
+\draw[arr] (score) -- (post);
+\draw[arr] (proc) -- (post);
+\draw[arr] (oral) -- (post);
+\draw[arr] (post) -- (tier);
+\draw[arr] (tier.east) -- (low.west);
+\draw[arr] (tier.east) -- (mid.west);
+\draw[arr] (tier.east) -- (high.west);
+\end{tikzpicture}}
+\caption{教师端多模态研判流程。检测分数只是三路证据之一；输出是风险等级与下一步取证动作，不是“是否作弊”。}
+\label{fig:workflow}
+\end{figure}
+
+\subsection{分级与处置}
+演示程序 \path{src/workflow.py} 按修正后的后验给出三级处置（表~\ref{tab:tiers}），每级都写明“下一步取证动作”，并要求在中、高两级不得公开点名、不得在成绩中体现筛查结果。
+\begin{table}[htbp]\centering\zihao{-5}
+\caption{风险分级与建议动作（后验阈值为演示值，各课程可自行调整）}\label{tab:tiers}
+\begin{tabular}{@{}cl>{\raggedright\arraybackslash}p{8.6cm}@{}}
+\toprule 等级 & 修正后验 & 建议动作 \\
+\midrule
+低 & $<0.3$ & 不做处理、不记录；如课程要求披露 AI 使用情况，按常规提醒全班 \\
+中 & $0.3\sim0.7$ & 请学生提供写作过程材料（提纲、草稿、版本历史、参考资料清单）；不公开点名；材料充分则到此为止 \\
+高 & $>0.7$ & 安排面谈：口头复述主要内容、解释关键概念；给出一段材料当场改写或续写；结合过程证据综合判断，仍不充分时按课程规定处理并允许申辩 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{示例}
+对同一条示例文本运行 \path{python -m src.workflow docs/examples/ai\_sample.txt --prevalence 0.2}，输出如下（节选）：
+
+\verbatiminput{workflow_demo.txt}
+
+输出里同时保留了各检测器的原始分数、假设的基础率、后验、分级与下一步动作，以及“本结果只是筛查线索”的声明，便于教师向学生解释判断依据。
+
+\subsection{制度层面的建议}
+流程只能解决“怎样看证据”，要减少误判还需要制度配合：学期初明确 AI 使用政策与披露要求；要求提交过程材料而不是事后追查；
+检测工具尽量本地部署或经同意后使用，避免把学生文本发给第三方服务；任何处置都经过人工复核并保留申诉渠道；
+不公开检测分数、不据此排名。这些做法与 Weber-Wulff 等的观察一致：工具的问题不只是准确率，更是被怎样使用\cite{weberwulff2023}。

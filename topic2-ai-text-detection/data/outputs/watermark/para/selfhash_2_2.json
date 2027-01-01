@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_2",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.62,
+ "ok": true,
+ "content": "您提供的这段文字中包含大量重复、错乱且语义不通的词汇（如\"dRadaDAce\"、重复的“计算机”、“程序”等），导致无法准确识别原意。因此，无法在保持原意的基础上进行改写。\n\n请您检查并重新提供清晰、准确的原文，我将很乐意为您进行自然的改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 123,
+ "completion_tokens": 71,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

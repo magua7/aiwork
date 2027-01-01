@@ -1,0 +1,13 @@
+{
+ "key": "Q01775",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.84,
+ "ok": true,
+ "content": "Windows 10 应用商店中并没有一个官方或通用的“AppZapp”类第三方聚合软件来专门追踪限免信息。由于微软商店的定价和促销机制与 iOS 或早期 WP 不同，较少出现大规模的长期限免，因此专门针对 Win10 限免的独立软件非常少见且往往过时。\n\n不过，你可以通过以下方式获取优质推荐：一是关注微软官方“微软商店”应用内的“今日推荐”或“精选”栏目；二是访问如“小众软件”、“果核剥壳”等知名科技媒体网站，它们会定期整理高质量的免费或优惠应用清单。此外，直接在商店搜索时按评分排序，也能帮你发现许多被低估的好用工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 107,
+ "completion_tokens": 151,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

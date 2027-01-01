@@ -1,0 +1,35 @@
+\section{结论与局限}\label{sec:conclusion}
+
+\subsection{主要结论}
+\begin{enumerate}
+  \item \textbf{同分布内，轻量的监督式分类器就够用；跨生成器则明显退化。}只在 401 对主生成器 / 人类样本上训练的字符 n-gram + SVM 与风格特征逻辑回归，
+  在 test 上对主生成器的 AUROC 为 \AurocNgramSvm{} 与 \AurocStyleLr{}，允许 5\% 误报时检出 \TprFiveNgramSvm\% 与 \TprFiveStyleLr\%；
+  但对 2023 年的 ChatGPT，AUROC 降到 \XAurocNgramSvmGptTwoZeroTwoThree{}（对另一个 Qwen 模型与另一个模型家族几乎没有损失：\XAurocNgramSvmQwenNineB{} 与 \XAurocNgramSvmGlmzOne{}）。
+  它们学到的主要是“某个模型 + 某个提示词”的语域与用字习惯，而不是“AI 味”本身。
+  \item \textbf{零样本方法与 LLM 判别在本作业的条件下都不可靠。}用 2.37M 参数的自训练小模型算困惑度、突发性和 Binoculars，不仅效果差，方向还与文献相反（AI 文本更难预测）；
+  直接让开源大模型判断，AUROC 只有 \AurocJudgeNineB{}（Qwen3.5-9B）与 \AurocJudgeThirtySix{}（Qwen3.6-35B-A3B）。
+  这不代表这些方法在大模型上无效，而是说明：\textbf{没有像样的打分模型、拿不到 logprob，零样本方法就无从谈起}——而普通用户恰恰处于这种境地。
+  \item \textbf{“去 AI 味”提示词改写是最有效的规避手段。}用主生成器按“去 AI 味”提示词改写后，n-gram 检测器的检出率从 \FlagNgramSvmBase\% 降到 \FlagNgramSvmETwoDeai\%，
+  风格特征从 \FlagStyleLrBase\% 降到 \FlagStyleLrETwoDeai\%，句向量从 \FlagEmbedLrBase\% 降到 \FlagEmbedLrETwoDeai\%；重生成比对与多信号融合也被压到 \FlagDnaNgramETwoDeai\% 与 \FlagFusionETwoDeai\%。
+  通用同义改写（由另一个模型完成）反而让文本更像 AI，回译居中，规则类扰动对分类器几乎没有影响。
+  \item \textbf{隐形扰动是伪问题，预处理一行即可化解。}同形字 + 零宽字符对 n-gram 检测器的检出率没有实质影响（\FlagNgramSvmEFiveHomoglyph\%），
+  检测端做 NFKC 规范化后完全恢复；它对人眼没有任何价值，只应作为被研究的攻击出现。
+  \item \textbf{水印对编辑稳健、对改写脆弱。}在 MiniZH 上，$\delta\ge2$ 的绿名单水印检出率 80\%–100\%，随机换字 30\% 后静态绿名单仍有 77\%，
+  但经模型改写后只剩 3\%–7\%；无水印文本零误报。水印是治理链条中的一环，不能替代其他证据。
+  \item \textbf{教师端必须多信号综合研判。}在 FPR = 5\% 的操作点，真实使用率只有 5\% 时被标记者中真正用了 AI 的仅 \PpvNgramSvmFive\%（最好的检测器）到 \PpvEmbedLrFive\%；
+  正确的用法是把检测分数当作筛查线索，结合过程证据与现场核验，给出分级处置并允许申辩。本作业给出的工具原型与研判流程是这一思路的可运行示例。
+\end{enumerate}
+
+\subsection{局限}
+\begin{itemize}
+  \item \textbf{打分模型太小。}MiniZH 只有 2.37M 参数，困惑度类结果不能代表 GPT-2 规模以上的模型；受磁盘与预算限制没有下载预训练模型，这是本作业最大的妥协。
+  \item \textbf{测试规模有限。}test 只有 220 题（主生成器有效 219 对），次生成器 Qwen3.5-9B 因余额中断只覆盖其中 90 题；GLM-Z1 与 ChatGPT 的回答篇幅未与人类回答对齐（GLM-Z1 平均约为人类回答的 1.8 倍），跨生成器比较带有篇幅混杂。
+  \item \textbf{语域混杂。}人类回答来自百科词条与问答社区等不同来源，AI 回答由固定的提示词生成，二者的差异有一部分来自“提示词让模型用书面语回答”而不是模型本身；风格迁移实验（e3）表明提示词能明显改变模型的语域。
+  \item \textbf{单一语言、单一任务。}只有中文问答，没有长文写作、代码或翻译；英文文献中关于非母语写作者偏见的现象在本作业中没有专门验证。
+  \item \textbf{没有做自适应检测。}文献中把改写样本加入训练能部分恢复检出率\cite{hu2023radar}，本作业受预算限制没有系统实验，只在教师端流程里用多信号融合做了部分补偿。
+  \item \textbf{工具原型未做用户评估。}“去 AI 味”辅助工具只在一两条示例上演示，没有测量作者实际使用后的效果与感受。
+\end{itemize}
+
+\subsection{可以继续做的事}
+按重要性排序：用 GPT-2 规模的开源打分模型重做困惑度 / Binoculars 实验；把“去 AI 味”改写样本加入训练，量化自适应检测能恢复多少；
+在更多生成器与更长文本上验证；对教师端流程中的似然比做真实案例标定；对工具做小规模用户研究。

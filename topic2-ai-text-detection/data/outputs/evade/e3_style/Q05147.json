@@ -1,0 +1,13 @@
+{
+ "key": "Q05147",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.67,
+ "ok": true,
+ "content": "造成早泄多因肾气不固、湿热下注或肝郁气滞所致，并非单一因素引起。鹿血牡蛎片虽含补肾成分，但中医讲究辨证施治，若无明确肾虚证候盲目服用，恐适得其反。建议先找专业中医师面诊，通过舌脉辨证后开具个性化方药，切勿轻信广告乱购保健品。平时需节制房事，配合饮食调理与情绪疏导，方能标本兼治，恢复健康。祝早日康复！",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 412,
+ "completion_tokens": 105,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

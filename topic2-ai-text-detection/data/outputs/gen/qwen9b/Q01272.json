@@ -1,0 +1,13 @@
+{
+ "key": "Q01272",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.29,
+ "ok": true,
+ "content": "推荐探访“野兽派”，其标志性的黑白极简风与诗意文案，将家居饰品提升至艺术高度，页面如画廊般沉浸。\"KOKUCHYO 久留米”则以日式侘寂美学著称，米白主调搭配手工陶瓷，营造出静谧的高级感。“造作”融合北欧设计与本土工艺，视觉呈现干净利落，充满现代生活气息。此外，“野兽派”旗下的子品牌及部分独立设计师品牌，如\"MAISON DE SLOGAN\"，也常以大胆撞色和创意排版打破常规。这些店铺不仅售卖商品，更通过精妙的视觉叙事，传递独特的生活方式，值得细细品味。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 136,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04969",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.97,
+ "ok": true,
+ "content": "肛瘘无法通过药物治愈，手术是唯一根治手段。鉴于您母亲75岁且病史长达十年，长期炎症可能导致瘘管复杂化，单纯用药只能暂时缓解红肿疼痛，无法解决根本问题。建议尽快前往正规医院肛肠科进行全面检查，如肛周MRI，评估瘘管走向及与括约肌关系。医生会根据身体状况制定个性化手术方案，如挂线疗法，以最大限度保护排便功能。切勿轻信“特效药”，以免延误病情。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 102,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

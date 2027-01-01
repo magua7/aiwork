@@ -1,0 +1,13 @@
+{
+ "key": "Q04015",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.97,
+ "ok": true,
+ "content": "ECMAScript 是 JavaScript 语言的核心规范与标准，由欧洲计算机制造商协会（ECMA）制定。它定义了该语言的基础语法、数据类型、语句、关键字、保留字、操作符和对象，但不包含 DOM 或 BOM 等浏览器特定的 API。目前广泛使用的 JavaScript 标准即基于 ECMAScript 6（ES6）及后续版本，如 ES2015 至 ES2023。这些更新引入了类、箭头函数、模块、Promise 等现代特性，极大地提升了代码的可读性、维护性和开发效率。简而言之，ECMAScript 是 JavaScript 的灵魂，确保了不同环境对核心语言行为的一致性。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 142,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

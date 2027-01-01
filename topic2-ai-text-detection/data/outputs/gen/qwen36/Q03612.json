@@ -1,0 +1,13 @@
+{
+ "key": "Q03612",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.43,
+ "ok": true,
+ "content": "在信息科学领域，IE 通常指代 Internet Explorer（互联网 Explorer），这是由微软公司开发的一款经典网页浏览器。作为 Windows 操作系统早期的默认浏览器，IE 曾在 90 年代末至 21 世纪初占据全球市场份额的绝对主导地位，极大地推动了互联网在个人电脑上的普及。它引入了许多标准技术，如 ActiveX 控件和 VBScript 支持，深刻影响了早期的 Web 开发规范。然而，随着 Web 标准的演进和 Chrome、Firefox 等现代浏览器的崛起，IE 因性能瓶颈、安全性问题及对新 Web 技术（如 HTML5、CSS3）支持滞后而逐渐被市场淘汰。微软最终宣布停止支持 IE，并逐步转向基于 Chromium 内核的新版 Edge 浏览器。尽管 IE 已退出历史舞台，但其作为互联网发展史上的重要里程碑，记录了 Web 技术从萌芽到成熟的关键历程，其遗留的兼容性代码仍在部分传统企业系统中产生深远影响。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 198,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q02116_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.5,
+ "ok": true,
+ "content": "Intel处理器是由美国英特尔公司设计与制造的核心计算芯片，主要基于x86架构。作为全球半导体行业的领军者，Intel的处理器广泛应用于个人电脑、服务器及数据中心，提供了从入门级Core i3到高端Core i9及至强系列的丰富产品线。其凭借强大的单核性能、成熟的生态支持及不断迭代的制程工艺，长期主导着PC市场，是构建高效计算平台的关键硬件基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 88,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

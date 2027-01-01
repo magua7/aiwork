@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_17",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 0.82,
+ "ok": true,
+ "content": "一切就绪（剧本已大量填充，正在写 X[EOS]）",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 47,
+ "completion_tokens": 15,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

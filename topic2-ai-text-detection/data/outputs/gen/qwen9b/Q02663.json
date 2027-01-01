@@ -1,0 +1,13 @@
+{
+ "key": "Q02663",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.14,
+ "ok": true,
+ "content": "GPU 即图形处理单元（Graphics Processing Unit），最初专为加速计算机图形渲染而设计。与专注于顺序处理的 CPU 不同，GPU 拥有成千上万个小型核心，擅长并行计算，能同时处理大量相似任务。这一特性使其迅速突破图形领域，成为深度学习、科学计算和人工智能训练的关键硬件。在 AI 时代，GPU 通过大规模矩阵运算，极大提升了神经网络模型的训练效率。如今，NVIDIA、AMD 等厂商推出的高性能 GPU 已广泛应用于数据中心、图形工作站及游戏设备中。无论是处理高清视频、运行大型游戏，还是训练复杂的语言模型，GPU 都以其强大的吞吐量和能效比，成为现代计算体系中不可或缺的核心组件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 143,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

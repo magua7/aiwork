@@ -1,0 +1,13 @@
+{
+ "key": "Q01076__gpt2023__base",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 0.67,
+ "ok": true,
+ "content": "95",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 255,
+ "completion_tokens": 2,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

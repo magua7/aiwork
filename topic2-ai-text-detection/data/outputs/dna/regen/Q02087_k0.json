@@ -1,0 +1,13 @@
+{
+ "key": "Q02087_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.83,
+ "ok": true,
+ "content": "对称多处理器（SMP）是一种计算机架构，其中多个相同的处理器核心紧密耦合，共同访问统一的物理内存和系统资源。在这种架构中，所有处理器地位平等，操作系统将任务均匀调度给各个核心并行处理，实现负载均衡。SMP 提高了系统的吞吐量和可靠性，若任一核心失效，其余核心仍可继续运行。它是现代多核CPU及服务器集群的核心技术基础，广泛应用于高性能计算场景。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 88,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

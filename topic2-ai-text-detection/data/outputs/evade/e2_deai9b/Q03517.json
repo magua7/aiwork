@@ -1,0 +1,13 @@
+{
+ "key": "Q03517",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.94,
+ "ok": true,
+ "content": "简单来说，MapReduce 就是个让一堆电脑一起干活的方案，最早是 Google 搞出来的，现在大家用的 Hadoop 里头核心就是它。这玩意儿最牛的地方就是把大活儿拆成两步走：先 Map，后 Reduce。Map 那步就是把一大坨数据切成小块，扔给不同的机器去各自处理，算出一些键值对丢到中间去；接着框架自动把相同 key 的凑一块儿排好序。到了 Reduce 阶段，各台机器拿到分组好的数据再汇总一下，最后出结果。这么一来，分布式编程就简单多了，你不用管数据到底分哪台机器上、坏了一台咋办或者它们之间怎么传数据，只管写逻辑，集群帮你搞定大规模处理。像我平时做日志分析或者建索引这种数据量大的活儿，用它最合适不过。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 323,
+ "completion_tokens": 177,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

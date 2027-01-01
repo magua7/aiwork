@@ -1,0 +1,13 @@
+{
+ "key": "Q06256",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.17,
+ "ok": true,
+ "content": "越努力越退步，往往不是方法错了，而是陷入了“假努力”或节奏失衡。高三是马拉松，不是百米冲刺。先停下焦虑，回归课本：把基础概念吃透，错题本要重质量不重数量。每天列小目标，完成即打勾，找回掌控感。若状态持续低迷，务必与老师或家长沟通，调整作息，保证睡眠比熬夜刷题更重要。迷茫是成长的必经之路，接纳自己的节奏，每天进步一点点，量变终会引发质变。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 83,
+ "completion_tokens": 109,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

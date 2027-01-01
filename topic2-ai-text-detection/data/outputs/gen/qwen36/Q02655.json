@@ -1,0 +1,13 @@
+{
+ "key": "Q02655",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.9,
+ "ok": true,
+ "content": "系统文件是操作系统正常运行所必需的核心程序和数据集合，通常驻留在系统的特定目录中，如 Windows 的 System32 文件夹。它们包括内核模块、驱动程序、动态链接库（DLL）以及注册表配置单元等，负责管理硬件资源、执行系统指令及维护软件环境。若这些文件损坏或丢失，可能导致系统崩溃或功能异常。因此，用户应谨慎操作，避免随意删除或修改，并定期备份以确保系统稳定与安全。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04407",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.9,
+ "ok": true,
+ "content": "可变参数模板（Variadic Templates）是 C++ 模板元编程中的核心概念。直观地说，它允许模板函数或类接受任意数量或类型的参数。严格的实现依赖于递归展开机制（参见条目\"Template Recursion\"）。它将参数包视为一系列同类型实参的序列，通过递归调用逐个处理，直到参数包为空。从 C++11 起，更高级的变体功能逐渐完善，支持对参数包进行折叠或展开。比如说，参数包展开可用于初始化列表或递归调用；在完美转发中，参数包能保证值类别不变。对模板特化是处理基础情况的必要手段。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 464,
+ "completion_tokens": 134,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

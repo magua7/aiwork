@@ -1,0 +1,13 @@
+{
+ "key": "Q05008",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.18,
+ "ok": true,
+ "content": "支原体肺炎疗程通常需 10-14 天，孩子已用红霉素 12 天且症状消失，一般可停药。但鉴于其有反复感染史，红霉素易致耐药，建议复查胸片确认肺部炎症完全吸收。若仍有症状或影像未清，需更换为阿奇霉素等更敏感药物，切勿盲目长期单用红霉素。请在医生指导下根据复查结果决定是否续治，避免延误病情。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 159,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

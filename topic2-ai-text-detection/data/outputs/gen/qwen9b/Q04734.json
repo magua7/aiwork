@@ -1,0 +1,13 @@
+{
+ "key": "Q04734",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.15,
+ "ok": true,
+ "content": "2013 年度热词中，年度汉字共有三个：\n\n首先是\"**微**\"，源于微博、微信等社交平台的爆发，象征信息传播方式的变革；其次是\"**常**\"，源自“新常态”，标志着中国经济进入换挡期，强调发展模式的稳定性；最后是\"**快**\"，体现了全社会对效率的追求以及移动互联网带来的速度革命。这三个字精准概括了当年社会、经济及科技领域的核心特征，至今仍被广泛引用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q00941",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.35,
+ "ok": true,
+ "content": "诺基亚Lumia 1520作为经典的全高清大屏旗舰，虽已落幕，但至今仍具讨论价值。它拥有6英寸惊艳屏幕和当时顶级的PureView影像系统，拍照表现尤为出色，尤其在低光环境下细节丰富。其流畅的WP系统体验与纯净的Metro界面，让操作直观愉悦，金属边框与聚碳酸酯背壳的拼接工艺也颇具质感。尽管后续系统更新停滞及硬件性能短板限制了其长远生命力，但Lumia 1520凭借独特的设计美学与扎实的做工，至今仍是许多怀旧用户心中“最美诺基亚”的代表作之一。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 78,
+ "completion_tokens": 129,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

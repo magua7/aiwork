@@ -1,0 +1,13 @@
+{
+ "key": "Q02648",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.37,
+ "ok": true,
+ "content": "电脑主板是计算机的核心部件，被称为“母板”或“系统板”。它是一块大型电路板，上面集成了 CPU 插槽、内存插槽、扩展插槽以及各类接口芯片。主板的主要作用是为其他硬件组件提供机械支撑和电气连接，负责数据传输、信号转换及电源分配。如果没有主板，CPU、显卡、硬盘等部件将无法协同工作，计算机也就无法启动运行。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 81,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q05418",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.5,
+ "ok": true,
+ "content": "钙确实是长骨头牙齿的硬通货， kids 还在长身体，缺钙容易得佝偻病，胸型也会受影响，身高可能也赶不上趟。其实它不光管骨头，还管神经肌肉，缺了的话孩子神经会特别兴奋，半夜容易惊醒、哭闹、出虚汗或者烦躁，这跟你家娃一直哭的情况挺像的。不过胃口不好未必全是钙的问题，肠胃积食、缺锌或者别的毛病也都可能导致。听劝，先去医院查查再说，别自己乱补，补多了肾脏吃不消，还是听医生的比较稳妥。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 283,
+ "completion_tokens": 125,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

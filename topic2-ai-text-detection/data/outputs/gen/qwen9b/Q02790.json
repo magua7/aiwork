@@ -1,0 +1,13 @@
+{
+ "key": "Q02790",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.4,
+ "ok": true,
+ "content": "半导体是一种导电性介于导体与绝缘体之间的材料，其电学特性可通过掺杂、光照或温度变化精确调控。最典型的代表是硅和锗。在计算机领域，半导体是制造芯片的核心，利用其可控导电性构建晶体管，从而形成逻辑门和存储器，构成现代电子设备的“大脑”。它能高效处理电信号，实现信息的存储、运算与传输，是数字时代不可或缺的基础材料，被誉为现代科技的基石。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 93,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

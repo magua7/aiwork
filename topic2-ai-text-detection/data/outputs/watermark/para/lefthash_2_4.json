@@ -1,0 +1,13 @@
+{
+ "key": "lefthash_2_4",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.88,
+ "ok": true,
+ "content": "您提供的这段文字包含大量无意义的乱码、错误的英文单词拼写、逻辑不通的句子结构以及完全无法理解的年份（如\"49209 年”）和数字，导致原文的核心含义完全丧失，无法进行准确的改写。这段内容看起来像是机器翻译错误、语音识别失败或文件编码损坏的结果。\n\n如果您有包含清晰信息的原文，请重新提供，我会很乐意为您进行自然流畅的改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 123,
+ "completion_tokens": 92,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

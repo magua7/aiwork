@@ -1,0 +1,13 @@
+{
+ "key": "clean_28",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.91,
+ "ok": true,
+ "content": "这段文字似乎包含大量语音转文字产生的错别字、乱码及无意义片段，导致原意完全无法辨识（例如“20[EOS]\"等）。在无法准确还原真实含义的情况下，任何改写都将是凭空捏造。因此，无法为您提供既保持原意又自然流畅的改写版本。建议您提供清晰、准确的原文内容，以便我为您进行高质量的改写。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 93,
+ "completion_tokens": 82,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

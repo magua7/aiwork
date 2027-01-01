@@ -1,0 +1,13 @@
+{
+ "key": "Q05487",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.16,
+ "ok": true,
+ "content": "分手一个多月正处于情感戒断的“阵痛期”，思念剧烈是正常生理反应，不必苛责自己。试着接受“忘不了”的现状，允许情绪流动而非强行压抑。同时，强制切断视奸动态，用新事物填补空白：运动出汗、投入工作或与好友聚会，让大脑分泌多巴胺对抗痛苦。时间虽慢但有效，当下的每一分专注自我重建，都是在为未来更好的相遇铺路。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

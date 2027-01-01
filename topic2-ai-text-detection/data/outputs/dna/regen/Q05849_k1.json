@@ -1,0 +1,13 @@
+{
+ "key": "Q05849_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.78,
+ "ok": true,
+ "content": "这种疲惫感往往源于对“开始”的抗拒，而非做事本身。试着将任务拆解得极小，小到不值得拖延的程度，比如只写一行字或读一页书，降低启动门槛。同时，允许自己在高效工作后彻底放松，而非带着负罪感休息。建立“工作-休息”的正向反馈循环，减少心理内耗。记住，完成比完美更重要，先动起来，状态会随行动自然涌现，别让大脑在准备阶段就耗尽精力。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

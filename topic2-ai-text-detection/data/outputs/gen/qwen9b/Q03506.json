@@ -1,0 +1,13 @@
+{
+ "key": "Q03506",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.29,
+ "ok": true,
+ "content": "比较器是一种用于比较两个模拟电压信号大小的电路组件。它能将输入的电压差转换为数字电平输出：当其中一个输入电压高于另一个时，输出高电平；反之则输出低电平。在信息科学和电子工程中，比较器广泛用于模数转换、波形生成、阈值检测及信号处理等领域，是实现模拟信号数字化控制的关键基础器件。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 74,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

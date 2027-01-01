@@ -1,0 +1,13 @@
+{
+ "key": "Q05068",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.34,
+ "ok": true,
+ "content": "单脐动脉指脐带仅有一条血管，约 90% 的宝宝出生后发育正常，无需过度焦虑。其潜在影响主要源于脐带内缺乏静脉，营养输送效率略低，可能增加胎儿宫内生长受限、早产或合并心脏畸形的风险。复检旨在排查是否合并其他结构异常。若胎儿发育指标正常且无其他畸形，通常只需加强产检监测胎心及生长速度即可，不必恐慌。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 115,
+ "completion_tokens": 93,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

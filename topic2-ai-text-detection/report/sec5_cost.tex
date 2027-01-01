@@ -1,0 +1,10 @@
+从表~\ref{tab:evasion_cost} 看，各手段对内容的影响差别很大。“去 AI 味”提示词改写（e2\_deai、e2\_deai9b）与原文的语义相似度为 \SimETwoDeai{} 与 \SimETwoDeaiNineB，长度增加 \LenETwoDeai\% 与 \LenETwoDeaiNineB\%，
+是“代价最小、效果最好”的规避方式——这并不奇怪，因为它只改语域不改内容。
+通用同义改写相似度 \SimEOnePara，回译 \SimESixRoundtrip{} 但长度增加 \LenESixRoundtrip\%（回译会把句子展开）。
+风格迁移（e3\_style）相似度最低（\SimEThreeStyle）：模型为了模仿范例的口吻，经常跑题或加入范例里的观点——例如一条关于尿道尖锐湿疣治疗的回答被改写成了对国内外医院隐私保护的议论，
+内容已经不可用。这是风格迁移的典型问题：它以牺牲准确性为代价换取“像人”。
+
+规则类扰动几乎不改变内容（相似度 \SimEFourTypo{} 与 \SimEFiveHomoglyph），其中同形字替换使文本长度增加 \LenEFiveHomoglyph\%——增加的全是零宽字符和兼容区同形字，对读者没有任何意义。
+人机混合的相似度随替换比例下降（\SimESevenHybridThirty → \SimESevenHybridFifty），但这里衡量的是“与 AI 原文的相似度”，混入的人类句子来自同一道题，语义上仍然通顺。
+
+对教师来说，这张表说明：\textbf{内容没有变、篇幅相近、只是语气更口语化，是“去 AI 味”改写留下的痕迹}；它无法被词面分类器抓到，但正好是过程证据（草稿、版本历史）能够回答的问题。

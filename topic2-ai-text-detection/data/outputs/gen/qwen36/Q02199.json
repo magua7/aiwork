@@ -1,0 +1,13 @@
+{
+ "key": "Q02199",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.25,
+ "ok": true,
+ "content": "数据采集器是一种用于自动收集、处理并传输数据的电子设备或软件系统。硬件方面，常见的是手持式工业终端，集成扫码枪、GPS 等模块，广泛应用于物流盘点和零售收银；软件层面则指从传感器、数据库或互联网抓取原始数据的程序。其核心功能是将分散、异构的信息转化为标准化格式，为后续的数据分析、决策支持及业务流程自动化提供准确、实时的基础数据支撑，是现代数字化运营不可或缺的工具。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 94,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

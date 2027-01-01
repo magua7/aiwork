@@ -1,0 +1,13 @@
+{
+ "key": "Q04099",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.71,
+ "ok": true,
+ "content": "回归分析是统计学中用于研究变量间依赖关系的核心方法，旨在通过数学模型量化自变量对因变量的影响。它主要用于预测连续型的数值结果，例如根据房屋面积预测房价。通过最小化误差平方和等准则拟合最佳函数曲线，回归分析不仅能揭示变量间的趋势与规律，还能评估各因素的显著性，广泛应用于经济学、自然科学及社会科学等领域的数据分析与决策支持。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 83,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

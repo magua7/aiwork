@@ -1,0 +1,13 @@
+{
+ "key": "Q06359",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.79,
+ "ok": true,
+ "content": "从犯自首且主动赔偿可争取取保候审，但需经法院或检察院批准。若积极退赔并取得谅解，可能判处三年以下有期徒刑、拘役或管制，适用缓刑概率较大。但若拒不退赔或造成严重后果，刑期可能升至三年以上。建议家属尽快委托律师介入，协助退赔并争取从轻情节，以促成取保及轻判。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 118,
+ "completion_tokens": 75,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

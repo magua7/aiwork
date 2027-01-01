@@ -1,0 +1,4 @@
+model,requests,prompt_tokens,completion_tokens
+Qwen/Qwen3.5-9B,650,55593,95636
+Qwen/Qwen3.6-35B-A3B,744,63769,118324
+THUDM/GLM-Z1-9B-0414,221,16437,126351

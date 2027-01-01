@@ -1,0 +1,13 @@
+{
+ "key": "Q04110_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.59,
+ "ok": true,
+ "content": "个人识别模块是基于生物特征或行为特征，对个体身份进行唯一性确认的技术组件。它通过分析指纹、人脸、虹膜、声纹等独有特征，结合算法提取关键数据并进行比对验证。该模块广泛应用于金融安全、智能门禁及政务系统，旨在高效、精准地建立数字身份映射，防止身份冒用，显著提升系统的安全性与用户体验，是现代数字身份认证体系的核心基础设施。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 85,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

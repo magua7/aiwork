@@ -1,0 +1,13 @@
+{
+ "key": "Q02581",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.19,
+ "ok": true,
+ "content": "预编译是源代码编译过程中的第一步，由预处理器执行。它主要处理以“#”开头的预处理指令，如文件包含（include）、宏定义（define）和条件编译（ifdef）。在此阶段，预处理器会对源文件进行文本替换和展开，例如将宏名替换为具体代码，或将头文件内容完整嵌入到源代码中，同时剔除注释和无关代码。这一过程不检查语法错误，仅进行简单的文本操作。预编译后的结果生成“.i”文件，随后才进入正式的语法分析和编译阶段，从而有效提高大型项目的编译效率。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 121,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

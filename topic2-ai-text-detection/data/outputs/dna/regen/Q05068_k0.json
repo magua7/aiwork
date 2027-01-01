@@ -1,0 +1,13 @@
+{
+ "key": "Q05068_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.94,
+ "ok": true,
+ "content": "单脐动脉（SUA）是常见的脐带异常，约1%的妊娠会出现。多数单纯SUA胎儿预后良好，仅少数合并其他结构畸形或生长受限。医生建议复检，旨在排查心脏、肾脏等是否有异常，并监测胎儿生长发育及血流状况。若无其他合并症，按时产检、加强营养、密切监测胎动即可。虽然存在轻微早产或低出生体重风险，但绝大多数宝宝出生后健康发育，无需过度焦虑，遵医嘱定期复查是关键。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 115,
+ "completion_tokens": 102,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

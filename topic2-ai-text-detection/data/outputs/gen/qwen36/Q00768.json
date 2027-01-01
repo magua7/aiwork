@@ -1,0 +1,13 @@
+{
+ "key": "Q00768",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.7,
+ "ok": true,
+ "content": "所谓“技术原因”实为一种委婉的行政措辞，指影片未经过正式引进审批流程，无法获得公映许可证。现实中，该片因包含大量暴力血腥及敏感政治隐喻，不符合国内电影审查标准。官方以“技术原因”停映，既规避了直接引用审查条例可能引发的争议，也维护了管理形象。这反映了在文化产品流动中，合规性与艺术表达之间存在的张力，以及行政话语在公共传播中的策略性运用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 100,
+ "completion_tokens": 101,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "selfhash_2_13",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.17,
+ "ok": true,
+ "content": "对于不同场景，应对策略应各有侧重，需根据具体环境灵活调整。例如，若处于一个周期紧密的系列中（如以月度为单位的循环），第一个月的 10 万元即代表当月的额度。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 48,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

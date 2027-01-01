@@ -1,0 +1,13 @@
+{
+ "key": "Q04472",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.15,
+ "ok": true,
+ "content": "LTE FDD/TDD融合组网中的互操作主要指FDD与TDD小区间的双连接（DC）及切换机制。通过双连接，终端可同时接入FDD和TDD小区，利用FDD的大覆盖与TDD的大带宽资源，实现负载均衡与速率提升。互操作方案包括基于X2接口的切换及空口信令交互，确保用户在异构网络间无缝过渡，优化移动性管理，从而最大化频谱效率与用户体验。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 90,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

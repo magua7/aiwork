@@ -1,0 +1,13 @@
+{
+ "key": "Q06354_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.85,
+ "ok": true,
+ "content": "深层共鸣源于真实的自我表达与精准的同频筛选。首先，向内探索，厘清自己的核心价值观与独特经历，只有清晰地呈现真实的自己，才能吸引与之契合的灵魂。其次，主动进入高能量的共同体，如深度读书会、艺术沙龙或专业社群，在高频的思想碰撞中自然相遇。最后，保持耐心与勇气，在交流中适度袒露脆弱与深刻见解，以心换心，让关系在时间的沉淀中自然发酵，而非刻意追逐。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 77,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

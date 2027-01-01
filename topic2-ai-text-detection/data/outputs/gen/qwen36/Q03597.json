@@ -1,0 +1,13 @@
+{
+ "key": "Q03597",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 8.39,
+ "ok": true,
+ "content": "迪杰斯特拉算法是一种用于计算图中单源最短路径的经典贪心算法，由荷兰计算机科学家艾兹格·迪杰斯特拉提出。它主要适用于边权为非负的图结构。算法从起始点出发，逐步选择当前距离最短且未访问的顶点，并更新其邻居节点的最短距离估计值。通过不断迭代这一过程，最终确定起点到图中所有其他顶点的最短路径及距离，广泛应用于导航、网络路由等领域。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 84,
+ "completion_tokens": 97,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

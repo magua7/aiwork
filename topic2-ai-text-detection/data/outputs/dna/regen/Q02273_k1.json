@@ -1,0 +1,13 @@
+{
+ "key": "Q02273_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 3.38,
+ "ok": true,
+ "content": "源程序是指由程序员使用某种编程语言编写的、供计算机执行的原始代码文件。它是软件开发的基础，包含了实现特定功能所需的逻辑、算法和数据。源程序通常以文本形式存在，需要经过编译或解释过程转化为计算机可识别的二进制机器码，才能被处理器真正执行。它是软件生命周期中最核心的部分，直接反映了开发者的设计思路和代码规范。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 80,
+ "completion_tokens": 75,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

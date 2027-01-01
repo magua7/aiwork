@@ -1,0 +1,13 @@
+{
+ "key": "Q04761",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 4.54,
+ "ok": true,
+ "content": "66年出生现年约58岁，申请一万元贷款较为困难。多数银行及正规网贷平台对借款人年龄有上限要求，通常不超过60或65岁，且需具备稳定收入来源以覆盖还款。此年龄段往往临近退休，金融机构会重点审查征信记录、资产状况及还款能力。建议优先尝试持信用卡的消费分期，或向亲友周转。若急需资金，务必警惕非正规渠道的高利贷风险，保护好个人财产安全。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 99,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

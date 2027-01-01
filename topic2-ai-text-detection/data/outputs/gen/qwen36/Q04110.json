@@ -1,0 +1,13 @@
+{
+ "key": "Q04110",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 5.42,
+ "ok": true,
+ "content": "个人识别模块是信息安全系统中的核心组件，主要负责验证用户身份的真实性。它通过采集生物特征（如指纹、虹膜、人脸）或多因素凭证（如密码、动态令牌），与预设数据进行比对，以确认操作者是否为合法主体。该模块广泛应用于门禁控制、金融支付及数字身份认证场景，旨在防止未授权访问，保障数据隐私与系统安全，是构建可信数字环境的关键技术基础。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 88,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

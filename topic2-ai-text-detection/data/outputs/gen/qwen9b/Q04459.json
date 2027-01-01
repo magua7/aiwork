@@ -1,0 +1,13 @@
+{
+ "key": "Q04459",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.95,
+ "ok": true,
+ "content": "电子数据司法鉴定是指司法机关或鉴定机构，运用专门技术手段，对计算机、网络等载体中的电子数据进行提取、固定、分析和鉴定，以查明案件事实的活动。其核心在于确保数据的真实性、完整性和关联性，常用于解决电子证据易篡改、易灭失等问题，为诉讼提供科学依据，是网络犯罪侦查及民事纠纷中的重要法律程序。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 75,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

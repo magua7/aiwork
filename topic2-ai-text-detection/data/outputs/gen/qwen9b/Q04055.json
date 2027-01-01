@@ -1,0 +1,13 @@
+{
+ "key": "Q04055",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.76,
+ "ok": true,
+ "content": "数据库索引是建立在数据表上的数据结构，类似于书籍的目录，用于加速数据检索。它通过一种特定算法（如 B+ 树），将索引列的值与对应数据行的物理地址关联。查询时，数据库只需在索引中查找目标值，无需扫描整张表，从而显著降低 I/O 开销，提升查询性能。但索引会占用额外存储空间并轻微减缓写操作速度，需权衡设计。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 90,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

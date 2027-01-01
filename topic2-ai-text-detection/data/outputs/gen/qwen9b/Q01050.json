@@ -1,0 +1,13 @@
+{
+ "key": "Q01050",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.86,
+ "ok": true,
+ "content": "iOS 胜在生态封闭流畅、隐私保护强，适合追求省心用户；Flyme 主打简洁美观、动画细腻，且与安卓生态兼容好；MIUI 功能最丰富、可定制性高，但近年广告增多。转 iOS 的不便源于安卓自定义权限缺失和文件管理差异。若喜欢自由折腾选 Flyme 或 MIUI，若看重稳定安全则 iOS 更优。体验好坏最终取决于个人使用习惯。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 102,
+ "completion_tokens": 96,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

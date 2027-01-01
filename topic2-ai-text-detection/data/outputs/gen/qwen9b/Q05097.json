@@ -1,0 +1,13 @@
+{
+ "key": "Q05097",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.58,
+ "ok": true,
+ "content": "药流费用通常在 800 至 2000 元不等，因地区医院及检查项目而异。30 天孕周适合药流，但必须先做 B 超排除宫外孕并确认宫内孕。费用包含术前检查（B 超、血常规、凝血功能等）、药费及术后消炎复查费。若大出血或流产失败需清宫，总费用会显著增加。建议直接前往正规医院妇科咨询，切勿自行购药，以确保安全。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 101,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

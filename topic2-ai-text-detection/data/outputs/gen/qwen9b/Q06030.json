@@ -1,0 +1,13 @@
+{
+ "key": "Q06030",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 1.89,
+ "ok": true,
+ "content": "工作感到被利用，往往意味着付出与回报严重失衡。首先，冷静梳理你的核心诉求：是薪资过低、职责不清，还是缺乏成长空间？尝试与上级坦诚沟通，明确表达你的困惑与期望，看公司是否有调整可能。若沟通无效，且长期处于负面情绪中，不妨将目光投向外部机会。记住，你的价值不应由“被利用”来定义，及时止损、寻找更契合的职场环境，才是对自己最负责的选择。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 76,
+ "completion_tokens": 98,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

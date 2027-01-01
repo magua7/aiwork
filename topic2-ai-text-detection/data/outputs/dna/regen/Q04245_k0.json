@@ -1,0 +1,13 @@
+{
+ "key": "Q04245_k0",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 2.32,
+ "ok": true,
+ "content": "面向连接网是指在数据传输前，通信双方需先建立一条逻辑或物理专用的连接路径。类似邮政系统中的专线配送，数据沿既定路径有序传输，具备序列控制、差错重传及流量管理等功能，能保障服务质量与可靠性。典型代表如传统电话网（PSTN）及X.25分组交换网。其优势在于传输稳定、延迟可预测，适用于实时性要求高的场景；但资源利用率相对较低，建立连接耗时较长，且在网络动态变化时灵活性不如无连接方式（如IP网络）。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 113,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

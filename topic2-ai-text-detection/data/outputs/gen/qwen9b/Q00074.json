@@ -1,0 +1,13 @@
+{
+ "key": "Q00074",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.11,
+ "ok": true,
+ "content": "原告需向被告住所地法院提交起诉状及相关证据（如身份证、结婚证、感情破裂证明等）。法院受理后，会在五日内决定是否立案，并通知双方。随后进入调解阶段，若调解成功可出具调解书；若失败则开庭审理，法院将依据事实和法律判决是否准予离婚。判决生效后，若一方不履行，另一方可申请强制执行。整个过程需严格遵循《民事诉讼法》规定，建议咨询专业律师以保障权益。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 89,
+ "completion_tokens": 91,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

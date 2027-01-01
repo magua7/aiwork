@@ -1,0 +1,13 @@
+{
+ "key": "Q04056",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 3.15,
+ "ok": true,
+ "content": "RUP（统一软件开发过程）是由 Rational 公司（现属 IBM）提出的一套软件开发生命周期模型。 它采用迭代式开发策略，将项目划分为初始、细化、构造及移交四个阶段，强调在每个迭代中构建可执行增量。 该模型不仅提供了一套通用的工作流程，更注重基于用例的驱动机制、架构增量构建以及风险管理。 通过高度可配置的特性，RUP 能灵活适应从中小型项目到大型复杂工程的不同需求，旨在通过可视化的构件图与模型驱动开发，提升软件交付的可预测性与质量。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 431,
+ "completion_tokens": 119,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

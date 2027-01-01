@@ -1,0 +1,13 @@
+{
+ "key": "Q03376",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 2.27,
+ "ok": true,
+ "content": "GIF 是一种名为 Graphics Interchange Format 的图像文件格式，由康奈尔大学学生创建。它支持二维图像存储，最大特点是内置了 LZW 无损压缩算法，使得文件体积较小。更重要的是，GIF 标准允许定义动画序列，通过逐帧播放实现简单的动态效果，曾是互联网早期表情包和动图的通用格式。尽管色彩仅支持 256 色且不支持半透明渐变，但其兼容性和动画特性使其在特定场景下依然广泛应用。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q03559_k1",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 1.93,
+ "ok": true,
+ "content": "Ruby 是一门简洁、纯粹的面向对象编程语言，由日本程序员松本行弘于 1995 年设计开发。它强调“最小惊讶原则”，语法优雅自然，旨在提升程序员的开发效率与愉悦感。Ruby 最为人知的是其强大的 Web 开发框架 Rails，该框架极大地推动了敏捷开发模式的普及。尽管近年热度有所波动，Ruby 凭借其高可读性、丰富的 Gem 库以及活跃的社区，依然在初创公司、快速原型开发及脚本自动化领域占据重要地位，是兼顾生产力与代码美学的经典选择。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 79,
+ "completion_tokens": 117,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "Q04663",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 20.97,
+ "ok": true,
+ "content": "模糊算子是模糊集合论中的核心运算工具，用于处理不确定性信息。它主要包括模糊交、并、补运算，分别对应于逻辑与、或、非的模糊化扩展。常见的定义方式有Zadeh算子、Lukasiewicz算子和乘积算子等。通过引入隶属度函数，模糊算子允许元素属于集合的程度在0到1之间连续变化，从而更细腻地描述现实世界中界限不清晰的模糊概念，广泛应用于模糊逻辑控制、模式识别及决策分析等领域。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 108,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}

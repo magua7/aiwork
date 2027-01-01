@@ -1,0 +1,13 @@
+{
+ "key": "Q03689",
+ "model": "Qwen/Qwen3.5-9B",
+ "latency_s": 5.09,
+ "ok": true,
+ "content": "WPA2（Wi-Fi Protected Access II）是目前广泛使用的无线网络加密标准，旨在解决早期 WEP 协议严重的安全缺陷。它于 2004 年由 Wi-Fi 联盟推出，成为家庭和办公网络事实上的安全规范。WPA2 强制要求使用强大的 AES（高级加密标准）加密算法，取代了不安全的 RC4，确保了数据在传输过程中的高安全性。\n\n该协议引入了“四次握手”机制，用于动态生成每会话唯一的密钥，有效防止密钥被破解或重放攻击。虽然 WPA2 个人版（WPA2-Personal）基于预共享密钥（PSK）存在暴力破解风险，但企业版（WPA2-Enterprise）通过 802.1X 认证提供了更严格的身份验证。尽管近年来 WPA3 已问世，WPA2 凭借成熟的生态兼容性，至今仍是绝大多数路由器默认的配置选项。只要正确设置强密码并禁用 WPS 等辅助功能，WPA2 在绝大多数场景下仍能提供可靠的网络防护。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 81,
+ "completion_tokens": 220,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.5-9B"
+}

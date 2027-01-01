@@ -1,0 +1,13 @@
+{
+ "key": "Q02425",
+ "model": "Qwen/Qwen3.6-35B-A3B",
+ "latency_s": 9.11,
+ "ok": true,
+ "content": "精简指令集计算机（Reduced Instruction Set Computer，简称 RISC）是一种中央处理器（CPU）的设计架构理念。其核心思想是通过简化指令系统来提高处理器的执行效率。与复杂指令集相比，RISC 的指令长度固定、格式统一，且大多数指令都在一个时钟周期内完成，从而大幅提升了运算速度。\n\nRISC 架构强调硬件逻辑的简化，将繁重的编译工作转移给软件层面。它通常采用大量的通用寄存器，以便数据能在寄存器之间快速传递，减少了对缓慢内存的访问次数。此外，RISC 处理器普遍采用流水线技术，通过重叠执行多条指令来最大化硬件资源的利用率。\n\n典型的 RISC 架构包括 ARM、MIPS 和 RISC-V 等。由于其结构简单、功耗低且易于设计，RISC 成为当今移动设备、物联网终端以及高性能服务器的主流选择。与之相对的 CISC（复杂指令集）则倾向于在硬件中实现更多复杂指令，以缩短程序长度，但往往牺牲了执行效率。随着技术发展，现代处理器往往融合了 RISC 与 CISC 的优点，但 RISC 的理念在高效能计算领域依然占据主导地位。",
+ "reasoning": "",
+ "finish_reason": "stop",
+ "prompt_tokens": 82,
+ "completion_tokens": 242,
+ "reasoning_tokens": 0,
+ "served_model": "Qwen/Qwen3.6-35B-A3B"
+}
